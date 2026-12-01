@@ -44,6 +44,19 @@ export function converterSal(g) {
   return { mEq: 17 * g, mmol: 25 * g };
 }
 
+function avisoDeFaixa(faixa, d, f) {
+  const [min, max] = f.limites;
+  if (d >= min && d <= max) return "";
+  const faixaTxt = `${n(min, 0)} a ${n(max, 1)} ${f.unidade}/kg/dia`;
+  if (d < min) return ` (abaixo de ${faixaTxt}, o piso do material)`;
+  if (faixa === "lactente") {
+    return d > 4
+      ? ` (acima de ${faixaTxt} e também acima de 4 ${f.unidade}/kg/dia, o máximo que o slide admite em clima quente, febre, diarreia ou ostomias)`
+      : ` (acima de ${faixaTxt}; o slide admite até 4 ${f.unidade}/kg/dia em clima quente, febre, diarreia ou ostomias)`;
+  }
+  return ` (acima de ${faixaTxt}, o teto do material)`;
+}
+
 export function resolver({ faixa, peso, dose }) {
   const f = FAIXAS[faixa];
   const p = Number(peso);
@@ -51,6 +64,7 @@ export function resolver({ faixa, peso, dose }) {
   const sodio = p * d;
   const sal = sodio / f.porGrama;
   const naFaixa = d >= f.limites[0] && d <= f.limites[1];
+  const aviso = avisoDeFaixa(faixa, d, f);
   const lim = `${n(f.limites[0], 0)} a ${n(f.limites[1], 1)}`;
   return {
     sodio,
@@ -61,7 +75,7 @@ export function resolver({ faixa, peso, dose }) {
     esperado: Math.round(sodio * 100) / 100,
     passos: [
       `${f.nome}: faixa do material de ${lim} ${f.unidade}/kg/dia.`,
-      `Sódio do dia: ${n(p, 1)} kg × ${n(d, 2)} = <b>${n(sodio, 2)} ${f.unidade}</b>${naFaixa ? "" : faixa === "lactente" ? " (acima de 1 a 2 mmol/kg/dia; o slide admite até 4 em clima quente, febre, diarreia ou ostomias)" : " (fora da faixa de 1 a 2,5 mEq/kg/dia do material)"}.`,
+      `Sódio do dia: ${n(p, 1)} kg × ${n(d, 2)} = <b>${n(sodio, 2)} ${f.unidade}</b>${aviso}.`,
       `Em sal de cozinha, com 1 g = ${f.porGrama} ${f.unidade}: ${n(sodio, 2)} ÷ ${f.porGrama} = ${n(sal, 2)} g de sal por dia.`,
     ],
     rotulo: `${n(sodio, 2)} ${f.unidade}/dia`,

@@ -117,8 +117,28 @@ test("sal na FC: dose fora da faixa do material é sinalizada, e o teto de 4 mmo
   // o material admite até 4 em situações específicas: a redação não pode dizer só "fora da faixa"
   const txt = s.passos.join(" ");
   assert.match(txt, /acima de 1 a 2 mmol\/kg\/dia/);
-  assert.match(txt, /até 4 em clima quente, febre, diarreia ou ostomias/);
+  assert.match(txt, /até 4 mmol\/kg\/dia em clima quente, febre, diarreia ou ostomias/);
   assert.doesNotMatch(txt, /fora da faixa do material/);
+});
+
+test("sal na FC: dose abaixo do piso diz 'abaixo', nas duas unidades, e nunca 'acima'", () => {
+  const l = sal.resolver({ faixa: "lactente", peso: 6, dose: 0.5 }).passos.join(" ");
+  assert.match(l, /abaixo de 1 a 2 mmol\/kg\/dia/);
+  assert.doesNotMatch(l, /acima/);
+  const c = sal.resolver({ faixa: "crianca", peso: 20, dose: 0.5 }).passos.join(" ");
+  assert.match(c, /abaixo de 1 a 2,5 mEq\/kg\/dia/);
+  assert.doesNotMatch(c, /acima/);
+});
+
+test("sal na FC: criança acima de 2,5 diz 'acima'; lactente acima de 4 diz que passa também do limite das situações específicas", () => {
+  const c = sal.resolver({ faixa: "crianca", peso: 20, dose: 3 }).passos.join(" ");
+  assert.match(c, /acima de 1 a 2,5 mEq\/kg\/dia/);
+  assert.doesNotMatch(c, /abaixo/);
+  const l = sal.resolver({ faixa: "lactente", peso: 6, dose: 4.5 }).passos.join(" ");
+  assert.match(l, /também acima de 4 mmol\/kg\/dia/);
+  const l3 = sal.resolver({ faixa: "lactente", peso: 6, dose: 3 }).passos.join(" ");
+  assert.doesNotMatch(l3, /também acima/);
+  assert.equal(sal.resolver({ faixa: "lactente", peso: 6, dose: 4.5 }).naFaixa, false);
 });
 
 test("corte_fc com perfil instável devolve risco p10-25 e desnutrição < p10", () => {
