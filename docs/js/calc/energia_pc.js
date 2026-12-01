@@ -91,7 +91,7 @@ export function resolver(e) {
   const alt = energiaPelaAltura(e.altura, e.marcha);
   const k = krick(e);
   const metodos = [
-    { id: "dri", nome: "DRI × 1,1", kcal: dri * 1.1, fonte: "aula p. 39; artigo, tabela II, p. 7" },
+    { id: "dri", nome: "DRI × 1,1", kcal: dri * 1.1, fonte: "aula p. 39 (o artigo, tabela II, p. 7, escreve \"gasto energético basal × 1,1\", não DRI)" },
     { id: "altura", nome: `Altura × ${alt.fator} kcal/cm`, kcal: alt.kcal, fonte: "aula p. 41; artigo, tabela II, p. 7" },
     { id: "net", nome: "50 a 70% das NET", min: dri * 0.5, max: dri * 0.7, fonte: "aula p. 42 (PC grave, cadeira de rodas e/ou gastrostomia)" },
     { id: "krick", nome: "Krick", kcal: k.kcal, fonte: "artigo, tabela II, p. 7" },

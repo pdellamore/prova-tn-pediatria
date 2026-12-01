@@ -54,7 +54,7 @@ export function resolver({ proporcao, ptn_cho, refeicoes }) {
       `Em ${n(k, 0)} refeições isocalóricas: ${n(gordura / k, 1)} g de gordura e ${n(pc / k, 1)} g de proteína + carboidrato em cada.`,
     ],
     rotulo: `${n(gordura, 1)} g de gordura`,
-    detalhe: "Só a definição da proporção. O VET por Freeman e as unidades calóricas que o exercício pede não estão no material e não foram calculados.",
+    detalhe: "Só a definição da proporção. O cálculo do VET e das unidades calóricas que o exercício pede não está no material e não foi feito aqui (veja a caixa de lacuna).",
   };
 }
 

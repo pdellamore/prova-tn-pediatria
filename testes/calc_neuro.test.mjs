@@ -71,6 +71,12 @@ test("schofield não rotula o resultado como kcal: o slide não informa a unidad
   const s = schofield.resolver({ sexo: "F", peso: 40, altura: 150, idade: 12 });
   assert.doesNotMatch(s.rotulo, /kcal/i);
   assert.match(s.detalhe, /não informa a unidade/);
+  // o número da Schofield nunca vem colado a uma unidade; o "kcal/dia" só acompanha o Romano
+  const trechoSchofield = s.passos.find((p) => p.includes("Schofield"));
+  assert.doesNotMatch(trechoSchofield, /kcal/i);
+  const detalheSchofield = s.detalhe.split("TMB × 1,1")[0];
+  assert.doesNotMatch(detalheSchofield, /kcal/i);
+  assert.ok(s.passos.some((p) => p.includes("<b>") && /kcal\/dia/.test(p)), "o kcal/dia do Romano continua");
 });
 
 test("schofield fora de 10-18 anos não aplica a equação", () => {
@@ -105,6 +111,19 @@ test("cetogenica não expõe VET por Freeman nem unidade calórica (lacuna §7.7
   assert.equal(cetogenica.meta.ambiguidade, "cetogenica-lacuna-freeman");
 });
 
+test("cetogenica: texto sem Freeman nem fator kcal/g, e esperado é exatamente r × (ptn+cho)", () => {
+  for (const proporcao of ["4", "3", "2"]) {
+    for (const ptn_cho of [20, 37.5, 80]) {
+      const s = cetogenica.resolver({ proporcao, ptn_cho, refeicoes: 3 });
+      const texto = [...s.passos, s.detalhe, s.rotulo].join(" ");
+      assert.doesNotMatch(texto, /freeman/i);
+      assert.doesNotMatch(texto, /kcal\/g|\b9\s*kcal|\b4\s*kcal|× *9\b|× *4\b(?!:)/i);
+      assert.match(s.detalhe, /não está no material e não foi feito aqui/);
+      assert.equal(s.esperado, Number(proporcao) * ptn_cho);
+    }
+  }
+});
+
 for (const [nome, mod] of Object.entries({ estatura, energia, schofield, cetogenica })) {
   test(`${nome}: meta, exemplo e gerarCaso/conferir fecham o circuito`, () => {
     assert.equal(mod.meta.trilha, "neuro");
@@ -118,3 +137,15 @@ for (const [nome, mod] of Object.entries({ estatura, energia, schofield, cetogen
     }
   });
 }
+
+test("enunciados sorteados não vazam ruído de ponto flutuante: no máximo duas casas", () => {
+  for (const [nome, mod] of Object.entries({ estatura, energia, schofield, cetogenica })) {
+    for (let i = 0; i < 500; i++) {
+      for (const [campo, v] of Object.entries(mod.gerarCaso())) {
+        if (typeof v !== "number") continue;
+        const casas = (String(v).split(".")[1] || "").length;
+        assert.ok(casas <= 2, `${nome}.${campo} = ${v}`);
+      }
+    }
+  }
+});

@@ -7,7 +7,8 @@ export function num(txt) {
   return Number(String(txt).replace(",", ".").trim());
 }
 export function sorteio(a, b, passo = 1) {
-  return Math.round((a + Math.random() * (b - a)) / passo) * passo;
+  // toFixed limpa o ruído de ponto flutuante (0,85 não vira 0,8500000000000001)
+  return Number((Math.round((a + Math.random() * (b - a)) / passo) * passo).toFixed(6));
 }
 export function embaralhar(lista) {
   const c = lista.slice();
