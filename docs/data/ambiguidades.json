@@ -337,5 +337,23 @@
       }
     ],
     "nota": "Lacuna: o slide não explica o último termo, então ele não entra na conta da calculadora. Se cair na prova, siga a fórmula que o enunciado trouxer."
+  },
+  {
+    "id": "fc-sal-unidades",
+    "titulo": "Fibrose cística: sal em mEq e em mmol, e faixas etárias que se sobrepõem",
+    "resumo": "O slide dá a dose de sódio do lactente em mmol/kg/dia e a da criança em mEq/kg/dia, e dá dois números de sódio para 1 g de sal (~17 mEq ou 25 mmol), sem relacioná-los. As faixas 0 a 12 meses e 0 a 10 anos se sobrepõem, então uma criança de 10 meses cabe nas duas.",
+    "lados": [
+      "**Em mmol**: lactentes (0 a 12 meses) 1 a 2 mmol/kg/dia, podendo atingir até 4 mmol/kg/dia em clima quente, febre, diarreia ou ostomias; e 1 g de sal de cozinha contém 25 mmol de sódio (FC p. 56).",
+      "**Em mEq**: crianças de 0 a 10 anos 1 a 2,5 mEq/kg/dia; e 1 g de sal de cozinha contém ~17 mEq de sódio (FC p. 56).",
+      "**Sobreposição**: 0 a 12 meses e 0 a 10 anos incluem as mesmas idades. O slide não diz qual unidade, qual faixa nem qual fator de conversão vale para um lactente (FC p. 56)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 56
+      }
+    ],
+    "nota": "Lacuna: o slide não explica por que 1 g de sal aparece como 17 mEq e como 25 mmol. A calculadora usa cada fator na unidade em que a faixa foi escrita e não escolhe por você. Se cair na prova, siga a unidade que o enunciado citar."
   }
 ]

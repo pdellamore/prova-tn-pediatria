@@ -18,6 +18,7 @@ export const meta = {
   titulo: "Suplementação de sal na FC",
   descricao: "Dose de sódio por kg e a conversão do material: 1 g de sal = ~17 mEq = 25 mmol de sódio.",
   fonte: { tipo: "slide", arquivo: "TNP_Fibrose_Cistica", pagina: 56 },
+  ambiguidade: "fc-sal-unidades",
 };
 
 export const campos = [
