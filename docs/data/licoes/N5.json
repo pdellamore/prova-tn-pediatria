@@ -26,11 +26,11 @@
         "pergunta": "O que a diretriz da ESPGHAN alerta sobre partir das DRIs de crianças típicas, segundo a aula de neuropediatria?",
         "alternativas": [
           "Que podem subestimar as necessidades de qualquer criança.",
-          "Que podem superestimar, principalmente com baixa mobilidade e crescimento comprometido.",
           "Que só valem para crianças que deambulam.",
-          "Que devem ser mantidas sem reavaliação."
+          "Que devem ser mantidas sem reavaliação.",
+          "Que podem superestimar, principalmente com baixa mobilidade e crescimento comprometido."
         ],
-        "correta": 1,
+        "correta": 3,
         "justificativa": "O slide diz que as DRIs podem superestimar as necessidades, principalmente em crianças com baixa mobilidade e crescimento comprometido.",
         "fonte": {
           "tipo": "slide",
@@ -106,10 +106,10 @@
         "alternativas": [
           "Altura × 11 kcal.",
           "DRI das crianças saudáveis × 1,1.",
-          "110 a 150% do VET.",
-          "50 a 70% das necessidades das crianças saudáveis da mesma idade."
+          "50 a 70% das necessidades das crianças saudáveis da mesma idade.",
+          "110 a 150% do VET."
         ],
-        "correta": 3,
+        "correta": 2,
         "justificativa": "O slide diz que crianças e adolescentes com PC grave, com cadeira de rodas e/ou gastrostomia, necessitam de 50 a 70% das NET das crianças saudáveis da mesma idade (DRIs). A altura × 11 kcal é para quem não deambula; 110 a 150% do VET é outro assunto, da fibrose cística.",
         "fonte": {
           "tipo": "slide",
@@ -199,16 +199,17 @@
           ],
           [
             "“Calorimetria indireta” (rótulo)",
-            "[BRM × tônus × fator atividade] + crescimento (Krick et al., 1992)"
+            "[BRM × tônus × fator atividade] + crescimento"
           ],
           [
             "Altura",
-            "15, 14 ou 11 kcal/cm (Culley e Middleton, 1969)"
+            "15, 14 ou 11 kcal/cm"
           ]
         ]
       },
       "cuidado": [
-        "O rótulo “calorimetria indireta” está sobre uma **equação preditiva**, não sobre uma medida. A aula (p. 39) também lista a calorimetria indireta, sem fórmula. Se a questão citar o artigo, vale o que está na tabela."
+        "O rótulo “calorimetria indireta” está sobre uma **equação preditiva**, não sobre uma medida. A aula (p. 39) também lista a calorimetria indireta, sem fórmula. Se a questão citar o artigo, vale o que está na tabela.",
+        "O artigo lista, ao pé da tabela, o site das DRIs, Krick et al. (1992) e Culley e Middleton (1969), sem ligar explicitamente cada referência à sua linha."
       ],
       "apoio": null,
       "ambiguidade": "pc-artigo-tabela2-rotulo",
@@ -248,7 +249,7 @@
         "O slide seguinte pergunta “Plano terapêutico?” e não traz a resposta (p. 65)."
       ],
       "cuidado": [
-        "“RDA × PA” não é nenhum dos métodos das pp. 39 a 42; o ponto de atenção do caso, no módulo N4, trata disso. Para a prova, vale o número da professora."
+        "“RDA × PA” não é nenhum dos métodos das pp. 39 a 42; o ponto de atenção do caso, no módulo N4, trata disso. Siga o número que o enunciado trouxer."
       ],
       "apoio": null,
       "ambiguidade": "pc-caso-vct-densidade",
@@ -283,6 +284,6 @@
     "A Schofield (10 a 18 anos) e a TMB × 1,1, e o que o slide não diz (unidade e equações das idades menores).",
     "Os quatro métodos da PC lado a lado: DRI × 1,1; altura × 15, 14 ou 11; 50 a 70% das necessidades; Krick.",
     "Quem assina o 15/14/11 em cada fonte e por que a linha “calorimetria indireta” do artigo é uma equação.",
-    "No caso clínico, os números da professora (2.232 kcal/dia, 97%) e a conta que não fecha."
+    "No caso clínico, o que o slide registra (2.232 kcal/dia, 97%) e a conta que não fecha."
   ]
 }

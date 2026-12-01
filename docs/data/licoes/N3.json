@@ -42,12 +42,12 @@
       "checagem": {
         "pergunta": "Qual é a sequência que o slide descreve a partir de refeições prolongadas?",
         "alternativas": [
-          "Menor esforço, maior eficiência alimentar e menor risco nutricional.",
           "Maior esforço e fadiga, menor eficiência alimentar e risco nutricional.",
+          "Menor esforço, maior eficiência alimentar e menor risco nutricional.",
           "Maior eficiência alimentar, maior ingestão e menor fadiga.",
           "Menor fadiga, menor volume ingerido e risco de desidratação."
         ],
-        "correta": 1,
+        "correta": 0,
         "justificativa": "O slide encadeia refeições prolongadas, maior esforço e fadiga, menor eficiência alimentar e risco nutricional.",
         "fonte": {
           "tipo": "slide",
@@ -135,12 +135,12 @@
       "checagem": {
         "pergunta": "Qual achado o slide associa ao retardo do esvaziamento gástrico?",
         "alternativas": [
-          "Baixa ingestão hídrica.",
           "Intolerância a volumes maiores.",
+          "Baixa ingestão hídrica.",
           "Ingestão insuficiente de fibras.",
           "Uso de medicamentos."
         ],
-        "correta": 1,
+        "correta": 0,
         "justificativa": "Plenitude gástrica, saciedade precoce, náuseas, vômitos e intolerância a volumes maiores são o retardo do esvaziamento gástrico. As outras três alternativas são causas listadas para a constipação.",
         "fonte": {
           "tipo": "slide",
@@ -176,11 +176,11 @@
         "pergunta": "Na aula de PC, que fase da deglutição as lesões subcorticais poderiam explicar?",
         "alternativas": [
           "A fase oral.",
-          "A fase faríngea.",
           "A fase esofágica.",
+          "A fase faríngea.",
           "Todas as fases, igualmente."
         ],
-        "correta": 1,
+        "correta": 2,
         "justificativa": "O slide liga as lesões corticais aos transtornos da fase oral e as subcorticais aos da fase faríngea, com o verbo “poderiam”.",
         "fonte": {
           "tipo": "slide",
@@ -236,11 +236,11 @@
         "pergunta": "O que a aula de PC diz sobre a avaliação clínica da deglutição?",
         "alternativas": [
           "Basta para descartar a disfagia.",
+          "Não descarta totalmente disfagia ou aspirações; complementa-se com nasofibroscopia e videofluoroscopia.",
           "Só vale quando feita por videofluoroscopia.",
-          "Dispensa o exame subsidiário em crianças com PC.",
-          "Não descarta totalmente disfagia ou aspirações; complementa-se com nasofibroscopia e videofluoroscopia."
+          "Dispensa o exame subsidiário em crianças com PC."
         ],
-        "correta": 3,
+        "correta": 1,
         "justificativa": "O slide diz que a avaliação clínica por si só não pode descartar totalmente disfagia ou aspirações pulmonares e manda complementar com nasofibroscopia e videofluoroscopia.",
         "fonte": {
           "tipo": "slide",
@@ -251,24 +251,18 @@
     },
     {
       "id": "N3-b6",
-      "titulo": "O artigo: disfagia, refluxo e constipação na PC",
+      "titulo": "O artigo: distúrbios de deglutição na PC",
       "prioridade": "I",
       "pontos": [
         "Distúrbios de deglutição são encontrados na maioria das crianças com PC com maior comprometimento neurológico; sinais: ruídos e tosse durante a alimentação, engasgos, escape alimentar, alteração vocal, cansaço e cianose durante a alimentação e vômitos (artigo p. 3).",
-        "No estudo de Reilly, **60%** tinham alguma dificuldade alimentar: **57%** com distúrbio de sucção e **38%** com distúrbio de deglutição nos primeiros 12 meses; mais de 90% tinham disfunção motora oral, 36% de forma mais grave (artigo p. 3).",
-        "Em um estudo com 21 crianças com PC, **67%** tinham DRGE e **60%**, constipação crônica; o artigo diz que essas condições podem contribuir para o baixo peso (artigo p. 3).",
-        "Fatores da constipação: imotilidade prolongada, anormalidades esqueléticas, pouca ingestão alimentar, excesso de ingestão de leite e uso de anticonvulsivantes. Complicações: infecção urinária, DRGE mais expressiva, vômitos, náusea, dor abdominal e saciedade precoce (artigo p. 4).",
-        "Sullivan encontrou **59%** de desnutrição, com dificuldades como necessidade de ajuda para alimentar-se, engasgos e momentos de estresse na alimentação (artigo p. 4)."
+        "No estudo de Reilly, **60%** tinham alguma dificuldade alimentar: **57%** com distúrbio de sucção e **38%** com distúrbio de deglutição nos primeiros 12 meses; mais de 90% tinham disfunção motora oral, 36% de forma mais grave (artigo p. 3)."
       ],
       "apoio": null,
       "ambiguidade": null,
       "fonte": {
         "tipo": "artigo",
         "arquivo": "TNP_Artigo_PC",
-        "pagina": [
-          3,
-          4
-        ]
+        "pagina": 3
       },
       "checagem": {
         "pergunta": "No estudo de Reilly citado pelo artigo, que fração das crianças tinha alguma dificuldade alimentar?",
@@ -286,6 +280,42 @@
           "pagina": 3
         }
       }
+    },
+    {
+      "id": "N3-b7",
+      "titulo": "O artigo: refluxo, constipação e desnutrição",
+      "prioridade": "I",
+      "pontos": [
+        "Em um estudo com 21 crianças com PC, **67%** tinham DRGE e **60%**, constipação crônica; o artigo diz que essas condições podem contribuir para o baixo peso (artigo p. 3).",
+        "Fatores da constipação: imotilidade prolongada, anormalidades esqueléticas, pouca ingestão alimentar, excesso de ingestão de leite e uso de anticonvulsivantes. Complicações: infecção urinária, DRGE mais expressiva, vômitos, náusea, dor abdominal e saciedade precoce (artigo p. 4).",
+        "Sullivan encontrou **59%** de desnutrição, com dificuldades como necessidade de ajuda para alimentar-se, engasgos e momentos de estresse na alimentação (artigo p. 4)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": [
+          3,
+          4
+        ]
+      },
+      "checagem": {
+        "pergunta": "No estudo com 21 crianças com PC citado pelo artigo, que fração tinha constipação crônica?",
+        "alternativas": [
+          "38%",
+          "59%",
+          "60%",
+          "67%"
+        ],
+        "correta": 2,
+        "justificativa": "O artigo descreve 67% com DRGE e 60% com constipação crônica nesse estudo. Os 59% são a prevalência de desnutrição de Sullivan e os 38%, o distúrbio de deglutição de Reilly.",
+        "fonte": {
+          "tipo": "artigo",
+          "arquivo": "TNP_Artigo_PC",
+          "pagina": 3
+        }
+      }
     }
   ],
   "feynman": [
@@ -293,6 +323,7 @@
     "Os quatro sintomas que atrapalham a alimentação e por que a ausência de tosse não exclui aspiração.",
     "O que o slide põe na constipação e o que põe no retardo do esvaziamento gástrico, e a cadeia que termina no crescimento.",
     "A faixa de 19% a 99% de dificuldade alimentar na PC, as disfagias orofaríngeas e a hipótese cortical e subcortical.",
-    "Que a avaliação clínica não descarta a disfagia, e os três grupos de recomendações da Figura I."
+    "Que a avaliação clínica não descarta a disfagia, e os três grupos de recomendações da Figura I.",
+    "O que o artigo acrescenta: 60% com dificuldade alimentar no estudo de Reilly, e 67% com DRGE e 60% com constipação em outro estudo."
   ]
 }

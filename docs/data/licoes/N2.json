@@ -23,19 +23,17 @@
         "pagina": [
           13,
           14
-        ],
-        "confirmado_em_imagem": true
+        ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Como a aula de PC define a paralisia cerebral quanto à progressão?",
         "alternativas": [
-          "Progressiva e imutável.",
           "Não progressiva, mas geralmente mutável.",
+          "Progressiva e imutável.",
           "Progressiva e geralmente mutável.",
           "Não progressiva e sempre imutável."
         ],
-        "correta": 1,
+        "correta": 0,
         "justificativa": "A definição do slide fala em grupo não progressivo, mas geralmente mutável, de síndromes motoras. “Não progressiva” não quer dizer “imutável”.",
         "fonte": {
           "tipo": "slide",
@@ -91,10 +89,10 @@
         "alternativas": [
           "Pré-natal, com 40 a 45%.",
           "Perinatal, com 45%.",
-          "Pós-natal, com 10 a 15%.",
-          "Os três têm a mesma fração."
+          "Os três têm a mesma fração.",
+          "Pós-natal, com 10 a 15%."
         ],
-        "correta": 2,
+        "correta": 3,
         "justificativa": "O slide traz pré-natal 40 a 45%, perinatal 45% e pós-natal 10 a 15%. O pós-natal é o menor.",
         "fonte": {
           "tipo": "slide",
@@ -128,12 +126,12 @@
       "checagem": {
         "pergunta": "Qual é a última caixa do encadeamento do slide “Classificação PC”?",
         "alternativas": [
+          "Síndromes motoras ou função motora.",
           "Etiologia.",
           "Disfunção topográfica.",
-          "Síndromes motoras ou função motora.",
           "Sintomas."
         ],
-        "correta": 2,
+        "correta": 0,
         "justificativa": "O slide encadeia momento e local da lesão, etiologia, sintomas, disfunção topográfica e, por último, síndromes motoras ou função motora.",
         "fonte": {
           "tipo": "slide",
@@ -165,11 +163,11 @@
         "pergunta": "Qual síndrome motora vem “associada com disfunção da fala e controle oral” no slide?",
         "alternativas": [
           "Espástica.",
-          "Atáxica.",
           "Coreoatetósica.",
+          "Atáxica.",
           "Mista."
         ],
-        "correta": 2,
+        "correta": 1,
         "justificativa": "O slide associa a forma coreoatetósica (distonia, alteração do tônus com movimentação e/ou postura) à disfunção da fala e do controle oral.",
         "fonte": {
           "tipo": "slide",

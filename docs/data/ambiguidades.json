@@ -63,10 +63,11 @@
   },
   {
     "id": "cetogenica-lacuna-freeman",
-    "titulo": "Dieta cetogênica: o método do exercício não está no material",
-    "resumo": "O exercício pede o VET pela equação das DRIs e de Freeman, 1994, e o cálculo das unidades calóricas totais, e manda definir a meta proteica conforme a faixa etária. Nem a equação de Freeman, nem o método das unidades calóricas, nem uma meta proteica por faixa etária para a dieta cetogênica aparecem em nenhum outro dos sete arquivos (conferido por busca no texto extraído).",
+    "titulo": "Dieta cetogênica: os métodos do exercício não estão no material",
+    "resumo": "O exercício pede o VET pela equação das DRIs e de Freeman, 1994, o cálculo das unidades calóricas totais e uma meta proteica conforme a faixa etária. Nem a equação das DRIs, nem a de Freeman, nem o método das unidades calóricas, nem uma meta proteica por faixa etária para a dieta cetogênica aparecem em nenhum dos sete arquivos (conferido por busca no texto extraído).",
     "lados": [
       "**O que o exercício pede**: VET pelas DRIs e por Freeman (1994), para comparar; a meta proteica conforme a faixa etária; depois, as unidades calóricas totais e os macronutrientes conforme a modalidade (exercício).",
+      "**O que a aula de PC traz sobre as DRIs**: só o rótulo \"estimada pela fórmula da DRIs para crianças saudáveis x 1,1 (FD)\", sem a fórmula (aula de PC p. 39). A Neuropediatria (p. 13) manda partir das referências dietéticas de crianças típicas, e o artigo (p. 7) cita as DRIs para gasto energético basal, também sem a equação.",
       "**O que a aula de neuropediatria traz**: só a definição da proporção, por exemplo 4:1, isto é, 4 g de gordura para cada 1 g de proteína + carboidratos (Neuropediatria p. 19)."
     ],
     "fontes": [
@@ -79,9 +80,14 @@
         "tipo": "slide",
         "arquivo": "TNP_Neuropediatria",
         "pagina": 19
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 39
       }
     ],
-    "nota": "Lacuna: o material não permite completar. O site não inventa a equação nem o método; vai só até onde a definição da proporção permite."
+    "nota": "Lacuna: o material não permite completar. O site não inventa a equação das DRIs, a de Freeman nem o método; vai só até onde a definição da proporção permite."
   },
   {
     "id": "pc-gmfcs-niveis",
@@ -319,7 +325,7 @@
         "pagina": 64
       }
     ],
-    "nota": "Para a prova, vale o número da professora (2,67% e 2.232 kcal/dia); a conta que não fecha fica aqui, ao lado, só como aviso."
+    "nota": "Os números que o slide registra são 2,67% e 2.232 kcal/dia; a conta que não fecha fica aqui, ao lado, só como aviso. Se cair na prova, siga o número que o enunciado trouxer."
   },
   {
     "id": "pc-stevenson-termo-final",
@@ -394,7 +400,7 @@
         "pagina": 64
       }
     ],
-    "nota": "Para a prova, vale o número da professora (2.180 kcal/dia, 97% da NET); a conta fica aqui só como aviso. O material não diz qual dos dois valores, a densidade ou o VCT, está diferente do real."
+    "nota": "A conta fica aqui só como aviso; o slide registra 2.180 kcal/dia e 97% da NET. O material não diz qual dos dois valores, a densidade ou o VCT, está diferente do real. Se cair na prova, siga o número que o enunciado trouxer."
   },
   {
     "id": "pc-espastica-88",

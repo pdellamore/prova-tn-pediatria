@@ -52,10 +52,10 @@
         "alternativas": [
           "Baixa ingestão hídrica.",
           "Saciedade precoce.",
-          "O IMC não diferencia massa magra de massa gorda.",
-          "Alterações de motilidade."
+          "Alterações de motilidade.",
+          "O IMC não diferencia massa magra de massa gorda."
         ],
-        "correta": 2,
+        "correta": 3,
         "justificativa": "O slide lista, entre as limitações da antropometria, que o IMC não diferencia massa magra e massa gorda. Baixa ingestão hídrica, saciedade precoce e alterações de motilidade são do slide do trato gastrointestinal.",
         "fonte": {
           "tipo": "slide",
@@ -89,11 +89,11 @@
         "pergunta": "Qual método o slide de composição corporal cita com a ressalva “quando disponível”?",
         "alternativas": [
           "Bioimpedância (BIA).",
+          "DEXA.",
           "Pregas cutâneas.",
-          "Circunferência braquial.",
-          "DEXA."
+          "Circunferência braquial."
         ],
-        "correta": 3,
+        "correta": 1,
         "justificativa": "Entre os métodos complementares, o slide escreve DEXA, quando disponível. Pregas cutâneas, circunferência braquial e BIA vêm sem essa ressalva.",
         "fonte": {
           "tipo": "slide",
@@ -104,6 +104,80 @@
     },
     {
       "id": "N4-b3",
+      "titulo": "A anamnese e o exame físico na aula de PC",
+      "prioridade": "I",
+      "pontos": [
+        "A anamnese clínica tem seis grupos, na tabela abaixo (aula de PC p. 26).",
+        "A avaliação nutricional tem quatro frentes: **dietética** (inquéritos alimentares), **clínica** (exame físico, sinais e sintomas), **bioquímica** (conforme anamnese e doença de base) e **antropométrica** (peso, estatura, composição corporal, curvas especiais) (p. 29).",
+        "O exame físico procura: alterações no tônus muscular, movimentos involuntários, contraturas e deformidades, úlcera por pressão, ausculta pulmonar após a alimentação e presença de massa abdominal (p. 32)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Grupo",
+          "O que o slide lista"
+        ],
+        "linhas": [
+          [
+            "História da doença",
+            "Quadro neurológico, etiologia, idade de início dos sintomas, comprometimento, sintomas associados"
+          ],
+          [
+            "Cuidados com a criança",
+            "Grau de capacidade do cuidado; terapia de reabilitação"
+          ],
+          [
+            "Medicamentos",
+            "Alguns podem interferir no gasto energético e na interação droga-nutriente"
+          ],
+          [
+            "Antecedentes pessoais",
+            "Intervenções anteriores, doença respiratória de repetição, procedimentos cirúrgicos"
+          ],
+          [
+            "Antecedentes alimentares",
+            "Tempo de aleitamento materno, introdução da alimentação complementar, mudanças na consistência (imaturidade, disfagia)"
+          ],
+          [
+            "Hábitos alimentares",
+            "R24h, quem alimenta, local, utensílios, consistência, tempo, líquidos para facilitar a deglutição, sintomas e sinais de aspiração"
+          ]
+        ]
+      },
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "As quatro frentes da avaliação, na ordem do slide: **D**ietética, **C**línica, **B**ioquímica, **A**ntropométrica (DCBA). Apoio de memória; a aula não usa essa sigla."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": [
+          26,
+          29,
+          32
+        ],
+        "confirmado_em_imagem": true
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Qual dos itens aparece no exame físico do slide da aula de PC?",
+        "alternativas": [
+          "Dosagem de ferritina.",
+          "Recordatório de 24 horas.",
+          "Ausculta pulmonar após a alimentação.",
+          "Medida da altura do joelho."
+        ],
+        "correta": 2,
+        "justificativa": "O slide do exame físico lista tônus, movimentos involuntários, contraturas e deformidades, úlcera por pressão, ausculta pulmonar após a alimentação e massa abdominal. Ferritina é bioquímica, o recordatório é inquérito dietético e a altura do joelho é antropometria.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 32
+        }
+      }
+    },
+    {
+      "id": "N4-b4",
       "titulo": "Estimar a estatura: as três fórmulas do slide",
       "prioridade": "E",
       "pontos": [
@@ -132,7 +206,7 @@
         ]
       },
       "cuidado": [
-        "O artigo (p. 2) diz que a fórmula do joelho ao calcanhar é a mais recomendada, por ter dado o menor erro; o slide não diz qual é a preferível. Não decida sozinha se o último termo entra: a calculadora de estatura mostra o resultado sem ele e com ele, lado a lado. Se cair na prova, siga a fórmula que o enunciado trouxer."
+        "Não decida sozinha se o último termo entra: a calculadora de estatura mostra o resultado sem ele e com ele, lado a lado. Se cair na prova, siga a fórmula que o enunciado trouxer."
       ],
       "apoio": null,
       "ambiguidade": "pc-stevenson-termo-final",
@@ -159,7 +233,7 @@
       }
     },
     {
-      "id": "N4-b4",
+      "id": "N4-b5",
       "titulo": "As curvas de Day: cinco grupos e os cortes de classificação",
       "prioridade": "E",
       "pontos": [
@@ -197,7 +271,7 @@
         ]
       },
       "cuidado": [
-        "Os cortes são os mesmos do artigo (p. 3: abaixo de 10, desnutrição; de 10 a 90, eutrófico; acima de 90, excesso de peso), mas os rótulos mudam: o slide diz **magreza, eutrofia, obesidade**. E o caso clínico da aula diagnostica pela OMS 2007, não por Day."
+        "Os cortes são os mesmos do artigo (10 e 90), mas os rótulos mudam: o slide diz **magreza, eutrofia, obesidade**; o artigo diz desnutrição, eutrófico e excesso de peso. E o caso clínico da aula diagnostica pela OMS 2007, não por Day."
       ],
       "apoio": null,
       "ambiguidade": "pc-referencial-crescimento",
@@ -215,12 +289,12 @@
       "checagem": {
         "pergunta": "Pelas tabelas de Day do slide, como se classifica o peso por idade entre os percentis 10 e 90?",
         "alternativas": [
+          "Eutrofia.",
           "Magreza.",
           "Obesidade.",
-          "Baixa estatura para a idade.",
-          "Eutrofia."
+          "Baixa estatura para a idade."
         ],
-        "correta": 3,
+        "correta": 0,
         "justificativa": "No slide de curvas de crescimento para paralisia cerebral, a tabela de peso por idade traz abaixo de 10 magreza, de 10 a 90 eutrofia e acima de 90 obesidade. Baixa estatura para a idade é um rótulo da tabela de estatura.",
         "fonte": {
           "tipo": "slide",
@@ -230,7 +304,113 @@
       }
     },
     {
-      "id": "N4-b5",
+      "id": "N4-b6",
+      "titulo": "O artigo: medidas e estatura estimada",
+      "prioridade": "I",
+      "pontos": [
+        "O North American Growth in Cerebral Palsy Project recomenda como medidas peso, estatura, pregas cutâneas e circunferências (artigo p. 2).",
+        "Stevenson desenvolveu fórmulas para estimar a altura de quem tem PC, **tem mais de 2 anos e não consegue ficar em pé**: braço, tíbia e joelho ao calcanhar. **A do joelho ao calcanhar é a mais recomendada**, por ter dado o menor erro em relação à altura medida (artigo p. 2).",
+        "A régua Luft também é validada para quem está acamado ou não se equilibra, mas o paciente precisa deitar com as pernas esticadas e dobrar o pé em ângulo de 90º (artigo p. 2)."
+      ],
+      "cuidado": [
+        "O artigo chama a medida de “joelho ao calcanhar”; o slide da aula de PC chama de “altura do joelho (AJ)”. O artigo diz qual é a mais recomendada; o slide não diz."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": 2
+      },
+      "checagem": {
+        "pergunta": "Segundo o artigo, qual fórmula de Stevenson é a mais recomendada para estimar a altura?",
+        "alternativas": [
+          "A do comprimento do braço.",
+          "A do comprimento da tíbia.",
+          "A que usa a régua Luft.",
+          "A que usa a medida do joelho ao calcanhar."
+        ],
+        "correta": 3,
+        "justificativa": "O artigo diz que a fórmula do joelho ao calcanhar é a mais recomendada, porque teve o menor erro em relação à altura aferida.",
+        "fonte": {
+          "tipo": "artigo",
+          "arquivo": "TNP_Artigo_PC",
+          "pagina": 2
+        }
+      }
+    },
+    {
+      "id": "N4-b7",
+      "titulo": "O artigo: curvas específicas de PC e o diagnóstico por percentil",
+      "prioridade": "I",
+      "pontos": [
+        "Krick (1996) fez curvas para PC quadriplégico de 2 a 12 anos; o percentil 50 de altura e de peso por idade delas ficou abaixo do percentil 10 das crianças saudáveis. Day (2007) fez curvas por capacidade funcional, de 2 a 20 anos; quem caminha sem apoio cresce como as saudáveis quando jovem, e a tendência de menor peso aumenta com o déficit funcional (artigo p. 2).",
+        "Com as curvas específicas, usam-se peso/idade, altura/idade e IMC: **abaixo do percentil 10, desnutrição; entre 10 e 90, eutrófico; acima de 90, excesso de peso** (artigo p. 3)."
+      ],
+      "apoio": null,
+      "ambiguidade": "pc-referencial-crescimento",
+      "fonte": {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": [
+          2,
+          3
+        ]
+      },
+      "checagem": {
+        "pergunta": "Com as curvas específicas para PC, como o artigo classifica quem está abaixo do percentil 10?",
+        "alternativas": [
+          "Eutrófico.",
+          "Excesso de peso.",
+          "Desnutrição.",
+          "Baixa estatura para a idade."
+        ],
+        "correta": 2,
+        "justificativa": "O artigo classifica abaixo do percentil 10 como desnutrição, entre 10 e 90 como eutrófico e acima de 90 como excesso de peso. “Baixa estatura para a idade” é rótulo do slide de Day, para a tabela de estatura.",
+        "fonte": {
+          "tipo": "artigo",
+          "arquivo": "TNP_Artigo_PC",
+          "pagina": 3
+        }
+      }
+    },
+    {
+      "id": "N4-b8",
+      "titulo": "O artigo: pregas, bioimpedância e exames bioquímicos",
+      "prioridade": "C",
+      "pontos": [
+        "As **pregas cutâneas** são de grande valia na PC porque podem detectar o déficit nutricional mais cedo, ao avaliar a perda de gordura (artigo p. 3).",
+        "Stallings encontrou, em crianças de 2 a 12 anos com PC, redução da composição corporal no percentual de gordura, o que sugere possível desnutrição (artigo p. 3).",
+        "**BIA**: Liu (8 crianças com PC, comparada ao DEXA) achou correlação ótima para massa livre de gordura e moderada para massa gorda e percentual de gordura; Veugelers (35 crianças) obteve água corporal total e massa magra, mas em 3% não foi possível medir porque não ficaram em repouso (artigo p. 3).",
+        "A revisão de Rieken (PC grave) achou associação favorável entre pregas e BIA, mas o número pequeno de estudos e as metodologias inadequadas impedem conclusões mais precisas (artigo p. 3).",
+        "**Bioquímica**: hemograma, ferritina e transferrina avaliam anemia e/ou deficiência de ferro; cálcio, fósforo e fosfatase alcalina avaliam o estado mineral ósseo; a albumina sérica avalia a reserva de proteína visceral (artigo p. 3)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": 3
+      },
+      "checagem": {
+        "pergunta": "Segundo o artigo, qual exame é útil para avaliar a reserva de proteína visceral?",
+        "alternativas": [
+          "Ferritina.",
+          "Albumina sérica.",
+          "Fosfatase alcalina.",
+          "Hemograma."
+        ],
+        "correta": 1,
+        "justificativa": "O artigo diz que a determinação da albumina sérica é útil para avaliar a reserva de proteína visceral. Hemograma, ferritina e transferrina avaliam anemia e ferro; cálcio, fósforo e fosfatase alcalina, o estado mineral ósseo.",
+        "fonte": {
+          "tipo": "artigo",
+          "arquivo": "TNP_Artigo_PC",
+          "pagina": 3
+        }
+      }
+    },
+    {
+      "id": "N4-b9",
       "titulo": "O caso clínico da aula: o paciente e a antropometria",
       "prioridade": "I",
       "pontos": [
@@ -240,7 +420,7 @@
         "O slide registra **%PP 2,67% em 3 dias, perda grave de peso (Blackburn)** (p. 30)."
       ],
       "cuidado": [
-        "Para a prova, vale o número da professora (2,67%). A conta ao lado: de 49,4 para 49,1 kg a perda é de 0,3 kg, cerca de 0,6%; os 2,67% só se aproximam da queda de 50,45 para 49,1 kg, entre 12/05 e 13/05, que é 1 dia. “Em 3 dias” não bate com nenhum par de datas do slide."
+        "Siga o número que o enunciado trouxer; o slide registra 2,67%. A conta ao lado: de 49,4 para 49,1 kg a perda é de 0,3 kg, cerca de 0,6%; os 2,67% só se aproximam da queda de 50,45 para 49,1 kg, entre 12/05 e 13/05, que é 1 dia. “Em 3 dias” não bate com nenhum par de datas do slide."
       ],
       "apoio": null,
       "ambiguidade": "pc-caso-clinico-conta",
@@ -256,12 +436,12 @@
       "checagem": {
         "pergunta": "Como o slide do caso clínico classifica a perda de 2,67% do peso?",
         "alternativas": [
-          "Perda leve de peso.",
           "Perda grave de peso (Blackburn).",
+          "Perda leve de peso.",
           "Perda moderada de peso.",
           "Sem perda significativa."
         ],
-        "correta": 1,
+        "correta": 0,
         "justificativa": "O slide escreve “%PP: 2,67% em 3 dias, perda grave de peso (Blackburn)”.",
         "fonte": {
           "tipo": "slide",
@@ -274,8 +454,10 @@
   "feynman": [
     "Por que a antropometria isolada engana (IMC, escoliose, contraturas) e os quatro eixos da anamnese.",
     "As medidas principais e as complementares, e que baixa massa muscular pode coexistir com excesso de adiposidade.",
+    "As quatro frentes da avaliação e o que o exame físico procura na PC.",
     "As três fórmulas de estimativa da estatura e o termo final que o slide não explica.",
-    "Os cinco grupos de Day e os cortes de 10 e 90 com os rótulos do slide.",
-    "No caso clínico, qual número vale na prova e qual conta não fecha."
+    "Os cinco grupos de Day, os cortes de 10 e 90, e o que o artigo diz sobre a fórmula do joelho ao calcanhar e sobre as curvas de Krick e Day.",
+    "O que o artigo diz de pregas, BIA e exames bioquímicos.",
+    "No caso clínico, o que o slide registra e qual conta não fecha."
   ]
 }

@@ -68,7 +68,7 @@
     "trilha": "neuro",
     "titulo": "Paralisia cerebral: etiologia e as duas classificações",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 22,
     "disponivel": true
   },
   {
@@ -76,7 +76,7 @@
     "trilha": "neuro",
     "titulo": "Deglutição e trato gastrointestinal",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 25,
     "disponivel": true
   },
   {
@@ -84,7 +84,7 @@
     "trilha": "neuro",
     "titulo": "Avaliar: antropometria, estatura estimada e curvas de Day",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 32,
     "disponivel": true
   },
   {
@@ -92,7 +92,7 @@
     "trilha": "neuro",
     "titulo": "Estimar energia: os quatro métodos que não coincidem",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 22,
     "disponivel": true
   },
   {
@@ -100,7 +100,7 @@
     "trilha": "neuro",
     "titulo": "Escolha da via e condutas",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 26,
     "disponivel": true
   },
   {
@@ -108,7 +108,7 @@
     "trilha": "neuro",
     "titulo": "Dieta cetogênica",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 20,
     "disponivel": true
   },
   {

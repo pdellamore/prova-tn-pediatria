@@ -5,34 +5,62 @@
   "blocos": [
     {
       "id": "N6-b1",
-      "titulo": "A via oral enquanto for adequada e quando iniciar a terapia enteral",
+      "titulo": "A via oral enquanto for segura, suficiente, eficiente e confortável",
       "prioridade": "E",
       "pontos": [
-        "**A via oral deve ser mantida quando a alimentação for**: segura, sem risco inaceitável de aspiração; nutricionalmente suficiente; eficiente, sem tempo excessivo de refeição; confortável, sem estresse significativo para a criança. Quando esses critérios não são atingidos, considerar suporte nutricional **enteral** (Neuropediatria p. 16).",
-        "**Estratégias para adequar a via oral**: consistência dos alimentos e viscosidade dos líquidos conforme a avaliação da deglutição; postura, utensílios e ritmo da oferta; mais densidade energética sem elevar excessivamente o volume; refeições fracionadas, conforme a tolerância; monitorar a ingestão hídrica, energética e proteica (p. 16).",
-        "**Indicações principais da enteral**: alimentação oral insegura ou ineficiente; ingestão insuficiente apesar das intervenções nutricionais; ganho ponderal inadequado ou comprometimento do crescimento; refeições excessivamente prolongadas ou estressantes; disfagia grave, aspiração recorrente ou complicações respiratórias (p. 17).",
-        "**Objetivo**: garantir aporte nutricional e hídrico adequado, **preferencialmente antes da instalação da desnutrição** (p. 17).",
-        "**Monitorar**: aporte energético, proteico e hídrico; tolerância gastrointestinal; evolução ponderal e crescimento; complicações da sonda ou da estomia; possibilidade de manter ou retomar parcialmente a via oral (p. 17)."
+        "**A via oral deve ser mantida quando a alimentação for**: segura, sem risco inaceitável de aspiração; nutricionalmente suficiente; eficiente, sem tempo excessivo de refeição; confortável e sem estresse significativo para a criança (Neuropediatria p. 16).",
+        "Quando esses critérios não são atingidos, considerar suporte nutricional **enteral** (p. 16).",
+        "**Estratégias para adequar a via oral**: adequar a consistência dos alimentos e a viscosidade dos líquidos conforme a avaliação da deglutição; ajustar postura, utensílios e ritmo da oferta; aumentar a densidade energética sem elevar excessivamente o volume; fracionar as refeições, conforme a tolerância; monitorar a ingestão hídrica, energética e proteica (p. 16)."
       ],
       "apoio": null,
       "ambiguidade": null,
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Neuropediatria",
-        "pagina": [
-          16,
-          17
-        ]
+        "pagina": 16
+      },
+      "checagem": {
+        "pergunta": "Segundo o slide, o que torna a alimentação por via oral “eficiente”, um dos critérios para mantê-la?",
+        "alternativas": [
+          "Ser segura, sem risco inaceitável de aspiração.",
+          "Não ter tempo excessivo de refeição.",
+          "Ser confortável, sem estresse significativo para a criança.",
+          "Ser nutricionalmente suficiente."
+        ],
+        "correta": 1,
+        "justificativa": "O slide define a via oral eficiente como a que não tem tempo excessivo de refeição. Segura, confortável e nutricionalmente suficiente são os outros três critérios.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 16
+        }
+      }
+    },
+    {
+      "id": "N6-b2",
+      "titulo": "Quando iniciar a terapia nutricional enteral",
+      "prioridade": "E",
+      "pontos": [
+        "**Principais indicações**: alimentação oral insegura ou ineficiente; ingestão insuficiente apesar das intervenções nutricionais; ganho ponderal inadequado ou comprometimento do crescimento; refeições excessivamente prolongadas ou estressantes; disfagia grave, aspiração recorrente ou complicações respiratórias associadas (Neuropediatria p. 17).",
+        "**Objetivo**: garantir aporte nutricional e hídrico adequado, **preferencialmente antes da instalação da desnutrição** (p. 17).",
+        "**Monitorar**: adequação do aporte energético, proteico e hídrico; tolerância gastrointestinal; evolução ponderal e crescimento; complicações relacionadas à sonda ou à estomia; possibilidade de manutenção ou retomada parcial da via oral (p. 17)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 17
       },
       "checagem": {
         "pergunta": "Qual destas situações o slide lista como indicação principal da terapia nutricional enteral?",
         "alternativas": [
           "Fracionar as refeições, conforme a tolerância.",
-          "Ingestão insuficiente, apesar das intervenções nutricionais.",
           "Adequar a viscosidade dos líquidos conforme a avaliação da deglutição.",
-          "Aumentar a densidade energética sem elevar excessivamente o volume."
+          "Aumentar a densidade energética sem elevar excessivamente o volume.",
+          "Ingestão insuficiente, apesar das intervenções nutricionais."
         ],
-        "correta": 1,
+        "correta": 3,
         "justificativa": "Ingestão insuficiente apesar das intervenções nutricionais é uma das indicações do slide. Fracionar, ajustar a viscosidade e aumentar a densidade energética são estratégias para adequar a via oral.",
         "fonte": {
           "tipo": "slide",
@@ -42,7 +70,7 @@
       }
     },
     {
-      "id": "N6-b2",
+      "id": "N6-b3",
       "titulo": "Definir a via: oral primeiro, enteral depois, e o algoritmo",
       "prioridade": "E",
       "pontos": [
@@ -95,11 +123,11 @@
         "pergunta": "Na tabela “Posicionamento” do slide, qual é a estomia pós-pilórica?",
         "alternativas": [
           "Gastrostomia.",
+          "Jejunostomia.",
           "Nasojejunal.",
-          "Oro/nasogástrica.",
-          "Jejunostomia."
+          "Oro/nasogástrica."
         ],
-        "correta": 3,
+        "correta": 1,
         "justificativa": "Na tabela de Posicionamento da via enteral, o slide traz, para estomias, gastrostomia como pré-pilórica e jejunostomia como pós-pilórica. As sondas são oro/nasogástrica (pré-pilórica) e nasojejunal (pós-pilórica).",
         "fonte": {
           "tipo": "slide",
@@ -111,7 +139,7 @@
       }
     },
     {
-      "id": "N6-b3",
+      "id": "N6-b4",
       "titulo": "Vias de acesso e o que administrar por via enteral",
       "prioridade": "I",
       "pontos": [
@@ -136,10 +164,10 @@
         "alternativas": [
           "Gastrostomia.",
           "Via nasoentérica.",
-          "Via nasogástrica.",
-          "Jejunostomia."
+          "Jejunostomia.",
+          "Via nasogástrica."
         ],
-        "correta": 3,
+        "correta": 2,
         "justificativa": "No slide das vias de acesso, a jejunostomia é a sonda implantada com orifício (estoma) diretamente no jejuno. A gastrostomia abre no estômago; as vias nasogástrica e nasoentérica passam pelo nariz.",
         "fonte": {
           "tipo": "slide",
@@ -151,7 +179,7 @@
       }
     },
     {
-      "id": "N6-b4",
+      "id": "N6-b5",
       "titulo": "O fluxograma de planejamento da terapia nutricional",
       "prioridade": "I",
       "pontos": [
@@ -190,13 +218,43 @@
       }
     },
     {
-      "id": "N6-b5",
-      "titulo": "O artigo: via oral, quando indicar enteral, posição e micronutrientes",
+      "id": "N6-b6",
+      "titulo": "O artigo: via oral, densidade e quando indicar a enteral",
       "prioridade": "I",
       "pontos": [
         "Para quem se alimenta adequadamente por via oral: ajustar consistência, textura e tipo de alimento conforme a aceitação e oferecer alimentos de **maior densidade calórica e proteica**, porque a ingestão é demorada e muitas vezes incompleta (artigo p. 4).",
         "Entre os exemplos, para aumentar as calorias: geleia de frutas no leite ou iogurte, leite condensado, mel, óleos vegetais ou azeite, maltodextrina, manteiga ou requeijão nas sopas; para aumentar a proteína: queijos nas sopas, creme à base de queijo, leite em pó, ovos, carne, frango ou peixe desfiado ou liquidificado, caseinato de cálcio, albumina (artigo p. 4).",
-        "Precisam de **nutrição enteral** os que não têm indicação de via oral por aspiração, dificuldade motora grave ou incapacidade de atingir as necessidades energéticas (artigo p. 4).",
+        "Precisam de **nutrição enteral** os que não têm indicação de via oral por aspiração, dificuldade motora grave ou incapacidade de atingir as necessidades energéticas (artigo p. 4)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": 4
+      },
+      "checagem": {
+        "pergunta": "Para aumentar o aporte proteico da dieta, qual exemplo o artigo cita?",
+        "alternativas": [
+          "Geleia de frutas no leite ou iogurte.",
+          "Maltodextrina.",
+          "Óleos vegetais ou azeite sobre as preparações.",
+          "Queijos nas sopas."
+        ],
+        "correta": 3,
+        "justificativa": "Queijos nas sopas estão entre os exemplos para aumentar a proteína. Geleia de frutas, maltodextrina e óleos vegetais ou azeite são exemplos para aumentar as calorias.",
+        "fonte": {
+          "tipo": "artigo",
+          "arquivo": "TNP_Artigo_PC",
+          "pagina": 4
+        }
+      }
+    },
+    {
+      "id": "N6-b7",
+      "titulo": "O artigo: posição, investigação periódica e micronutrientes",
+      "prioridade": "I",
+      "pontos": [
         "**Posição**: a criança deve ser alimentada apoiada em ângulo mínimo de **30º** e permanecer assim até **30 minutos** após a alimentação, o que diminui o risco de aspiração (artigo p. 4).",
         "Investigar periodicamente anemia, deficiência de ferro e de vitamina D, e suplementar quando necessário; investigar DRGE e constipação e tratar; 15% a 50% das crianças com PC têm deficiência de cálcio, ferro, selênio, zinco e vitaminas C, D e E, inclusive as alimentadas por sonda (artigo p. 4)."
       ],
@@ -211,16 +269,113 @@
         "pergunta": "Segundo o artigo, por quanto tempo a criança deve permanecer apoiada em ângulo mínimo de 30º após a alimentação?",
         "alternativas": [
           "10 minutos.",
-          "30 minutos.",
           "60 minutos.",
+          "30 minutos.",
           "Até a próxima refeição."
         ],
-        "correta": 1,
+        "correta": 2,
         "justificativa": "O artigo manda alimentar a criança em ângulo mínimo de 30º e mantê-la nessa posição até 30 minutos após a alimentação, para reduzir o risco de aspiração.",
         "fonte": {
           "tipo": "artigo",
           "arquivo": "TNP_Artigo_PC",
           "pagina": 4
+        }
+      }
+    },
+    {
+      "id": "N6-b8",
+      "titulo": "Composição de preparações citadas na aula de PC",
+      "prioridade": "C",
+      "pontos": [
+        "O slide das dietas poliméricas de 1 a 10 anos cita as fórmulas industrializadas Nutren Jr, Fortini, Pediasure e Nutrini e traz, em 100 mL, os valores da tabela abaixo (aula de PC p. 58).",
+        "Os slides das “outras preparações” trazem leite de vaca e suco de laranja (p. 59), feijão e canja/sopa (p. 60), também por 100 mL, na tabela abaixo."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Em 100 mL",
+          "VCT (kcal)",
+          "CHO (g)",
+          "PTN (g)",
+          "LIP (g)",
+          "Cálcio (mg)",
+          "Ferro (mg)"
+        ],
+        "linhas": [
+          [
+            "Dieta polimérica, 1 a 10 anos",
+            "100",
+            "13",
+            "3",
+            "3,9",
+            "89",
+            "1"
+          ],
+          [
+            "Leite de vaca",
+            "61",
+            "4,9",
+            "3,6",
+            "3,0",
+            "123",
+            "0,10"
+          ],
+          [
+            "Suco de laranja",
+            "58",
+            "13",
+            "0,6",
+            "0,4",
+            "18",
+            "0,3"
+          ],
+          [
+            "Feijão",
+            "69",
+            "12,2",
+            "4,4",
+            "0,3",
+            "17",
+            "1,5"
+          ],
+          [
+            "Canja/sopa",
+            "85",
+            "9,4",
+            "6,4",
+            "2,4",
+            "10,8",
+            "0,5"
+          ]
+        ]
+      },
+      "cuidado": [
+        "A dieta polimérica traz ainda, em 100 mL, sódio 48 mg e potássio 107 mg (p. 58). O slide escreve “100 mL” até para o feijão e a canja."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": [
+          58,
+          59,
+          60
+        ]
+      },
+      "checagem": {
+        "pergunta": "Na tabela do slide, qual é o VCT, em 100 mL, da dieta polimérica de 1 a 10 anos?",
+        "alternativas": [
+          "61 kcal",
+          "85 kcal",
+          "100 kcal",
+          "58 kcal"
+        ],
+        "correta": 2,
+        "justificativa": "Em 100 mL, a dieta polimérica de 1 a 10 anos traz VCT de 100 kcal. Leite de vaca (61), canja/sopa (85) e suco de laranja (58) são outras preparações.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 58
         }
       }
     }
@@ -230,6 +385,7 @@
     "As três perguntas do algoritmo da via de acesso e os dois cortes de tempo (6 e 8 semanas) que o material não concilia.",
     "As quatro vias de acesso e o que administrar por via enteral.",
     "Os três ramos do fluxograma da Figura 2 e o acréscimo de 20% na desnutrição, que só aparece ali.",
-    "A posição de 30º por 30 minutos e os itens que o artigo manda investigar."
+    "Como o artigo manda aumentar calorias e proteína, quando indicar a enteral, a posição de 30º por 30 minutos e o que investigar.",
+    "Os valores de VCT, carboidrato, proteína, lipídio, cálcio e ferro, em 100 mL, das preparações da aula (item de baixa prioridade)."
   ]
 }

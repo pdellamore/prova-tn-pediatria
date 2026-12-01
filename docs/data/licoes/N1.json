@@ -45,12 +45,12 @@
       "checagem": {
         "pergunta": "Segundo o slide, o que determina o estado nutricional da criança com condição neurológica?",
         "alternativas": [
+          "Fenótipo, funcionalidade, evolução e tratamento; a condição, sozinha, não determina.",
           "O diagnóstico neurológico, que decide sozinho o estado nutricional.",
           "Apenas o tratamento medicamentoso em uso.",
-          "Fenótipo, funcionalidade, evolução e tratamento; a condição, sozinha, não determina.",
           "Apenas o grau de mobilidade."
         ],
-        "correta": 2,
+        "correta": 0,
         "justificativa": "O slide diz que a condição neurológica não determina, sozinha, o estado nutricional: fenótipo, funcionalidade, evolução e tratamento importam.",
         "fonte": {
           "tipo": "slide",
@@ -82,10 +82,10 @@
         "alternativas": [
           "Disfagia, mastigação ineficiente e recusa alimentar.",
           "Saciedade precoce, distensão e alterações de motilidade.",
-          "Mobilidade reduzida, hipotonia/hipertonia, infecções recorrentes e crescimento atípico.",
-          "Baixa massa muscular e adiposidade elevada."
+          "Baixa massa muscular e adiposidade elevada.",
+          "Mobilidade reduzida, hipotonia/hipertonia, infecções recorrentes e crescimento atípico."
         ],
-        "correta": 2,
+        "correta": 3,
         "justificativa": "Mobilidade reduzida, hipotonia/hipertonia, infecções recorrentes, inflamação e crescimento atípico são o eixo Necessidades. Disfagia e recusa são Ingestão; saciedade precoce e motilidade são Trato GI; massa muscular e adiposidade são Composição corporal.",
         "fonte": {
           "tipo": "slide",
@@ -181,11 +181,11 @@
         "pergunta": "Qual é a terceira das cinco mensagens-chave do slide?",
         "alternativas": [
           "Avalie além do peso e do IMC.",
-          "Identifique precocemente o risco nutricional.",
           "Priorize segurança e adequação da alimentação.",
+          "Identifique precocemente o risco nutricional.",
           "Individualize a terapia e reavalie as metas."
         ],
-        "correta": 2,
+        "correta": 1,
         "justificativa": "A terceira mensagem é priorizar segurança e adequação da alimentação. A 01 é avaliar além do peso e do IMC; a 02, identificar precocemente o risco; a 04, individualizar a terapia e reavaliar as metas.",
         "fonte": {
           "tipo": "slide",
