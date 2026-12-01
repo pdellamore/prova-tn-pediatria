@@ -240,11 +240,11 @@
   },
   {
     "id": "pc-artigo-tabela2-rotulo",
-    "titulo": "Artigo de PC: a linha \"Calorimetria indireta\" traz a fórmula de Krick",
+    "titulo": "Artigo de PC: a linha \"Calorimetria indireta\" traz uma equação preditiva",
     "resumo": "Na tabela II do artigo, a linha rotulada \"Calorimetria indireta\" contém uma equação (basal × tônus × atividade + crescimento), que é uma fórmula preditiva e não uma medida por calorimetria.",
     "lados": [
       "**Rótulo da linha**: \"Calorimetria indireta\" (artigo, tabela II, p. 7).",
-      "**Conteúdo da linha**: consumo energético = [gasto basal × tônus muscular × fator atividade] + crescimento, com a referência de Krick et al., 1992 (artigo, tabela II, p. 7)."
+      "**Conteúdo da linha**: consumo energético = [gasto basal × tônus muscular × fator atividade] + crescimento (artigo, tabela II, p. 7). O artigo lista, ao pé da tabela, o site das DRIs, Krick et al. (1992) e Culley e Middleton (1969), sem dizer a que linha cada referência pertence."
     ],
     "fontes": [
       {
@@ -253,15 +253,15 @@
         "pagina": 7
       }
     ],
-    "nota": "A aula (p. 39) também lista \"calorimetria indireta\" como método, sem fórmula. Se a questão citar o artigo, vale o que está na tabela."
+    "nota": "A aula (p. 39) também lista \"calorimetria indireta\" como método, sem fórmula. Se a questão citar o artigo, vale o que está na tabela. A autoria da equação não está ligada à linha pelo artigo; não a atribua."
   },
   {
     "id": "pc-autoria-15-14-11",
     "titulo": "Quem assina o 15/14/11 kcal por cm: Culley e Middleton ou Barbosa",
-    "resumo": "Os mesmos valores de energia por altura aparecem atribuídos a autores diferentes na aula e no artigo.",
+    "resumo": "Os mesmos valores de energia por altura aparecem na aula com autoria explícita (Barbosa et al., 2013) e, no artigo, sem autoria ligada à linha: a lista de referências ao pé da tabela II traz Culley e Middleton, 1969, entre outras.",
     "lados": [
       "**Aula de PC**: altura × 15, 14 ou 11 kcal, atribuído a Barbosa et al., 2013 (aula p. 41).",
-      "**Artigo**: 15, 14 ou 11 kcal/cm, com a referência de Culley e Middleton, 1969, na tabela II (artigo p. 7)."
+      "**Artigo**: 15, 14 ou 11 kcal/cm na tabela II, com Culley e Middleton, 1969, entre as referências ao pé da tabela, sem ligação explícita à linha (artigo p. 7)."
     ],
     "fontes": [
       {
@@ -275,7 +275,7 @@
         "pagina": 7
       }
     ],
-    "nota": "Os números são os mesmos; só a fonte citada muda. Se a questão pedir o autor, siga o material que ela citar."
+    "nota": "Os números são os mesmos; a aula atribui a Barbosa et al., 2013, e o artigo não diz a que linha pertence cada referência ao pé da tabela. Se a questão pedir o autor, siga o material que ela citar."
   },
   {
     "id": "pc-referencial-crescimento",
