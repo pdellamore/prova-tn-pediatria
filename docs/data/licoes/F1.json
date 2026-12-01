@@ -169,7 +169,7 @@
         "tipo": "mnemonico",
         "texto": "Uma frase por classe, a partir da tabela: I não produz; II produz, mas não chega à membrana; III chega, mas não abre; IV abre, mas conduz pouco; V é produzida em pouca quantidade; VI não se mantém na membrana. Apoio de memória; os slides não usam essas frases."
       },
-      "ambiguidade": null,
+      "ambiguidade": "fc-classe-v",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Fibrose_Cistica",

@@ -2925,7 +2925,7 @@
       "CFTR",
       "classes de mutação"
     ],
-    "ambiguidade": null
+    "ambiguidade": "fc-classe-v"
   },
   {
     "id": "F-F1-06",
@@ -2948,7 +2948,7 @@
       "classes de mutação",
       "cuidado"
     ],
-    "ambiguidade": null,
+    "ambiguidade": "fc-classe-v",
     "confirmado_em_imagem": true
   },
   {

@@ -590,5 +590,28 @@
       }
     ],
     "nota": "O slide não separa os dois critérios. Se cair na prova, siga o que o enunciado citar, em especial a falha da SNO."
+  },
+  {
+    "id": "fc-classe-v",
+    "titulo": "Fibrose cística: classe V de mutação, atividade celular ou síntese reduzida",
+    "resumo": "O texto do slide das seis classes e a figura do slide seguinte descrevem de modos diferentes o que caracteriza a classe V. As outras cinco classes concordam entre as duas páginas.",
+    "lados": [
+      "**Texto da p. 6**: classe V, “prejudicam a atividade celular da CFTR, há função residual” (FC p. 6).",
+      "**Figura da p. 7**: a linha “Defeito de CFTR” da classe V diz “síntese reduzida de CFTR”, com “defeito de splicing; missense” no tipo de mutação e “CFTR funcional escasso” no desenho (FC p. 7, na imagem)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 6
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 7,
+        "confirmado_em_imagem": true
+      }
+    ],
+    "nota": "O material dá as duas descrições e não diz se são o mesmo mecanismo. Se cair na prova, siga a descrição que o enunciado citar."
   }
 ]

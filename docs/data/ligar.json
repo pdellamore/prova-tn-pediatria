@@ -630,7 +630,7 @@
       "pagina": 6
     },
     "nota": "A tabela usa o texto da p. 6; a figura da p. 7 rotula a classe V de outro modo (síntese reduzida), e o slide não diz se são o mesmo mecanismo.",
-    "ambiguidade": null,
+    "ambiguidade": "fc-classe-v",
     "pares": [
       {
         "esquerda": "Classe I",
