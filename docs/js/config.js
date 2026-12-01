@@ -1,15 +1,14 @@
-/* Identidade do aplicativo e a única data que precisa ser mexida.
+/* Identidade do aplicativo (Crescer) e a data da prova.
 
-   A DATA DA PROVA é o único número a ajustar quando o calendário mudar: todo o
-   cronograma (os cinco dias de estudo e a revisão relâmpago) é calculado a
-   partir dela, e a repetição espaçada comprime os intervalos até a manhã da
-   prova. Dá para trocar aqui, no código, ou pela tela Ajustes — o valor
-   escolhido em Ajustes vale mais do que este. */
+   Este site nasce SEM data de prova: ela é escolhida pela tela Ajustes e fica
+   no armazenamento do navegador. Enquanto não houver data, dataDaProva()
+   devolve null e quem chama decide o que mostrar. */
 
-export const APP = "ne";
+export const APP = "tnp";
 
-/** Data da prova, em AAAA-MM-DD, e a hora em que o estudo acaba. */
-export const PROVA_PADRAO = "2026-11-04";
+/** Sem data padrão: o site não conhece a data da prova até ela ser escolhida. */
+export const PROVA_PADRAO = null;
+/** Hora (do dia da prova) em que o estudo acaba. */
 export const HORA_PROVA = 7;
 
 const CHAVE_PROVA = `${APP}:prova`;
@@ -18,15 +17,15 @@ function valida(iso) {
   return typeof iso === "string" && /^\d{4}-\d{2}-\d{2}$/.test(iso) && !Number.isNaN(Date.parse(iso));
 }
 
-/** A data da prova em vigor: a de Ajustes, se houver, senão a padrão. */
+/** A data da prova escolhida em Ajustes (AAAA-MM-DD), ou null se não houver. */
 export function dataDaProva() {
   try {
     const salva = localStorage.getItem(CHAVE_PROVA);
     if (valida(salva)) return salva;
   } catch {
-    /* sem armazenamento: vale a data padrão */
+    /* sem armazenamento: fica sem data */
   }
-  return PROVA_PADRAO;
+  return null;
 }
 
 export function definirDataDaProva(iso) {
@@ -47,16 +46,17 @@ export function limparDataDaProva() {
   }
 }
 
-/** true quando ela ainda não confirmou a data — a tela Hoje pede para conferir. */
-export function dataEhPadrao() {
-  return dataDaProva() === PROVA_PADRAO;
+/** true quando há uma data de prova válida escolhida. */
+export function temData() {
+  return dataDaProva() !== null;
 }
 
-/** As três trilhas. O código não sabe os nomes: lê daqui. */
+/** As quatro trilhas. O código não sabe os nomes: lê daqui. */
 export const TRILHAS = [
-  { id: "avaliar", nome: "Avaliar", titulo: "Trilha Avaliar", sub: "composição corporal e gasto energético" },
-  { id: "treinar", nome: "Treinar", titulo: "Trilha Treinar", sub: "exercício aeróbico e treino de força" },
-  { id: "repor", nome: "Repor", titulo: "Trilha Repor", sub: "hidratação e suplementação" },
+  { id: "prematuro", nome: "Prematuro", titulo: "Trilha Prematuro", sub: "nutrição do recém-nascido prematuro" },
+  { id: "neuro", nome: "Neuro e PC", titulo: "Trilha Neuro e PC", sub: "doenças neurológicas, paralisia cerebral e dieta cetogênica" },
+  { id: "fc", nome: "Fibrose cística", titulo: "Trilha Fibrose cística", sub: "da CFTR à terapia nutricional" },
+  { id: "figado", nome: "Fígado na infância", titulo: "Trilha Fígado na infância", sub: "colestase, MASLD, cirrose e transplante" },
 ];
 
 export const TRILHA_PADRAO = TRILHAS[0].id;

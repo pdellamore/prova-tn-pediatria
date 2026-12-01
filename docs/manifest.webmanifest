@@ -1,7 +1,7 @@
 {
-  "name": "Pódio — Nutrição Esportiva",
-  "short_name": "Pódio",
-  "description": "Estudo gamificado para a prova de Nutrição Esportiva, com o conteúdo tirado só dos slides da disciplina.",
+  "name": "Crescer — Terapia Nutricional Pediátrica",
+  "short_name": "Crescer",
+  "description": "Estudo gamificado de Terapia Nutricional Pediátrica, com o conteúdo tirado só do material da disciplina.",
   "start_url": "./index.html#/hoje",
   "scope": "./",
   "display": "standalone",

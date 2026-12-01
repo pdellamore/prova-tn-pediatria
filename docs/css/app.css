@@ -290,17 +290,21 @@ main {
   background: var(--trilha-fraco);
   color: var(--trilha-forte);
 }
-.etiqueta-avaliar {
-  background: var(--avaliar-fraco);
-  color: var(--avaliar-forte);
+.etiqueta-prematuro {
+  background: var(--prematuro-fraco);
+  color: var(--prematuro-forte);
 }
-.etiqueta-treinar {
-  background: var(--treinar-fraco);
-  color: var(--treinar-forte);
+.etiqueta-neuro {
+  background: var(--neuro-fraco);
+  color: var(--neuro-forte);
 }
-.etiqueta-repor {
-  background: var(--repor-fraco);
-  color: var(--repor-forte);
+.etiqueta-fc {
+  background: var(--fc-fraco);
+  color: var(--fc-forte);
+}
+.etiqueta-figado {
+  background: var(--figado-fraco);
+  color: var(--figado-forte);
 }
 
 /* caixa de cuidado — mesma linguagem dos PDFs */

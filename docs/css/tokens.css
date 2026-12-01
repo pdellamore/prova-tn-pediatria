@@ -1,7 +1,7 @@
 /* ───────────────────────────────────────────────────────────
-   Pódio — tokens
-   Papel frio de caderno de treino no claro, grafite no escuro.
-   Avaliar = índigo · Treinar = laranja-brasa · Repor = turquesa
+   Crescer — tokens
+   Papel frio no claro, grafite no escuro.
+   Prematuro = rosa · Neuro e PC = violeta · Fibrose cística = azul · Fígado = verde-musgo
    Prioridade: E tijolo · I âmbar · C cinza
    ─────────────────────────────────────────────────────────── */
 
@@ -35,15 +35,18 @@
   --tinta: #12171d;
   --tinta-fraca: #525e6b;
 
-  --avaliar: #3b45b8;
-  --avaliar-forte: #272f8c;
-  --avaliar-fraco: #e4e6fa;
-  --treinar: #c0410d;
-  --treinar-forte: #93300a;
-  --treinar-fraco: #fbe7dc;
-  --repor: #06707f;
-  --repor-forte: #044e59;
-  --repor-fraco: #d9eff2;
+  --prematuro: #b02a6b;
+  --prematuro-forte: #86194f;
+  --prematuro-fraco: #f9e3ee;
+  --neuro: #5b3fc0;
+  --neuro-forte: #402a96;
+  --neuro-fraco: #e9e4fa;
+  --fc: #1f62b5;
+  --fc-forte: #144783;
+  --fc-fraco: #dfeaf8;
+  --figado: #55740f;
+  --figado-forte: #3d540a;
+  --figado-fraco: #e8efd2;
 
   --essencial: #b3261e;
   --essencial-fraco: #fae3e1;
@@ -82,15 +85,18 @@
     --tinta: #eef1f4;
     --tinta-fraca: #a4aeb9;
 
-    --avaliar: #92a0ff;
-    --avaliar-forte: #b7c0ff;
-    --avaliar-fraco: #1b1f45;
-    --treinar: #ff9256;
-    --treinar-forte: #ffb182;
-    --treinar-fraco: #3a1d0c;
-    --repor: #46cddd;
-    --repor-forte: #7ce0eb;
-    --repor-fraco: #06313a;
+    --prematuro: #ff8fc0;
+    --prematuro-forte: #ffb5d6;
+    --prematuro-fraco: #3d1428;
+    --neuro: #b4a0ff;
+    --neuro-forte: #cfc2ff;
+    --neuro-fraco: #231a4a;
+    --fc: #7db4ff;
+    --fc-forte: #a8cdff;
+    --fc-fraco: #10253f;
+    --figado: #b4d85a;
+    --figado-forte: #d0ea8c;
+    --figado-fraco: #26330a;
 
     --essencial: #ff7b6f;
     --essencial-fraco: #3a1c1a;
@@ -120,15 +126,18 @@
   --tinta: #eef1f4;
   --tinta-fraca: #a4aeb9;
 
-  --avaliar: #92a0ff;
-  --avaliar-forte: #b7c0ff;
-  --avaliar-fraco: #1b1f45;
-  --treinar: #ff9256;
-  --treinar-forte: #ffb182;
-  --treinar-fraco: #3a1d0c;
-  --repor: #46cddd;
-  --repor-forte: #7ce0eb;
-  --repor-fraco: #06313a;
+  --prematuro: #ff8fc0;
+  --prematuro-forte: #ffb5d6;
+  --prematuro-fraco: #3d1428;
+  --neuro: #b4a0ff;
+  --neuro-forte: #cfc2ff;
+  --neuro-fraco: #231a4a;
+  --fc: #7db4ff;
+  --fc-forte: #a8cdff;
+  --fc-fraco: #10253f;
+  --figado: #b4d85a;
+  --figado-forte: #d0ea8c;
+  --figado-fraco: #26330a;
 
   --essencial: #ff7b6f;
   --essencial-fraco: #3a1c1a;
@@ -149,23 +158,28 @@
 }
 
 /* Cada tela declara de qual trilha é; tudo o mais herda daqui. */
-[data-trilha="avaliar"] {
-  --trilha-cor: var(--avaliar);
-  --trilha-forte: var(--avaliar-forte);
-  --trilha-fraco: var(--avaliar-fraco);
+[data-trilha="prematuro"] {
+  --trilha-cor: var(--prematuro);
+  --trilha-forte: var(--prematuro-forte);
+  --trilha-fraco: var(--prematuro-fraco);
 }
-[data-trilha="treinar"] {
-  --trilha-cor: var(--treinar);
-  --trilha-forte: var(--treinar-forte);
-  --trilha-fraco: var(--treinar-fraco);
+[data-trilha="neuro"] {
+  --trilha-cor: var(--neuro);
+  --trilha-forte: var(--neuro-forte);
+  --trilha-fraco: var(--neuro-fraco);
 }
-[data-trilha="repor"] {
-  --trilha-cor: var(--repor);
-  --trilha-forte: var(--repor-forte);
-  --trilha-fraco: var(--repor-fraco);
+[data-trilha="fc"] {
+  --trilha-cor: var(--fc);
+  --trilha-forte: var(--fc-forte);
+  --trilha-fraco: var(--fc-fraco);
+}
+[data-trilha="figado"] {
+  --trilha-cor: var(--figado);
+  --trilha-forte: var(--figado-forte);
+  --trilha-fraco: var(--figado-fraco);
 }
 :root {
-  --trilha-cor: var(--avaliar);
-  --trilha-forte: var(--avaliar-forte);
-  --trilha-fraco: var(--avaliar-fraco);
+  --trilha-cor: var(--prematuro);
+  --trilha-forte: var(--prematuro-forte);
+  --trilha-fraco: var(--prematuro-fraco);
 }

@@ -3,17 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Pódio — Nutrição Esportiva</title>
+    <title>Crescer — Terapia Nutricional Pediátrica</title>
     <meta
       name="description"
-      content="Estudo gamificado para a prova de Nutrição Esportiva. Conteúdo tirado só dos slides da disciplina."
+      content="Estudo gamificado de Terapia Nutricional Pediátrica. Conteúdo tirado só do material da disciplina."
     />
     <meta name="theme-color" content="#f4f6f8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0e1217" media="(prefers-color-scheme: dark)" />
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="assets/icone.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="assets/icone-180.png" />
-    <meta name="apple-mobile-web-app-title" content="Pódio" />
+    <meta name="apple-mobile-web-app-title" content="Crescer" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <link rel="preload" as="font" type="font/woff2" href="assets/fonts/bricolage-latin.woff2" crossorigin />
@@ -23,7 +23,7 @@
     <script>
       // Antes da primeira pintura, para não piscar o tema errado.
       try {
-        var t = localStorage.getItem("ne:tema");
+        var t = localStorage.getItem("tnp:tema");
         if (t) document.documentElement.dataset.tema = t;
       } catch (e) {}
     </script>
@@ -33,7 +33,7 @@
 
     <header class="cabecalho">
       <div class="cabecalho-int">
-        <a class="marca" href="#/hoje">Pódio <span>Nutrição&nbsp;Esportiva</span></a>
+        <a class="marca" href="#/hoje">Crescer <span>Terapia&nbsp;Nutricional&nbsp;Pediátrica</span></a>
         <div class="cabecalho-dir">
           <a class="chip-nivel" href="#/painel" id="chip-nivel" title="Ver painel de progresso">
             <span class="anel" id="anel-nivel" data-nivel="1" style="--pct: 0"></span>
