@@ -332,7 +332,7 @@
   },
   {
     "id": "L-neu-eixos",
-    "titulo": "Os quatro eixos do risco nutricional (slide 5)",
+    "titulo": "Os quatro eixos do risco nutricional (p. 5 do PDF)",
     "trilha": "neuro",
     "prioridade": "E",
     "fonte": {
@@ -363,7 +363,7 @@
   },
   {
     "id": "L-neu-equipe",
-    "titulo": "Papel de cada profissional da equipe (slide 21)",
+    "titulo": "Papel de cada profissional da equipe (p. 21 do PDF)",
     "trilha": "neuro",
     "prioridade": "I",
     "fonte": {
@@ -398,7 +398,7 @@
   },
   {
     "id": "L-neu-sintomas",
-    "titulo": "Sintomas que comprometem a alimentação (slide 7)",
+    "titulo": "Sintomas que comprometem a alimentação (p. 7 do PDF)",
     "trilha": "neuro",
     "prioridade": "E",
     "fonte": {
@@ -429,7 +429,7 @@
   },
   {
     "id": "L-neu-anamnese",
-    "titulo": "Anamnese nutricional: eixo e item (slide 10)",
+    "titulo": "Anamnese nutricional: eixo e item (p. 10 do PDF)",
     "trilha": "neuro",
     "prioridade": "I",
     "fonte": {
@@ -460,7 +460,7 @@
   },
   {
     "id": "L-neu-monitoramento",
-    "titulo": "Monitoramento: frente e item (slide 20)",
+    "titulo": "Monitoramento: frente e item (p. 20 do PDF)",
     "trilha": "neuro",
     "prioridade": "I",
     "fonte": {
@@ -468,7 +468,7 @@
       "arquivo": "TNP_Neuropediatria",
       "pagina": 20
     },
-    "nota": "Este slide é o monitoramento geral da aula, do módulo 6, e não é específico da dieta cetogênica.",
+    "nota": null,
     "ambiguidade": null,
     "pares": [
       {
@@ -491,7 +491,7 @@
   },
   {
     "id": "L-neu-sindromes",
-    "titulo": "Síndromes motoras da PC (slide 18 da aula de PC)",
+    "titulo": "Síndromes motoras da PC (p. 18 do PDF da aula de PC)",
     "trilha": "neuro",
     "prioridade": "E",
     "fonte": {
@@ -522,7 +522,7 @@
   },
   {
     "id": "L-neu-day",
-    "titulo": "Grupos de Day (slide 34 da aula de PC)",
+    "titulo": "Grupos de Day (p. 34 do PDF da aula de PC)",
     "trilha": "neuro",
     "prioridade": "E",
     "fonte": {
@@ -557,19 +557,16 @@
   },
   {
     "id": "L-neu-energia-pc",
-    "titulo": "Energia na PC: situação e método (slides 41 e 42 da aula de PC)",
+    "titulo": "Energia pela altura na PC (p. 41 do PDF da aula de PC)",
     "trilha": "neuro",
     "prioridade": "E",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Paralisia_Cerebral",
-      "pagina": [
-        41,
-        42
-      ]
+      "pagina": 41
     },
-    "nota": "Os slides não dizem qual método prevalece; a tabela só liga cada situação ao seu método, como está escrito.",
-    "ambiguidade": "pc-energia-metodos",
+    "nota": "A tabela liga só as situações de altura ao seu fator; o slide dá os três fatores e a frase sobre os demais nutrientes.",
+    "ambiguidade": null,
     "pares": [
       {
         "esquerda": "Deambula, sem disfunção motora",
@@ -584,14 +581,14 @@
         "direita": "Altura (cm) × 11 kcal"
       },
       {
-        "esquerda": "PC grave com cadeira de rodas e/ou gastrostomia",
-        "direita": "50 a 70% das NET de crianças saudáveis"
+        "esquerda": "Demais nutrientes",
+        "direita": "Conforme as DRIs"
       }
     ]
   },
   {
     "id": "L-neu-vias",
-    "titulo": "Sondas e estomias: tipo e posição (slide 47 da aula de PC)",
+    "titulo": "Sondas e estomias: tipo e posição (p. 47 do PDF da aula de PC)",
     "trilha": "neuro",
     "prioridade": "I",
     "fonte": {
@@ -621,36 +618,5 @@
       }
     ],
     "confirmado_em_imagem": true
-  },
-  {
-    "id": "L-neu-anticonvulsivantes",
-    "titulo": "Anticonvulsivantes e a dieta (tabela III do artigo)",
-    "trilha": "neuro",
-    "prioridade": "I",
-    "fonte": {
-      "tipo": "artigo",
-      "arquivo": "TNP_Artigo_PC",
-      "pagina": 8
-    },
-    "nota": null,
-    "ambiguidade": null,
-    "pares": [
-      {
-        "esquerda": "Carbamazepina",
-        "direita": "Com dieta enteral a absorção diminui; dar separado da dieta"
-      },
-      {
-        "esquerda": "Ácido valproico",
-        "direita": "Preferencialmente em jejum; sem leite nem bebidas gaseificadas"
-      },
-      {
-        "esquerda": "Fenobarbital",
-        "direita": "Uso prolongado pode exigir vitaminas D e B12 e folato"
-      },
-      {
-        "esquerda": "Primidona",
-        "direita": "Junto com alimentos, para reduzir o desconforto gastrointestinal"
-      }
-    ]
   }
 ]

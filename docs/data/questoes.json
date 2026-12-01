@@ -1828,38 +1828,6 @@
     "ambiguidade": null
   },
   {
-    "id": "Q-N2-05",
-    "modulo": "N2",
-    "bloco": "N2-b3",
-    "tema": "neuro",
-    "subtema": "Diagnóstico",
-    "prioridade": "I",
-    "dificuldade": 2,
-    "preteste": false,
-    "enunciado": "Qual dos itens o slide de diagnóstico da PC lista?",
-    "alternativas": [
-      "Presença de massa abdominal",
-      "Perda involuntária da saliva",
-      "Reflexos indevidos para a idade",
-      "Ausculta pulmonar após a alimentação",
-      "Escape do alimento"
-    ],
-    "correta": 2,
-    "justificativa": "O diagnóstico traz atraso do desenvolvimento neuropsicomotor, **reflexos indevidos para a idade**, distúrbio funcional estruturado com o tempo e investigação criteriosa da história clínica e avaliação física/neurológica (aula de PC, p. 16).",
-    "porque_erradas": {
-      "0": "É item do exame físico, não do diagnóstico.",
-      "1": "É item da avaliação fonoaudiológica.",
-      "3": "É item do exame físico.",
-      "4": "É item da avaliação fonoaudiológica."
-    },
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Paralisia_Cerebral",
-      "pagina": 16
-    },
-    "ambiguidade": null
-  },
-  {
     "id": "Q-N2-06",
     "modulo": "N2",
     "bloco": "N2-b5",
@@ -1967,7 +1935,7 @@
     "enunciado": "A criança com doença neurológica não tosse nem engasga durante a refeição. O que o slide diz sobre aspiração?",
     "alternativas": [
       "Sem tosse e sem engasgos, a aspiração fica excluída",
-      "Sem tosse e sem engasgos, só a aspiração silenciosa permanece possível",
+      "Sem tosse nem engasgos, a aspiração só é possível se houver refluxo gastroesofágico",
       "A aspiração só ocorre quando há tosse e escape oral",
       "A ausência de tosse ou engasgos não exclui aspiração",
       "A tosse ausente dispensa exames instrumentais"
@@ -1976,7 +1944,7 @@
     "justificativa": "**A ausência de tosse ou engasgos não exclui aspiração**; a avaliação da deglutição pode exigir exames instrumentais, como videofluoroscopia ou FEES (Neuropediatria, p. 7).",
     "porque_erradas": {
       "0": "É o contrário: o slide alerta que a ausência de tosse não exclui aspiração.",
-      "1": "O slide não separa dois casos; diz que a aspiração, inclusive silenciosa, não é excluída.",
+      "1": "O slide não liga a aspiração ao refluxo; diz que a ausência de tosse ou engasgos não exclui aspiração, inclusive silenciosa.",
       "2": "O slide trata a aspiração silenciosa como possível, sem tosse.",
       "4": "O slide diz que a avaliação pode exigir videofluoroscopia ou FEES."
     },
@@ -2072,7 +2040,7 @@
     "justificativa": "Os transtornos de deglutição podem causar **desnutrição, desidratação ou aspiração traqueal**, e o slide os chama de disfagias orofaríngeas (aula de PC, p. 38).",
     "porque_erradas": {
       "0": "O slide não cita obesidade.",
-      "1": "Constipação e refluxo aparecem em outros slides, não como consequência listada aqui.",
+      "1": "O refluxo é listado no mesmo slide, mas como dificuldade comum de alimentação, não como consequência dos transtornos de deglutição; a constipação não é listada.",
       "2": "Anemia e escoliose não são as consequências listadas.",
       "3": "Sialorreia é sintoma do slide de neuropediatria, não consequência listada aqui."
     },
@@ -2649,7 +2617,7 @@
       "A equação de Schofield, com peso, sexo e idade"
     ],
     "correta": 2,
-    "justificativa": "A linha traz **consumo energético = [gasto basal (BRM) × tônus muscular × fator atividade] + crescimento**, com a referência de Krick et al., 1992 (artigo, p. 7). O rótulo diz calorimetria indireta, mas o conteúdo é uma equação preditiva.",
+    "justificativa": "A linha traz **consumo energético = [gasto basal (BRM) × tônus muscular × fator atividade] + crescimento** (artigo, p. 7; o artigo lista Krick et al., 1992 entre as referências ao pé da tabela, sem ligar cada referência à sua linha). O rótulo diz calorimetria indireta, mas o conteúdo é uma equação preditiva.",
     "porque_erradas": {
       "0": "O rótulo diz calorimetria, mas o conteúdo da linha é uma equação preditiva.",
       "1": "É a linha da ingestão diária pelo gasto energético basal.",
@@ -2693,7 +2661,7 @@
       "arquivo": "TNP_Paralisia_Cerebral",
       "pagina": 64
     },
-    "ambiguidade": "pc-caso-vct-densidade"
+    "ambiguidade": "pc-caso-clinico-conta"
   },
   {
     "id": "Q-N6-01",
@@ -3069,7 +3037,7 @@
       "4 g de gordura para cada 1 g de proteína, sem contar os carboidratos",
       "4 g de proteína + carboidratos combinados para cada 1 g de gordura",
       "4 g de gordura para cada 1 g de proteína + carboidratos combinados",
-      "80% da energia como gordura e 20% como proteína + carboidratos juntos",
+      "4 partes de gordura para 1 parte de proteína, sem limite para carboidratos",
       "4 g de gordura para cada 1 g de carboidrato, sem contar a proteína da dieta"
     ],
     "correta": 2,
@@ -3077,7 +3045,7 @@
     "porque_erradas": {
       "0": "A proporção é entre a gordura e a soma de proteína + carboidratos.",
       "1": "A gordura é o primeiro número.",
-      "3": "O slide dá a proporção em gramas, não em percentual de energia.",
+      "3": "O slide soma proteína + carboidratos no denominador e descreve a terapia como muito baixa em carboidratos; não deixa os carboidratos sem limite.",
       "4": "A proporção é entre a gordura e a soma de proteína + carboidratos."
     },
     "fonte": {

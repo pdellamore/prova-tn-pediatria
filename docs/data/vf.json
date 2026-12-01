@@ -528,21 +528,6 @@
     "ambiguidade": "pc-gmfcs-niveis"
   },
   {
-    "id": "V-N-005",
-    "modulo": "N2",
-    "bloco": "N2-b6",
-    "prioridade": "C",
-    "afirmacao": "O artigo e a aula de PC trazem o mesmo número para a incidência da PC: 2 por 1.000 nascidos vivos.",
-    "verdadeiro": false,
-    "explicacao": "Falso. A aula dá 2:1.000 (p. 14); o artigo dá 1,5 a 2,5 por 1.000 em países desenvolvidos (artigo, p. 2). São recortes diferentes.",
-    "fonte": {
-      "tipo": "artigo",
-      "arquivo": "TNP_Artigo_PC",
-      "pagina": 2
-    },
-    "ambiguidade": null
-  },
-  {
     "id": "V-N-006",
     "modulo": "N3",
     "bloco": "N3-b4",
@@ -581,7 +566,7 @@
     "prioridade": "C",
     "afirmacao": "O artigo diz que a doença do refluxo gastroesofágico e a constipação crônica podem contribuir para o baixo peso na PC.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro (artigo, p. 3).",
+    "explicacao": "Verdadeiro. O artigo diz que essas enfermidades podem contribuir para o baixo peso; em um estudo com 21 crianças com PC, 67% tinham DRGE e 60%, constipação crônica (artigo, p. 3).",
     "fonte": {
       "tipo": "artigo",
       "arquivo": "TNP_Artigo_PC",
@@ -720,7 +705,7 @@
     "prioridade": "I",
     "afirmacao": "Na tabela II do artigo, o fator de tônus muscular é 0,9 se diminuído, 1,0 se normal e 1,1 se aumentado.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro (artigo, p. 7).",
+    "explicacao": "Verdadeiro. São os fatores da equação [gasto basal × tônus muscular × fator atividade] + crescimento da tabela II (artigo, p. 7).",
     "fonte": {
       "tipo": "artigo",
       "arquivo": "TNP_Artigo_PC",
@@ -750,7 +735,7 @@
     "prioridade": "I",
     "afirmacao": "Refeições excessivamente prolongadas ou estressantes estão entre as indicações de terapia nutricional enteral.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro (Neuropediatria, p. 17).",
+    "explicacao": "Verdadeiro. Está entre as indicações, junto com a alimentação oral insegura ou ineficiente e a ingestão insuficiente apesar das intervenções (Neuropediatria, p. 17).",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Neuropediatria",
@@ -836,21 +821,6 @@
     "ambiguidade": null
   },
   {
-    "id": "V-N-025",
-    "modulo": "N7",
-    "bloco": "N7-b3",
-    "prioridade": "I",
-    "afirmacao": "O slide de monitoramento (crescimento, composição corporal, ingestão e tolerância, resposta clínica) vale só para a dieta cetogênica.",
-    "verdadeiro": false,
-    "explicacao": "Falso. É o monitoramento **geral** da aula, do módulo 6; vale para qualquer terapia nutricional do neuro (Neuropediatria, p. 20).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Neuropediatria",
-      "pagina": 20
-    },
-    "ambiguidade": null
-  },
-  {
     "id": "V-N-026",
     "modulo": "N7",
     "bloco": "N7-b4",
@@ -872,7 +842,7 @@
     "prioridade": "I",
     "afirmacao": "Segundo a tabela III do artigo, o fenobarbital e a fenitoína não devem ser administrados junto com a dieta por sonda.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro (artigo, p. 8). Ambos podem exigir suplementação de vitamina D.",
+    "explicacao": "Verdadeiro. Para os dois a tabela diz que não devem ser administrados concomitantes com a dieta por sonda; ambos podem exigir suplementação de vitamina D (artigo, p. 8).",
     "fonte": {
       "tipo": "artigo",
       "arquivo": "TNP_Artigo_PC",
@@ -887,7 +857,7 @@
     "prioridade": "I",
     "afirmacao": "O exercício de cetogênica pede que os pacientes sejam classificados pelas curvas da OMS adequadas à idade.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro (exercício, p. 1).",
+    "explicacao": "Verdadeiro. O exercício pede, como primeiro passo, a avaliação nutricional classificando os pacientes pelas curvas da OMS adequadas à idade (exercício, p. 1).",
     "fonte": {
       "tipo": "exercicio",
       "arquivo": "TNP_Exercicio_Cetogenica",

@@ -1648,25 +1648,6 @@
     "ambiguidade": "pc-gmfcs-niveis"
   },
   {
-    "id": "F-N2-12",
-    "modulo": "N2",
-    "bloco": "N2-b6",
-    "tipo": "numero",
-    "prioridade": "C",
-    "frente": "Incidência da PC no artigo (p. 2)",
-    "verso": "**Brasil**: sem estudo oficial; estimativa mais recente de 30.000 a 40.000 casos por ano. **Países desenvolvidos**: 1,5 a 2,5 por 1.000 nascidos vivos. Prematuros de 20 a 27 semanas: 19 por 1.000 (Robertson).",
-    "fonte": {
-      "tipo": "artigo",
-      "arquivo": "TNP_Artigo_PC",
-      "pagina": 2
-    },
-    "tags": [
-      "incidência",
-      "artigo"
-    ],
-    "ambiguidade": null
-  },
-  {
     "id": "F-N2-13",
     "modulo": "N2",
     "bloco": "N2-b6",
@@ -1886,47 +1867,6 @@
     ],
     "ambiguidade": null,
     "confirmado_em_imagem": true
-  },
-  {
-    "id": "F-N3-12",
-    "modulo": "N3",
-    "bloco": "N3-b6",
-    "tipo": "numero",
-    "prioridade": "I",
-    "frente": "Estudo de Reilly (artigo, p. 3)",
-    "verso": "**60%** com alguma dificuldade alimentar: **57%** com distúrbio de sucção e **38%** com distúrbio de deglutição nos primeiros 12 meses; mais de 90% com disfunção motora oral (36% mais grave).",
-    "fonte": {
-      "tipo": "artigo",
-      "arquivo": "TNP_Artigo_PC",
-      "pagina": 3
-    },
-    "tags": [
-      "artigo",
-      "deglutição"
-    ],
-    "ambiguidade": null
-  },
-  {
-    "id": "F-N3-13",
-    "modulo": "N3",
-    "bloco": "N3-b7",
-    "tipo": "numero",
-    "prioridade": "I",
-    "frente": "DRGE, constipação e desnutrição nos estudos do artigo (p. 3 e 4)",
-    "verso": "Em 21 crianças com PC: **67%** com DRGE e **60%** com constipação crônica. Sullivan: **59%** de desnutrição.",
-    "fonte": {
-      "tipo": "artigo",
-      "arquivo": "TNP_Artigo_PC",
-      "pagina": [
-        3,
-        4
-      ]
-    },
-    "tags": [
-      "artigo",
-      "trato GI"
-    ],
-    "ambiguidade": null
   },
   {
     "id": "F-N4-01",
@@ -2171,25 +2111,6 @@
       "artigo"
     ],
     "ambiguidade": "pc-referencial-crescimento"
-  },
-  {
-    "id": "F-N4-14",
-    "modulo": "N4",
-    "bloco": "N4-b8",
-    "tipo": "lista",
-    "prioridade": "C",
-    "frente": "Bioquímica na PC, segundo o artigo (p. 3)",
-    "verso": "**Hemograma, ferritina e transferrina**: anemia e/ou deficiência de ferro. **Cálcio, fósforo e fosfatase alcalina**: estado mineral ósseo. **Albumina sérica**: reserva de proteína visceral.",
-    "fonte": {
-      "tipo": "artigo",
-      "arquivo": "TNP_Artigo_PC",
-      "pagina": 3
-    },
-    "tags": [
-      "bioquímica",
-      "artigo"
-    ],
-    "ambiguidade": null
   },
   {
     "id": "F-N4-15",
@@ -2763,24 +2684,6 @@
     "ambiguidade": null
   },
   {
-    "id": "F-N7-02",
-    "modulo": "N7",
-    "bloco": "N7-b1",
-    "tipo": "numero",
-    "prioridade": "E",
-    "frente": "Epilepsia farmacorresistente: após quantos esquemas considerar a dieta cetogênica? (p. 18)",
-    "verso": "Após a falha de **2 esquemas adequados** de medicamentos anticrises.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Neuropediatria",
-      "pagina": 18
-    },
-    "tags": [
-      "cetogênica"
-    ],
-    "ambiguidade": null
-  },
-  {
     "id": "F-N7-03",
     "modulo": "N7",
     "bloco": "N7-b1",
@@ -2854,24 +2757,6 @@
     "ambiguidade": null
   },
   {
-    "id": "F-N7-07",
-    "modulo": "N7",
-    "bloco": "N7-b2",
-    "tipo": "lista",
-    "prioridade": "I",
-    "frente": "Características da terapia cetogênica (p. 19)",
-    "verso": "Rica em gorduras; muito baixa em carboidratos; proteína em quantidade adequada ao crescimento; proporção calculada entre gordura e (proteína + carboidratos). Exige prescrição individualizada, suplementação de micronutrientes e monitoramento multiprofissional.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Neuropediatria",
-      "pagina": 19
-    },
-    "tags": [
-      "cetogênica"
-    ],
-    "ambiguidade": null
-  },
-  {
     "id": "F-N7-08",
     "modulo": "N7",
     "bloco": "N7-b3",
@@ -2886,24 +2771,6 @@
     },
     "tags": [
       "cetogênica",
-      "monitoramento"
-    ],
-    "ambiguidade": null
-  },
-  {
-    "id": "F-N7-09",
-    "modulo": "N7",
-    "bloco": "N7-b3",
-    "tipo": "lista",
-    "prioridade": "I",
-    "frente": "As quatro frentes do monitoramento geral da aula (p. 20)",
-    "verso": "**Crescimento**; **composição corporal**; **ingestão e tolerância**; **resposta clínica**. Não é específico da cetogênica. Uma medida isolada não define a resposta nutricional: reavaliar periodicamente.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Neuropediatria",
-      "pagina": 20
-    },
-    "tags": [
       "monitoramento"
     ],
     "ambiguidade": null

@@ -480,37 +480,17 @@
     "ambiguidade": null
   },
   {
-    "id": "N-N-006",
-    "modulo": "N3",
-    "bloco": "N3-b7",
-    "prioridade": "I",
-    "explicacao": "**59%** (artigo, p. 4). 60% e 67% são outras prevalências do mesmo artigo (Reilly; DRGE); 57% é o distúrbio de sucção.",
-    "pergunta": "Prevalência de **desnutrição** encontrada por Sullivan",
-    "resposta": "59%",
-    "distratores": [
-      "60%",
-      "67%",
-      "57%"
-    ],
-    "fonte": {
-      "tipo": "artigo",
-      "arquivo": "TNP_Artigo_PC",
-      "pagina": 4
-    },
-    "ambiguidade": null
-  },
-  {
     "id": "N-N-007",
     "modulo": "N4",
     "bloco": "N4-b5",
     "prioridade": "E",
-    "explicacao": "**Abaixo do percentil 10**; entre 10 e 90, eutrófico; acima de 90, excesso de peso (artigo, p. 3). O percentil 50 aparece na descrição das curvas de Krick, não na classificação.",
+    "explicacao": "**Abaixo do percentil 10**; entre 10 e 90, eutrófico; acima de 90, excesso de peso (artigo, p. 3). O percentil 50 aparece na descrição das curvas de Krick (artigo, p. 2), não na classificação.",
     "pergunta": "Corte de percentil **abaixo do qual há desnutrição** nas curvas específicas de PC, no artigo",
     "resposta": "Abaixo do percentil 10",
     "distratores": [
       "Abaixo do percentil 50",
       "Abaixo do percentil 90",
-      "Entre os percentis 10 e 90"
+      "Acima do percentil 90"
     ],
     "fonte": {
       "tipo": "artigo",
@@ -536,26 +516,6 @@
       "tipo": "slide",
       "arquivo": "TNP_Neuropediatria",
       "pagina": 14
-    },
-    "ambiguidade": "neuro-energia-metodos"
-  },
-  {
-    "id": "N-N-009",
-    "modulo": "N5",
-    "bloco": "N5-b2",
-    "prioridade": "E",
-    "explicacao": "**TMB × 1,1** (Neuropediatria, p. 15). 1,2 e 1,3 são fatores de atividade e 0,9 é o fator de tônus diminuído, na tabela II do artigo (p. 7).",
-    "pergunta": "Multiplicador aplicado à TMB na equação de **Romano et al. (2017)**",
-    "resposta": "1,1",
-    "distratores": [
-      "1,2",
-      "1,3",
-      "0,9"
-    ],
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Neuropediatria",
-      "pagina": 15
     },
     "ambiguidade": "neuro-energia-metodos"
   },
@@ -635,31 +595,7 @@
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Paralisia_Cerebral",
-      "pagina": [
-        58,
-        59,
-        60
-      ]
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "N-N-014",
-    "modulo": "N6",
-    "bloco": "N6-b7",
-    "prioridade": "I",
-    "explicacao": "**15% a 50%**, inclusive as alimentadas por sonda (artigo, p. 4). 19% a 99% é a dificuldade de se alimentar (aula de PC); 40 a 45% e 10 a 15% são frações da etiologia.",
-    "pergunta": "Faixa de crianças com PC com **deficiência de cálcio, ferro, selênio, zinco e vitaminas C, D e E**",
-    "resposta": "15% a 50%",
-    "distratores": [
-      "19% a 99%",
-      "40 a 45%",
-      "10 a 15%"
-    ],
-    "fonte": {
-      "tipo": "artigo",
-      "arquivo": "TNP_Artigo_PC",
-      "pagina": 4
+      "pagina": 60
     },
     "ambiguidade": null
   }
