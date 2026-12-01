@@ -1,0 +1,66 @@
+[
+  {
+    "id": "etapa-prematuro",
+    "trilha": "prematuro",
+    "titulo": "Prematuro",
+    "foco": "(provisório; texto na Tarefa 21)",
+    "modulos": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+    ],
+    "cortar": "",
+    "missoes": []
+  },
+  {
+    "id": "etapa-neuro",
+    "trilha": "neuro",
+    "titulo": "Neuro e PC",
+    "foco": "(provisório; texto na Tarefa 21)",
+    "modulos": [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5",
+      "N6",
+      "N7"
+    ],
+    "cortar": "",
+    "missoes": []
+  },
+  {
+    "id": "etapa-fc",
+    "trilha": "fc",
+    "titulo": "Fibrose cística",
+    "foco": "(provisório; texto na Tarefa 21)",
+    "modulos": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "cortar": "",
+    "missoes": []
+  },
+  {
+    "id": "etapa-figado",
+    "trilha": "figado",
+    "titulo": "Fígado na infância",
+    "foco": "(provisório; texto na Tarefa 21)",
+    "modulos": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5"
+    ],
+    "cortar": "",
+    "missoes": []
+  }
+]

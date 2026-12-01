@@ -1,13 +1,8 @@
 /* Carrega o conteúdo dos JSON em data/. O código não conhece o conteúdo:
    para corrigir um número, edite o JSON e recarregue.
 
-   O cronograma é o único que não vem pronto: cada dia traz um `offset` em
-   relação à prova (−5 é cinco dias antes, 0 é a manhã da prova) e as datas
-   são calculadas aqui, a partir da data em vigor. Assim, mudar a data da
-   prova em Ajustes reorganiza a semana inteira sem editar nada. */
-
-import { dataDaProva } from "./config.js";
-import { deslocar, rotuloCurto, rotuloLongo } from "./clock.js";
+   As etapas (etapas.json) organizam o estudo por tema, sem calendário: não há
+   data de prova. Cada etapa é uma sugestão do que estudar agora, nunca um portão. */
 
 const cache = new Map();
 
@@ -25,10 +20,10 @@ let base = null;
 
 export async function conteudo() {
   if (base) return base;
-  const [modulos, cronograma, flashcards, questoes, badges, ambiguidades, chefoes, vf, numeros, ligar, casos] =
+  const [modulos, etapas, flashcards, questoes, badges, ambiguidades, chefoes, vf, numeros, ligar, casos] =
     await Promise.all([
       carregar("modulos.json"),
-      carregar("cronograma.json"),
+      carregar("etapas.json"),
       carregar("flashcards.json"),
       carregar("questoes.json"),
       carregar("badges.json"),
@@ -42,7 +37,7 @@ export async function conteudo() {
   const porId = (lista) => Object.fromEntries(lista.map((x) => [x.id, x]));
   base = {
     modulos,
-    cronograma: datar(cronograma),
+    etapas,
     flashcards,
     questoes,
     badges,
@@ -55,22 +50,7 @@ export async function conteudo() {
     moduloPorId: porId(modulos),
     questaoPorId: porId(questoes),
     cardPorId: porId(flashcards),
-    cronogramaBruto: cronograma,
   };
-  return base;
-}
-
-/** Põe data, rótulo curto e rótulo longo em cada dia, a partir do `offset`. */
-export function datar(dias, prova = dataDaProva()) {
-  return dias.map((d) => {
-    const data = deslocar(prova, d.offset);
-    return { ...d, data, curto: rotuloCurto(data), rotulo: rotuloLongo(data) };
-  });
-}
-
-/** Recalcula o cronograma depois de a data da prova mudar. */
-export function redatar() {
-  if (base) base.cronograma = datar(base.cronogramaBruto);
   return base;
 }
 
@@ -88,11 +68,15 @@ export function questoesDoModulo(c, modulos) {
   return c.questoes.filter((q) => set.has(q.modulo));
 }
 
-/** Módulos liberados até o dia escolhido do cronograma (os outros aparecem, mas marcados). */
-export function modulosAte(c, diaIdx) {
-  const libera = new Set();
-  c.cronograma.forEach((d, i) => {
-    if (i <= diaIdx) (d.modulos || []).forEach((m) => libera.add(m));
-  });
-  return libera;
+/** A etapa que a estudante deve ver agora: a primeira com alguma lição não
+    concluída. Só as lições contam, não as missões: a etapa é uma sugestão, e um
+    chefão pendente não pode segurá-la. Com tudo concluído, devolve a última. */
+export function etapaAtual(c, estado) {
+  const licoes = estado?.licoes || {};
+  const pendente = c.etapas.find((e) => (e.modulos || []).some((m) => !licoes[m]?.concluida));
+  return pendente || c.etapas[c.etapas.length - 1];
+}
+
+export function etapaPorId(c, id) {
+  return c.etapas.find((e) => e.id === id) || null;
 }

@@ -1,4 +1,4 @@
-/* Repetição espaçada comprimida nos dias até a prova (Leitner adaptado).
+/* Repetição espaçada (Leitner adaptado). A compressão dos prazos até a prova só vale quando há data de prova válida; sem data, ou com data vencida, vale o intervalo normal.
    A confiança marcada antes de ver a resposta vira a nota:
      0 = chute, ou errou        → volta na mesma sessão e no dia seguinte
      1 = dúvida (mesmo certa)   → volta em 4 h

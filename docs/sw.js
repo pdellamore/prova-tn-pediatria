@@ -2,7 +2,7 @@
    de conteúdo (assim uma correção no conteúdo aparece sem esperar o cache expirar).
    Se algo falhar, o site continua funcionando online. */
 
-const VERSAO = "ne-v1";
+const VERSAO = "tnp-v1";
 const CASCA = [
   "./",
   "./index.html",
@@ -56,7 +56,7 @@ const CASCA = [
    uma correção publicada aparece assim que houver rede. */
 const CONTEUDO = [
   "./data/modulos.json",
-  "./data/cronograma.json",
+  "./data/etapas.json",
   "./data/flashcards.json",
   "./data/questoes.json",
   "./data/ambiguidades.json",
