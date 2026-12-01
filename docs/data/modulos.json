@@ -146,9 +146,17 @@
   {
     "id": "F5",
     "trilha": "fc",
-    "titulo": "Terapia nutricional, enzimas, sal e situações especiais",
+    "titulo": "Terapia nutricional: necessidades, micronutrientes e suporte oral e enteral",
     "prioridade": "E",
-    "duracao_min": 44,
+    "duracao_min": 23,
+    "disponivel": true
+  },
+  {
+    "id": "F6",
+    "trilha": "fc",
+    "titulo": "Enzimas, sal e situações especiais",
+    "prioridade": "E",
+    "duracao_min": 25,
     "disponivel": true
   },
   {

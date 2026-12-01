@@ -452,5 +452,103 @@
       }
     ],
     "nota": "O material não diz de onde vem o 20% nem a que base ele se aplica. Se cair na prova, siga o que o enunciado citar."
+  },
+  {
+    "id": "fc-diabetes-prevalencia",
+    "titulo": "Fibrose cística: diabetes em 40% ou em 40 a 50% dos adultos",
+    "resumo": "Dois slides dão a frequência do diabetes nos adultos com números diferentes, e nenhum comenta a diferença.",
+    "lados": [
+      "**40% dos adultos**, na tabela de manifestações do Protocolo do Ministério da Saúde, no grupo das pancreáticas (FC p. 13).",
+      "**20% dos adolescentes e 40-50% dos adultos**, no slide do diabetes relacionado à FC (FC p. 21)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 13,
+        "confirmado_em_imagem": true
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 21
+      }
+    ],
+    "nota": "Os slides não explicam a diferença. Se cair na prova, siga o número da página ou o que o enunciado citar."
+  },
+  {
+    "id": "fc-imc-wfl",
+    "titulo": "Fibrose cística: “IMC > p50” sobre um gráfico por peso para comprimento",
+    "resumo": "O slide 47 conclui que o IMC acima do percentil 50 minimiza a queda da função pulmonar e aumenta a sobrevida, mas os gráficos sob a frase são estratificados por categoria de peso para comprimento (WFL), com percentis da OMS e do CDC. Só se vê na imagem.",
+    "lados": [
+      "**O texto do slide**: “IMC > p50 não evita, mas minimiza queda na função pulmonar e aumenta a sobrevida” (FC p. 47).",
+      "**A legenda dos gráficos**: “Stratified by WFL Category”, com as curvas “<50th %ile WHO and CDC”, “>50th %ile WHO not CDC” e “>50th %ile WHO and CDC”, em 5.333 pacientes nascidos entre 1990 e 1994 (FC p. 46 e p. 47, na imagem)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 46,
+        "confirmado_em_imagem": true
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 47,
+        "confirmado_em_imagem": true
+      }
+    ],
+    "nota": "O slide não explica como o IMC e o peso para comprimento se relacionam nesse estudo. Se cair na prova, use a frase do slide (IMC > p50) e não vá além dela."
+  },
+  {
+    "id": "fc-pe-pc",
+    "titulo": "Fibrose cística: P/E e P/C para o mesmo índice?",
+    "resumo": "As páginas de risco e de desnutrição escrevem P/E; as de avaliação e de objetivos escrevem P/C para menores de 2 anos. O slide não diz se são o mesmo índice.",
+    "lados": [
+      "**P/E**: risco e desnutrição por “P/E ou IMC e P/I” (FC p. 38 e p. 40); no critério da ESPEN/ESPGHAN, “P/E (< 2 anos)” (FC p. 40).",
+      "**P/C**: curvas “< 2 anos: P/I, E/I, P/C, Per. Cef/I” (FC p. 39) e objetivo “até 2 anos: manter peso-para-comprimento (P/C) > percentil 50” (FC p. 45)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 38
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 39
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 40
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 45
+      }
+    ],
+    "nota": "O slide não define a sigla P/E nem a relaciona com P/C. Se cair na prova, siga a sigla que o enunciado usar."
+  },
+  {
+    "id": "fc-triagem-limites",
+    "titulo": "Fibrose cística: os limites de 6 e de 12 meses na frequência da triagem",
+    "resumo": "A linha do tempo da triagem usa 6 e 12 meses em duas faixas vizinhas, sem “até”, então o mês exato do limite fica sem dono.",
+    "lados": [
+      "**Mensalmente (6 meses)** (FC p. 37).",
+      "**A cada 2 meses (6-12 meses)** (FC p. 37).",
+      "**Trimestral (12-24 meses)** e **anualmente (> 2 anos)** (FC p. 37)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 37,
+        "confirmado_em_imagem": true
+      }
+    ],
+    "nota": "O slide não escreve “até” e não diz de que lado cai o mês exato (6 ou 12 meses). Se cair na prova, siga o que o enunciado citar."
   }
 ]

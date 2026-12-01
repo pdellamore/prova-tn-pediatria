@@ -57,7 +57,7 @@
         "O diabetes é “40% dos adultos” na p. 13 e “20% dos adolescentes e 40-50% dos adultos” na p. 21. As frases não são iguais; guarde cada uma com a sua página."
       ],
       "apoio": null,
-      "ambiguidade": null,
+      "ambiguidade": "fc-diabetes-prevalencia",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Fibrose_Cistica",
@@ -266,7 +266,7 @@
         "A p. 13 diz “40% dos adultos” com diabetes; a p. 21 diz “40-50% dos adultos”. O slide não explica a diferença."
       ],
       "apoio": null,
-      "ambiguidade": null,
+      "ambiguidade": "fc-diabetes-prevalencia",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Fibrose_Cistica",

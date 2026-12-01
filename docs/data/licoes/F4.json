@@ -103,7 +103,7 @@
         "tipo": "mnemonico",
         "texto": "O intervalo se alarga com a idade: mensal, a cada 2 meses, trimestral, anual. Apoio de memória; o slide não usa essa frase."
       },
-      "ambiguidade": null,
+      "ambiguidade": "fc-triagem-limites",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Fibrose_Cistica",
@@ -272,8 +272,11 @@
           ]
         ]
       },
+      "cuidado": [
+        "Na p. 39 o índice dos menores de 2 anos é P/C (peso para comprimento); nas pp. 38 e 40 a classificação usa P/E. O slide não diz se é o mesmo índice."
+      ],
       "apoio": null,
-      "ambiguidade": null,
+      "ambiguidade": "fc-pe-pc",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Fibrose_Cistica",
@@ -372,7 +375,7 @@
         "Os gráficos dos slides 46 e 47 estão estratificados por categoria de peso para comprimento (legenda “WFL”) e por percentis da OMS e do CDC, e o texto do slide fala em IMC. O slide não explica a ligação entre as duas coisas."
       ],
       "apoio": null,
-      "ambiguidade": null,
+      "ambiguidade": "fc-imc-wfl",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Fibrose_Cistica",
