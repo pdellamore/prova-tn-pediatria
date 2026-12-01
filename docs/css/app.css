@@ -1233,6 +1233,46 @@ main {
   stroke-width: 1.4;
   fill: var(--trilha-cor, var(--tinta-fraca));
 }
+.dg-tracejada {
+  stroke-dasharray: 4 3;
+}
+.dg-negrito {
+  font-weight: 700;
+}
+.dg-aviso {
+  fill: var(--importante);
+  font-style: italic;
+  font-weight: 600;
+}
+.dg-rotulo {
+  fill: var(--tinta-fraca);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+}
+.dg-painel {
+  fill: none;
+  stroke: var(--linha-forte);
+  stroke-width: 1;
+}
+.dg-titulo-painel {
+  fill: var(--trilha-forte, var(--tinta));
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+}
+/* o papel invertido (glândula sudorípara) ganha outra cor, não só outro texto */
+.dg-painel.dg-inversa,
+.dg-caixa.dg-inversa {
+  stroke: var(--importante);
+}
+.dg-caixa.dg-inversa {
+  fill: var(--importante-fraco);
+  stroke-width: 1.6;
+}
+.dg-inversa-txt {
+  fill: var(--importante);
+}
 .dg-legenda {
   margin: 0.5rem 0.2rem 0;
   font-size: 0.86rem;
