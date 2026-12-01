@@ -2,8 +2,16 @@
 
 import { ler, mudar, exportar, importar, zerar, semArmazenamento, saude } from "../store.js";
 import { configurarSom, anunciar, esc } from "../ui.js";
-import { TRILHA_PADRAO, dataDaProva, definirDataDaProva, limparDataDaProva, PROVA_PADRAO, dataEhPadrao } from "../config.js";
+import { TRILHA_PADRAO, dataDaProva, temData, definirDataDaProva, limparDataDaProva } from "../config.js";
 import { rotuloData, diasParaProva } from "../clock.js";
+
+/** Eco sob o campo: a data por extenso e quanto falta, ou nada quando não há data. */
+function ecoData() {
+  const d = diasParaProva();
+  if (d === null) return "";
+  const quanto = d < 0 ? "já passou" : d === 0 ? "é hoje" : `faltam ${d} ${d === 1 ? "dia" : "dias"}`;
+  return `${rotuloData(dataDaProva())} — ${quanto}`;
+}
 
 export async function desenhar(raiz) {
   const e = ler();
@@ -46,20 +54,21 @@ export async function desenhar(raiz) {
     </div>
 
     <div class="cartao">
-      <p class="olho">Data da prova</p>
-      <p style="font-size:.93rem">Tudo gira em torno dela: os cinco dias do cronograma, as missões de cada dia
-      e os intervalos da repetição espaçada, que vão se encurtando até a manhã da prova.</p>
+      <p class="olho">Data da prova <span class="fonte">(opcional)</span></p>
+      <p style="font-size:.93rem">${
+        temData()
+          ? "Com a data, o site conta os dias, aperta a fila de revisão perto da prova e sugere um ritmo na tela Hoje."
+          : "Pode deixar em branco: o site funciona do mesmo jeito, por tema, no seu ritmo. Se informar a data, ele passa a contar os dias, apertar a fila de revisão e sugerir um ritmo na tela Hoje."
+      }</p>
       <div class="campos">
         <div class="campo"><label for="data-prova">Dia da prova</label>
-          <input id="data-prova" type="date" value="${esc(dataDaProva())}" /></div>
+          <input id="data-prova" type="date" value="${esc(dataDaProva() || "")}" /></div>
       </div>
       <div class="acoes">
         <button class="btn btn-forte btn-pequeno" id="salvar-data" type="button">Salvar data</button>
-        ${dataEhPadrao() ? "" : `<button class="btn btn-pequeno" id="voltar-data" type="button">Voltar para 04/11</button>`}
+        ${temData() ? `<button class="btn btn-pequeno" id="tirar-data" type="button">Tirar a data</button>` : ""}
       </div>
-      <p id="eco-data" class="fonte" style="margin-top:.5rem">${esc(rotuloData(dataDaProva()))} — ${
-        diasParaProva() < 0 ? "já passou" : diasParaProva() === 0 ? "é hoje" : `faltam ${diasParaProva()} ${diasParaProva() === 1 ? "dia" : "dias"}`
-      }</p>
+      <p id="eco-data" class="fonte" style="margin-top:.5rem">${esc(ecoData())}</p>
     </div>
 
     <div class="cartao">
@@ -123,15 +132,15 @@ export async function desenhar(raiz) {
       raiz.querySelector("#eco-data").textContent = "Data inválida — use o seletor do navegador.";
       return;
     }
-    anunciar("Data da prova salva. O cronograma foi refeito.");
-    // O cronograma e os prazos dos cards saem desta data: recarregar é o jeito
+    anunciar("Data da prova salva.");
+    // A contagem, a fila de revisão e o ritmo saem desta data: recarregar é o jeito
     // honesto de garantir que nenhuma tela fique com a data antiga em cache.
     location.hash = "#/hoje";
     location.reload();
   });
-  raiz.querySelector("#voltar-data")?.addEventListener("click", () => {
+  raiz.querySelector("#tirar-data")?.addEventListener("click", () => {
     limparDataDaProva();
-    anunciar(`Voltou para a data padrão, ${PROVA_PADRAO}.`);
+    anunciar("Data da prova retirada. O site volta ao percurso por tema.");
     location.hash = "#/hoje";
     location.reload();
   });
