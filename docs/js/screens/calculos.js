@@ -4,24 +4,21 @@
 import { ler, mudar } from "../store.js";
 import { ganhar, darBadge } from "../xp.js";
 import { registrar } from "../metrics.js";
-import { esc, rico, selo, caixaFonte, anunciar, bip } from "../ui.js";
-import * as dobras from "../calc/dobras.js";
-import * as compartimentos from "../calc/compartimentos.js";
-import * as tmb from "../calc/tmb.js";
-import * as get from "../calc/get.js";
-import * as gastoexercicio from "../calc/gastoexercicio.js";
-import * as disponibilidade from "../calc/disponibilidade.js";
-import * as desidratacao from "../calc/desidratacao.js";
-import * as ergogenicos from "../calc/ergogenicos.js";
-import * as macros from "../calc/macros.js";
+import { esc, rico, selo, caixaFonte, anunciar, bip, atencao } from "../ui.js";
+import { conteudo } from "../content.js";
+import * as estatura_pc from "../calc/estatura_pc.js";
+import * as energia_pc from "../calc/energia_pc.js";
+import * as schofield from "../calc/schofield.js";
+import * as cetogenica from "../calc/cetogenica.js";
 import { TRILHA_PADRAO } from "../config.js";
 
-const CALCS = { dobras, compartimentos, tmb, get, gastoexercicio, disponibilidade, desidratacao, ergogenicos, macros };
+const CALCS = { estatura_pc, energia_pc, schofield, cetogenica };
 
 export async function desenhar(raiz, { args }) {
   const id = args[0];
   if (!id || !CALCS[id]) return indice(raiz);
-  return umCalculo(raiz, CALCS[id]);
+  const c = await conteudo();
+  return umCalculo(raiz, CALCS[id], c.ambiguidades);
 }
 
 function indice(raiz) {
@@ -60,7 +57,7 @@ function campo(cp, valor) {
     <input id="c-${cp.id}" data-campo="${cp.id}" type="number" inputmode="decimal" step="${cp.passo || "any"}" value="${valor ?? ""}" /></div>`;
 }
 
-function umCalculo(raiz, m) {
+function umCalculo(raiz, m, ambiguidades = {}) {
   raiz.dataset.trilha = m.meta.trilha;
   let modo = "exemplo";
   let caso = null;
@@ -74,6 +71,7 @@ function umCalculo(raiz, m) {
         <button class="btn btn-pequeno${modo === "pratica" ? " btn-forte" : ""}" type="button" data-modo="pratica">Praticar</button>
         <button class="btn btn-pequeno${modo === "livre" ? " btn-forte" : ""}" type="button" data-modo="livre">Calcular do zero</button>
       </div>
+      ${atencao(ambiguidades[m.meta.ambiguidade])}
       <div id="corpo"></div>
     </section>`;
     for (const b of raiz.querySelectorAll("[data-modo]")) {
@@ -113,7 +111,7 @@ function umCalculo(raiz, m) {
   }
 
   function pratica(corpo) {
-    caso ||= m.gerar();
+    caso ||= m.gerarCaso();
     const temAlternativas = typeof m.alternativas === "function";
     corpo.innerHTML = `<div class="cartao">
       <p class="olho">Caso sorteado</p>
@@ -162,7 +160,7 @@ function umCalculo(raiz, m) {
         <a class="btn" href="#/calculos">Voltar</a></div>
       </div>`;
       eco.querySelector("#outro").addEventListener("click", () => {
-        caso = m.gerar();
+        caso = m.gerarCaso();
         pratica(corpo);
       });
       eco.querySelector("#outro").focus();

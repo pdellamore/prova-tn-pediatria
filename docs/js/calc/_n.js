@@ -22,3 +22,9 @@ export function embaralhar(lista) {
 export function nf(v, casas = 1) {
   return (Math.round(v * 10 ** casas) / 10 ** casas).toFixed(casas).replace(".", ",");
 }
+
+/** Confere uma resposta numérica digitada (aceita vírgula) com tolerância absoluta. */
+export function confereNumero(esperado, resposta, tolerancia) {
+  const x = num(resposta);
+  return Number.isFinite(x) && Math.abs(x - esperado) <= tolerancia;
+}
