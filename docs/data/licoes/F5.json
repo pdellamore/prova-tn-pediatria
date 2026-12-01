@@ -1,0 +1,631 @@
+{
+  "id": "F5",
+  "titulo": "Terapia nutricional, enzimas, sal e situações especiais",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "F5-b1",
+      "titulo": "Necessidade de energia",
+      "prioridade": "E",
+      "pontos": [
+        "**Necessidade calórica: 110 a 150% do VET**, podendo chegar a **200%** em períodos de exacerbações graves (FC p. 48).",
+        "Ela pode variar ainda conforme o grau de má absorção, a função pulmonar, a inflamação crônica e as exacerbações pulmonares agudas (p. 48).",
+        "**Repleção nutricional: 120 a 150 kcal/kg/dia** (p. 48)."
+      ],
+      "cuidado": [
+        "O slide traz duas unidades (% do VET e kcal/kg/dia) sem dizer quando usar cada uma. Se cair na prova, siga o que o enunciado citar.",
+        "No diabetes relacionado à FC (p. 63) a dieta hipercalórica aparece como 120 a 150% do VET, com limite inferior diferente do de 110% desta página."
+      ],
+      "apoio": null,
+      "ambiguidade": "fc-energia-unidades",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 48
+      },
+      "checagem": {
+        "pergunta": "Até quanto do VET a necessidade calórica pode chegar, segundo o slide, em exacerbações graves?",
+        "alternativas": [
+          "150%",
+          "120%",
+          "200%",
+          "250%"
+        ],
+        "correta": 2,
+        "justificativa": "O slide dá 110 a 150% do VET, podendo chegar a 200% em exacerbações graves. Os 150% são o limite superior da faixa habitual, e 120 a 150 é a repleção em kcal/kg/dia.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 48
+        }
+      }
+    },
+    {
+      "id": "F5-b2",
+      "titulo": "Macronutrientes e a mudança de paradigma",
+      "prioridade": "E",
+      "pontos": [
+        "Em princípio, os macronutrientes seguem **a mesma distribuição da população em geral**, na tabela abaixo (FC p. 49).",
+        "Os lipídios chegam a 40-50% do VET se houver doença pulmonar avançada ou desnutrição (p. 49).",
+        "**Mudança de paradigma** (p. 50): do padrão **hipercalórico e hiperlipídico**, frequentemente rico em ultraprocessados, açúcares e gorduras saturadas, para um padrão **saudável e nutricionalmente denso**, distribuído em **3 refeições principais e lanches intermediários**."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Macronutriente (p. 49)",
+          "Faixa do slide"
+        ],
+        "linhas": [
+          [
+            "Carboidratos",
+            "40% a 65% do VET, priorizando fontes de qualidade"
+          ],
+          [
+            "Proteínas",
+            "10% a 35% do VET (até 1,5 a 2 vezes a RDA em desnutrição ou infecção)"
+          ],
+          [
+            "Lipídios",
+            "20 a 35% (pode atingir 40-50% se doença pulmonar avançada ou desnutrição)"
+          ],
+          [
+            "Fibras",
+            "Recomendações populacionais adequadas para a idade"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide 49 admite lipídios de 40 a 50% em certas situações, e o slide 50 apresenta o padrão hiperlipídico como o paradigma a mudar. O slide não concilia os dois."
+      ],
+      "apoio": null,
+      "ambiguidade": "fc-lipidios",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          49,
+          50
+        ]
+      },
+      "checagem": {
+        "pergunta": "Qual é a faixa de carboidratos que o slide dá em % do VET?",
+        "alternativas": [
+          "10 a 35%",
+          "20 a 35%",
+          "40 a 50%",
+          "40 a 65%"
+        ],
+        "correta": 3,
+        "justificativa": "Carboidratos: 40 a 65% do VET, priorizando fontes de qualidade. Proteínas são 10 a 35%, lipídios 20 a 35% e os 40 a 50% são o teto dos lipídios em doença pulmonar avançada ou desnutrição.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 49
+        }
+      }
+    },
+    {
+      "id": "F5-b3",
+      "titulo": "Insuficiência pancreática exócrina e o teto da enzima",
+      "prioridade": "E",
+      "pontos": [
+        "A insuficiência pancreática exócrina afeta **85%** dos pacientes (FC p. 51).",
+        "**Diagnóstico**: elastase fecal-1 (EF-1) em amostra de fezes, com níveis **< 200 µg/g** (p. 51).",
+        "A **reposição de pancreatina é indispensável** para corrigir a má digestão (p. 51).",
+        "**Doses superiores a 10.000 U de lipase/kg/dia são contraindicadas** (p. 51)."
+      ],
+      "cuidado": [
+        "O slide dá o teto e o corte diagnóstico, mas não dá a dose inicial, a dose por refeição nem a dose por grama de gordura."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 51
+      },
+      "checagem": {
+        "pergunta": "Que limite de dose o slide dá para a lipase?",
+        "alternativas": [
+          "Doses superiores a 1.000 U de lipase/kg/dia são contraindicadas.",
+          "Doses superiores a 5.000 U de lipase/kg/dia são contraindicadas.",
+          "Doses superiores a 10.000 U de lipase/kg/dia são contraindicadas.",
+          "Doses superiores a 20.000 U de lipase/kg/dia são contraindicadas."
+        ],
+        "correta": 2,
+        "justificativa": "O slide contraindica doses acima de 10.000 U de lipase/kg/dia. A frase é o teto; o slide não dá dose inicial.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 51
+        }
+      }
+    },
+    {
+      "id": "F5-b4",
+      "titulo": "Como dar as enzimas",
+      "prioridade": "E",
+      "pontos": [
+        "Consumidas **antes de iniciar todas as refeições que contêm gordura e proteínas** (FC p. 52).",
+        "No lactente, as microesferas são dadas **antes das mamadas**, com uma colher que tenha veículo ácido ou leite materno ou fórmula (p. 52).",
+        "Em pacientes com **TNE**, a dose segue o conteúdo de gordura da dieta; na **TNE noturna**, ingerir as enzimas pela via oral antes da infusão e depois (p. 52).",
+        "**Nunca misturar ou aquecer as enzimas na mamadeira, nem misturá-las a alimentos alcalinos** (p. 52).",
+        "A boca do lactente deve ser limpa após a administração, para prevenir lesões nas gengivas (p. 52)."
+      ],
+      "cuidado": [
+        "O slide fala em veículo ácido sem listar exemplos, e não diz quantas unidades por mamada ou por refeição."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 52
+      },
+      "checagem": {
+        "pergunta": "O que o slide manda nunca fazer com as enzimas?",
+        "alternativas": [
+          "Dá-las numa colher com leite materno ou fórmula.",
+          "Dá-las antes das mamadas, no lactente.",
+          "Misturá-las ou aquecê-las na mamadeira, ou misturá-las a alimentos alcalinos.",
+          "Dá-las antes das refeições com gordura e proteína."
+        ],
+        "correta": 2,
+        "justificativa": "O slide manda nunca misturar ou aquecer as enzimas na mamadeira nem misturá-las a alimentos alcalinos. Dar antes das mamadas, numa colher com leite ou fórmula, e antes de refeições com gordura e proteína é o que ele indica.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 52
+        }
+      }
+    },
+    {
+      "id": "F5-b5",
+      "titulo": "Aleitamento materno",
+      "prioridade": "I",
+      "pontos": [
+        "**Amamentação exclusiva até a introdução da alimentação complementar** (FC p. 53).",
+        "**Fortificação** com leite materno ordenhado ou fórmula infantil (p. 53).",
+        "Aleitamento materno **mais alimentos complementares até os dois anos de idade** (p. 53).",
+        "Suplementos nutricionais orais podem ser considerados; a **nutrição enteral** é recomendada se o paciente não atinge as necessidades nutricionais ou o ganho de peso esperado para a idade (p. 53)."
+      ],
+      "cuidado": [
+        "O slide não diz em que idade se introduz a alimentação complementar; ele só marca o fim da amamentação exclusiva por esse evento."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 53
+      },
+      "checagem": {
+        "pergunta": "Até que idade o slide indica manter o aleitamento materno junto com os alimentos complementares?",
+        "alternativas": [
+          "6 meses.",
+          "12 meses.",
+          "18 meses.",
+          "2 anos."
+        ],
+        "correta": 3,
+        "justificativa": "O slide indica aleitamento materno mais alimentos complementares até os dois anos de idade.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 53
+        }
+      }
+    },
+    {
+      "id": "F5-b6",
+      "titulo": "Micronutrientes: o que monitorar e o que repor",
+      "prioridade": "E",
+      "pontos": [
+        "O slide dá uma conduta para cada micronutriente, na tabela abaixo (FC p. 54).",
+        "Para **cálcio, ferro e zinco**, o slide manda **monitorar 1 vez por ano** e suplementar se houver condição (consumo baixo, suspeita de deficiência ou anemia).",
+        "Só as **vitaminas lipossolúveis** têm **reposição em todos os pacientes com insuficiência pancreática**, além do monitoramento 1 vez por ano (p. 54)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Micronutriente (p. 54)",
+          "Conduta do slide"
+        ],
+        "linhas": [
+          [
+            "Cálcio",
+            "Monitorar 1x/ano, otimizar o consumo alimentar e, se o consumo permanecer baixo, iniciar suplementação"
+          ],
+          [
+            "Ferro",
+            "Monitorar 1x/ano. Se suspeita de deficiência, avaliar e iniciar suplementação se constatada anemia (longe das refeições)"
+          ],
+          [
+            "Zinco",
+            "Monitorar 1x/ano. Se suspeita de deficiência, avaliar e iniciar suplementação"
+          ],
+          [
+            "Vitaminas lipossolúveis",
+            "Reposição em todos os pacientes com insuficiência pancreática e monitoramento 1x/ano"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 54
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Para qual micronutriente o slide indica reposição em todos os pacientes com insuficiência pancreática?",
+        "alternativas": [
+          "Cálcio.",
+          "Ferro.",
+          "Zinco.",
+          "Vitaminas lipossolúveis."
+        ],
+        "correta": 3,
+        "justificativa": "A reposição em todos os pacientes com insuficiência pancreática é a das vitaminas lipossolúveis. Para cálcio, ferro e zinco o slide manda monitorar 1 vez por ano e suplementar sob condição.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 54
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F5-b7",
+      "titulo": "Sal: por que repor e quanto",
+      "prioridade": "E",
+      "pontos": [
+        "A perda de cloreto de sódio no suor expõe ao risco de **desidratação hiponatrêmica**, especialmente com exercício físico e em dias quentes (FC p. 55).",
+        "Para avaliar a reposição: **excreção fracionada de sódio** entre 0,5% e 1,5%; na prática clínica, **razão sódio/creatinúria** entre 17 e 52 mmol/L (p. 55).",
+        "As doses por faixa etária estão na tabela abaixo (p. 56).",
+        "**1 g de sal de cozinha contém ~17 mEq ou 25 mmol de sódio** (p. 56)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Faixa (p. 56)",
+          "Dose ou conduta do slide"
+        ],
+        "linhas": [
+          [
+            "Lactentes (0 a 12 meses)",
+            "1 a 2 mmol/kg/dia, podendo atingir até 4 mmol/kg/dia em clima quente, febre, diarreia ou ostomias"
+          ],
+          [
+            "Crianças de 0 a 10 anos",
+            "1 a 2,5 mEq/kg/dia"
+          ],
+          [
+            "Crianças maiores",
+            "Adição de quantidade maior de sal nas refeições, cápsulas de sal ou repositores de eletrólitos em estresse térmico, atividade física ou febre"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide dá a dose do lactente em mmol e a da criança em mEq, e dois números para 1 g de sal (17 mEq e 25 mmol), sem relacioná-los. As faixas de 0 a 12 meses e de 0 a 10 anos se sobrepõem. Se cair na prova, siga a unidade que o enunciado citar.",
+        "A razão sódio/creatinúria vem escrita em mmol/L, unidade que o slide não explica."
+      ],
+      "apoio": null,
+      "ambiguidade": "fc-sal-unidades",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          55,
+          56
+        ]
+      },
+      "checagem": {
+        "pergunta": "Que dose de sódio o slide dá para lactentes de 0 a 12 meses?",
+        "alternativas": [
+          "1 a 2 mmol/kg/dia.",
+          "1 a 2,5 mEq/kg/dia.",
+          "1 a 2 mEq/kg/dia.",
+          "4 a 6 mmol/kg/dia."
+        ],
+        "correta": 0,
+        "justificativa": "Para lactentes de 0 a 12 meses o slide dá 1 a 2 mmol/kg/dia, até 4 em clima quente, febre, diarreia ou ostomias. A faixa de 1 a 2,5 mEq/kg/dia é a das crianças de 0 a 10 anos.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 56
+        }
+      }
+    },
+    {
+      "id": "F5-b8",
+      "titulo": "Falha de crescimento: o que revisar e quando indicar SNO e TNE",
+      "prioridade": "E",
+      "pontos": [
+        "Em crianças com falha no ganho de peso e no crescimento, **sempre revisar** (FC p. 57): adesão às enzimas pancreáticas; presença de diabetes relacionado à FC; outras causas de má absorção; dano hepático; recusa e comportamentos relacionados à alimentação.",
+        "O slide seguinte traz a **indicação formal de SNO e TNE** (p. 58), na tabela abaixo.",
+        "Na TNE, a perda de peso por 3 a 6 meses vem **apesar de SNO, de reposição enzimática otimizada e de aconselhamento dietético** (p. 58)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Indicação (p. 58)",
+          "Critérios do slide"
+        ],
+        "linhas": [
+          [
+            "SNO, crianças ≤ 2 anos",
+            "Peso e comprimento entre P10-P50; perda de peso ou desaceleração do ganho ponderal ou do crescimento linear"
+          ],
+          [
+            "SNO, 2 a 18 anos",
+            "IMC entre P10-P50; perda de peso nos últimos 2-4 meses; ausência de ganho ponderal por > 2 meses"
+          ],
+          [
+            "TNE",
+            "Ganho ponderal inadequado; perda de peso por 3-6 meses, apesar de SNO, reposição enzimática otimizada e aconselhamento dietético; dificuldade em atingir IMC/I entre P10-P25 ou P/I e E/I > P10; crescimento inadequado"
+          ]
+        ]
+      },
+      "cuidado": [
+        "As faixas de percentil da SNO (P10-P50) e da TNE (IMC/I entre P10-P25) se sobrepõem. O slide não diz como escolher entre elas só pelo percentil: apenas o critério de perda de peso de 3 a 6 meses cita a falha da SNO."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          57,
+          58
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Em crianças e adolescentes de 2 a 18 anos, qual faixa de IMC o slide associa à indicação de suplemento nutricional oral?",
+        "alternativas": [
+          "IMC entre P3 e P15.",
+          "IMC entre P10 e P50.",
+          "IMC abaixo de P3.",
+          "IMC acima de P50."
+        ],
+        "correta": 1,
+        "justificativa": "Para 2 a 18 anos o slide dá IMC entre P10 e P50, perda de peso nos últimos 2 a 4 meses ou ausência de ganho ponderal por mais de 2 meses. P3 a P15 é a faixa de risco do perfil estável, e acima de P50 é a meta.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 58
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F5-b9",
+      "titulo": "Suplemento oral e dieta enteral suplementar",
+      "prioridade": "E",
+      "pontos": [
+        "**Suplementação oral**: supre cerca de **25% do valor energético diário**, com fórmulas orais hipercalóricas e hiperproteicas, dadas **entre as refeições e ao deitar**, para não substituir as refeições principais (FC p. 59).",
+        "O **TCM** pode ser usado para aumentar o aporte calórico **sem aumentar a dose de enzimas pancreáticas** (10-20% do VET) (p. 59).",
+        "**Dieta enteral suplementar**: supre **40-60% das necessidades**, como complemento noturno (contínuo ou intermitente), mantendo a via oral de dia (p. 60).",
+        "Exige boa adesão do paciente e dos familiares; usar fórmulas poliméricas com densidade energética de **1,0 a 1,5 kcal/mL** (p. 60).",
+        "**SNE ou gastrostomia**, a depender da previsão de tempo de uso (12 semanas); via **pós-pilórica ou jejunostomia** somente se gastroparesia, refluxo gastroesofágico grave ou intolerância à posição gástrica (p. 60)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Suporte",
+          "Quanto supre",
+          "Como (slide)"
+        ],
+        "linhas": [
+          [
+            "Suplementação oral (p. 59)",
+            "~25% do valor energético diário",
+            "Fórmulas hipercalóricas e hiperproteicas, entre as refeições e ao deitar"
+          ],
+          [
+            "Dieta enteral suplementar (p. 60)",
+            "40-60% das necessidades",
+            "Complemento noturno, contínuo ou intermitente, com via oral diurna mantida; fórmulas poliméricas de 1,0 a 1,5 kcal/mL"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide escreve “(12 semanas)” depois de “SNE ou gastrostomia, a depender da previsão de tempo de uso”, sem dizer qual via vale para mais ou para menos de 12 semanas.",
+        "O parêntese “(10-20% do VET)” vem no fim da frase do TCM e das enzimas; o slide não diz a que ele se refere."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          59,
+          60
+        ]
+      },
+      "checagem": {
+        "pergunta": "Que fração do valor energético diário a suplementação oral deve suprir, segundo o slide?",
+        "alternativas": [
+          "Cerca de 10 a 20%.",
+          "Cerca de 25%.",
+          "40 a 60%.",
+          "Cerca de 100%."
+        ],
+        "correta": 1,
+        "justificativa": "A suplementação oral supre cerca de 25% do valor energético diário. A dieta enteral suplementar supre 40 a 60% das necessidades, e os 10 a 20% do VET são o número entre parênteses ao lado do TCM.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 59
+        }
+      }
+    },
+    {
+      "id": "F5-b10",
+      "titulo": "Íleo meconial e diabetes relacionado à FC",
+      "prioridade": "E",
+      "pontos": [
+        "**Íleo meconial**: cerca de **70% necessitam de cirurgia** e **30% resolvem com enema** (FC p. 62).",
+        "Suporte inicial com **nutrição parenteral**, para permitir ganho de peso e crescimento adequados até a recuperação pós-operatória (p. 62).",
+        "Resolvida a oclusão, inicia-se a **nutrição enteral**, com escolha conforme a idade: leite materno, fórmula infantil ou fórmulas especializadas; a reposição enzimática será provavelmente necessária (p. 62).",
+        "**Diabetes relacionado à FC** (p. 63): manejo **exclusivo por insulinoterapia**; manter dieta hipercalórica (120-150% do VET); **NÃO restringir carboidratos**.",
+        "Monitoramento glicêmico (se possível, contínuo); evitar hiperglicemias e, principalmente, hipoglicemias (p. 63)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          62,
+          63
+        ]
+      },
+      "checagem": {
+        "pergunta": "Como o slide orienta os carboidratos no diabetes relacionado à FC?",
+        "alternativas": [
+          "Restringir carboidratos, mantendo a dieta hipocalórica.",
+          "Não restringir carboidratos, manter dieta hipercalórica e tratar só com insulina.",
+          "Restringir carboidratos e usar hipoglicemiantes orais.",
+          "Não restringir carboidratos e evitar principalmente hiperglicemias."
+        ],
+        "correta": 1,
+        "justificativa": "O slide manda não restringir carboidratos, manter dieta hipercalórica e manejar exclusivamente com insulina. Ele pede evitar hiperglicemias e, principalmente, hipoglicemias.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 63
+        }
+      }
+    },
+    {
+      "id": "F5-b11",
+      "titulo": "Moduladores da CFTR e a terapia nutricional",
+      "prioridade": "I",
+      "pontos": [
+        "Há **pouca evidência** sobre a necessidade de mudanças na dieta; a demanda metabólica reduzida pede **ajuste da oferta calórica e proteica** (FC p. 64).",
+        "Podem ser necessários ajustes comportamentais em quem passou mais tempo em dietas HCHP; acompanhar o crescimento e o funcionamento do TGI (consistência das fezes) (p. 64).",
+        "**Interromper o uso de enzimas pancreáticas somente com orientação da equipe** (p. 64).",
+        "Estudos relatam aumento ou manutenção dos z-escores de IMC/I e P/I em crianças, mas **não demonstram melhora da estatura/idade**; os ganhos podem não se manter se a terapia for descontinuada (p. 65).",
+        "O ETI pode aumentar a secreção de insulina, mas isso pode ser contrabalançado por menor sensibilidade à insulina, decorrente do ganho de peso; pode melhorar a função pancreática exócrina, sobretudo se iniciado precocemente (p. 65)."
+      ],
+      "cuidado": [
+        "O slide usa as siglas HCHP e ETI sem defini-las. A p. 50 fala em padrão “hipercalórico e hiperlipídico” e a p. 59 em fórmulas “hipercalóricas/hiperproteicas”; não dá para dizer, só pelo slide, a que HCHP corresponde."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          64,
+          65
+        ]
+      },
+      "checagem": {
+        "pergunta": "Segundo o slide, o que fazer com as enzimas pancreáticas em quem usa moduladores?",
+        "alternativas": [
+          "Suspendê-las ao iniciar o modulador.",
+          "Reduzi-las pela metade nos primeiros meses.",
+          "Interrompê-las somente com orientação da equipe.",
+          "Mantê-las sempre, sem nunca revisar."
+        ],
+        "correta": 2,
+        "justificativa": "O slide diz para interromper o uso de enzimas pancreáticas somente com orientação da equipe.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 64
+        }
+      }
+    },
+    {
+      "id": "F5-b12",
+      "titulo": "Transplante pulmonar",
+      "prioridade": "I",
+      "pontos": [
+        "**Indicação**: VEF1 < 40-50% (considerar) e < 30% (indicação), exacerbações frequentes e outros marcadores de sobrevida reduzida (FC p. 66).",
+        "**Pré-transplante**: otimizar o estado nutricional e o manejo das comorbidades em todos os pacientes, **especialmente com desnutrição grave** (p. 66).",
+        "**Atenção especial à saúde óssea**: piora após o transplante, com risco de fratura por imobilização e uso de corticoides (p. 66).",
+        "**Prognóstico**: sobrevida média após o transplante de **8 a 10 anos**, podendo ultrapassar 15 anos em centros especializados (p. 67).",
+        "Melhora significativa da função pulmonar, do estado nutricional, da capacidade física e da qualidade de vida; a principal causa de óbito tardio é a **bronquiolite obliterante crônica** (rejeição pulmonar tardia) (p. 67)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          66,
+          67
+        ]
+      },
+      "checagem": {
+        "pergunta": "Qual é a principal causa de óbito tardio após o transplante pulmonar, segundo o slide?",
+        "alternativas": [
+          "Bronquiolite obliterante crônica.",
+          "Infecção por Pseudomonas aeruginosa.",
+          "Diabetes relacionado à FC.",
+          "Desnutrição grave."
+        ],
+        "correta": 0,
+        "justificativa": "O slide aponta a bronquiolite obliterante crônica, a rejeição pulmonar tardia, como principal causa de óbito tardio.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 67
+        }
+      }
+    },
+    {
+      "id": "F5-b13",
+      "titulo": "Os sete aspectos mais importantes, segundo o slide final",
+      "prioridade": "E",
+      "pontos": [
+        "O slide 68 fecha a aula com uma lista de **aspectos mais importantes**.",
+        "**1.** Impacto da ausência ou falha da proteína CFTR em diferentes sistemas.",
+        "**2.** Forma como a doença impacta no estado nutricional.",
+        "**3.** Por que existem duas formas de classificar risco nutricional.",
+        "**4.** Qual(is) o(s) objetivo(s) da terapia nutricional.",
+        "**5.** Quais as características básicas da alimentação recomendada (energia, macro e micronutrientes).",
+        "**6.** Em que situações se recomenda SNO ou TNE.",
+        "**7.** O que os moduladores da CFTR propiciam e como o uso da medicação impacta no estado e na terapia nutricional."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 68
+      },
+      "checagem": {
+        "pergunta": "Qual destes itens está na lista de aspectos mais importantes do slide final?",
+        "alternativas": [
+          "A dose inicial de lipase por refeição.",
+          "Por que existem duas formas de classificar risco nutricional.",
+          "As mutações mais frequentes na população brasileira.",
+          "A conta do volume de sal por grama."
+        ],
+        "correta": 1,
+        "justificativa": "A lista traz, no item 3, por que existem duas formas de classificar risco nutricional. Dose inicial de lipase, mutações mais frequentes no Brasil e conta de sal por grama não estão na lista.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 68
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "As duas formas de falar de energia (110 a 150% do VET, até 200%, e 120 a 150 kcal/kg/dia) e por que o slide não diz quando usar cada uma.",
+    "As faixas de carboidratos, proteínas e lipídios e a tensão entre 40 a 50% de lipídios e a mudança de paradigma.",
+    "A insuficiência pancreática (85%, elastase fecal-1 < 200 µg/g), o teto de 10.000 U de lipase/kg/dia e o que o slide não dá.",
+    "Como dar as enzimas: antes de refeições com gordura e proteína, no lactente antes das mamadas, na TNE noturna antes e depois, e o que nunca fazer.",
+    "O aleitamento até os dois anos e a fortificação.",
+    "A conduta para cálcio, ferro, zinco e vitaminas lipossolúveis, e qual dos quatro tem reposição para todos com insuficiência pancreática.",
+    "As doses de sódio por faixa etária, as duas unidades e a sobreposição de faixas.",
+    "O que revisar na falha de crescimento e as indicações de SNO e TNE.",
+    "Quanto cada suporte oferece (25% na SNO, 40-60% na dieta enteral suplementar) e as duas dúvidas do slide (12 semanas e o parêntese do TCM).",
+    "Íleo meconial (70% cirurgia, 30% enema) e o diabetes relacionado à FC: insulina, dieta hipercalórica, sem restringir carboidratos.",
+    "O que o slide diz de moduladores e dieta, com as siglas que ele não define.",
+    "Indicação, preparo e prognóstico do transplante pulmonar, com a bronquiolite obliterante crônica como causa de óbito tardio.",
+    "Os sete aspectos que o slide final marca como mais importantes."
+  ]
+}

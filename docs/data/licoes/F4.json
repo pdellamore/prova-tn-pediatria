@@ -1,0 +1,413 @@
+{
+  "id": "F4",
+  "titulo": "Avaliação nutricional e os dois pontos de corte",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "F4-b1",
+      "titulo": "Por que o estado nutricional se desequilibra",
+      "prioridade": "E",
+      "pontos": [
+        "O slide pergunta qual é a relação da doença com o estado nutricional e responde com **três causas**, na tabela abaixo (FC p. 35).",
+        "As três convergem para: **deficiências de micronutrientes, perda de peso (ganho de peso insuficiente), crescimento e desenvolvimento inadequados** (p. 35).",
+        "E isso leva a: **suscetibilidade a infecções, piora da função pulmonar e da capacidade funcional, piores desfechos** (p. 35)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Efeito (p. 35)",
+          "Causas no slide"
+        ],
+        "linhas": [
+          [
+            "Maior necessidade energética",
+            "Esforço ventilatório, exacerbações, inflamação"
+          ],
+          [
+            "Maiores perdas nutricionais (menor absorção)",
+            "Insuficiência pancreática, alterações do trato gastrointestinal"
+          ],
+          [
+            "Menor ingestão alimentar",
+            "Sintomas gastrointestinais, fatores psicológicos, dispneia"
+          ]
+        ]
+      },
+      "diagrama": "fc-tres-setas",
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Gasta mais, perde mais, come menos. Apoio de memória para as três causas; o slide não usa essa frase."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 35
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Segundo o slide, que causas levam à redução da ingestão alimentar?",
+        "alternativas": [
+          "Esforço ventilatório, exacerbações e inflamação.",
+          "Insuficiência pancreática e alterações do trato gastrointestinal.",
+          "Sintomas gastrointestinais, fatores psicológicos e dispneia.",
+          "Deficiências de micronutrientes e perda de peso."
+        ],
+        "correta": 2,
+        "justificativa": "A menor ingestão vem de sintomas gastrointestinais, fatores psicológicos e dispneia. Esforço ventilatório, exacerbações e inflamação aumentam a necessidade de energia; insuficiência pancreática e alterações do trato gastrointestinal aumentam as perdas.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 35
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F4-b2",
+      "titulo": "Quando triar e avaliar",
+      "prioridade": "E",
+      "pontos": [
+        "O slide mostra uma linha do tempo, com fonte no *J Acad Nutr Diet* 2021 (FC p. 37).",
+        "A triagem e a avaliação nutricional são feitas **no momento do diagnóstico** e, depois, nas frequências da tabela abaixo (p. 37).",
+        "Também se faz a avaliação diante de **modificações do tratamento ou do quadro** (p. 37).",
+        "O slide acrescenta: “**avaliação deve ser realizada imediatamente se risco nutricional identificado**” (p. 37)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Frequência (slide)",
+          "Faixa entre parênteses (slide)"
+        ],
+        "linhas": [
+          [
+            "Mensalmente",
+            "(6 meses)"
+          ],
+          [
+            "A cada 2 meses",
+            "(6-12 meses)"
+          ],
+          [
+            "Trimestral",
+            "(12-24 meses)"
+          ],
+          [
+            "Anualmente",
+            "(> 2 anos)"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide escreve só “(6 meses)” ao lado de “mensalmente” e usa os limites 6 e 12 meses em duas faixas vizinhas. Ele não escreve “até” nem diz de que lado cai o mês exato do limite."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "O intervalo se alarga com a idade: mensal, a cada 2 meses, trimestral, anual. Apoio de memória; o slide não usa essa frase."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 37
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Com que frequência o slide indica a triagem e a avaliação entre 6 e 12 meses?",
+        "alternativas": [
+          "Mensalmente.",
+          "A cada 2 meses.",
+          "Trimestralmente.",
+          "Anualmente."
+        ],
+        "correta": 1,
+        "justificativa": "A linha do tempo dá a cada 2 meses para 6 a 12 meses. Mensal é a faixa de 6 meses, trimestral a de 12 a 24 meses e anual a acima de 2 anos.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 37
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F4-b3",
+      "titulo": "Triagem: o risco nutricional, com dois pontos de corte",
+      "prioridade": "E",
+      "pontos": [
+        "O slide avisa que **há divergências entre as diretrizes** quanto à escolha dos pontos de corte (FC p. 38).",
+        "A **diretriz brasileira** adota as **curvas da OMS (0 a 19 anos)** e estabelece **dois pontos de corte**, conforme a condição clínica do paciente (p. 38).",
+        "O risco nutricional é definido por percentil de **P/E ou IMC e P/I**, com a faixa da tabela abaixo para cada perfil (p. 38)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Perfil clínico (p. 38)",
+          "Risco nutricional (P/E ou IMC e P/I)"
+        ],
+        "linhas": [
+          [
+            "Em exacerbação, insuficiência pancreática, pré-transplante, sem moduladores",
+            "Percentil 10 a 25"
+          ],
+          [
+            "Estável, suficiência pancreática, uso de moduladores, pós-transplante",
+            "Percentil 3 a 15"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Nas pp. 38 e 40 o índice é escrito como P/E; nas pp. 39 e 45, para menores de 2 anos, como P/C (peso para comprimento). O slide não diz se é o mesmo índice.",
+        "O slide não diz como classificar quem está entre os dois perfis. Se cair na prova, siga a diretriz ou o perfil que o enunciado citar."
+      ],
+      "apoio": null,
+      "ambiguidade": "fc-pontos-de-corte",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 38
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Para o paciente estável, com suficiência pancreática, em uso de moduladores ou pós-transplante, qual é a faixa de risco nutricional?",
+        "alternativas": [
+          "Percentil 10 a 25.",
+          "Percentil 3 a 15.",
+          "Percentil abaixo de 3.",
+          "Percentil abaixo de 10."
+        ],
+        "correta": 1,
+        "justificativa": "Para o perfil estável o risco nutricional vai do percentil 3 ao 15. O percentil 10 a 25 é o do perfil com exacerbação, insuficiência pancreática, pré-transplante ou sem moduladores. Abaixo de 3 e abaixo de 10 são os cortes de desnutrição.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 38
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F4-b4",
+      "titulo": "Desnutrição: os mesmos dois perfis e o critério da ESPEN/ESPGHAN",
+      "prioridade": "E",
+      "pontos": [
+        "Na **diretriz brasileira**, a desnutrição é definida por percentil para **P/E ou IMC e P/I**, nos dois perfis da tabela abaixo (FC p. 40).",
+        "A **ESPEN/ESPGHAN** definem desnutrição conforme a idade: **P/E (< 2 anos) ou IMC/I (> 2 anos) abaixo do percentil 5 ou do escore Z -2** (p. 40).",
+        "São, portanto, **três critérios** na mesma página: percentil < 10, percentil < 3 e percentil 5 ou Z -2 (p. 40)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Perfil ou critério (p. 40)",
+          "Desnutrição definida por"
+        ],
+        "linhas": [
+          [
+            "Diretriz brasileira: exacerbação, insuficiência pancreática, pré-transplante, sem moduladores",
+            "Percentil < 10 para P/E ou IMC e P/I"
+          ],
+          [
+            "Diretriz brasileira: estável, suficiência pancreática, uso de moduladores, pós-transplante",
+            "Percentil < 3 para P/E ou IMC e P/I"
+          ],
+          [
+            "ESPEN/ESPGHAN",
+            "P/E (< 2 anos) ou IMC/I (> 2 anos) abaixo do percentil 5 ou do escore Z -2"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide não elege um critério. Se cair na prova, siga a diretriz ou o perfil que o enunciado citar."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Em cada perfil da diretriz brasileira, a desnutrição começa abaixo do limite inferior da faixa de risco: 10 no perfil instável, 3 no estável. Apoio de memória, da comparação das pp. 38 e 40; o slide não usa essa frase."
+      },
+      "ambiguidade": "fc-pontos-de-corte",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 40
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Pelo critério da ESPEN/ESPGHAN, quando se define desnutrição?",
+        "alternativas": [
+          "Percentil abaixo de 10 para P/E ou IMC e P/I.",
+          "Percentil abaixo de 3 para P/E ou IMC e P/I.",
+          "P/E (< 2 anos) ou IMC/I (> 2 anos) abaixo do percentil 5 ou do escore Z -2.",
+          "IMC/I entre os percentis 10 e 25."
+        ],
+        "correta": 2,
+        "justificativa": "A ESPEN/ESPGHAN usam P/E nos menores de 2 anos e IMC/I nos maiores, abaixo do percentil 5 ou do escore Z -2. Os cortes de 10 e de 3 são os da diretriz brasileira, e o percentil 10 a 25 é faixa de risco.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 40
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F4-b5",
+      "titulo": "Antropometria e composição corporal",
+      "prioridade": "E",
+      "pontos": [
+        "**Curvas de crescimento da OMS em todas as consultas** (FC p. 39).",
+        "Índices por idade, na tabela abaixo; nos **lactentes**, acompanha-se também o **ganho de peso (g/dia)** e a estatura (p. 39).",
+        "**Medidas complementares**: circunferência do braço (CB), área muscular do braço (AMB) e prega cutânea tricipital (PCT) (p. 39).",
+        "**Composição corporal**: massa gorda e massa livre de gordura; a MLG está correlacionada com a função pulmonar; **DEXA é o mais recomendado**, ou bioimpedância (p. 41).",
+        "Na bioimpedância, usar medidas brutas de resistência e reactância; CB e PCT podem ser usadas em medidas seriadas; densidade mineral óssea em maiores de 10 anos (p. 41).",
+        "**IMC não é suficiente e pode não detectar crianças com perda de massa muscular** (p. 41)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Faixa etária (p. 39)",
+          "Curvas da OMS"
+        ],
+        "linhas": [
+          [
+            "< 2 anos",
+            "P/I, E/I, P/C, perímetro cefálico/I"
+          ],
+          [
+            "> 2 anos",
+            "P/I, E/I, IMC/I"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          39,
+          41
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Qual método o slide indica como o mais recomendado para avaliar a composição corporal?",
+        "alternativas": [
+          "Bioimpedância.",
+          "Prega cutânea tricipital.",
+          "DEXA.",
+          "Circunferência do braço."
+        ],
+        "correta": 2,
+        "justificativa": "O slide dá o DEXA como o mais recomendado, ou a bioimpedância. CB e PCT servem para medidas seriadas, não são o método preferido.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 41
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F4-b6",
+      "titulo": "Anamnese, exames bioquímicos e exame físico",
+      "prioridade": "I",
+      "pontos": [
+        "O slide da anamnese lista o que perguntar e verificar, na tabela abaixo (FC p. 42).",
+        "Os **exames bioquímicos** servem ao **monitoramento do estado global de saúde**; as **vitaminas A, D, E e K** são dosadas **1 vez por ano** (p. 43).",
+        "O **exame físico nutricional** é monitorado em conjunto: palidez, hipotrofia muscular, edema, xerose dérmica, cabelos secos, quebradiços e despigmentados, alterações do tônus muscular, icterícia, cianose e visceromegalia (p. 44)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Eixo",
+          "O que o slide lista"
+        ],
+        "linhas": [
+          [
+            "Anamnese (p. 42)",
+            "Medicamentos em uso (moduladores e corticoides); uso de enzimas pancreáticas; adesão à SNO e vias alternativas de alimentação; suplementação multivitamínica; dificuldades com a alimentação; recorrência de exacerbações, infecções e sintomas GI; fatores psicossociais"
+          ],
+          [
+            "Exames bioquímicos (p. 43)",
+            "Hemograma completo; parâmetros glicêmicos; albumina, pré-albumina e transferrina; marcadores de status de ferro; perfil lipídico; eletrólitos e função renal; função e lesão hepática; vitaminas A, D, E e K (1x/ano)"
+          ],
+          [
+            "Exame físico (p. 44)",
+            "Palidez; hipotrofia muscular; edema; xerose dérmica; cabelos secos, quebradiços e despigmentados; alterações do tônus muscular; icterícia, cianose e visceromegalia"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          42,
+          43,
+          44
+        ]
+      },
+      "checagem": {
+        "pergunta": "Com que frequência o slide indica a dosagem das vitaminas A, D, E e K?",
+        "alternativas": [
+          "Em todas as consultas.",
+          "Mensalmente.",
+          "Uma vez por ano.",
+          "A cada 2 meses."
+        ],
+        "correta": 2,
+        "justificativa": "O slide dá vitaminas A, D, E, K 1 vez por ano. Todas as consultas é a frequência das curvas de crescimento da OMS, e mensal e a cada 2 meses são faixas da triagem em lactentes.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 43
+        }
+      }
+    },
+    {
+      "id": "F4-b7",
+      "titulo": "Objetivos da terapia nutricional e o peso do IMC acima do percentil 50",
+      "prioridade": "E",
+      "pontos": [
+        "Os objetivos são **consenso entre as diretrizes** (FC p. 45): manter o estado nutricional adequado; até 2 anos, **P/C > percentil 50**; acima de 2 anos, **IMC/I > percentil 50**.",
+        "Também: estabelecer um padrão alimentar saudável e adequado às necessidades; manejar os sintomas gastrointestinais; prevenir e corrigir deficiências de micronutrientes (p. 45).",
+        "Os slides 46 e 47 trazem um estudo (*J Cyst Fibros* 2016) com **5.333 pacientes** nascidos entre 1990 e 1994, com dois gráficos: função pulmonar (VEF1 % predito) e sobrevida livre de transplante (pp. 46 e 47).",
+        "A conclusão escrita no slide 47: “**IMC > p50 não evita, mas minimiza queda na função pulmonar e aumenta a sobrevida**”."
+      ],
+      "cuidado": [
+        "Os gráficos dos slides 46 e 47 estão estratificados por categoria de peso para comprimento (legenda “WFL”) e por percentis da OMS e do CDC, e o texto do slide fala em IMC. O slide não explica a ligação entre as duas coisas."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          45,
+          46,
+          47
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Qual meta de percentil o slide dá como objetivo do IMC/I em maiores de 2 anos?",
+        "alternativas": [
+          "Maior que o percentil 10.",
+          "Maior que o percentil 25.",
+          "Maior que o percentil 50.",
+          "Maior que o percentil 75."
+        ],
+        "correta": 2,
+        "justificativa": "O objetivo é IMC/I > percentil 50 acima de 2 anos, e P/C > percentil 50 até 2 anos. Os percentis 10 e 25 aparecem como faixas de risco e de indicação de terapia, não como meta.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 45
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "As três causas do desequilíbrio nutricional (mais necessidade, mais perdas, menos ingestão), com o que cada uma reúne, e para onde elas convergem.",
+    "As frequências de triagem e avaliação por faixa de idade e o que o slide manda fazer se há risco nutricional.",
+    "Os dois pontos de corte de risco (percentil 10 a 25 e 3 a 15) e a que perfil clínico cada um pertence.",
+    "Os três critérios de desnutrição (< 10, < 3 e ESPEN/ESPGHAN abaixo do percentil 5 ou Z -2) e a regra de seguir o que o enunciado citar.",
+    "O que se mede na antropometria e na composição corporal, e por que o IMC não basta.",
+    "O que entra na anamnese, nos exames bioquímicos e no exame físico, com as vitaminas A, D, E e K 1 vez por ano.",
+    "A meta de P/C ou IMC/I acima do percentil 50 e o que o estudo de 5.333 pacientes mostra, com o cuidado sobre WFL e IMC."
+  ]
+}

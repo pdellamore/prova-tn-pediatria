@@ -124,7 +124,7 @@
     "trilha": "fc",
     "titulo": "Manifestações: pulmão, pâncreas, intestino e suor",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 22,
     "disponivel": true
   },
   {
@@ -132,7 +132,7 @@
     "trilha": "fc",
     "titulo": "Rastreio, diagnóstico e tratamento clínico",
     "prioridade": "I",
-    "duracao_min": 14,
+    "duracao_min": 21,
     "disponivel": true
   },
   {
@@ -140,7 +140,7 @@
     "trilha": "fc",
     "titulo": "Avaliação nutricional e os dois pontos de corte",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 25,
     "disponivel": true
   },
   {
@@ -148,7 +148,7 @@
     "trilha": "fc",
     "titulo": "Terapia nutricional, enzimas, sal e situações especiais",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 44,
     "disponivel": true
   },
   {

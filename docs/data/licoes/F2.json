@@ -1,0 +1,346 @@
+{
+  "id": "F2",
+  "titulo": "Manifestações: pulmão, pâncreas, intestino e suor",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "F2-b1",
+      "titulo": "Uma doença de vários sistemas",
+      "prioridade": "E",
+      "pontos": [
+        "O slide dos sistemas acometidos lista seis (FC p. 12): **trato respiratório** (manifestações nasossinusais e pulmonares); **trato gastrointestinal** (íleo meconial, constipação, DRGE, obstrução distal); **pâncreas** (insuficiência pancreática endócrina e exócrina); **fígado** (cirrose biliar); **sistema reprodutivo** (infertilidade); **ossos** (osteopenia e osteoporose).",
+        "A tabela do Protocolo do Ministério da Saúde de 2024 reúne os sinais e sintomas em **oito grupos**, na tabela abaixo (p. 13).",
+        "O **íleo meconial** é a 1ª manifestação em 15% a 20% dos casos; a **insuficiência pancreática** atinge 85% dos pacientes; o **diabetes** aparece em 40% dos adultos (p. 13).",
+        "Os pulmonares vêm rotulados como a **principal causa de morbidade e mortalidade** (p. 13)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Grupo de manifestações",
+          "Sinais e sintomas (p. 13)"
+        ],
+        "linhas": [
+          [
+            "Gastrointestinais e nutricionais",
+            "Íleo meconial (1ª manifestação em 15% a 20% dos casos), atresia intestinal, esteatorreia, diarreia crônica, desnutrição, deficiência de vitaminas lipossolúveis, síndrome da obstrução intestinal distal, prolapso retal, colonopatia fibrosante"
+          ],
+          [
+            "Perda salina",
+            "Anormalidades dos eletrólitos no suor, edema, desidratação hiponatrêmica"
+          ],
+          [
+            "Pancreáticas",
+            "Insuficiência pancreática (85% dos pacientes), pancreatite crônica ou recorrente, diabetes mellitus (40% dos adultos)"
+          ],
+          [
+            "Hepáticas",
+            "Esteatose hepática, obstrução biliar, icterícia neonatal prolongada, doença hepática crônica (cirrose)"
+          ],
+          [
+            "Pulmonares (principal causa de morbidade e mortalidade)",
+            "Ressecamento das secreções, tosse persistente, expectoração de catarro, obstrução de vias aéreas, infecções respiratórias recorrentes, atelectasias, bronquiectasias, hemoptise, pneumotórax, cor pulmonale"
+          ],
+          [
+            "Nasossinusais",
+            "Pólipos nasais, sinusite crônica"
+          ],
+          [
+            "Reprodutivas",
+            "Azoospermia obstrutiva, atresia congênita bilateral dos ductos deferentes, infertilidade"
+          ],
+          [
+            "Ósseas e articulares",
+            "Osteopenia e osteoporose, osteoartropatia hipertrófica, baqueteamento digital"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O diabetes é “40% dos adultos” na p. 13 e “20% dos adolescentes e 40-50% dos adultos” na p. 21. As frases não são iguais; guarde cada uma com a sua página."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          12,
+          13
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Em qual grupo da tabela do Ministério da Saúde aparece a desidratação hiponatrêmica?",
+        "alternativas": [
+          "Pancreáticas.",
+          "Perda salina.",
+          "Gastrointestinais e nutricionais.",
+          "Nasossinusais."
+        ],
+        "correta": 1,
+        "justificativa": "Na tabela de manifestação clínica do Protocolo do Ministério da Saúde, o grupo “Perda salina” lista anormalidades dos eletrólitos no suor, edema e desidratação hiponatrêmica. Pancreáticas traz a insuficiência pancreática, a pancreatite e o diabetes; nasossinusais, os pólipos e a sinusite crônica.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 13
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F2-b2",
+      "titulo": "Pulmão: por que a pneumopatia",
+      "prioridade": "E",
+      "pontos": [
+        "A FC é multissistêmica, mas as manifestações respiratórias **crônicas e recorrentes** são a **principal causa de morbimortalidade**: bronquiolites e pneumonias de repetição, insuficiência respiratória (uso de O₂) e múltiplas internações (FC p. 14).",
+        "A taxa de declínio da função pulmonar é **inversamente proporcional à sobrevida** (p. 14).",
+        "**Mecanismo**: a função do CFTR é permitir a saída de íons cloro para fora da célula, para a luz do bronquíolo. Na FC há hiperabsorção de Na e H₂O para o interior das células, e o muco, que na via normal é fluido e bem hidratado, fica **desidratado** (p. 15, figura).",
+        "**Cadeia do slide**: muco espesso → acúmulo de microrganismos → infecção broncopulmonar crônica e obstrução das vias aéreas → suscetibilidade a infecção e proliferação de *Staphylococcus aureus*, *Pseudomonas aeruginosa*, *Burkholderia cepacia* e *Stenotrophomonas maltophilia* → bronquiectasias (dilatação e destruição dos brônquios) → lesão pulmonar crônica e **irreversível** (p. 16)."
+      ],
+      "cuidado": [
+        "Os quatro microrganismos citados na p. 16 são os do slide; o gráfico de patógenos de 2024 (p. 18) traz muitos outros, com frequências próprias."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          14,
+          15,
+          16
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Segundo o slide, qual é a função do CFTR nas vias respiratórias?",
+        "alternativas": [
+          "Permitir a entrada de íons cloro para dentro da célula.",
+          "Permitir a saída de íons cloro para fora da célula, para a luz do bronquíolo.",
+          "Reabsorver sódio e água para o interior das células.",
+          "Reabsorver os íons cloro do muco para o interior das células."
+        ],
+        "correta": 1,
+        "justificativa": "A função do CFTR é permitir a saída de íons cloro para fora da célula, para a luz do bronquíolo. A hiperabsorção de Na e H₂O para dentro das células é o que acontece quando o canal falha, e a reabsorção de cloro para dentro é o papel do CFTR no suor.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 15
+        }
+      }
+    },
+    {
+      "id": "F2-b3",
+      "titulo": "O Registro Brasileiro em números: óbitos e patógenos",
+      "prioridade": "C",
+      "pontos": [
+        "Causas de óbito no Registro Brasileiro de 2024: **22 óbitos** no total; **causa respiratória 13 (59,09%)** e **complicação de transplante 3 (13,64%)**, as duas que o slide emoldura (FC p. 17).",
+        "Idade no óbito: média 26,09 anos (desvio padrão 21,09); **mediana 20,63** (p25 a p75: 11,59 a 38,51); mínimo e máximo de 0,28 a 67,97 anos (p. 17).",
+        "Patógenos de 2024, com N e %: **S. aureus oxacilina-sensível 2.064 (57,8%)**; **P. aeruginosa 1.403 (39,3%)**, sendo 970 (27,2%) não mucoide e 638 (17,9%) mucoide; *S. aureus* oxacilina-resistente (MRSA) 314 (8,8%) (p. 18).",
+        "Mais adiante na tabela: *Haemophilus influenzae* 7,6%, *Candida* 6,7%, *Klebsiella* 6,0%, complexo *Burkholderia cepacia* 5,9% e *Stenotrophomonas maltophilia* 5,8% (p. 18)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Causa de óbito (p. 17)",
+          "n",
+          "%"
+        ],
+        "linhas": [
+          [
+            "Causa respiratória",
+            "13",
+            "59,09"
+          ],
+          [
+            "Complicação de transplante",
+            "3",
+            "13,64"
+          ],
+          [
+            "Causa cardiovascular",
+            "1",
+            "4,55"
+          ],
+          [
+            "Outra(s) causa(s)",
+            "3",
+            "13,64"
+          ],
+          [
+            "Causa desconhecida",
+            "1",
+            "4,55"
+          ],
+          [
+            "Sem informação",
+            "1",
+            "4,55"
+          ],
+          [
+            "Total de óbitos",
+            "22",
+            "100,00"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O total é de 22 óbitos num único ano de registro: os percentuais pesam pouco. O slide emoldura as duas primeiras causas e a idade média e mediana, e não pede que se decorem as demais linhas."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          17,
+          18
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Qual foi a causa de óbito mais frequente no Registro Brasileiro de 2024, segundo o slide?",
+        "alternativas": [
+          "Causa cardiovascular.",
+          "Complicação de transplante.",
+          "Causa respiratória, 13 dos 22 óbitos.",
+          "Outras causas, 3 dos 22 óbitos."
+        ],
+        "correta": 2,
+        "justificativa": "No Registro Brasileiro de Fibrose Cística de 2024, a causa respiratória foi a primeira, com 13 de 22 óbitos (59,09%). A complicação de transplante vem em seguida, com 3 (13,64%).",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 17
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F2-b4",
+      "titulo": "Íleo meconial e pâncreas exócrino",
+      "prioridade": "E",
+      "pontos": [
+        "**Íleo meconial**: obstrução intestinal no recém-nascido, causada pelo acúmulo de mecônio excessivamente espesso e viscoso no **íleo terminal**; em **15% a 20%** dos casos é a primeira manifestação da doença (FC p. 19).",
+        "Quadro do íleo meconial: distensão abdominal, vômitos, dificuldade para eliminar o mecônio, sinais de peritonite e choque (p. 19).",
+        "**Pâncreas exócrino**: o mesmo processo do trato respiratório, porém a secreção pancreática espessa provoca **obstrução dos ductos pancreáticos**, cursando com insuficiência pancreática (p. 20).",
+        "Consequências listadas: pancreatites recorrentes, **necessidade de reposição enzimática** e alteração da absorção de nutrientes e do desenvolvimento (p. 20).",
+        "A figura da p. 20 mostra a secreção pancreática desidratada, o canal trancado e a hiperabsorção de Na⁺ e de H₂O."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          19,
+          20
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Em que fração dos casos o íleo meconial é a primeira manifestação da doença, segundo o slide?",
+        "alternativas": [
+          "5% a 10%",
+          "15% a 20%",
+          "40% a 50%",
+          "85%"
+        ],
+        "correta": 1,
+        "justificativa": "O slide dá 15% a 20% dos casos. Os 85% são a fração de pacientes com insuficiência pancreática, que aparece em outro slide.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 19
+        }
+      }
+    },
+    {
+      "id": "F2-b5",
+      "titulo": "Pâncreas endócrino: diabetes relacionado à FC",
+      "prioridade": "I",
+      "pontos": [
+        "O slide dá **20% dos adolescentes** e **40-50% dos adultos** com diabetes relacionado à FC; **mais de 75% dos adultos** têm algum grau de intolerância à glicose (FC p. 21).",
+        "Mecanismo: disfunção das células beta pancreáticas, que produzem insulina (p. 21).",
+        "Há suscetibilidade às complicações associadas ao diabetes, e o tema é **especialmente importante em gestantes** com FC (p. 21).",
+        "**Rastreio**: o teste de tolerância oral à glicose é recomendado pela ADA **anualmente a partir dos 10 anos de idade, em TODOS os pacientes com FC**, ou antes, a critério médico (p. 21)."
+      ],
+      "cuidado": [
+        "A p. 13 diz “40% dos adultos” com diabetes; a p. 21 diz “40-50% dos adultos”. O slide não explica a diferença."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          21
+        ]
+      },
+      "checagem": {
+        "pergunta": "A partir de que idade o slide recomenda o teste de tolerância oral à glicose anualmente?",
+        "alternativas": [
+          "5 anos",
+          "6 anos",
+          "10 anos",
+          "12 anos"
+        ],
+        "correta": 2,
+        "justificativa": "A ADA recomenda o teste de tolerância oral à glicose anualmente a partir dos 10 anos, em todos os pacientes, ou antes a critério médico. Os 5 anos são o início da espirometria, e os 6, o do uso de moduladores.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 21
+        }
+      }
+    },
+    {
+      "id": "F2-b6",
+      "titulo": "Três tecidos, um canal: no suor o papel é o inverso",
+      "prioridade": "E",
+      "pontos": [
+        "**Vias respiratórias**: o CFTR permite a saída de íons cloro para fora da célula, para a luz do bronquíolo; com a falha, o muco fica espesso (FC p. 15).",
+        "**Pâncreas**: o mesmo processo do trato respiratório; a secreção espessa obstrui os ductos e leva à insuficiência pancreática (p. 20).",
+        "**Glândulas sudoríparas**: o papel do CFTR é o **inverso**, o de **reabsorver** íons cloro do suor para o interior das células (p. 22).",
+        "Com a falha, há impacto na reabsorção de sódio e o **suor salgado (hiperosmolar)** (p. 22)."
+      ],
+      "diagrama": "cftr-tres-tecidos",
+      "cuidado": [
+        "O slide frisa que, no suor, o papel é o inverso. Não leve a ideia de “saída de cloro” das vias respiratórias e do pâncreas para a glândula sudorípara."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          15,
+          20,
+          22
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Qual é o papel do CFTR nas glândulas sudoríparas, segundo o slide?",
+        "alternativas": [
+          "Permitir a saída de íons cloro para a luz do ducto, como nas vias respiratórias.",
+          "Reabsorver íons cloro do suor para o interior das células.",
+          "Aumentar a secreção de sódio no suor.",
+          "Hidratar o muco com água vinda do interior da célula."
+        ],
+        "correta": 1,
+        "justificativa": "Nas glândulas sudoríparas o papel do CFTR é o inverso do trato respiratório e do pâncreas: reabsorver íons cloro do suor para o interior das células. A falha leva ao suor salgado.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 22
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "Os seis sistemas acometidos e os oito grupos de manifestações da tabela do Ministério da Saúde, com o pulmão como principal causa de morbimortalidade.",
+    "A cadeia do pulmão, do muco espesso à lesão pulmonar irreversível, e a relação inversa entre declínio da função pulmonar e sobrevida.",
+    "Os números do Registro Brasileiro de 2024: causa respiratória em 13 de 22 óbitos e os patógenos mais frequentes.",
+    "O íleo meconial (15% a 20% como primeira manifestação) e a cadeia do pâncreas exócrino até a reposição enzimática.",
+    "O diabetes relacionado à FC: 20% dos adolescentes, 40-50% dos adultos, e o teste de tolerância oral à glicose anual a partir dos 10 anos.",
+    "Os três tecidos e o sentido do CFTR em cada um: sai cloro nas vias respiratórias e no pâncreas, e o cloro é reabsorvido no suor."
+  ]
+}
