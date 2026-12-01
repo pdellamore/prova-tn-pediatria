@@ -2,51 +2,6 @@
   {
     "id": "V-P-001",
     "modulo": "P1",
-    "bloco": "P1-b2",
-    "prioridade": "E",
-    "afirmacao": "Prematuridade é o nascimento antes de 37 semanas completas.",
-    "verdadeiro": true,
-    "explicacao": "É a definição do slide 9.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 9
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-002",
-    "modulo": "P1",
-    "bloco": "P1-b2",
-    "prioridade": "E",
-    "afirmacao": "Segundo a tabela do slide 9, a prematuridade extrema corresponde a 28 a 31 semanas + 6 dias.",
-    "verdadeiro": false,
-    "explicacao": "Falso. A prematuridade extrema é **menos de 28 semanas**; 28 a 31+6 é muito prematuro (slide 9).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 9
-    },
-    "ambiguidade": "prematuro-moderado-tardio"
-  },
-  {
-    "id": "V-P-003",
-    "modulo": "P1",
-    "bloco": "P1-b2",
-    "prioridade": "E",
-    "afirmacao": "Segundo a tabela do slide 9, a faixa tardio vai de 34 a 36 semanas + 6 dias.",
-    "verdadeiro": true,
-    "explicacao": "Verdadeiro (slide 9). O rodapé diz que a categorização moderado/tardio é “apresentada separadamente”, sem explicar; os limites a usar são os da tabela.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 9
-    },
-    "ambiguidade": "prematuro-moderado-tardio"
-  },
-  {
-    "id": "V-P-004",
-    "modulo": "P1",
     "bloco": "P1-b1",
     "prioridade": "I",
     "afirmacao": "O slide 5 traz aproximadamente 12% de partos precoces para o mundo e 1 em 10 para o Brasil.",
@@ -60,67 +15,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-005",
-    "modulo": "P1",
-    "bloco": "P1-b1",
-    "prioridade": "I",
-    "afirmacao": "Em 2020, estima-se que quase 1 milhão de recém-nascidos morreram por complicações do parto prematuro, um a cada 40 segundos.",
-    "verdadeiro": true,
-    "explicacao": "Verdadeiro (slide 7).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 7
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-006",
-    "modulo": "P1",
-    "bloco": "P1-b1",
-    "prioridade": "I",
-    "afirmacao": "Segundo o slide 7, a prematuridade responde por cerca de uma em cada dez mortes neonatais.",
-    "verdadeiro": false,
-    "explicacao": "Falso. O slide diz **mais de uma em cada três** mortes neonatais (slide 7). “1 em 10” é a proporção de nascimentos antes de 37 semanas (slide 5).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 7
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-007",
-    "modulo": "P1",
-    "bloco": "P1-b3",
-    "prioridade": "E",
-    "afirmacao": "Extremo baixo peso ao nascer é menos de 1.500 g.",
-    "verdadeiro": false,
-    "explicacao": "Falso. **Menos de 1.500 g** é muito baixo peso; extremo baixo peso é **menos de 1.000 g** (slide 10).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 10
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-008",
-    "modulo": "P1",
-    "bloco": "P1-b3",
-    "prioridade": "E",
-    "afirmacao": "Idade gestacional e peso ao nascer descrevem a mesma dimensão do risco.",
-    "verdadeiro": false,
-    "explicacao": "Falso. O slide 10 diz que descrevem **dimensões diferentes** do risco.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 10
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-009",
+    "id": "V-P-002",
     "modulo": "P1",
     "bloco": "P1-b4",
     "prioridade": "E",
@@ -135,7 +30,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-010",
+    "id": "V-P-003",
     "modulo": "P2",
     "bloco": "P2-b1",
     "prioridade": "I",
@@ -150,37 +45,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-011",
-    "modulo": "P2",
-    "bloco": "P2-b2",
-    "prioridade": "I",
-    "afirmacao": "Segundo o slide 15, a enfermagem faz a avaliação, a prescrição dietética, as metas e o monitoramento.",
-    "verdadeiro": false,
-    "explicacao": "Falso. Isso é o papel do **nutricionista**; a enfermagem faz administração, observação da tolerância e registros (slide 15).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 15
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-012",
-    "modulo": "P2",
-    "bloco": "P2-b2",
-    "prioridade": "I",
-    "afirmacao": "Segundo o slide 15, a fonoaudiologia cuida das competências orais e da transição para alimentação segura.",
-    "verdadeiro": true,
-    "explicacao": "Verdadeiro (slide 15).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 15
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-013",
+    "id": "V-P-004",
     "modulo": "P3",
     "bloco": "P3-b1",
     "prioridade": "E",
@@ -195,7 +60,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-014",
+    "id": "V-P-005",
     "modulo": "P3",
     "bloco": "P3-b1",
     "prioridade": "E",
@@ -210,7 +75,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-015",
+    "id": "V-P-006",
     "modulo": "P3",
     "bloco": "P3-b2",
     "prioridade": "E",
@@ -225,7 +90,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-016",
+    "id": "V-P-007",
     "modulo": "P3",
     "bloco": "P3-b3",
     "prioridade": "E",
@@ -240,7 +105,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-017",
+    "id": "V-P-008",
     "modulo": "P3",
     "bloco": "P3-b4",
     "prioridade": "E",
@@ -255,7 +120,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-018",
+    "id": "V-P-009",
     "modulo": "P3",
     "bloco": "P3-b4",
     "prioridade": "E",
@@ -270,7 +135,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-019",
+    "id": "V-P-010",
     "modulo": "P3",
     "bloco": "P3-b5",
     "prioridade": "E",
@@ -285,7 +150,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-020",
+    "id": "V-P-011",
     "modulo": "P4",
     "bloco": "P4-b1",
     "prioridade": "E",
@@ -300,52 +165,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-021",
-    "modulo": "P4",
-    "bloco": "P4-b1",
-    "prioridade": "E",
-    "afirmacao": "A meta de energia da nutrição enteral em crescimento é de 150 a 180 kcal/kg/dia.",
-    "verdadeiro": false,
-    "explicacao": "Falso. A energia é **115–140 kcal/kg/dia**; **150–180** é o volume de referência, em mL/kg/dia (slide 28).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 28
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-022",
-    "modulo": "P4",
-    "bloco": "P4-b1",
-    "prioridade": "E",
-    "afirmacao": "As metas do slide 28 podem ser extrapoladas automaticamente à fase aguda e à nutrição parenteral.",
-    "verdadeiro": false,
-    "explicacao": "Falso. O slide manda **não extrapolar automaticamente** à fase aguda/NP.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 28
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-023",
-    "modulo": "P4",
-    "bloco": "P4-b2",
-    "prioridade": "E",
-    "afirmacao": "O slide 29 conclui que existe uma prescrição única adequada a todos os prematuros.",
-    "verdadeiro": false,
-    "explicacao": "Falso. Conclui o contrário: **não existe uma única prescrição adequada a todos**.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 29
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-024",
+    "id": "V-P-012",
     "modulo": "P4",
     "bloco": "P4-b3",
     "prioridade": "E",
@@ -360,7 +180,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-025",
+    "id": "V-P-013",
     "modulo": "P5",
     "bloco": "P5-b2",
     "prioridade": "E",
@@ -375,7 +195,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-026",
+    "id": "V-P-014",
     "modulo": "P5",
     "bloco": "P5-b2",
     "prioridade": "E",
@@ -390,7 +210,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-027",
+    "id": "V-P-015",
     "modulo": "P5",
     "bloco": "P5-b3",
     "prioridade": "E",
@@ -405,22 +225,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-028",
-    "modulo": "P5",
-    "bloco": "P5-b3",
-    "prioridade": "E",
-    "afirmacao": "Na classificação ao nascer do slide 26, AIG é acima do P90.",
-    "verdadeiro": false,
-    "explicacao": "Falso. Acima do P90 é **GIG**; AIG é de P10 a P90 (slide 26).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 26
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-029",
+    "id": "V-P-016",
     "modulo": "P5",
     "bloco": "P5-b1",
     "prioridade": "E",
@@ -435,7 +240,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-030",
+    "id": "V-P-017",
     "modulo": "P5",
     "bloco": "P5-b3",
     "prioridade": "E",
@@ -450,37 +255,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-031",
-    "modulo": "P5",
-    "bloco": "P5-b3",
-    "prioridade": "E",
-    "afirmacao": "Segundo o slide 26, uma fotografia antropométrica substitui a trajetória de crescimento.",
-    "verdadeiro": false,
-    "explicacao": "Falso. O slide diz que a fotografia **não substitui** a trajetória.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 26
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-032",
-    "modulo": "P5",
-    "bloco": "P5-b4",
-    "prioridade": "E",
-    "afirmacao": "Para o peso, o slide 27 manda acompanhar o crescimento craniano.",
-    "verdadeiro": false,
-    "explicacao": "Falso. O crescimento craniano é o do **perímetro cefálico**; para o peso, o slide fala em velocidade e evolução do escore-Z (slide 27).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 27
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-033",
+    "id": "V-P-018",
     "modulo": "P6",
     "bloco": "P6-b1",
     "prioridade": "E",
@@ -495,7 +270,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-034",
+    "id": "V-P-019",
     "modulo": "P6",
     "bloco": "P6-b1",
     "prioridade": "E",
@@ -510,7 +285,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-035",
+    "id": "V-P-020",
     "modulo": "P6",
     "bloco": "P6-b2",
     "prioridade": "E",
@@ -525,22 +300,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-036",
-    "modulo": "P6",
-    "bloco": "P6-b2",
-    "prioridade": "E",
-    "afirmacao": "Segundo o slide 36, o leite da própria mãe e o leite doado são biologicamente equivalentes.",
-    "verdadeiro": false,
-    "explicacao": "Falso. São “recursos complementares, mas **não biologicamente equivalentes**”.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 36
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-037",
+    "id": "V-P-021",
     "modulo": "P6",
     "bloco": "P6-b3",
     "prioridade": "E",
@@ -555,7 +315,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-038",
+    "id": "V-P-022",
     "modulo": "P6",
     "bloco": "P6-b3",
     "prioridade": "E",
@@ -570,7 +330,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-039",
+    "id": "V-P-023",
     "modulo": "P6",
     "bloco": "P6-b3",
     "prioridade": "E",
@@ -585,7 +345,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-040",
+    "id": "V-P-024",
     "modulo": "P6",
     "bloco": "P6-b4",
     "prioridade": "E",
@@ -600,7 +360,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-041",
+    "id": "V-P-025",
     "modulo": "P6",
     "bloco": "P6-b5",
     "prioridade": "I",
@@ -615,7 +375,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-042",
+    "id": "V-P-026",
     "modulo": "P6",
     "bloco": "P6-b5",
     "prioridade": "I",
@@ -630,7 +390,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-043",
+    "id": "V-P-027",
     "modulo": "P7",
     "bloco": "P7-b4",
     "prioridade": "I",
@@ -645,37 +405,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-044",
-    "modulo": "P7",
-    "bloco": "P7-b4",
-    "prioridade": "I",
-    "afirmacao": "O slide 44 define aconselhamento em lactação como orientar a frequentar o BLH de 3/3 h.",
-    "verdadeiro": false,
-    "explicacao": "Falso. O slide diz que o aconselhamento **não é somente** isso, e não se reduz a orientações rasas.",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 44
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-045",
-    "modulo": "P7",
-    "bloco": "P7-b1",
-    "prioridade": "I",
-    "afirmacao": "O apoio técnico à expressão de leite começa nas primeiras 6 a 8 horas após o parto.",
-    "verdadeiro": true,
-    "explicacao": "Verdadeiro (slide 46).",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 46
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "V-P-046",
+    "id": "V-P-028",
     "modulo": "P7",
     "bloco": "P7-b2",
     "prioridade": "C",
@@ -690,7 +420,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-047",
+    "id": "V-P-029",
     "modulo": "P7",
     "bloco": "P7-b3",
     "prioridade": "C",
@@ -705,7 +435,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-048",
+    "id": "V-P-030",
     "modulo": "P7",
     "bloco": "P7-b5",
     "prioridade": "C",
@@ -720,7 +450,7 @@
     "ambiguidade": null
   },
   {
-    "id": "V-P-049",
+    "id": "V-P-031",
     "modulo": "P7",
     "bloco": "P7-b5",
     "prioridade": "C",

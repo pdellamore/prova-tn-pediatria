@@ -31,40 +31,6 @@
     ]
   },
   {
-    "id": "L-pre-cortes",
-    "titulo": "Cortes de idade gestacional e de peso ao nascer",
-    "trilha": "prematuro",
-    "prioridade": "E",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": [
-        9,
-        10
-      ]
-    },
-    "nota": "Idade gestacional e peso ao nascer descrevem dimensões diferentes do risco (slide 10).",
-    "ambiguidade": null,
-    "pares": [
-      {
-        "esquerda": "Menos de 37 semanas completas",
-        "direita": "Prematuridade"
-      },
-      {
-        "esquerda": "Menos de 2.500 g",
-        "direita": "Baixo peso"
-      },
-      {
-        "esquerda": "Menos de 1.500 g",
-        "direita": "Muito baixo peso"
-      },
-      {
-        "esquerda": "Menos de 1.000 g",
-        "direita": "Extremo baixo peso"
-      }
-    ]
-  },
-  {
     "id": "L-pre-equipe",
     "titulo": "Trabalho multiprofissional: quem faz o quê (slide 15)",
     "trilha": "prematuro",
@@ -139,83 +105,6 @@
     ]
   },
   {
-    "id": "L-pre-vias",
-    "titulo": "Vias de alimentação: o que o slide diz de cada uma",
-    "trilha": "prematuro",
-    "prioridade": "E",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": [
-        17,
-        21
-      ]
-    },
-    "nota": null,
-    "ambiguidade": null,
-    "pares": [
-      {
-        "esquerda": "Parenteral",
-        "direita": "Suporte quando a via enteral é insuficiente; reavaliar o aporte diário"
-      },
-      {
-        "esquerda": "Parenteral + enteral",
-        "direita": "Somar os nutrientes ofertados pelas duas vias"
-      },
-      {
-        "esquerda": "Enteral / oral",
-        "direita": "Progredir conforme a condição clínica até a oferta plena e o preparo para mamar"
-      },
-      {
-        "esquerda": "Via gástrica por sonda",
-        "direita": "Frequentemente utilizada antes da maturação para a via oral"
-      },
-      {
-        "esquerda": "Via oral",
-        "direita": "Quando há prontidão clínica e habilidades alimentares"
-      }
-    ]
-  },
-  {
-    "id": "L-pre-numeros-enteral",
-    "titulo": "Valores da nutrição enteral do prematuro",
-    "trilha": "prematuro",
-    "prioridade": "E",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": [
-        20,
-        28,
-        38
-      ]
-    },
-    "nota": "As metas são de fase de crescimento: não extrapolar automaticamente à fase aguda/NP (slide 28).",
-    "ambiguidade": null,
-    "pares": [
-      {
-        "esquerda": "Meta de energia (crescimento)",
-        "direita": "115–140 kcal/kg/dia"
-      },
-      {
-        "esquerda": "Meta de proteína (crescimento)",
-        "direita": "3,5–4,0 g/kg/dia"
-      },
-      {
-        "esquerda": "Volume de referência (crescimento)",
-        "direita": "150–180 mL/kg/dia"
-      },
-      {
-        "esquerda": "Avanço habitual em bebês estáveis (ESPGHAN)",
-        "direita": "18–30 mL/kg/dia"
-      },
-      {
-        "esquerda": "Considerar iniciar a fortificação (ESPGHAN)",
-        "direita": "Aproximadamente 40–100 mL/kg/dia"
-      }
-    ]
-  },
-  {
     "id": "L-pre-medidas",
     "titulo": "Peso, comprimento e perímetro cefálico: como medir e o que acompanhar",
     "trilha": "prematuro",
@@ -254,37 +143,6 @@
       {
         "esquerda": "Perímetro cefálico: o que acompanhar",
         "direita": "Monitoramento do crescimento craniano"
-      }
-    ]
-  },
-  {
-    "id": "L-pre-curvas",
-    "titulo": "Leitura das curvas ao nascer (slide 26)",
-    "trilha": "prematuro",
-    "prioridade": "E",
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 26
-    },
-    "nota": null,
-    "ambiguidade": null,
-    "pares": [
-      {
-        "esquerda": "PIG",
-        "direita": "< P10"
-      },
-      {
-        "esquerda": "AIG",
-        "direita": "P10–P90"
-      },
-      {
-        "esquerda": "GIG",
-        "direita": "> P90"
-      },
-      {
-        "esquerda": "Mudança de escore-Z",
-        "direita": "Interpretar junto das condições clínicas e do estado hídrico"
       }
     ]
   },

@@ -138,11 +138,11 @@
     "preteste": false,
     "enunciado": "O rodapé do slide 9 diz que a categorização moderado/tardio é “apresentada separadamente”. O que o material permite concluir?",
     "alternativas": [
-      "Moderado e tardio formam uma única categoria, de 32 a 36 semanas + 6 dias",
-      "Os limites a usar são os escritos na tabela; o slide não explica o que “separadamente” significa",
-      "Os limites de moderado e tardio estão em outro slide e são diferentes dos da tabela",
-      "Moderado e tardio ficam fora da definição de prematuridade",
-      "Moderado e tardio são definidos pelo peso ao nascer, não pela idade gestacional"
+      "Moderado e tardio formam uma única categoria, de 32 a 36 semanas + 6 dias, definida no rodapé",
+      "Valem os limites escritos na tabela; o slide não explica o que “separadamente” significa",
+      "Os limites de moderado e tardio estão em outro slide do material e são diferentes dos da tabela",
+      "Moderado e tardio ficam fora da definição de prematuridade, que vale só para as faixas anteriores",
+      "Moderado e tardio são definidos pelo peso ao nascer, e não pela idade gestacional como as demais faixas"
     ],
     "correta": 1,
     "justificativa": "É uma **lacuna do slide**: o rodapé cita a categorização “separadamente”, sem explicar. Os limites escritos na tabela (32 a 33+6 e 34 a 36+6) são os que o material dá.",
@@ -193,38 +193,6 @@
   },
   {
     "id": "Q-P1-07",
-    "modulo": "P1",
-    "bloco": "P1-b3",
-    "tema": "prematuro",
-    "subtema": "Peso ao nascer",
-    "prioridade": "E",
-    "dificuldade": 2,
-    "preteste": false,
-    "enunciado": "O que o slide 10 afirma sobre idade gestacional e peso ao nascer?",
-    "alternativas": [
-      "Descrevem dimensões diferentes do risco",
-      "Descrevem a mesma dimensão do risco, em unidades diferentes",
-      "O peso ao nascer substitui a idade gestacional na classificação do prematuro",
-      "A idade gestacional só importa quando o peso é menor que 1.000 g",
-      "Baixo peso (menos de 2.500 g) é o que define a prematuridade"
-    ],
-    "correta": 0,
-    "justificativa": "A frase do slide 10: **idade gestacional e peso ao nascer descrevem dimensões diferentes do risco**.",
-    "porque_erradas": {
-      "1": "O slide diz o contrário: são dimensões diferentes, cada uma com a sua classificação (slides 9 e 10).",
-      "2": "A prematuridade é definida pela idade gestacional (antes de 37 semanas completas); o peso tem classificação própria.",
-      "3": "O slide não condiciona uma dimensão à outra.",
-      "4": "A prematuridade é definida por idade gestacional (slide 9); baixo peso é outra classificação."
-    },
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 10
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "Q-P1-08",
     "modulo": "P1",
     "bloco": "P1-b4",
     "tema": "prematuro",
@@ -322,38 +290,6 @@
   {
     "id": "Q-P2-03",
     "modulo": "P2",
-    "bloco": "P2-b1",
-    "tema": "prematuro",
-    "subtema": "Ciclo do cuidado",
-    "prioridade": "I",
-    "dificuldade": 2,
-    "preteste": false,
-    "enunciado": "Qual termo completa a frase do slide 14: “iniciar ≠ ___”?",
-    "alternativas": [
-      "administrar",
-      "ganhar peso",
-      "avaliar",
-      "progredir",
-      "monitorar"
-    ],
-    "correta": 3,
-    "justificativa": "As três frases do slide 14: **prescrever ≠ administrar**; **iniciar ≠ progredir**; **crescer ≠ somente ganhar peso**.",
-    "porque_erradas": {
-      "0": "“Administrar” aparece na frase “prescrever ≠ administrar”.",
-      "1": "“Ganhar peso” aparece na frase “crescer ≠ somente ganhar peso”.",
-      "2": "“Avaliar” é o primeiro passo do ciclo, não faz parte das três frases.",
-      "4": "“Monitorar” é o terceiro passo do ciclo, não faz parte das três frases."
-    },
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 14
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "Q-P2-04",
-    "modulo": "P2",
     "bloco": "P2-b2",
     "tema": "prematuro",
     "subtema": "Equipe multiprofissional",
@@ -384,7 +320,7 @@
     "ambiguidade": null
   },
   {
-    "id": "Q-P2-05",
+    "id": "Q-P2-04",
     "modulo": "P2",
     "bloco": "P2-b3",
     "tema": "prematuro",
@@ -407,38 +343,6 @@
       "1": "A pergunta dela é “Quanto o bebê efetivamente recebeu?”",
       "3": "A pergunta dela é “Por quê? Poderiam ter sido prevenidas?”",
       "4": "A pergunta dela é “Como evoluiu o aporte ao longo dos dias?”"
-    },
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 31
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "Q-P2-06",
-    "modulo": "P2",
-    "bloco": "P2-b3",
-    "tema": "prematuro",
-    "subtema": "Prescrito × administrado",
-    "prioridade": "I",
-    "dificuldade": 2,
-    "preteste": false,
-    "enunciado": "Segundo o slide 31, o que é “qualidade”?",
-    "alternativas": [
-      "Interpretar medidas em conjunto e ao longo do tempo",
-      "A confiabilidade do dado antecede a interpretação da curva",
-      "Uma fotografia antropométrica não substitui a trajetória de crescimento",
-      "Alta hospitalar é transição, não término do cuidado nutricional",
-      "Transformar informação nutricional em decisão assistencial"
-    ],
-    "correta": 4,
-    "justificativa": "A frase de fecho do slide 31: **qualidade = transformar informação nutricional em decisão assistencial**.",
-    "porque_erradas": {
-      "0": "É a frase do slide 27, sobre peso, comprimento e perímetro cefálico.",
-      "1": "É a frase do slide 24, sobre a medida.",
-      "2": "É a frase do slide 26, sobre a leitura das curvas.",
-      "3": "É a frase do slide 55, sobre o cuidado após a alta."
     },
     "fonte": {
       "tipo": "slide",
@@ -618,11 +522,11 @@
     "preteste": false,
     "enunciado": "Quando o slide 19 coloca a fórmula para prematuro?",
     "alternativas": [
-      "Como primeira escolha, por ser padronizada",
-      "Como alternativa, se o leite humano não é possível/disponível ou a família recusa o leite de doadora",
-      "Antes do leite de doadora, quando o leite da própria mãe é insuficiente",
-      "Sempre junto ao leite da própria mãe, desde o primeiro dia",
-      "Somente depois da alta"
+      "Como primeira escolha, por ser padronizada e disponível em qualquer unidade",
+      "Como alternativa, se o leite humano não for possível ou a família recusar o leite de doadora",
+      "Antes do leite de doadora, quando o leite da própria mãe está insuficiente na dieta",
+      "Sempre junto ao leite da própria mãe, desde o primeiro dia de vida do bebê",
+      "Somente depois da alta, quando o bebê já estiver em casa"
     ],
     "correta": 1,
     "justificativa": "A fórmula para prematuro é a **terceira opção**: alternativa se o leite humano não é possível/disponível ou a família recusa o leite de doadora (slide 19).",
@@ -850,7 +754,7 @@
       "Enterocolite necrosante",
       "Sepse tardia",
       "Sepse neonatal",
-      "Crescimento linear, ponderal e craniano"
+      "Intolerância à dieta"
     ],
     "correta": 0,
     "justificativa": "Entre os fatores do slide 29: “doenças associadas: por exemplo, **displasia broncopulmonar**”.",
@@ -858,7 +762,7 @@
       "1": "Aparece no slide 35 como desfecho associado a menor risco com o leite da própria mãe, não como fator que muda a meta.",
       "2": "Aparece no slide 35 como desfecho associado a menor risco com o leite da própria mãe.",
       "3": "Aparece só no título de uma referência da colostroterapia (slide 59), não como fator que muda a meta.",
-      "4": "Esse é outro fator da lista do slide 29, mas não é uma doença."
+      "4": "Aparece nos slides 20, 21 e 30 como sinal a vigiar, não como doença associada que muda a meta."
     },
     "fonte": {
       "tipo": "slide",
@@ -949,7 +853,7 @@
       "Percentual de leite da própria mãe na dieta em D7, D14 e D28"
     ],
     "correta": 1,
-    "justificativa": "O slide 30 lista: tolerância e fatores de risco; volume administrado em 24 h; **aporte combinado PN + enteral**; ajuste do plano; disponibilidade do leite da própria mãe e plano de fortificação.",
+    "justificativa": "O slide 30 lista: tolerância e fatores de risco; volume administrado em 24 h; **aporte combinado da nutrição parenteral + enteral**; ajuste do plano; disponibilidade do leite da própria mãe e plano de fortificação.",
     "porque_erradas": {
       "0": "É do slide 26 (leitura crítica das curvas), não da lista do caso.",
       "2": "É um indicador do slide 49 (suporte à lactação), não da lista do caso.",
@@ -1038,16 +942,16 @@
     "preteste": true,
     "enunciado": "O que o slide 25 diz sobre as curvas de Fenton 2025?",
     "alternativas": [
-      "São a 2ª geração, com curva única para os dois sexos",
-      "São a 3ª geração, só para peso e perímetro cefálico",
-      "São a 3ª geração, a partir de revisão sistemática de prematuros sem crescimento fetal anormal, com curvas por sexo para peso, comprimento e perímetro cefálico",
-      "São a 3ª geração, a partir de dados que incluem crescimento fetal anormal",
-      "São a 3ª geração, e servem como meta clínica individual de crescimento"
+      "São a 2ª geração, com uma curva única para os dois sexos, só para peso e comprimento",
+      "São a 3ª geração, mas só para peso e perímetro cefálico, sem curva de comprimento",
+      "São a 3ª geração, com curvas por sexo para peso, comprimento e perímetro cefálico",
+      "São a 3ª geração, feitas com dados que incluem prematuros com crescimento fetal anormal",
+      "São a 3ª geração, e valem como meta clínica individual de crescimento de cada bebê"
     ],
     "correta": 2,
     "justificativa": "Slide 25: **3ª geração**, revisão sistemática de prematuros **sem crescimento fetal anormal**, **três medidas** com curvas específicas por sexo e **dinâmica** (velocidade decrescente com a idade pós-menstrual).",
     "porque_erradas": {
-      "0": "O slide diz 3ª geração e curvas específicas por sexo.",
+      "0": "O slide diz 3ª geração e curvas específicas por sexo, para três medidas.",
       "1": "O slide traz três medidas: peso, comprimento e perímetro cefálico.",
       "3": "O slide diz que os dados são de prematuros sem crescimento fetal anormal.",
       "4": "O slide manda não confundir gráfico de referência com meta clínica individual."
@@ -1061,38 +965,6 @@
   },
   {
     "id": "Q-P5-04",
-    "modulo": "P5",
-    "bloco": "P5-b2",
-    "tema": "prematuro",
-    "subtema": "Fenton 2025",
-    "prioridade": "E",
-    "dificuldade": 2,
-    "preteste": false,
-    "enunciado": "Qual confusão o slide 25 manda evitar?",
-    "alternativas": [
-      "Prescrito com administrado",
-      "Associação observacional com causalidade comprovada",
-      "Plausibilidade, associação e benefício comprovado",
-      "Iniciar precoce com progredir sem avaliar",
-      "Gráfico de referência com meta clínica individual de crescimento"
-    ],
-    "correta": 4,
-    "justificativa": "O slide 25: **não confundir gráfico de referência com meta clínica individual de crescimento**.",
-    "porque_erradas": {
-      "0": "É a primeira frase do slide 14, sobre o ciclo do cuidado.",
-      "1": "É o aviso do slide 35, sobre o leite da própria mãe.",
-      "2": "É o aviso do slide 39, sobre a colostroterapia.",
-      "3": "É o aviso do slide 18, sobre a alimentação enteral precoce."
-    },
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 25
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "Q-P5-05",
     "modulo": "P5",
     "bloco": "P5-b3",
     "tema": "prematuro",
@@ -1124,7 +996,7 @@
     "ambiguidade": null
   },
   {
-    "id": "Q-P5-06",
+    "id": "Q-P5-05",
     "modulo": "P5",
     "bloco": "P5-b3",
     "tema": "prematuro",
@@ -1156,7 +1028,7 @@
     "ambiguidade": null
   },
   {
-    "id": "Q-P5-07",
+    "id": "Q-P5-06",
     "modulo": "P5",
     "bloco": "P5-b4",
     "tema": "prematuro",
@@ -1231,10 +1103,10 @@
     "enunciado": "Qual afirmação sobre o leite da própria mãe (LPM) está de acordo com o slide 35?",
     "alternativas": [
       "O LPM comprovadamente causa menor risco de enterocolite necrosante e de sepse tardia",
-      "Não há relação dose–resposta entre a exposição ao LPM e os benefícios",
-      "A associação com neurodesenvolvimento é a mais bem estabelecida",
-      "Os benefícios aparecem só com o leite de doadora pasteurizado",
-      "Há associação com menor risco de enterocolite necrosante, e a associação com neurodesenvolvimento exige leitura crítica do desenho dos estudos"
+      "Não há relação dose–resposta entre a exposição ao LPM e os benefícios descritos nos estudos",
+      "A associação com neurodesenvolvimento é a mais bem estabelecida e dispensa leitura crítica dos estudos",
+      "Os benefícios do slide aparecem apenas com o leite de doadora pasteurizado, não com o da mãe",
+      "Há associação com menor risco de enterocolite necrosante e relação dose–resposta com a exposição"
     ],
     "correta": 4,
     "justificativa": "Slide 35: associação com menor risco de **enterocolite necrosante**; associação com sepse tardia e outros desfechos **em estudos observacionais**; dose–resposta; neurodesenvolvimento com leitura crítica. **Não transformar associação em causalidade comprovada.**",
@@ -1358,16 +1230,16 @@
     "preteste": false,
     "enunciado": "Qual é o ponto de decisão da fortificação, segundo o slide 38?",
     "alternativas": [
-      "Iniciar sempre com 18 mL/kg/dia, o primeiro avanço",
-      "Iniciar somente ao atingir 150–180 mL/kg/dia",
-      "Considerar o início com volumes enterais de aproximadamente 40 a 100 mL/kg/dia, adaptando ao protocolo institucional",
-      "Iniciar com 115–140 mL/kg/dia, igual à meta de energia",
-      "Iniciar no primeiro dia de vida, junto da alimentação precoce"
+      "Iniciar quando o volume avançar 18 a 30 mL/kg/dia em relação ao dia anterior",
+      "Iniciar somente ao atingir o volume de referência de 150–180 mL/kg/dia",
+      "Considerar o início em cerca de 40 a 100 mL/kg/dia, conforme o protocolo institucional",
+      "Iniciar com 115–140 mL/kg/dia, igual à meta de energia da fase de crescimento",
+      "Iniciar no primeiro dia de vida, junto da alimentação enteral precoce"
     ],
     "correta": 2,
     "justificativa": "Slide 38: a ESPGHAN sugere considerar o início da fortificação com volumes enterais **de aproximadamente 40 a 100 mL/kg/dia**, adaptando à condição clínica e ao protocolo institucional.",
     "porque_erradas": {
-      "0": "18–30 mL/kg/dia é o avanço habitual do volume (slide 20), não o ponto de decisão da fortificação.",
+      "0": "18–30 mL/kg/dia é o avanço habitual do volume em bebês estáveis (slide 20), não o ponto de decisão da fortificação.",
       "1": "Esse é o volume de referência da meta (slide 28); a ESPGHAN sugere considerar o início bem antes.",
       "3": "115–140 é a meta de energia, em kcal/kg/dia (slide 28).",
       "4": "O slide 38 dá uma faixa de volume, não um dia; o primeiro dia é a recomendação da OMS para iniciar a alimentação (slide 18)."
@@ -1390,11 +1262,11 @@
     "preteste": false,
     "enunciado": "O que o slide 38 diz sobre a AAP 2026 e os fortificantes?",
     "alternativas": [
-      "Recomenda o fortificante humano para todo prematuro",
-      "Considera o fortificante bovino superior em todos os casos",
-      "Diz que só existe uma composição de fortificante",
-      "Proíbe fortificar o leite da própria mãe",
-      "Não há evidência suficiente para preferência universal de fortificante humano sobre bovino com proteína hidrolisada"
+      "Recomenda o fortificante humano para todo prematuro, como preferência universal",
+      "Considera o fortificante bovino superior ao humano em todos os casos de muito baixo peso",
+      "Diz que só existe uma composição de fortificante, com uma única fonte proteica",
+      "Proíbe fortificar o leite da própria mãe, que deve ser oferecido sem adição",
+      "Não vê evidência suficiente para preferir sempre o fortificante humano ao bovino hidrolisado"
     ],
     "correta": 4,
     "justificativa": "Slide 38: **AAP 2026: não há evidência suficiente para preferência universal de fortificante humano sobre bovino com proteína hidrolisada**.",
@@ -1550,11 +1422,11 @@
     "preteste": false,
     "enunciado": "Segundo o slide 44, o aconselhamento em lactação:",
     "alternativas": [
-      "Consiste em orientar a frequentar o BLH de 3/3 h",
-      "Limita-se ao treino de técnica de ordenha",
-      "É dispensável quando há bomba elétrica dupla",
-      "Substitui a infraestrutura e a acessibilidade",
-      "Não é somente orientar a frequentar o BLH de 3/3 h e não se reduz a orientações rasas"
+      "Consiste em orientar a mãe a frequentar o BLH de 3/3 h, com orientações objetivas",
+      "Limita-se ao treino da técnica de ordenha e ao armazenamento do leite",
+      "É dispensável quando o serviço dispõe de bomba elétrica dupla",
+      "Substitui a infraestrutura e a acessibilidade, que passam a ser secundárias",
+      "Não é só orientar o BLH de 3/3 h nem se reduz a orientações rasas"
     ],
     "correta": 4,
     "justificativa": "Slide 44: **“aconselhamento em lactação não é somente orientar a frequentar o BLH de 3/3 h; não se reduz a orientações rasas”**.",
@@ -1710,11 +1582,11 @@
     "preteste": false,
     "enunciado": "O que o slide 53 faz com os estudos que “mostram” benefícios do FICare?",
     "alternativas": [
-      "Cita a metanálise da Cochrane 2018 como fonte",
-      "Cita a AAP 2026 como fonte dos resultados",
-      "Mostra que o FICare reduz a enterocolite necrosante",
-      "Mostra que o FICare não altera o aleitamento na alta",
-      "Afirma melhora do ganho ponderal, menor estresse parental e mais aleitamento na alta, sem citar a fonte"
+      "Cita a metanálise da Cochrane 2018 como fonte dos benefícios no ganho ponderal e no aleitamento",
+      "Cita a AAP 2026 como fonte dos resultados sobre ganho ponderal e aleitamento na alta",
+      "Mostra que o FICare reduz a enterocolite necrosante e a sepse tardia dos prematuros",
+      "Mostra que o FICare não altera o aleitamento na alta, apesar da melhora no ganho ponderal",
+      "Atribui a estudos benefícios no ganho ponderal e no aleitamento, sem citar a fonte"
     ],
     "correta": 4,
     "justificativa": "O slide 53 diz “estudos mostram” melhora no ganho ponderal, redução de estresse parental e maiores taxas de aleitamento na alta, **sem referência** para esses estudos.",

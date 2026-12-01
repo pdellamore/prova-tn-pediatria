@@ -187,7 +187,7 @@
     "tipo": "lista",
     "prioridade": "E",
     "frente": "Por que o prematuro é vulnerável? (slide 11)",
-    "verso": "**Reservas** energéticas e minerais reduzidas; **imaturidade** GI, renal e metabólica; **necessidades** elevadas em relação ao peso; **doenças** associadas e instabilidade que limitam a oferta; **separação** mãe–bebê e desafios para o leite humano.",
+    "verso": "**Reservas** energéticas e minerais reduzidas; **imaturidade** gastrointestinal, renal e metabólica; **necessidades** elevadas em relação ao peso; **doenças** associadas e instabilidade que limitam a oferta; **separação** mãe–bebê e desafios para o leite humano.",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
@@ -277,7 +277,7 @@
     "tipo": "comparacao",
     "prioridade": "I",
     "frente": "Nutricionista × neonatologia × enfermagem (slide 15)",
-    "verso": "**Nutricionista**: avaliação, prescrição dietética, metas e monitoramento. **Neonatologia**: condução clínica e planejamento conjunto da TN. **Enfermagem**: administração, observação da tolerância e registros.",
+    "verso": "**Nutricionista**: avaliação, prescrição dietética, metas e monitoramento. **Neonatologia**: condução clínica e planejamento conjunto da terapia nutricional. **Enfermagem**: administração, observação da tolerância e registros.",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
@@ -678,7 +678,7 @@
     "tipo": "lista",
     "prioridade": "E",
     "frente": "Caso: o que monitorar? (slide 30)",
-    "verso": "**Tolerância** e fatores de risco; **volume enteral administrado** nas últimas 24 h; **aporte combinado** PN + enteral; **ajuste do plano**; **disponibilidade do LPM** e plano de fortificação.",
+    "verso": "**Tolerância** e fatores de risco; **volume enteral administrado** nas últimas 24 h; **aporte combinado** da nutrição parenteral + enteral; **ajuste do plano**; **disponibilidade do LPM** e plano de fortificação.",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
@@ -714,7 +714,7 @@
     "tipo": "comparacao",
     "prioridade": "E",
     "frente": "Como medir: peso, comprimento e perímetro cefálico (slide 24)",
-    "verso": "**Peso**: aferição padronizada; considerar balanço hídrico e perda fisiológica inicial. **Comprimento**: antropômetro e examinadores treinados. **PC**: medida reprodutível para avaliação longitudinal.",
+    "verso": "**Peso**: aferição padronizada; considerar balanço hídrico e perda fisiológica inicial. **Comprimento**: antropômetro e examinadores treinados. **Perímetro cefálico**: medida reprodutível para avaliação longitudinal.",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
@@ -750,7 +750,7 @@
     "tipo": "lista",
     "prioridade": "E",
     "frente": "Fenton 2025: o que mudou (slide 25)",
-    "verso": "**3ª geração** (revisão sistemática de prematuros sem crescimento fetal anormal); **três medidas** com curvas por sexo (peso, comprimento, PC); **dinâmica**: velocidade de crescimento decrescente com a idade pós-menstrual.",
+    "verso": "**3ª geração** (revisão sistemática de prematuros sem crescimento fetal anormal); **três medidas** com curvas por sexo (peso, comprimento, perímetro cefálico); **dinâmica**: velocidade de crescimento decrescente com a idade pós-menstrual.",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
@@ -858,7 +858,7 @@
     "tipo": "comparacao",
     "prioridade": "E",
     "frente": "O que acompanhar em cada medida (slide 27)",
-    "verso": "**Peso**: velocidade e evolução do escore-Z. **Comprimento**: crescimento linear e proporcionalidade. **PC**: crescimento craniano. Interpretar **em conjunto e ao longo do tempo**.",
+    "verso": "**Peso**: velocidade e evolução do escore-Z. **Comprimento**: crescimento linear e proporcionalidade. **Perímetro cefálico**: crescimento craniano. Interpretar **em conjunto e ao longo do tempo**.",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
@@ -912,7 +912,7 @@
     "tipo": "conceito",
     "prioridade": "E",
     "frente": "O que o LPM oferece? (slide 35)",
-    "verso": "Associação com **menor risco de ECN**; com menor risco de sepse tardia e outros desfechos **em estudos observacionais**; evidência de **dose–resposta**; neurodesenvolvimento exige leitura crítica.",
+    "verso": "Associação com **menor risco de enterocolite necrosante**; com menor risco de sepse tardia e outros desfechos **em estudos observacionais**; evidência de **dose–resposta**; neurodesenvolvimento exige leitura crítica.",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",

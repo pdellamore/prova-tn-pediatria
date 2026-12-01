@@ -182,26 +182,6 @@
   {
     "id": "N-P-010",
     "modulo": "P1",
-    "bloco": "P1-b2",
-    "prioridade": "E",
-    "explicacao": "**37 semanas completas** (slide 9). 28, 32 e 34 são o início de faixas dentro da prematuridade.",
-    "pergunta": "A prematuridade é o nascimento antes de quantas **semanas completas**?",
-    "resposta": "37 semanas",
-    "distratores": [
-      "28 semanas",
-      "32 semanas",
-      "34 semanas"
-    ],
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 9
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "N-P-011",
-    "modulo": "P1",
     "bloco": "P1-b3",
     "prioridade": "E",
     "explicacao": "**Menos de 2.500 g** (slide 10). 1.500 g é muito baixo peso e 1.000 g, extremo baixo peso; 28 semanas é corte de idade gestacional.",
@@ -220,7 +200,7 @@
     "ambiguidade": null
   },
   {
-    "id": "N-P-012",
+    "id": "N-P-011",
     "modulo": "P1",
     "bloco": "P1-b3",
     "prioridade": "E",
@@ -240,7 +220,7 @@
     "ambiguidade": null
   },
   {
-    "id": "N-P-013",
+    "id": "N-P-012",
     "modulo": "P1",
     "bloco": "P1-b3",
     "prioridade": "E",
@@ -260,7 +240,7 @@
     "ambiguidade": null
   },
   {
-    "id": "N-P-014",
+    "id": "N-P-013",
     "modulo": "P3",
     "bloco": "P3-b4",
     "prioridade": "E",
@@ -275,16 +255,12 @@
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
-      "pagina": [
-        20,
-        28,
-        38
-      ]
+      "pagina": 20
     },
     "ambiguidade": null
   },
   {
-    "id": "N-P-015",
+    "id": "N-P-014",
     "modulo": "P4",
     "bloco": "P4-b1",
     "prioridade": "E",
@@ -304,7 +280,7 @@
     "ambiguidade": null
   },
   {
-    "id": "N-P-016",
+    "id": "N-P-015",
     "modulo": "P4",
     "bloco": "P4-b1",
     "prioridade": "E",
@@ -324,7 +300,7 @@
     "ambiguidade": null
   },
   {
-    "id": "N-P-017",
+    "id": "N-P-016",
     "modulo": "P4",
     "bloco": "P4-b1",
     "prioridade": "E",
@@ -344,7 +320,7 @@
     "ambiguidade": null
   },
   {
-    "id": "N-P-018",
+    "id": "N-P-017",
     "modulo": "P6",
     "bloco": "P6-b3",
     "prioridade": "E",
@@ -364,11 +340,11 @@
     "ambiguidade": null
   },
   {
-    "id": "N-P-019",
+    "id": "N-P-018",
     "modulo": "P5",
     "bloco": "P5-b2",
     "prioridade": "E",
-    "explicacao": "**Fenton 2025** (slides 25 e 58). 2018 é a Cochrane (slide 40); 2021 é Koletzko; 2023 é a ESPGHAN.",
+    "explicacao": "**Fenton 2025** (slide 25). 2018 é a Cochrane (slide 40); 2021 é Koletzko; 2023 é a ESPGHAN.",
     "pergunta": "Ano das curvas de **Fenton** da 3ª geração citadas na aula",
     "resposta": "2025",
     "distratores": [
@@ -379,15 +355,12 @@
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
-      "pagina": [
-        25,
-        58
-      ]
+      "pagina": 25
     },
     "ambiguidade": null
   },
   {
-    "id": "N-P-020",
+    "id": "N-P-019",
     "modulo": "P6",
     "bloco": "P6-b5",
     "prioridade": "I",
@@ -403,74 +376,6 @@
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
       "pagina": 40
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "N-P-021",
-    "modulo": "P6",
-    "bloco": "P6-b3",
-    "prioridade": "E",
-    "explicacao": "**AAP 2026** (slide 38). 2022 é a OMS; 2023 é a ESPGHAN.",
-    "pergunta": "Ano do documento da **AAP** sobre leite humano e fortificantes citado na aula",
-    "resposta": "2026",
-    "distratores": [
-      "2018",
-      "2022",
-      "2023"
-    ],
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": 38
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "N-P-022",
-    "modulo": "P7",
-    "bloco": "P7-b1",
-    "prioridade": "I",
-    "explicacao": "**Primeiras 6 a 8 horas** (slide 46). “A cada 3–4 horas” é a frequência típica; D7 é marco de avaliação (slide 49); 24 horas aparece no slide 30, sobre o volume administrado.",
-    "pergunta": "**Apoio técnico à expressão de leite** após o parto: em quanto tempo?",
-    "resposta": "Primeiras 6–8 horas",
-    "distratores": [
-      "A cada 3–4 horas",
-      "Primeiras 24 horas",
-      "No D7"
-    ],
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": [
-        30,
-        46,
-        49
-      ]
-    },
-    "ambiguidade": null
-  },
-  {
-    "id": "N-P-023",
-    "modulo": "P7",
-    "bloco": "P7-b1",
-    "prioridade": "I",
-    "explicacao": "**Tipicamente a cada 3–4 horas** (slide 46). 6–8 horas é o prazo para o início; 24 horas (slide 30) e D7/D14/D28 (slide 49) aparecem em outros slides, sem relação com a frequência.",
-    "pergunta": "**Frequência típica** da expressão de leite, com individualização",
-    "resposta": "A cada 3–4 horas",
-    "distratores": [
-      "Primeiras 6–8 horas",
-      "A cada 24 horas",
-      "D7, D14 e D28"
-    ],
-    "fonte": {
-      "tipo": "slide",
-      "arquivo": "TNP_Prematuro",
-      "pagina": [
-        30,
-        46,
-        49
-      ]
     },
     "ambiguidade": null
   }
