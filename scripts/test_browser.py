@@ -14,9 +14,9 @@ Uso:
 
 Variáveis de ambiente:
     NE_PUBLICO   diretório servido localmente (padrão: docs/)
-    NE_SUBPASTA  prefixo de caminho, para simular o GitHub Pages (ex.: /prova-nutricao-esportiva)
+    NE_SUBPASTA  prefixo de caminho, para simular o GitHub Pages (ex.: /prova-tn-pediatria)
     NE_BASE      endereço já publicado; quando definido, não sobe servidor local
-                  (ex.: NE_BASE=https://usuario.github.io/prova-nutricao-esportiva)
+                  (ex.: NE_BASE=https://usuario.github.io/prova-tn-pediatria)
 """
 
 from __future__ import annotations
@@ -34,7 +34,7 @@ from playwright.sync_api import Page, sync_playwright
 
 RAIZ = Path(__file__).resolve().parent.parent
 PUBLICO = Path(os.environ.get("NE_PUBLICO") or (RAIZ / "docs"))
-# Com NE_SUBPASTA=/prova-nutricao-esportiva o teste roda contra uma subpasta, como no GitHub Pages.
+# Com NE_SUBPASTA=/prova-tn-pediatria o teste roda contra uma subpasta, como no GitHub Pages.
 SUBPASTA = os.environ.get("NE_SUBPASTA", "")
 # Com NE_BASE o teste roda contra o site já publicado, sem servidor local.
 BASE_EXTERNA = os.environ.get("NE_BASE", "").rstrip("/")

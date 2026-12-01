@@ -6,7 +6,7 @@ import { cronometroDeEstudo } from "./clock.js";
 import { conteudo, cardsDoModulo } from "./content.js";
 import { contagemHoje } from "./srs.js";
 import { mostrarXP, configurarSom, anunciar } from "./ui.js";
-import { avaliarBadges } from "./conquistas.js";
+import { conferirConquistas } from "./conquistas.js";
 
 import * as hoje from "./screens/hoje.js";
 import * as trilha from "./screens/trilha.js";
@@ -77,7 +77,7 @@ async function desenhar() {
     const c = await conteudo();
     limparTela = (await tela.desenhar(main, { c, args })) || null;
     try {
-      avaliarBadges(c);
+      conferirConquistas(c);
     } catch {
       /* uma conquista que não pôde ser conferida não pode derrubar a tela */
     }

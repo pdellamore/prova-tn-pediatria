@@ -5,9 +5,12 @@ Confere, em todos os JSON de docs/data/:
   - IDs únicos em cada coleção e entre coleções;
   - toda questão com 5 alternativas e exatamente 1 correta;
   - justificativa e fonte preenchidas;
-  - toda fonte apontando para arquivo e página que existem em slides-texto/;
-  - além disso, que algum termo do item aparece na página citada, quando a
-    página tem texto extraído (as de imagem são listadas como "sem texto");
+  - toda fonte com `tipo` (slide, artigo ou exercicio) e apontando para arquivo
+    e página que existem em material-texto/ (a página é a do PDF, capa = 1);
+  - que algum termo do item aparece na página citada — se não aparece, é ERRO,
+    porque é assim que uma citação deslocada passa batida;
+  - página de imagem (sem texto extraído) só passa se o item trouxer
+    `confirmado_em_imagem: true`, e então sai como aviso para conferência;
   - nenhum campo obrigatório vazio;
   - referências cruzadas (módulo, ambiguidade, pré-teste, missões) resolvidas;
   - nenhuma alternativa com marcação de negrito, que entregaria o gabarito.
@@ -23,9 +26,10 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "docs" / "data"
-SLIDES = RAIZ / "slides-texto"
+MATERIAL = RAIZ / "material-texto"
 
-TRILHAS = ("avaliar", "treinar", "repor")
+TRILHAS = ("prematuro", "neuro", "fc", "figado")
+TIPOS_FONTE = ("slide", "artigo", "exercicio")
 TRILHAS_OU_NULO = TRILHAS + (None,)
 
 erros: list[str] = []
@@ -52,10 +56,10 @@ def ler(nome: str):
         return None
 
 
-def paginas_dos_slides() -> dict[str, dict[int, str]]:
-    """{arquivo: {pagina: texto}} a partir de slides-texto/*.txt."""
+def paginas_do_material() -> dict[str, dict[int, str]]:
+    """{arquivo: {pagina: texto}} a partir de material-texto/*.txt."""
     mapa: dict[str, dict[int, str]] = {}
-    for arq in sorted(SLIDES.glob("*.txt")):
+    for arq in sorted(MATERIAL.glob("*.txt")):
         bruto = arq.read_text(encoding="utf-8", errors="replace")
         partes = re.split(r"=== p(\d+) ===", bruto)
         mapa[arq.stem] = {
@@ -89,28 +93,35 @@ def termos(texto: str) -> set[str]:
     return saida
 
 
-def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str) -> None:
+def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado: bool = False) -> None:
+    """`confirmado`: o item declarou `confirmado_em_imagem` (alguém abriu o PDF e viu)."""
     if not isinstance(fonte, dict) or not fonte.get("arquivo") or not fonte.get("pagina"):
         erro(f"{rotulo}: fonte ausente ou incompleta")
         return
+    if fonte.get("tipo") not in TIPOS_FONTE:
+        erro(f"{rotulo}: fonte.tipo deve ser slide, artigo ou exercicio (veio {fonte.get('tipo')!r})")
     arquivo = fonte["arquivo"]
     pagina = fonte["pagina"]
     if arquivo not in paginas:
-        erro(f"{rotulo}: fonte aponta para '{arquivo}', que não existe em slides-texto/")
+        erro(f"{rotulo}: fonte aponta para '{arquivo}', que não existe em material-texto/")
         return
-    if pagina not in paginas[arquivo]:
-        erro(f"{rotulo}: {arquivo} não tem a página {pagina}")
+    if not isinstance(pagina, int) or isinstance(pagina, bool) or pagina not in paginas[arquivo]:
+        erro(f"{rotulo}: {arquivo} tem {len(paginas[arquivo])} páginas e a fonte cita a página {pagina!r}")
         return
     conteudo = paginas[arquivo][pagina].strip()
     if len(conteudo) < 15:
-        aviso(f"{rotulo}: {arquivo} p. {pagina} é slide de imagem (sem texto extraído) — confira no PDF")
+        if confirmado:
+            aviso(f"{rotulo}: {arquivo} p. {pagina} é página de imagem, confirmada à mão (confirmado_em_imagem)")
+        else:
+            erro(
+                f"{rotulo}: {arquivo} p. {pagina} é página de imagem (sem texto extraído); "
+                "abra o PDF e, se o item confere, marque 'confirmado_em_imagem': true"
+            )
         return
     da_pagina = termos(conteudo)
     do_item = termos(texto_do_item)
     if not (da_pagina & do_item):
-        aviso(
-            f"{rotulo}: nenhum termo em comum com {arquivo} p. {pagina} — confira se a página está certa"
-        )
+        erro(f"{rotulo}: nenhum termo em comum com {arquivo} p. {pagina} — a página citada provavelmente está errada")
 
 
 def vazio(v) -> bool:
@@ -118,9 +129,9 @@ def vazio(v) -> bool:
 
 
 def main() -> int:
-    paginas = paginas_dos_slides()
+    paginas = paginas_do_material()
     if not paginas:
-        erro("slides-texto/ está vazio: sem como conferir as fontes")
+        erro("material-texto/ está vazio: sem como conferir as fontes")
 
     modulos = ler("modulos.json") or []
     cronograma = ler("cronograma.json") or []
@@ -155,7 +166,7 @@ def main() -> int:
         if m.get("prioridade") not in ("E", "I", "C"):
             erro(f"{rot}: prioridade deve ser E, I ou C")
         if m.get("trilha") not in TRILHAS:
-            erro(f"{rot}: trilha deve ser avaliar, treinar ou repor")
+            erro(f"{rot}: trilha deve ser prematuro, neuro, fc ou figado")
         if not m.get("disponivel") and vazio(m.get("chega")):
             erro(f"{rot}: módulo indisponível precisa do campo 'chega'")
 
@@ -167,7 +178,7 @@ def main() -> int:
             if vazio(a.get(campo)):
                 erro(f"{rot}: campo '{campo}' vazio")
         for f in a.get("fontes", []):
-            checar_fonte(rot, f, paginas, a.get("resumo", "") + " " + " ".join(a.get("lados", [])))
+            checar_fonte(rot, f, paginas, a.get("resumo", "") + " " + " ".join(a.get("lados", [])), bool(f.get("confirmado_em_imagem") or a.get("confirmado_em_imagem")))
 
     ids_chefao = {x["id"] for x in chefoes}
     ids_badge = {b["id"] for b in badges}
@@ -178,7 +189,7 @@ def main() -> int:
             if vazio(x.get(campo)):
                 erro(f"{rot}: campo '{campo}' vazio")
         if x.get("trilha") not in TRILHAS_OU_NULO:
-            erro(f"{rot}: trilha deve ser avaliar, treinar, repor ou null")
+            erro(f"{rot}: trilha deve ser prematuro, neuro, fc, figado ou null")
         if not isinstance(x.get("questoes"), int) or x["questoes"] < 1:
             erro(f"{rot}: 'questoes' deve ser um inteiro positivo")
 
@@ -215,7 +226,7 @@ def main() -> int:
             erro(f"{rot}: prioridade deve ser E, I ou C")
         if f.get("ambiguidade") and f["ambiguidade"] not in ids_amb:
             erro(f"{rot}: ambiguidade '{f['ambiguidade']}' não existe")
-        checar_fonte(rot, f.get("fonte"), paginas, f"{f.get('frente','')} {f.get('verso','')}")
+        checar_fonte(rot, f.get("fonte"), paginas, f"{f.get('frente','')} {f.get('verso','')}", bool(f.get("confirmado_em_imagem")))
 
     # ── questões ──
     for q in questoes:
@@ -267,7 +278,7 @@ def main() -> int:
 
         if q.get("ambiguidade") and q["ambiguidade"] not in ids_amb:
             erro(f"{rot}: ambiguidade '{q['ambiguidade']}' não existe")
-        checar_fonte(rot, q.get("fonte"), paginas, f"{q.get('enunciado','')} {q.get('justificativa','')}")
+        checar_fonte(rot, q.get("fonte"), paginas, f"{q.get('enunciado','')} {q.get('justificativa','')}", bool(q.get("confirmado_em_imagem")))
 
     # ── lições ──
     ids_bloco: set[str] = set()
@@ -316,9 +327,9 @@ def main() -> int:
                     if "**" in a:
                         erro(f"{rot}: alternativa {'ABCDE'[i]} da checagem tem negrito, o que entrega o gabarito")
                 if ch.get("fonte"):
-                    checar_fonte(f"{rot}.checagem", ch["fonte"], paginas, ch.get("justificativa", ""))
+                    checar_fonte(f"{rot}.checagem", ch["fonte"], paginas, ch.get("justificativa", ""), bool(ch.get("confirmado_em_imagem")))
             texto = " ".join(b.get("pontos", [])) + " " + " ".join(b.get("cuidado", []) or [])
-            checar_fonte(rot, b.get("fonte"), paginas, texto)
+            checar_fonte(rot, b.get("fonte"), paginas, texto, bool(b.get("confirmado_em_imagem")))
 
     # ── mini-jogos ──
     for a in vf:
@@ -337,7 +348,7 @@ def main() -> int:
             erro(f"{rot}: a afirmação tem negrito, o que destaca a parte decisiva e entrega a resposta")
         if a.get("ambiguidade") and a["ambiguidade"] not in ids_amb:
             erro(f"{rot}: ambiguidade '{a['ambiguidade']}' não existe")
-        checar_fonte(rot, a.get("fonte"), paginas, f"{a.get('afirmacao','')} {a.get('explicacao','')}")
+        checar_fonte(rot, a.get("fonte"), paginas, f"{a.get('afirmacao','')} {a.get('explicacao','')}", bool(a.get("confirmado_em_imagem")))
     verdadeiras = sum(1 for a in vf if a.get("verdadeiro"))
     if vf and not 0.35 <= verdadeiras / len(vf) <= 0.65:
         aviso(
@@ -367,7 +378,7 @@ def main() -> int:
                 erro(f"{rot}: distrator vazio")
         if n.get("ambiguidade") and n["ambiguidade"] not in ids_amb:
             erro(f"{rot}: ambiguidade '{n['ambiguidade']}' não existe")
-        checar_fonte(rot, n.get("fonte"), paginas, f"{n.get('pergunta','')} {n.get('explicacao','')}")
+        checar_fonte(rot, n.get("fonte"), paginas, f"{n.get('pergunta','')} {n.get('explicacao','')}", bool(n.get("confirmado_em_imagem")))
 
     for t in ligar:
         rot = f"ligar.json[{t.get('id','?')}]"
@@ -376,7 +387,7 @@ def main() -> int:
             if vazio(t.get(campo)):
                 erro(f"{rot}: campo '{campo}' vazio")
         if t.get("trilha") not in TRILHAS:
-            erro(f"{rot}: trilha deve ser avaliar, treinar ou repor")
+            erro(f"{rot}: trilha deve ser prematuro, neuro, fc ou figado")
         pares = t.get("pares") or []
         if len(pares) < 4:
             erro(f"{rot}: só {len(pares)} pares — a tabela fica fácil demais com menos de 4")
@@ -387,7 +398,7 @@ def main() -> int:
                 erro(f"{rot}: há item vazio na coluna da {lado}")
             if len(set(lista)) != len(lista):
                 erro(f"{rot}: a coluna da {lado} tem itens repetidos — ficaria sem par único")
-        checar_fonte(rot, t.get("fonte"), paginas, t.get("titulo", "") + " " + (t.get("nota") or ""))
+        checar_fonte(rot, t.get("fonte"), paginas, t.get("titulo", "") + " " + (t.get("nota") or ""), bool(t.get("confirmado_em_imagem")))
 
     for x in casos:
         rot = f"casos.json[{x.get('id','?')}]"
@@ -396,7 +407,7 @@ def main() -> int:
             if vazio(x.get(campo)):
                 erro(f"{rot}: campo '{campo}' vazio")
         if x.get("trilha") not in TRILHAS:
-            erro(f"{rot}: trilha deve ser avaliar, treinar ou repor")
+            erro(f"{rot}: trilha deve ser prematuro, neuro, fc ou figado")
         if x.get("modulo") not in ids_modulo:
             erro(f"{rot}: módulo '{x.get('modulo')}' não existe")
         for k, passo in enumerate(x.get("passos") or []):
@@ -415,7 +426,7 @@ def main() -> int:
                     erro(f"{rotp}: opção {i + 1} tem negrito, o que entrega o gabarito")
             if not isinstance(passo.get("correta"), int) or not 0 <= passo["correta"] < len(ops):
                 erro(f"{rotp}: campo 'correta' fora da faixa das opções")
-        checar_fonte(rot, x.get("fonte"), paginas, f"{x.get('abertura','')} {x.get('fecho','')}")
+        checar_fonte(rot, x.get("fonte"), paginas, f"{x.get('abertura','')} {x.get('fecho','')}", bool(x.get("confirmado_em_imagem")))
 
     # ── cronograma ──
     ids_missao: set[str] = set()
@@ -427,7 +438,7 @@ def main() -> int:
         if not isinstance(d.get("offset"), int) or d["offset"] > 0:
             erro(f"{rot0}: 'offset' deve ser um inteiro ≤ 0 (dias antes da prova)")
         if d.get("trilha") not in TRILHAS_OU_NULO:
-            erro(f"{rot0}: trilha deve ser avaliar, treinar, repor ou null")
+            erro(f"{rot0}: trilha deve ser prematuro, neuro, fc, figado ou null")
         for mid in d.get("modulos", []):
             if mid not in ids_modulo:
                 erro(f"{rot0}: módulo '{mid}' não existe")

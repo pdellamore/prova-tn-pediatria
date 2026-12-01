@@ -14,25 +14,25 @@ const JOGOS = {
     id: "vf",
     nome: "Pegadinha ou não?",
     chamada: "Afirmações tiradas do “Cuidado na prova”. Verdadeiro ou falso, contra o relógio.",
-    cor: "treinar",
+    cor: "neuro",
   },
   numero: {
     id: "numero",
     nome: "Qual é o número?",
     chamada: "g/kg, mg/kg, mL/kg, MET e %. As alternativas erradas são números que existem em outro lugar dos slides.",
-    cor: "avaliar",
+    cor: "prematuro",
   },
   ligar: {
     id: "ligar",
     nome: "Ligar colunas",
     chamada: "As tabelas comparativas, embaralhadas. Toque de um lado e depois do outro.",
-    cor: "repor",
+    cor: "fc",
   },
   caso: {
     id: "caso",
     nome: "Monte o caso",
     chamada: "Casos curtos, só com dados dos slides, decididos passo a passo.",
-    cor: "treinar",
+    cor: "figado",
   },
 };
 

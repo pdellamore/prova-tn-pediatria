@@ -7,7 +7,7 @@ import { darBadge, streak } from "./xp.js";
 import { listaDeErros } from "./screens/questoes.js";
 import { TRILHAS } from "./config.js";
 
-export function avaliarBadges(c) {
+export function conferirConquistas(c) {
   const e = ler();
   const concluidas = Object.values(e.licoes || {}).filter((l) => l && l.concluida);
 

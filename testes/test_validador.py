@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Testa o validador de conteúdo contra fixtures mínimas.
+Roda sem pytest: python3 testes/test_validador.py"""
+import importlib.util
+import json
+import pathlib
+import sys
+import tempfile
+
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+
+spec = importlib.util.spec_from_file_location("validate_content", RAIZ / "scripts" / "validate_content.py")
+vc = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(vc)
+
+PAGINA_TEXTO = "O leite materno fortificado oferece proteína suficiente para o prematuro extremo."
+COLECOES = ("modulos", "cronograma", "flashcards", "questoes", "ambiguidades",
+            "badges", "chefoes", "vf", "numeros", "ligar", "casos")
+
+
+def fonte_ok(**mudar):
+    f = {"tipo": "slide", "arquivo": "TNP_Teste", "pagina": 1}
+    f.update(mudar)
+    return f
+
+
+def cartao(fonte, **extra):
+    c = {"id": "F1", "modulo": "M1", "tipo": "conceito", "prioridade": "E",
+         "frente": "Qual proteína no leite fortificado do prematuro?",
+         "verso": "O leite materno fortificado oferece proteína suficiente.", "fonte": fonte}
+    c.update(extra)
+    return c
+
+
+def rodar(flashcards, paginas=None, trilha="prematuro"):
+    """Roda o validador numa pasta temporária; devolve (erros, avisos)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = pathlib.Path(tmp)
+        (tmp / "data").mkdir()
+        (tmp / "material").mkdir()
+        for nome in COLECOES:
+            (tmp / "data" / f"{nome}.json").write_text("[]", encoding="utf-8")
+        modulo = {"id": "M1", "trilha": trilha, "titulo": "T", "prioridade": "E",
+                  "duracao_min": 5, "disponivel": False, "chega": "depois"}
+        (tmp / "data" / "modulos.json").write_text(json.dumps([modulo]), encoding="utf-8")
+        (tmp / "data" / "flashcards.json").write_text(json.dumps(flashcards), encoding="utf-8")
+        if paginas is None:
+            paginas = {1: PAGINA_TEXTO, 2: "", 3: "Outro assunto totalmente distinto: mitocôndria, ribossomo."}
+        corpo = "".join(f"=== p{n} ===\n{t}\n" for n, t in paginas.items())
+        (tmp / "material" / "TNP_Teste.txt").write_text(corpo, encoding="utf-8")
+        vc.DADOS = tmp / "data"
+        vc.MATERIAL = tmp / "material"
+        vc.erros.clear()
+        vc.avisos.clear()
+        import io, contextlib
+        with contextlib.redirect_stdout(io.StringIO()):
+            vc.main()
+        return list(vc.erros), list(vc.avisos)
+
+
+def tem(lista, trecho):
+    return any(trecho in x for x in lista)
+
+
+falhas = []
+
+
+def conferir(nome, cond):
+    print(("ok   " if cond else "FALHA"), nome)
+    if not cond:
+        falhas.append(nome)
+
+
+# Caso base: tudo certo, sem erro.
+e, a = rodar([cartao(fonte_ok())])
+conferir("fonte correta não gera erro", e == [])
+
+# fonte sem tipo
+f = fonte_ok(); del f["tipo"]
+e, _ = rodar([cartao(f)])
+conferir("erro: fonte sem tipo", tem(e, "fonte.tipo"))
+
+# tipo fora de slide|artigo|exercicio
+e, _ = rodar([cartao(fonte_ok(tipo="video"))])
+conferir("erro: tipo inválido", tem(e, "fonte.tipo"))
+for t in ("slide", "artigo", "exercicio"):
+    e, _ = rodar([cartao(fonte_ok(tipo=t))])
+    conferir(f"tipo '{t}' é aceito", not tem(e, "fonte.tipo"))
+
+# trilha fora das quatro
+conferir("trilhas aceitas são prematuro, neuro, fc, figado",
+         vc.TRILHAS == ("prematuro", "neuro", "fc", "figado"))
+for ruim in ("avaliar", "esporte"):
+    e, _ = rodar([cartao(fonte_ok())], trilha=ruim)
+    conferir(f"erro: trilha '{ruim}' no módulo", tem(e, "trilha"))
+for boa in ("prematuro", "neuro", "fc", "figado"):
+    e, _ = rodar([cartao(fonte_ok())], trilha=boa)
+    conferir(f"trilha '{boa}' é aceita", not tem(e, "trilha"))
+
+# página maior que o arquivo
+e, _ = rodar([cartao(fonte_ok(pagina=99))])
+conferir("erro: página maior que o número de páginas", tem(e, "99"))
+
+# nenhum termo na página citada: erro, não aviso
+e, a = rodar([cartao(fonte_ok(pagina=3))])
+conferir("erro: nenhum termo do item na página citada", tem(e, "nenhum termo"))
+conferir("e não só aviso", not tem(a, "nenhum termo"))
+
+# página de imagem sem confirmação: erro
+e, a = rodar([cartao(fonte_ok(pagina=2))])
+conferir("erro: página de imagem sem confirmado_em_imagem", tem(e, "confirmado_em_imagem"))
+
+# página de imagem confirmada: só aviso
+e, a = rodar([cartao(fonte_ok(pagina=2), confirmado_em_imagem=True)])
+conferir("página de imagem confirmada não gera erro", e == [])
+conferir("página de imagem confirmada gera aviso", tem(a, "imagem"))
+
+# a marca não perdoa termo ausente em página com texto
+e, _ = rodar([cartao(fonte_ok(pagina=3), confirmado_em_imagem=True)])
+conferir("confirmado_em_imagem não perdoa página com texto sem o termo", tem(e, "nenhum termo"))
+
+print()
+if falhas:
+    print(f"{len(falhas)} falha(s)")
+    sys.exit(1)
+print("todos passaram")

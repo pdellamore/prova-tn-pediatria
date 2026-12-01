@@ -19,7 +19,11 @@ export function selo(p) {
 
 export function fonteTxt(f) {
   if (!f) return "";
-  return `${f.arquivo} · slide ${f.pagina}`;
+  // A página é sempre a do PDF (capa = 1), não o número impresso no slide.
+  if (f.tipo === "exercicio") return `${f.arquivo} · exercício`;
+  if (f.tipo === "artigo") return `${f.arquivo} · artigo p. ${f.pagina}`;
+  if (f.tipo === "slide") return `${f.arquivo} · slide ${f.pagina}`;
+  return `${f.arquivo} · p. ${f.pagina}`;
 }
 
 export function caixaFonte(f) {

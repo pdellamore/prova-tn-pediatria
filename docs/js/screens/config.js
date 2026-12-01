@@ -103,7 +103,7 @@ export async function desenhar(raiz) {
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `progresso-nutricao-esportiva-${new Date().toISOString().slice(0, 10)}.json`;
+      a.download = `progresso-crescer-${new Date().toISOString().slice(0, 10)}.json`;
       a.click();
       setTimeout(() => URL.revokeObjectURL(url), 2000);
       mudar((st) => {
@@ -128,6 +128,14 @@ export async function desenhar(raiz) {
 
   raiz.querySelector("#salvar-data").addEventListener("click", () => {
     const valor = raiz.querySelector("#data-prova").value;
+    if (!valor) {
+      // Campo vazio num recurso opcional: quem apagou a data quer tirá-la, não errou.
+      limparDataDaProva();
+      anunciar("Data da prova retirada. O site volta ao percurso por tema.");
+      location.hash = "#/hoje";
+      location.reload();
+      return;
+    }
     if (!definirDataDaProva(valor)) {
       raiz.querySelector("#eco-data").textContent = "Data inválida — use o seletor do navegador.";
       return;
