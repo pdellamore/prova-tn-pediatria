@@ -1,0 +1,382 @@
+{
+  "id": "H4",
+  "titulo": "Terapia nutricional e as complicações",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "H4-b1",
+      "titulo": "Objetivos, necessidade energética e qual peso usar",
+      "prioridade": "E",
+      "pontos": [
+        "**Objetivos da terapia nutricional** (Hepatopatias p. 34): **prevenir ou tratar a desnutrição**; **favorecer a aceitação da dieta e melhorar o aproveitamento dos nutrientes**; **promover crescimento e desenvolvimento puberal adequado**; **melhorar a qualidade de vida**.",
+        "A **necessidade energética** depende do **gasto em repouso** (demanda metabólica), do **nível de atividade física** e do **grau de má digestão e absorção**, três fatores que o slide agrupa sob a **severidade da colestase e da cirrose** (p. 35).",
+        "**Ideal**: calorimetria indireta. **Alternativa**: equações da FAO/OMS, **monitorando a evolução** do paciente (p. 35).",
+        "**Necessidade calórica**: **130 a 180 kcal/kg** ou **120-150% do REE** (p. 35).",
+        "**Qual peso usar** (p. 36): **peso atual** se não há edema ou ascite; **peso mais recente anterior ao acúmulo de fluidos** (informado pelos pais); **peso ideal** (percentil 50 para a idade); **peso usual** (para adolescentes após a puberdade)."
+      ],
+      "cuidado": [
+        "O slide dá a energia em duas unidades (kcal/kg e % do REE) sem dizer como escolher; a p. 46 ainda parte de “130% da necessidade calórica para a idade”. Se cair na prova, siga a unidade que o enunciado citar."
+      ],
+      "apoio": null,
+      "ambiguidade": "figado-energia-unidades",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          34,
+          35,
+          36
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Segundo a p. 36, quando o peso atual pode ser usado?",
+        "alternativas": [
+          "Sempre, como padrão para qualquer paciente.",
+          "Quando não há edema nem ascite.",
+          "Só nos adolescentes após a puberdade.",
+          "Só quando a criança está abaixo do percentil 50."
+        ],
+        "correta": 1,
+        "justificativa": "O slide diz “peso atual se ausência de edema ou ascite”. O peso usual é o indicado para adolescentes após a puberdade, e o peso ideal é o percentil 50 para a idade.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 36
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H4-b2",
+      "titulo": "Distribuição de nutrientes",
+      "prioridade": "E",
+      "pontos": [
+        "A p. 37 repete a **necessidade calórica** (130 a 180 kcal/kg ou 120-150% do REE) e dá a distribuição dos nutrientes, na tabela abaixo (Hepatopatias p. 37).",
+        "A **proteína** vem em **três unidades** na mesma linha (% da RDA, % do VET e g/kg), e o slide não as converte uma na outra."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Nutriente (p. 37)",
+          "O que o slide dá"
+        ],
+        "linhas": [
+          [
+            "Lipídios",
+            "25-30, podendo atingir até 50% do VET"
+          ],
+          [
+            "Proteínas",
+            "130-150% da RDA ou 10-15% do VET ou 2,0-4,0 g/kg PA"
+          ],
+          [
+            "Carboidratos",
+            "40-60% do VET"
+          ],
+          [
+            "Vitaminas e minerais",
+            "100% da RDA"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Os lipídios aparecem como “25-30” sem o símbolo de porcentagem, que só vem em “até 50% VET”. E o “PA” de “g/kg PA” não é expandido no slide. Guarde os números como estão."
+      ],
+      "apoio": null,
+      "ambiguidade": "figado-proteina-unidades",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          37
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Como o slide expressa a necessidade de proteína na distribuição de nutrientes?",
+        "alternativas": [
+          "Apenas em g/kg de peso.",
+          "130-150% da RDA, ou 10-15% do VET, ou 2,0-4,0 g/kg PA.",
+          "Apenas em 10-15% do VET.",
+          "40-60% do VET."
+        ],
+        "correta": 1,
+        "justificativa": "A linha de proteínas dá as três expressões: 130-150% da RDA, 10-15% do VET e 2,0-4,0 g/kg PA. O 40-60% do VET é o dos carboidratos.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 37
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H4-b3",
+      "titulo": "Colestase: má absorção e o TCM",
+      "prioridade": "E",
+      "pontos": [
+        "Na **colestase**, o **distúrbio de excreção da bile** leva à **má absorção**. Os prejuízos listados (Hepatopatias p. 38): **perda de calorias (gorduras) pelas fezes**; **redução da absorção de vitaminas lipossolúveis**; **impacto no crescimento ósseo e na estatura**; **deficiência de ácidos graxos essenciais**.",
+        "**TCM** (triglicerídeo de cadeia média): formado por ácidos graxos de cadeia média, **cáprico, caprílico e capróico** (p. 39).",
+        "O TCM sofre ação das **lipases lingual e gástrica**, **não depende da bile** para a digestão e é **absorvido diretamente nos enterócitos**, indo ao **fígado pela circulação portal** (p. 39).",
+        "**Uso** (p. 40): fórmula com **30% de TCM e 70% de TCL**, com **aumento da proporção** se houver queda nas curvas de crescimento; como **alternativa ou em crianças mais velhas**, **suplementação de TCM de 1 a 2 mL/kg/dia**.",
+        "O TCM tem **menos calorias (8,3 kcal/g)** que o TCL (9 kcal/g) e **não deve ser a fonte de gordura primária** da dieta (p. 40)."
+      ],
+      "cuidado": [
+        "O slide dá a suplementação em mL/kg/dia e as calorias por grama, sem a densidade do TCM; por isso o suplemento em mL não vira kcal. A p. 46 escreve “(-30% lipídios)” para a fórmula do lactente e a p. 49 traz “TCM até 50% / TCL 50%”: proporções que o slide não concilia com o 30/70 da p. 40."
+      ],
+      "diagrama": "colestase-tcm-vitaminas",
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "O TCM não precisa de bile e entra pela porta. Apoio de memória; o slide não usa essa frase."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          38,
+          39,
+          40
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Qual é a proporção de TCM e TCL da fórmula que o slide recomenda na colestase?",
+        "alternativas": [
+          "70% de TCM e 30% de TCL.",
+          "50% de TCM e 50% de TCL.",
+          "30% de TCM e 70% de TCL.",
+          "100% de TCM."
+        ],
+        "correta": 2,
+        "justificativa": "O slide recomenda fórmula com 30% de TCM e 70% de TCL, e diz que o TCM não deve ser a fonte de gordura primária da dieta.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 40
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H4-b4",
+      "titulo": "Ácidos graxos essenciais, vitaminas lipossolúveis e minerais",
+      "prioridade": "E",
+      "pontos": [
+        "**Ácidos graxos essenciais (AGE)**: **pelo menos 10% do VET**; fontes: óleos de **soja, canola, milho**, **nozes** ou **peixe**, e **gemas de ovo** (Hepatopatias p. 41).",
+        "As **vitaminas lipossolúveis** estão na tabela abaixo (p. 42).",
+        "**Minerais**: ferro, zinco, cálcio, selênio e magnésio, **avaliados individualmente (RDA/idade)** (p. 42)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Vitamina (p. 42)",
+          "Dose no slide"
+        ],
+        "linhas": [
+          [
+            "A",
+            "5.000 UI (peso < 10 kg) ou 10.000 UI (peso > 10 kg)"
+          ],
+          [
+            "D",
+            "Colecalciferol (vit D3), dose 2 a 5.000 UI/dia"
+          ],
+          [
+            "E",
+            "15-25 UI/kg/dia"
+          ],
+          [
+            "K",
+            "2,5 a 5 mg/dia"
+          ]
+        ]
+      },
+      "cuidado": [
+        "A dose da vitamina D está escrita “2 a 5.000 UI/dia”, e o slide não diz se o início é 2.000 ou 2. A da vitamina A não traz “por dia” e deixa o peso de exatamente 10 kg sem faixa."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Só a vitamina E é dada por quilo (UI/kg/dia); as outras têm dose fixa ou por faixa de peso. Apoio de memória; o slide não usa essa frase."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          41,
+          42
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Qual dose de vitamina E o slide traz para a colestase?",
+        "alternativas": [
+          "5.000 UI ou 10.000 UI, conforme o peso.",
+          "2,5 a 5 mg/dia.",
+          "15-25 UI/kg/dia.",
+          "2 a 5.000 UI/dia."
+        ],
+        "correta": 2,
+        "justificativa": "A vitamina E é 15-25 UI/kg/dia. As doses de 5.000 e 10.000 UI são da vitamina A, 2,5 a 5 mg/dia é a da vitamina K e “2 a 5.000 UI/dia” é a da vitamina D.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 42
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H4-b5",
+      "titulo": "Ascite: sódio e líquidos",
+      "prioridade": "E",
+      "pontos": [
+        "Na **cirrose descompensada com ascite** (Hepatopatias p. 43): **restrição de sódio** nas **crianças mais velhas**, de **1-2 mEq/kg/dia**; **adolescentes**: **2.000 mg de Na/dia = 5 g de sal**.",
+        "**1 mEq = 23 mg de sódio** (p. 43). Pela conversão do slide, 1 a 2 mEq/kg/dia equivalem a 23 a 46 mg de sódio por kg por dia (conta nossa).",
+        "**Restrição de líquidos**: nos **casos graves de ascite refratária e não responsiva às demais intervenções** ou na **hiponatremia dilucional** (p. 43).",
+        "No rodapé do slide: **promover o aumento da natriurese com o uso de diuréticos** (p. 43)."
+      ],
+      "cuidado": [
+        "A frase final, com seta, está no rodapé do slide sem ligação visível a um dos dois itens (sódio ou líquidos). O slide não traz o volume de líquidos a oferecer."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          43
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Quanto vale 1 mEq de sódio, segundo a p. 43?",
+        "alternativas": [
+          "5 mg.",
+          "23 mg.",
+          "40 mg.",
+          "58 mg."
+        ],
+        "correta": 1,
+        "justificativa": "O slide traz 1 mEq = 23 mg de sódio, que serve para converter 1-2 mEq/kg/dia em mg.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 43
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H4-b6",
+      "titulo": "Encefalopatia hepática e a proteína",
+      "prioridade": "E",
+      "pontos": [
+        "O slide traz **30-40% dos pacientes pediátricos com cirrose** sob o título **encefalopatia hepática** (Hepatopatias p. 44).",
+        "**Restrição proteica (< 2 g/kg/dia)** **não é recomendada como tratamento padrão**: só em **casos graves**, e **não deve exceder 2-3 dias** (p. 44).",
+        "Na caixa da encefalopatia, o slide **mantém a recomendação de 2 a 4 g/kg/dia** (p. 44).",
+        "O uso de **BCAA** é **mais controverso na pediatria**, embora possa ser usado em crianças com EH concomitante ao tratamento farmacológico, quando disponível (p. 44)."
+      ],
+      "cuidado": [
+        "O slide não diz o que conta como caso grave nem qual oferta usar nesses dias. A frase “30-40% dos pacientes pediátricos com cirrose” fica sem verbo (o que acontece com eles?). Não complete."
+      ],
+      "apoio": null,
+      "ambiguidade": "figado-encefalopatia-proteina",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          44
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Segundo o slide, por quanto tempo, no máximo, pode durar a restrição proteica na encefalopatia hepática?",
+        "alternativas": [
+          "Até 1 semana.",
+          "Não deve exceder 2-3 dias.",
+          "Não deve exceder 2-3 semanas.",
+          "Até a resolução do quadro."
+        ],
+        "correta": 1,
+        "justificativa": "O slide diz que a restrição proteica, quando usada em casos graves, não deve exceder 2-3 dias.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 44
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H4-b7",
+      "titulo": "Glicemia e a escada das vias de alimentação",
+      "prioridade": "E",
+      "pontos": [
+        "**Hiper e hipoglicemia** (Hepatopatias p. 45): **ajustar a oferta e o perfil de carboidratos**; **aumentar a frequência das refeições**; **evitar jejum noturno prolongado** (SNO ou TNE complementar noturna podem ser usados); se os episódios de hipoglicemia forem **muito recorrentes**, pode-se iniciar **TNE contínua**.",
+        "As **vias de alimentação** (p. 46) formam uma escada de três degraus, na tabela abaixo. Em cada passagem o gatilho é o mesmo: **não tolerada por 2 a 4 semanas ou tendências de crescimento insuficientes**."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Degrau (p. 46)",
+          "O que o slide manda"
+        ],
+        "linhas": [
+          [
+            "1. Alimentação regular",
+            "Conforme a faixa etária, com 130% da necessidade calórica para a idade. Lactentes: aleitamento materno ordenhado; fórmula com TCM (-30% lipídios); menores volumes e maior frequência; monitoramento antropométrico. Crianças: aumentar a frequência das refeições; incluir lanche noturno ou SNO HCHP; monitoramento antropométrico"
+          ],
+          [
+            "2. TNE complementar",
+            "Em posição gástrica ou pós-pilórica se risco de aspiração (contínua ou noturna)"
+          ],
+          [
+            "3. Nutrição parenteral",
+            "Considerar hospitalização para início de nutrição parenteral; monitoramento antropométrico a cada 2 a 4 semanas"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide escreve “(-30% lipídios)” para a fórmula com TCM sem dizer se é um corte de 30% na gordura; compare com o 30% de TCM da p. 40. A sigla “SNO HCHP” não é expandida no slide."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          45,
+          46
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Qual é o gatilho do slide para passar de um degrau das vias de alimentação ao seguinte?",
+        "alternativas": [
+          "Não tolerada por 1 semana.",
+          "Perda de 5% do peso em um mês.",
+          "Não tolerada por 2 a 4 semanas ou tendências de crescimento insuficientes.",
+          "Albumina abaixo do normal."
+        ],
+        "correta": 2,
+        "justificativa": "Os três degraus usam a mesma frase: não tolerada por 2 a 4 semanas ou tendências de crescimento insuficientes.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 46
+        },
+        "confirmado_em_imagem": true
+      }
+    }
+  ],
+  "feynman": [
+    "Os quatro objetivos da TN (p. 34) e de que três fatores depende a necessidade energética (p. 35).",
+    "As duas formas de dar a necessidade calórica (kcal/kg e % do REE) e qual peso usar quando há edema ou ascite (p. 36).",
+    "A distribuição de nutrientes da p. 37, com as três unidades da proteína e o que o slide não converte.",
+    "Por que o TCM ajuda na colestase (lipases lingual e gástrica, sem bile, direto ao fígado) e os cuidados que o slide dá (30/70, não ser a fonte primária de gordura).",
+    "As quatro vitaminas lipossolúveis com a dose de cada uma e os ácidos graxos essenciais (pelo menos 10% do VET).",
+    "Ascite: sódio em mEq/kg/dia, o caso do adolescente, a conversão de 1 mEq e quando restringir líquidos.",
+    "Encefalopatia: restrição proteica só em casos graves e por 2-3 dias, e a recomendação de 2 a 4 g/kg/dia que o slide mantém.",
+    "A escada das vias de alimentação e o gatilho de 2 a 4 semanas; hipoglicemia: o que fazer com o jejum noturno."
+  ]
+}

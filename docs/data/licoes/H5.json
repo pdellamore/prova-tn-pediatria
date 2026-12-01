@@ -1,0 +1,240 @@
+{
+  "id": "H5",
+  "titulo": "Transplante hepático e o PELD",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "H5-b1",
+      "titulo": "Indicação do transplante e o perfil da coorte da Santa Casa",
+      "prioridade": "I",
+      "pontos": [
+        "O **transplante hepático** é indicado **após o reconhecimento da progressão da doença** para a qual **não se dispõe de outros meios eficazes de tratamento**; a **qualidade de vida** deve estar **comprometida o suficiente para compensar o risco de mortalidade** associado ao transplante (Hepatopatias p. 47).",
+        "Coorte retrospectiva de um programa pediátrico de doador vivo: transplantes entre **dez/2013 e dez/2023 na Santa Casa de Porto Alegre**, **N = 73** (maior parte pelo SUS) (p. 50).",
+        "Perfil: **53,4% meninos**; peso **12,13 kg**; estatura/idade **−1,17** (IQR −5,38 a 1,86); peso/idade **−1,65** (IQR −6,27 a 2,48); **56,2% por atresia de via biliar** (p. 50).",
+        "Transplantes por ano com doadores vivos (p. 51): 2013, 1; 2014, 3; 2015, 5; 2016, 6; 2017, 6; 2018, 4; 2019, 6; 2020, 7; 2021, 9; **2022, 14**; 2023, 12.",
+        "Perfil dos doadores (p. 51): **pai 34**, **mãe 20**, tio/tia 8, não aparentado 6, avós 3 e primos 2 (soma 73)."
+      ],
+      "cuidado": [
+        "Atresia: 44% no gráfico da p. 8 (causas de transplante em geral) e 56,2% na coorte da p. 50; fontes e amostras diferentes. O slide também não diz se os 12,13 kg são média ou mediana."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          47,
+          50,
+          51
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Na coorte da Santa Casa (p. 50), que proporção dos transplantes foi por atresia de via biliar?",
+        "alternativas": [
+          "44%.",
+          "53,4%.",
+          "56,2%.",
+          "20%."
+        ],
+        "correta": 2,
+        "justificativa": "A p. 50 diz 56,2% por atresia de via biliar. O 44% é do gráfico geral de causas de transplante (p. 8), o 53,4% é a proporção de meninos e o 20% é a fração de transplantes por doenças monogênicas.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 50
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H5-b2",
+      "titulo": "O escore PELD",
+      "prioridade": "I",
+      "pontos": [
+        "O **PELD** (*Pediatric Liver Disease Severity Score*) **estima o risco de mortalidade em três meses** das crianças (**< 12 anos**) com hepatopatia crônica **incluídas em lista de espera** para o transplante hepático (Hepatopatias p. 48).",
+        "**Componentes**: **bilirrubina total**, **INR**, **albumina**, **presença de retardo de crescimento** (déficit de peso/altura) e **idade (< 1 ano)** (p. 48).",
+        "O **déficit de crescimento** (*growth failure*) é um **componente direto do escore**, o que reforça a importância da **avaliação nutricional** em crianças com doença hepática crônica em fila de transplante (p. 48)."
+      ],
+      "cuidado": [
+        "O slide não dá a fórmula, os pesos de cada componente nem pontos de corte. Guarde a lista de cinco componentes e o papel do crescimento."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Três exames (bilirrubina, INR, albumina), um dado de crescimento (retardo) e um de idade (< 1 ano). Apoio de memória; o slide lista os cinco sem agrupar."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          48
+        ]
+      },
+      "checagem": {
+        "pergunta": "Qual componente do PELD liga o escore diretamente ao estado nutricional?",
+        "alternativas": [
+          "Bilirrubina total.",
+          "INR.",
+          "Presença de retardo de crescimento (déficit de peso/altura).",
+          "Idade menor de 1 ano."
+        ],
+        "correta": 2,
+        "justificativa": "O slide diz que o déficit de crescimento é um componente direto do escore, o que reforça a importância da avaliação nutricional. Bilirrubina e INR são laboratoriais, e a idade é um dado demográfico.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 48
+        }
+      }
+    },
+    {
+      "id": "H5-b3",
+      "titulo": "Intervenção pré-transplante",
+      "prioridade": "I",
+      "pontos": [
+        "**Intervenção pré-transplante** (Hepatopatias p. 49): **oferta calórica e proteica adequada** para atingir **CB e PCT > percentil 10**; **correção de deficiências de micronutrientes**; **rastreamento para sobrepeso/obesidade e HAS**. O slide lista também “complicações relacionadas à síndrome metabólica”, sem verbo.",
+        "A p. 49 traz ainda uma tabela em imagem, reproduzida abaixo."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Item (p. 49)",
+          "O que a tabela do slide dá"
+        ],
+        "linhas": [
+          [
+            "Calorias",
+            "130-200% da RDA"
+          ],
+          [
+            "Proteínas",
+            "2-4 g/kg/dia"
+          ],
+          [
+            "Gorduras",
+            "30% das calorias sob forma de gorduras; TCM até 50% / TCL 50%"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Esta tabela não concorda com outras páginas: calorias 130-200% da RDA (p. 49) × 130 a 180 kcal/kg ou 120-150% do REE (p. 37); gorduras 30% (p. 49) × 25-30%, até 50% do VET (p. 37); TCM até 50% / TCL 50% (p. 49) × 30% de TCM e 70% de TCL (p. 40). O slide não explica a diferença nem diz se a tabela vale só para a fase terminal. As proteínas coincidem com a p. 37 (2 a 4 g/kg)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          49
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Que meta de CB e PCT o slide fixa para a intervenção pré-transplante?",
+        "alternativas": [
+          "Acima do percentil 5.",
+          "Acima do percentil 10.",
+          "Acima do percentil 50.",
+          "Escore Z de −2."
+        ],
+        "correta": 1,
+        "justificativa": "A p. 49 manda atingir CB e PCT acima do percentil 10. O percentil 5 e o escore Z −2 são os cortes de desnutrição da p. 28.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 49
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H5-b4",
+      "titulo": "Pós-transplante imediato",
+      "prioridade": "I",
+      "pontos": [
+        "Pacientes ainda em **intubação orotraqueal**: **extubados assim que chegam à UTIP ou em até 48 horas** (Hepatopatias p. 52).",
+        "O requerimento **energético e proteico é elevado** (p. 52).",
+        "**Iniciar TNE o mais breve possível**: **< 24 h** após a presença de ruídos hidroaéreos (p. 52).",
+        "A **TNP** pode ser necessária **se não for possível iniciar TNE em 5 a 7 dias**; **posicionamentos mais antigos** traziam a indicação direta de TNP inicialmente (p. 52).",
+        "**Risco de síndrome de realimentação**: monitorar e corrigir **potássio, fósforo e magnésio**, com **progressão lenta em 4 a 7 dias** (p. 52)."
+      ],
+      "cuidado": [
+        "Há duas janelas parecidas: 5 a 7 dias (para considerar TNP) e 4 a 7 dias (progressão lenta, na realimentação). Não as troque."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          52
+        ]
+      },
+      "checagem": {
+        "pergunta": "Em que condição o slide admite TNP no pós-transplante imediato?",
+        "alternativas": [
+          "Sempre, de início, como indicam os posicionamentos atuais.",
+          "Se a TNE não puder ser iniciada em 24 horas.",
+          "Se não for possível iniciar TNE em 5 a 7 dias.",
+          "Se houver risco de síndrome de realimentação."
+        ],
+        "correta": 2,
+        "justificativa": "A TNP pode ser necessária se não for possível iniciar TNE em 5 a 7 dias. A indicação direta de TNP inicial é a dos posicionamentos mais antigos.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 52
+        }
+      }
+    },
+    {
+      "id": "H5-b5",
+      "titulo": "Imunossupressão e o risco metabólico tardio",
+      "prioridade": "I",
+      "pontos": [
+        "**Imunossupressão** (Hepatopatias p. 53): **balanço adequado** entre **evitar a rejeição** e os **efeitos adversos** dos fármacos; **adesão rigorosa** às medicações e às consultas; **prevenção de exposição a infecções** e **medo de rejeição do enxerto**.",
+        "A figura da p. 53 reúne efeitos da imunossupressão: hipertensão; infecções (preveníveis por vacina; VEB, CMV; sexualmente transmissíveis, para adolescentes); doença renal crônica; malignidade; intolerância à glicose/diabetes; síndrome de leucoencefalopatia posterior reversível (PRES); citopenias; alergias alimentares (com interrogação); anormalidades eletrolíticas.",
+        "“A inversão do risco pós-transplante” (p. 54): **26%** das crianças apresentam **sobrepeso ou obesidade cerca de 6 anos pós-Tx**, impulsionado pela imunossupressão; **5× risco maior de síndrome metabólica**; **hipertensão 44%**, **hipertrigliceridemia 39%**, **resistência à insulina 27%**.",
+        "**Doença óssea silenciosa**: **53%** dos pacientes têm **deficiência de vitamina D seis anos pós-Tx**; exige **monitoramento laboratorial a cada 3-6 meses nos 2 primeiros anos** (p. 54)."
+      ],
+      "cuidado": [
+        "O slide da p. 54 não diz com o que se compara o “5×” nem o denominador dos 44%, 39% e 27%; é um infográfico, sem tabela. A p. 53 traz “Alergias alimentares?” com interrogação, e o slide não explica."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          53,
+          54
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Cerca de quantos anos após o transplante, segundo a p. 54, 26% das crianças apresentam sobrepeso ou obesidade?",
+        "alternativas": [
+          "Cerca de 2 anos.",
+          "Cerca de 3 anos.",
+          "Cerca de 6 anos.",
+          "Cerca de 10 anos."
+        ],
+        "correta": 2,
+        "justificativa": "Segundo o slide do artigo de Liver Transplantation 2026, 26% das crianças apresentam sobrepeso ou obesidade cerca de 6 anos pós-Tx, impulsionado pela imunossupressão.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 54
+        },
+        "confirmado_em_imagem": true
+      }
+    }
+  ],
+  "feynman": [
+    "Quando o transplante é indicado (p. 47) e o que a coorte da Santa Casa mostra: N = 73, 56,2% por atresia, doadores mais frequentes (pai e mãe).",
+    "O que o PELD estima, em quem se aplica (< 12 anos, em lista de espera) e por que o crescimento é um componente direto.",
+    "A intervenção pré-transplante da p. 49 e as diferenças entre a tabela dessa página e as p. 37 e 40.",
+    "O pós-transplante imediato: extubação, TNE em menos de 24 h, TNP se não for possível em 5 a 7 dias e a janela de 4 a 7 dias na realimentação.",
+    "A inversão do risco pós-transplante: 26% com sobrepeso ou obesidade, os percentuais de hipertensão, hipertrigliceridemia e resistência à insulina, e a vitamina D aos seis anos."
+  ]
+}

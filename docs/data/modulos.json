@@ -164,7 +164,7 @@
     "trilha": "figado",
     "titulo": "Colestáticas e hepatocelulares; atresia de vias biliares",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 15,
     "disponivel": true
   },
   {
@@ -180,7 +180,7 @@
     "trilha": "figado",
     "titulo": "Impacto nutricional e avaliação",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 22,
     "disponivel": true
   },
   {
@@ -188,7 +188,7 @@
     "trilha": "figado",
     "titulo": "Terapia nutricional e as complicações",
     "prioridade": "E",
-    "duracao_min": 18,
+    "duracao_min": 25,
     "disponivel": true
   },
   {
@@ -196,7 +196,7 @@
     "trilha": "figado",
     "titulo": "Transplante hepático e o PELD",
     "prioridade": "I",
-    "duracao_min": 14,
+    "duracao_min": 18,
     "disponivel": true
   }
 ]
