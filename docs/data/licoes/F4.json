@@ -154,7 +154,7 @@
         ]
       },
       "cuidado": [
-        "Nas pp. 38 e 40 o índice é escrito como P/E; nas pp. 39 e 45, para menores de 2 anos, como P/C (peso para comprimento). O slide não diz se é o mesmo índice.",
+        "Nas pp. 38 e 40 o índice vem escrito de um jeito e na p. 39, de outro: veja o cuidado do bloco de antropometria (F4-b5).",
         "O slide não diz como classificar quem está entre os dois perfis. Se cair na prova, siga a diretriz ou o perfil que o enunciado citar."
       ],
       "apoio": null,
@@ -372,7 +372,7 @@
         "A conclusão escrita no slide 47: “**IMC > p50 não evita, mas minimiza queda na função pulmonar e aumenta a sobrevida**”."
       ],
       "cuidado": [
-        "Os gráficos dos slides 46 e 47 estão estratificados por categoria de peso para comprimento (legenda “WFL”) e por percentis da OMS e do CDC, e o texto do slide fala em IMC. O slide não explica a ligação entre as duas coisas."
+        "A legenda do gráfico da direita (sobrevida livre de transplante) diz “Stratified by WFL Category”, sigla que o slide não define, com curvas por percentil da OMS e do CDC; a frase do slide fala em IMC. O gráfico da esquerda (VEF1) traz só faixas de percentil (< 10, > 10-25, 25-50, > 50). O slide não explica a ligação entre a legenda e o IMC."
       ],
       "apoio": null,
       "ambiguidade": "fc-imc-wfl",
@@ -411,6 +411,6 @@
     "Os três critérios de desnutrição (< 10, < 3 e ESPEN/ESPGHAN abaixo do percentil 5 ou Z -2) e a regra de seguir o que o enunciado citar.",
     "O que se mede na antropometria e na composição corporal, e por que o IMC não basta.",
     "O que entra na anamnese, nos exames bioquímicos e no exame físico, com as vitaminas A, D, E e K 1 vez por ano.",
-    "A meta de P/C ou IMC/I acima do percentil 50 e o que o estudo de 5.333 pacientes mostra, com o cuidado sobre WFL e IMC."
+    "A meta de P/C ou IMC/I acima do percentil 50 e o que o estudo de 5.333 pacientes mostra, com o cuidado de que a legenda do gráfico de sobrevida usa uma sigla (WFL) que o slide não define, enquanto a frase fala em IMC."
   ]
 }

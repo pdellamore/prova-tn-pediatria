@@ -478,11 +478,11 @@
   },
   {
     "id": "fc-imc-wfl",
-    "titulo": "Fibrose cística: “IMC > p50” sobre um gráfico por peso para comprimento",
-    "resumo": "O slide 47 conclui que o IMC acima do percentil 50 minimiza a queda da função pulmonar e aumenta a sobrevida, mas os gráficos sob a frase são estratificados por categoria de peso para comprimento (WFL), com percentis da OMS e do CDC. Só se vê na imagem.",
+    "titulo": "Fibrose cística: “IMC > p50” sobre um gráfico com a legenda “WFL”",
+    "resumo": "O slide 47 conclui que o IMC acima do percentil 50 minimiza a queda da função pulmonar e aumenta a sobrevida, mas a legenda do gráfico de sobrevida diz “Stratified by WFL Category”, sigla que o slide não define, com curvas por percentil da OMS e do CDC. Só se vê na imagem.",
     "lados": [
       "**O texto do slide**: “IMC > p50 não evita, mas minimiza queda na função pulmonar e aumenta a sobrevida” (FC p. 47).",
-      "**A legenda dos gráficos**: “Stratified by WFL Category”, com as curvas “<50th %ile WHO and CDC”, “>50th %ile WHO not CDC” e “>50th %ile WHO and CDC”, em 5.333 pacientes nascidos entre 1990 e 1994 (FC p. 46 e p. 47, na imagem)."
+      "**A legenda do gráfico da direita (sobrevida livre de transplante)**: “Stratified by WFL Category”, com as curvas “<50th %ile WHO and CDC”, “>50th %ile WHO not CDC” e “>50th %ile WHO and CDC”, em 5.333 pacientes nascidos entre 1990 e 1994 (FC p. 46 e p. 47, na imagem). O gráfico da esquerda (VEF1) traz só faixas de percentil, sem WFL, OMS ou CDC."
     ],
     "fontes": [
       {
@@ -498,7 +498,7 @@
         "confirmado_em_imagem": true
       }
     ],
-    "nota": "O slide não explica como o IMC e o peso para comprimento se relacionam nesse estudo. Se cair na prova, use a frase do slide (IMC > p50) e não vá além dela."
+    "nota": "O slide não define a sigla WFL nem explica como ela se relaciona com o IMC. Se cair na prova, use a frase do slide (IMC > p50) e não vá além dela."
   },
   {
     "id": "fc-pe-pc",

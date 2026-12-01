@@ -86,6 +86,7 @@
           50
         ]
       },
+      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Qual é a faixa de carboidratos que o slide dá em % do VET?",
         "alternativas": [
