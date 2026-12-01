@@ -1,7 +1,10 @@
 {
   "id": "N3",
   "titulo": "Deglutição e trato gastrointestinal",
-  "preteste": [],
+  "preteste": [
+    "Q-N3-01",
+    "Q-N3-02"
+  ],
   "blocos": [
     {
       "id": "N3-b1",

@@ -1,7 +1,10 @@
 {
   "id": "N4",
   "titulo": "Avaliar: antropometria, estatura estimada e curvas de Day",
-  "preteste": [],
+  "preteste": [
+    "Q-N4-01",
+    "Q-N4-02"
+  ],
   "blocos": [
     {
       "id": "N4-b1",

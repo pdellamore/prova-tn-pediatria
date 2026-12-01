@@ -1,7 +1,10 @@
 {
   "id": "N1",
   "titulo": "O espectro neurológico e os quatro eixos de risco",
-  "preteste": [],
+  "preteste": [
+    "Q-N1-01",
+    "Q-N1-03"
+  ],
   "blocos": [
     {
       "id": "N1-b1",

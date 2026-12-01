@@ -1,7 +1,10 @@
 {
   "id": "N6",
   "titulo": "Escolha da via e condutas",
-  "preteste": [],
+  "preteste": [
+    "Q-N6-01",
+    "Q-N6-02"
+  ],
   "blocos": [
     {
       "id": "N6-b1",

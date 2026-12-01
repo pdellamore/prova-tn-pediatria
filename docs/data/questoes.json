@@ -1602,5 +1602,1553 @@
       "pagina": 53
     },
     "ambiguidade": null
+  },
+  {
+    "id": "Q-N1-01",
+    "modulo": "N1",
+    "bloco": "N1-b1",
+    "tema": "neuro",
+    "subtema": "Espectro de condições",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Qual das condições o slide do espectro lista entre as doenças neuromusculares?",
+    "alternativas": [
+      "Atrofia muscular espinhal (AME)",
+      "Síndrome de Rett",
+      "Síndrome de Lennox–Gastaut",
+      "Doenças de depósito lisossômico",
+      "Epilepsia farmacorresistente"
+    ],
+    "correta": 0,
+    "justificativa": "O slide coloca nas doenças neuromusculares a **atrofia muscular espinhal (AME)**, a distrofia muscular de Duchenne, as miopatias congênitas e as neuropatias hereditárias (Neuropediatria, p. 4).",
+    "porque_erradas": {
+      "1": "É do grupo das doenças genéticas/neurodegenerativas.",
+      "2": "É do grupo das epilepsias.",
+      "3": "São do grupo das doenças genéticas/neurodegenerativas.",
+      "4": "É do grupo das epilepsias."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N1-02",
+    "modulo": "N1",
+    "bloco": "N1-b1",
+    "tema": "neuro",
+    "subtema": "Espectro de condições",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Segundo a nota de escopo do slide do espectro, os exemplos foram escolhidos pelo impacto potencial sobre quais aspectos?",
+    "alternativas": [
+      "Ingestão, crescimento, imunidade e composição corporal",
+      "Ingestão, desenvolvimento neuropsicomotor, metabolismo e composição corporal",
+      "Ingestão, crescimento, metabolismo e composição corporal",
+      "Ingestão, crescimento, metabolismo e função renal",
+      "Gasto energético, deglutição, metabolismo e composição corporal"
+    ],
+    "correta": 2,
+    "justificativa": "A nota de escopo diz que os exemplos foram selecionados pelo impacto potencial sobre **ingestão, crescimento, metabolismo e composição corporal** (Neuropediatria, p. 4).",
+    "porque_erradas": {
+      "0": "O slide cita metabolismo, não imunidade.",
+      "1": "O slide cita crescimento, não desenvolvimento neuropsicomotor.",
+      "3": "O slide cita composição corporal, não função renal.",
+      "4": "O slide cita ingestão e crescimento, não gasto energético e deglutição."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N1-03",
+    "modulo": "N1",
+    "bloco": "N1-b3",
+    "tema": "neuro",
+    "subtema": "Papel do nutricionista",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Qual é a mensagem-chave do slide sobre o cuidado nutricional da criança com condição neurológica?",
+    "alternativas": [
+      "Pontual, padronizado e centrado na doença neurológica de base",
+      "Longitudinal, padronizado e centrado no diagnóstico neurológico",
+      "Pontual, individualizado e centrado no nutricionista e na equipe",
+      "Individualizado e longitudinal, mas centrado na equipe multiprofissional",
+      "Longitudinal, individualizado e centrado na criança e na família"
+    ],
+    "correta": 4,
+    "justificativa": "A mensagem-chave: o cuidado nutricional é **longitudinal, individualizado e centrado na criança e na família** (Neuropediatria, p. 5).",
+    "porque_erradas": {
+      "0": "É o oposto do slide: o cuidado é longitudinal e individualizado.",
+      "1": "O slide diz individualizado, e o centro do cuidado é a criança e a família.",
+      "2": "O cuidado é longitudinal, e o centro é a criança e a família.",
+      "3": "A equipe constrói a terapia, mas o slide centra o cuidado na criança e na família."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N2-01",
+    "modulo": "N2",
+    "bloco": "N2-b1",
+    "tema": "neuro",
+    "subtema": "Definição de PC",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Como a aula de PC define a paralisia cerebral?",
+    "alternativas": [
+      "Grupo progressivo e imutável de síndromes motoras por lesão cerebral precoce",
+      "Grupo não progressivo, mas geralmente mutável, de síndromes motoras por lesão cerebral precoce",
+      "Grupo não progressivo e imutável de síndromes motoras por lesão cerebral precoce",
+      "Grupo progressivo, mas geralmente mutável, de síndromes motoras por lesão cerebral precoce",
+      "Grupo não progressivo, mas geralmente mutável, de síndromes cognitivas por lesão cerebral tardia"
+    ],
+    "correta": 1,
+    "justificativa": "Definição (Barbosa et al., 2013): expressão ampla que abriga um grupo **não progressivo, mas geralmente mutável**, de síndromes motoras, secundárias a lesão ou anormalidades do cérebro nos estágios precoces do desenvolvimento (aula de PC, p. 13).",
+    "porque_erradas": {
+      "0": "Não é progressivo nem imutável: o slide diz não progressivo e geralmente mutável.",
+      "2": "O slide diz “geralmente mutável”; “não progressiva” não é “imutável”.",
+      "3": "A definição é de um grupo não progressivo.",
+      "4": "São síndromes motoras, com lesão ou anormalidade nos estágios precoces do desenvolvimento."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 13
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N2-02",
+    "modulo": "N2",
+    "bloco": "N2-b2",
+    "tema": "neuro",
+    "subtema": "Etiologia por momento",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual dos fatores o slide de etiologia da PC lista no momento perinatal?",
+    "alternativas": [
+      "Toxoplasmose",
+      "Drogas",
+      "Traumatismos cranianos por violência ou acidente",
+      "Icterícia",
+      "Herpes"
+    ],
+    "correta": 3,
+    "justificativa": "No perinatal o slide lista anoxia perinatal, traumatismos cranianos durante o parto, **icterícia**, infecções e prematuridade (aula de PC, p. 15).",
+    "porque_erradas": {
+      "0": "Está no pré-natal, junto com herpes, citomegalovírus, sífilis, álcool e drogas.",
+      "1": "Está no pré-natal.",
+      "2": "Está no pós-natal; no perinatal entram os traumatismos cranianos durante o parto.",
+      "4": "Está no pré-natal."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 15
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N2-03",
+    "modulo": "N2",
+    "bloco": "N2-b2",
+    "tema": "neuro",
+    "subtema": "Etiologia por momento",
+    "prioridade": "I",
+    "dificuldade": 3,
+    "preteste": false,
+    "enunciado": "Em qual coluna do quadro de etiologia por momento aparece a asfixia?",
+    "alternativas": [
+      "Pré-natal",
+      "Perinatal",
+      "Nas três colunas",
+      "Pós-natal",
+      "Em nenhuma: o quadro não cita asfixia"
+    ],
+    "correta": 3,
+    "justificativa": "No quadro por momento, a **asfixia** está no pós-natal (a anoxia, no perinatal). Na lista da p. 14, “asfixia neonatal” aparece sem separar por momento (aula de PC, p. 15).",
+    "porque_erradas": {
+      "0": "O pré-natal lista herpes, citomegalovírus, sífilis, toxoplasmose, álcool e drogas.",
+      "1": "No perinatal o slide escreve anoxia perinatal, não asfixia.",
+      "2": "Aparece só em uma coluna.",
+      "4": "O quadro cita asfixia no pós-natal."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 15
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N2-04",
+    "modulo": "N2",
+    "bloco": "N2-b3",
+    "tema": "neuro",
+    "subtema": "Classificação",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual é a ordem das caixas do slide de classificação da PC?",
+    "alternativas": [
+      "Momento e local da lesão, etiologia, sintomas, disfunção topográfica, síndromes motoras ou função motora",
+      "Etiologia, momento e local da lesão, sintomas, síndromes motoras ou função motora, disfunção topográfica",
+      "Sintomas, momento e local da lesão, etiologia, disfunção topográfica, síndromes motoras ou função motora",
+      "Momento e local da lesão, sintomas, etiologia, síndromes motoras ou função motora, disfunção topográfica",
+      "Momento e local da lesão, etiologia, disfunção topográfica, sintomas, síndromes motoras ou função motora"
+    ],
+    "correta": 0,
+    "justificativa": "O slide encadeia: **momento e local da lesão → etiologia → sintomas → disfunção topográfica → síndromes motoras ou função motora** (aula de PC, p. 17).",
+    "porque_erradas": {
+      "1": "A primeira caixa é o momento e o local da lesão, e a última, as síndromes motoras ou a função motora.",
+      "2": "O slide parte do momento e do local da lesão, não dos sintomas.",
+      "3": "Etiologia vem antes de sintomas, e a disfunção topográfica vem antes da última caixa.",
+      "4": "Os sintomas vêm antes da disfunção topográfica."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 17
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N2-05",
+    "modulo": "N2",
+    "bloco": "N2-b3",
+    "tema": "neuro",
+    "subtema": "Diagnóstico",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual dos itens o slide de diagnóstico da PC lista?",
+    "alternativas": [
+      "Presença de massa abdominal",
+      "Perda involuntária da saliva",
+      "Reflexos indevidos para a idade",
+      "Ausculta pulmonar após a alimentação",
+      "Escape do alimento"
+    ],
+    "correta": 2,
+    "justificativa": "O diagnóstico traz atraso do desenvolvimento neuropsicomotor, **reflexos indevidos para a idade**, distúrbio funcional estruturado com o tempo e investigação criteriosa da história clínica e avaliação física/neurológica (aula de PC, p. 16).",
+    "porque_erradas": {
+      "0": "É item do exame físico, não do diagnóstico.",
+      "1": "É item da avaliação fonoaudiológica.",
+      "3": "É item do exame físico.",
+      "4": "É item da avaliação fonoaudiológica."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 16
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N2-06",
+    "modulo": "N2",
+    "bloco": "N2-b5",
+    "tema": "neuro",
+    "subtema": "GMFCS",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "Qual nível do GMFCS é descrito como “transportado por cadeira de rodas”, com alimentação por via oral ou com sonda ou gastrostomia?",
+    "alternativas": [
+      "Nível I",
+      "Nível II",
+      "Nível III",
+      "Nível IV",
+      "Nível V"
+    ],
+    "correta": 4,
+    "justificativa": "O **nível V** é o transportado por cadeira de rodas, com alimentação por via oral ou com sonda ou gastrostomia (aula de PC, p. 20).",
+    "porque_erradas": {
+      "0": "Anda sem limitações.",
+      "1": "O slide escreve a mesma frase do nível I: anda sem limitações.",
+      "2": "Anda com dispositivo auxiliar de locomoção.",
+      "3": "É a automobilidade com limitações (cadeira de rodas); a alimentação por via oral ou por sonda ou gastrostomia é descrita no nível V."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 20
+    },
+    "ambiguidade": "pc-gmfcs-niveis"
+  },
+  {
+    "id": "Q-N2-07",
+    "modulo": "N2",
+    "bloco": "N2-b6",
+    "tema": "neuro",
+    "subtema": "Artigo: incidência",
+    "prioridade": "C",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "O que o artigo diz sobre a incidência da PC no Brasil?",
+    "alternativas": [
+      "Há um estudo oficial que aponta 2 casos por 1.000 nascidos vivos",
+      "Não há estudo oficial; a estimativa mais recente é de 30.000 a 40.000 casos por ano",
+      "Há um estudo oficial que aponta 1,5 a 2,5 casos por 1.000 nascidos vivos",
+      "Não há estudo oficial; a estimativa mais recente é de 19 casos por 1.000 nascidos vivos",
+      "A incidência é igual à dos países desenvolvidos, por estudo nacional"
+    ],
+    "correta": 1,
+    "justificativa": "O artigo diz que ainda não existe estudo oficial da incidência no Brasil; a estimativa mais recente é de **30.000 a 40.000 casos por ano** (artigo, p. 2).",
+    "porque_erradas": {
+      "0": "O artigo diz que não existe estudo oficial; o 2:1.000 é o número da aula de PC.",
+      "2": "Esse é o número dos países desenvolvidos, e o artigo diz que não há estudo oficial no Brasil.",
+      "3": "Os 19 por 1.000 são de prematuros de 20 a 27 semanas (Robertson), não uma estimativa do Brasil.",
+      "4": "O artigo diz que não há estudo nacional oficial."
+    },
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 2
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N3-01",
+    "modulo": "N3",
+    "bloco": "N3-b1",
+    "tema": "neuro",
+    "subtema": "Controle neuromotor",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "Qual é a cadeia do slide que liga o controle neuromotor alterado ao risco nutricional?",
+    "alternativas": [
+      "Menor eficiência alimentar, refeições prolongadas, maior esforço e fadiga, risco nutricional",
+      "Refeições prolongadas, maior esforço e fadiga, menor eficiência alimentar, risco nutricional",
+      "Refeições prolongadas, menor eficiência alimentar, maior esforço e fadiga, risco nutricional",
+      "Maior esforço e fadiga, refeições prolongadas, menor eficiência alimentar, risco nutricional",
+      "Refeições prolongadas, maior esforço e fadiga, risco nutricional, menor eficiência alimentar"
+    ],
+    "correta": 1,
+    "justificativa": "A cadeia do slide: **refeições prolongadas → maior esforço e fadiga → menor eficiência alimentar → risco nutricional** (Neuropediatria, p. 6).",
+    "porque_erradas": {
+      "0": "As refeições prolongadas abrem a cadeia.",
+      "2": "O esforço e a fadiga vêm antes da menor eficiência alimentar.",
+      "3": "A cadeia começa pelas refeições prolongadas.",
+      "4": "O risco nutricional fecha a cadeia."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 6
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N3-02",
+    "modulo": "N3",
+    "bloco": "N3-b2",
+    "tema": "neuro",
+    "subtema": "Disfagia e aspiração",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "A criança com doença neurológica não tosse nem engasga durante a refeição. O que o slide diz sobre aspiração?",
+    "alternativas": [
+      "Sem tosse e sem engasgos, a aspiração fica excluída",
+      "Sem tosse e sem engasgos, só a aspiração silenciosa permanece possível",
+      "A aspiração só ocorre quando há tosse e escape oral",
+      "A ausência de tosse ou engasgos não exclui aspiração",
+      "A tosse ausente dispensa exames instrumentais"
+    ],
+    "correta": 3,
+    "justificativa": "**A ausência de tosse ou engasgos não exclui aspiração**; a avaliação da deglutição pode exigir exames instrumentais, como videofluoroscopia ou FEES (Neuropediatria, p. 7).",
+    "porque_erradas": {
+      "0": "É o contrário: o slide alerta que a ausência de tosse não exclui aspiração.",
+      "1": "O slide não separa dois casos; diz que a aspiração, inclusive silenciosa, não é excluída.",
+      "2": "O slide trata a aspiração silenciosa como possível, sem tosse.",
+      "4": "O slide diz que a avaliação pode exigir videofluoroscopia ou FEES."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 7
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N3-03",
+    "modulo": "N3",
+    "bloco": "N3-b3",
+    "tema": "neuro",
+    "subtema": "Disfunção gastrointestinal",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual dos achados o slide atribui ao retardo do esvaziamento gástrico?",
+    "alternativas": [
+      "Intolerância a volumes maiores",
+      "Baixa ingestão hídrica",
+      "Ingestão insuficiente de fibras",
+      "Baixa mobilidade",
+      "Alterações de motilidade"
+    ],
+    "correta": 0,
+    "justificativa": "O retardo do esvaziamento gástrico traz plenitude gástrica, saciedade precoce, náuseas, vômitos e **intolerância a volumes maiores** (Neuropediatria, p. 8).",
+    "porque_erradas": {
+      "1": "É fator da constipação intestinal.",
+      "2": "É fator da constipação intestinal.",
+      "3": "É fator da constipação intestinal.",
+      "4": "É fator da constipação intestinal."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 8
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N3-04",
+    "modulo": "N3",
+    "bloco": "N3-b4",
+    "tema": "neuro",
+    "subtema": "Dificuldades de alimentação na PC",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Segundo o slide, a que está ligado o grau de dificuldade para se alimentar na PC?",
+    "alternativas": [
+      "À idade em que a criança iniciou a alimentação complementar",
+      "Ao tempo de aleitamento materno",
+      "Ao grau de comprometimento motor",
+      "Ao uso de anticonvulsivantes",
+      "À presença de refluxo gastroesofágico"
+    ],
+    "correta": 2,
+    "justificativa": "A dificuldade, em graus diversos, está **intimamente ligada ao grau de comprometimento motor** (aula de PC, p. 37, citando Erasmus, 2012).",
+    "porque_erradas": {
+      "0": "O slide liga a dificuldade ao comprometimento motor.",
+      "1": "O slide liga a dificuldade ao comprometimento motor.",
+      "3": "O slide não faz essa ligação na estimativa de dificuldades.",
+      "4": "O refluxo é uma das dificuldades comuns, não o que determina o grau."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 37
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N3-05",
+    "modulo": "N3",
+    "bloco": "N3-b4",
+    "tema": "neuro",
+    "subtema": "Disfagias orofaríngeas",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Quais consequências o slide de PC atribui aos transtornos de deglutição?",
+    "alternativas": [
+      "Desnutrição, obesidade ou aspiração traqueal",
+      "Desnutrição, constipação ou refluxo gastroesofágico",
+      "Desidratação, anemia ou escoliose",
+      "Desnutrição, sialorreia ou perda de saliva",
+      "Desnutrição, desidratação ou aspiração traqueal"
+    ],
+    "correta": 4,
+    "justificativa": "Os transtornos de deglutição podem causar **desnutrição, desidratação ou aspiração traqueal**, e o slide os chama de disfagias orofaríngeas (aula de PC, p. 38).",
+    "porque_erradas": {
+      "0": "O slide não cita obesidade.",
+      "1": "Constipação e refluxo aparecem em outros slides, não como consequência listada aqui.",
+      "2": "Anemia e escoliose não são as consequências listadas.",
+      "3": "Sialorreia é sintoma do slide de neuropediatria, não consequência listada aqui."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 38
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N3-06",
+    "modulo": "N3",
+    "bloco": "N3-b5",
+    "tema": "neuro",
+    "subtema": "Alimentar a criança com disfagia",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual recomendação da Figura I, no slide de terapia nutricional sobre alimentar a criança com disfagia, é de estimulação oral?",
+    "alternativas": [
+      "Posição adequada, sem pegar a criança pela nuca",
+      "Tipo e tamanho dos utensílios adequados",
+      "Pelve estável e simétrica, em posição neutra",
+      "Adequar a textura e a consistência do alimento",
+      "Desensibilização “de fora para dentro”"
+    ],
+    "correta": 4,
+    "justificativa": "Na estimulação oral a Figura I traz estimulação oral não nutritiva e nutritiva, **desensibilização “de fora para dentro”**, sucção não nutritiva em bebês e explorar áreas da face e da boca (aula de PC, p. 44).",
+    "porque_erradas": {
+      "0": "É recomendação de postura.",
+      "1": "É recomendação de alimentação.",
+      "2": "É recomendação de postura.",
+      "3": "É recomendação de alimentação."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 44,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "Q-N3-07",
+    "modulo": "N3",
+    "bloco": "N3-b6",
+    "tema": "neuro",
+    "subtema": "Artigo: deglutição",
+    "prioridade": "I",
+    "dificuldade": 3,
+    "preteste": false,
+    "enunciado": "No estudo de Reilly citado no artigo, mais de 90% das crianças com PC apresentaram qual alteração?",
+    "alternativas": [
+      "Distúrbio de sucção",
+      "Disfunção motora oral",
+      "Distúrbio de deglutição",
+      "Doença do refluxo gastroesofágico",
+      "Constipação crônica"
+    ],
+    "correta": 1,
+    "justificativa": "No estudo de Reilly, mais de 90% apresentaram **disfunção motora oral**, e 36% de forma mais grave (artigo, p. 3).",
+    "porque_erradas": {
+      "0": "Foi encontrado em 57% dos casos.",
+      "2": "Foi encontrado em 38% nos primeiros 12 meses de vida.",
+      "3": "Os 67% de DRGE são de outro estudo, com 21 crianças.",
+      "4": "Os 60% de constipação são de outro estudo, com 21 crianças."
+    },
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N3-08",
+    "modulo": "N3",
+    "bloco": "N3-b7",
+    "tema": "neuro",
+    "subtema": "Artigo: constipação",
+    "prioridade": "C",
+    "dificuldade": 3,
+    "preteste": false,
+    "enunciado": "Qual item o artigo cita como fator que contribui para a constipação na PC, e não como sua complicação?",
+    "alternativas": [
+      "Infecção urinária",
+      "Saciedade precoce",
+      "Dor abdominal",
+      "Excesso de ingestão de leite",
+      "Manifestações mais expressivas de DRGE"
+    ],
+    "correta": 3,
+    "justificativa": "Entre os fatores o artigo lista imotilidade prolongada, anormalidades esqueléticas, pouca ingestão alimentar, **excesso de ingestão de leite** e uso de anticonvulsivantes (artigo, p. 4).",
+    "porque_erradas": {
+      "0": "É complicação da constipação.",
+      "1": "É complicação da constipação.",
+      "2": "É complicação da constipação.",
+      "4": "É complicação da constipação."
+    },
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N4-01",
+    "modulo": "N4",
+    "bloco": "N4-b2",
+    "tema": "neuro",
+    "subtema": "Medidas antropométricas",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "Qual medida o slide de antropometria lista como complementar?",
+    "alternativas": [
+      "Circunferência da panturrilha",
+      "Perímetro cefálico, quando indicado pela faixa etária",
+      "IMC para idade",
+      "Comprimento ou estatura",
+      "Peso corporal"
+    ],
+    "correta": 0,
+    "justificativa": "As medidas complementares são circunferência braquial, **circunferência da panturrilha**, pregas cutâneas e medidas segmentares (Neuropediatria, p. 11).",
+    "porque_erradas": {
+      "1": "É medida principal.",
+      "2": "É medida principal.",
+      "3": "É medida principal.",
+      "4": "É medida principal."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 11
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N4-02",
+    "modulo": "N4",
+    "bloco": "N4-b2",
+    "tema": "neuro",
+    "subtema": "Composição corporal",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "Qual afirmação sobre composição corporal consta do slide de neuropediatria?",
+    "alternativas": [
+      "Um IMC adequado garante composição corporal adequada, sem outras medidas",
+      "O excesso de adiposidade exclui a presença de baixa massa muscular",
+      "Baixa massa muscular pode coexistir com excesso de adiposidade",
+      "O IMC diferencia bem a massa magra da massa gorda na criança neurológica",
+      "A composição corporal se resume ao peso corporal medido na balança"
+    ],
+    "correta": 2,
+    "justificativa": "**Baixa massa muscular pode coexistir com excesso de adiposidade**; o IMC isolado não identifica essas alterações (Neuropediatria, p. 12).",
+    "porque_erradas": {
+      "0": "O slide diz que o IMC isolado não identifica essas alterações.",
+      "1": "O slide diz que os dois podem coexistir.",
+      "3": "O slide lista, entre as limitações, que o IMC não diferencia as duas.",
+      "4": "O slide diz que peso não é sinônimo de composição corporal."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 12
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N4-03",
+    "modulo": "N4",
+    "bloco": "N4-b3",
+    "tema": "neuro",
+    "subtema": "Avaliação nutricional na PC",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual conjunto reúne as quatro frentes da avaliação nutricional no slide de PC?",
+    "alternativas": [
+      "Dietética, clínica, funcional e antropométrica",
+      "Dietética, social, bioquímica e antropométrica",
+      "Dietética, clínica, bioquímica e antropométrica",
+      "Dietética, clínica, bioquímica e de composição corporal",
+      "Clínica, bioquímica, antropométrica e fonoaudiológica"
+    ],
+    "correta": 2,
+    "justificativa": "O slide traz as frentes **dietética** (inquéritos alimentares), **clínica** (exame físico, sinais e sintomas), **bioquímica** e **antropométrica** (peso, estatura, composição corporal, curvas especiais) (aula de PC, p. 29).",
+    "porque_erradas": {
+      "0": "A terceira frente é a bioquímica.",
+      "1": "A segunda frente é a clínica.",
+      "3": "A composição corporal está dentro da frente antropométrica.",
+      "4": "A primeira frente é a dietética; a avaliação fonoaudiológica tem slide próprio."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 29
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N4-04",
+    "modulo": "N4",
+    "bloco": "N4-b3",
+    "tema": "neuro",
+    "subtema": "Exame físico",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual achado o slide de exame físico da PC manda procurar?",
+    "alternativas": [
+      "Escape do alimento",
+      "Extrusão da língua",
+      "Dificuldade na apreensão de bicos ou chupetas",
+      "Tempo gasto com a alimentação",
+      "Ausculta pulmonar após a alimentação"
+    ],
+    "correta": 4,
+    "justificativa": "O exame físico procura alterações no tônus, movimentos involuntários, contraturas e deformidades, úlcera por pressão, **ausculta pulmonar após a alimentação** e massa abdominal (aula de PC, p. 32).",
+    "porque_erradas": {
+      "0": "É item da avaliação fonoaudiológica.",
+      "1": "É item da avaliação fonoaudiológica.",
+      "2": "É item da avaliação fonoaudiológica.",
+      "3": "É item da avaliação fonoaudiológica."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 32
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N4-05",
+    "modulo": "N4",
+    "bloco": "N4-b4",
+    "tema": "neuro",
+    "subtema": "Estatura estimada",
+    "prioridade": "E",
+    "dificuldade": 3,
+    "preteste": false,
+    "enunciado": "O que o slide das fórmulas de estimativa da altura explica sobre o último termo somado (+ 1,1; + 1,4; + 1,7)?",
+    "alternativas": [
+      "É o erro padrão da estimativa de cada uma das fórmulas",
+      "Nada: não diz o que é esse termo, nem se entra na conta",
+      "É a correção para crianças com mais de 2 anos que não ficam em pé",
+      "Entra sempre na conta, como ajuste final de cada fórmula",
+      "Só entra na conta para meninas, e não para meninos"
+    ],
+    "correta": 1,
+    "justificativa": "O slide escreve 2,69 × AJ + 24,2 **+ 1,1**, 3,26 × CT + 30,8 **+ 1,4** e 4,35 × CB + 21,8 **+ 1,7**, sem explicar o último número nem se entra na conta (aula de PC, p. 40). **Lacuna do material.**",
+    "porque_erradas": {
+      "0": "O slide não explica o termo; “erro padrão” seria invenção.",
+      "2": "O slide não traz faixa etária; essa informação está no artigo, sem ligação a esse termo.",
+      "3": "O slide não diz se entra.",
+      "4": "O slide não separa por sexo."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 40
+    },
+    "ambiguidade": "pc-stevenson-termo-final"
+  },
+  {
+    "id": "Q-N4-06",
+    "modulo": "N4",
+    "bloco": "N4-b6",
+    "tema": "neuro",
+    "subtema": "Artigo: estatura estimada",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Segundo o artigo, qual medida das fórmulas de Stevenson é a mais recomendada para estimar a altura?",
+    "alternativas": [
+      "Comprimento do braço",
+      "Comprimento da tíbia",
+      "Régua Luft",
+      "Joelho ao calcanhar",
+      "Nenhuma: o artigo não recomenda uma"
+    ],
+    "correta": 3,
+    "justificativa": "A fórmula que usa a medida do **joelho ao calcanhar** é a mais recomendada, por ter dado o menor erro em relação à altura aferida (artigo, p. 2).",
+    "porque_erradas": {
+      "0": "O artigo recomenda a medida do joelho ao calcanhar, que deu o menor erro.",
+      "1": "O artigo recomenda a medida do joelho ao calcanhar, que deu o menor erro.",
+      "2": "A régua Luft é outro método validado, não uma fórmula de Stevenson.",
+      "4": "O artigo diz qual é a mais recomendada e por quê."
+    },
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 2
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N4-07",
+    "modulo": "N4",
+    "bloco": "N4-b5",
+    "tema": "neuro",
+    "subtema": "Curvas específicas",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Segundo Araújo e Silva, citados no slide de curvas de crescimento para paralisia cerebral, o que as referências habituais de pediatria tendem a fazer?",
+    "alternativas": [
+      "Superestimar a desnutrição",
+      "Subestimar a desnutrição",
+      "Superestimar o excesso de peso",
+      "Concordar bem com as referências específicas de PC",
+      "Classificar corretamente a desnutrição"
+    ],
+    "correta": 0,
+    "justificativa": "As referências habitualmente usadas em pediatria tendem a **superestimar a desnutrição** na PC, e a concordância com as referências específicas é baixa (aula de PC, p. 36).",
+    "porque_erradas": {
+      "1": "O slide diz o contrário.",
+      "2": "O slide fala em desnutrição, não em excesso de peso.",
+      "3": "O slide diz que a concordância é baixa.",
+      "4": "O slide diz que tendem a superestimá-la."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 36,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": "pc-referencial-crescimento",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "Q-N4-08",
+    "modulo": "N4",
+    "bloco": "N4-b9",
+    "tema": "neuro",
+    "subtema": "Caso clínico da aula",
+    "prioridade": "I",
+    "dificuldade": 1,
+    "preteste": false,
+    "enunciado": "No caso clínico da aula de PC, qual é o motivo da internação?",
+    "alternativas": [
+      "Sonolência",
+      "Disfagia orofaríngea",
+      "Náuseas e vômitos",
+      "Perda grave de peso",
+      "Fezes líquidas"
+    ],
+    "correta": 0,
+    "justificativa": "O motivo da internação é **sonolência** (aula de PC, p. 22).",
+    "porque_erradas": {
+      "1": "É antecedente do histórico médico, não o motivo da internação.",
+      "2": "Ocorreram durante a oferta por via oral no dia anterior.",
+      "3": "É registro da antropometria.",
+      "4": "São relato da mãe sobre o trato gastrointestinal."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 22
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N5-01",
+    "modulo": "N5",
+    "bloco": "N5-b1",
+    "tema": "neuro",
+    "subtema": "Métodos de estimativa",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "Qual é a ordem dos métodos de estimativa das necessidades energéticas no slide de neuropediatria?",
+    "alternativas": [
+      "Equações preditivas, calorimetria indireta quando disponível, monitoramento da evolução ponderal e da composição corporal",
+      "Monitoramento da evolução ponderal, equações preditivas, calorimetria indireta quando disponível",
+      "Calorimetria indireta quando disponível, equações preditivas, monitoramento da evolução ponderal e da composição corporal",
+      "Calorimetria indireta quando disponível, monitoramento da evolução ponderal, equações preditivas",
+      "Equações preditivas, monitoramento da evolução ponderal, calorimetria indireta quando disponível"
+    ],
+    "correta": 2,
+    "justificativa": "Métodos na ordem do slide: **1) calorimetria indireta, quando disponível; 2) equações preditivas, como ponto de partida; 3) monitoramento** da evolução ponderal e da composição corporal (Neuropediatria, p. 13).",
+    "porque_erradas": {
+      "0": "A calorimetria indireta, quando disponível, abre a lista.",
+      "1": "O monitoramento é o terceiro passo.",
+      "3": "As equações preditivas são o segundo passo.",
+      "4": "A calorimetria indireta é o primeiro método."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 13
+    },
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "Q-N5-02",
+    "modulo": "N5",
+    "bloco": "N5-b1",
+    "tema": "neuro",
+    "subtema": "DRIs como ponto de partida",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "O que a própria diretriz da ESPGHAN alerta sobre as DRIs de crianças com desenvolvimento típico?",
+    "alternativas": [
+      "Podem subestimar as necessidades, principalmente na baixa mobilidade e no crescimento comprometido",
+      "Podem superestimar, principalmente na hipertonia e no crescimento acelerado",
+      "Não se aplicam às crianças com comprometimento neurológico; devem ser descartadas",
+      "Estimam com exatidão as necessidades das crianças cadeirantes e com baixa mobilidade",
+      "Podem superestimar, principalmente na baixa mobilidade e no crescimento comprometido"
+    ],
+    "correta": 4,
+    "justificativa": "A ESPGHAN recomenda partir das referências de crianças típicas, mas alerta que as DRIs **podem superestimar** as necessidades, principalmente em crianças com baixa mobilidade e crescimento comprometido (Neuropediatria, p. 13).",
+    "porque_erradas": {
+      "0": "O alerta é de superestimativa.",
+      "1": "O alerta cita baixa mobilidade e crescimento comprometido.",
+      "2": "A ESPGHAN recomenda usá-las como ponto de partida.",
+      "3": "O slide diz que podem superestimar, não que são exatas."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 13
+    },
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "Q-N5-03",
+    "modulo": "N5",
+    "bloco": "N5-b2",
+    "tema": "neuro",
+    "subtema": "Equação de Schofield",
+    "prioridade": "I",
+    "dificuldade": 3,
+    "preteste": false,
+    "enunciado": "O que o slide da equação de Schofield não informa?",
+    "alternativas": [
+      "A faixa etária das equações apresentadas",
+      "A unidade do resultado",
+      "O sexo a que cada equação se aplica",
+      "A variável usada na estimativa",
+      "Quem considera a equação razoável"
+    ],
+    "correta": 1,
+    "justificativa": "O slide traz as equações para 10 a 18 anos, a variável (peso em kg) e a avaliação da ESPGHAN 2017, mas **não informa a unidade do resultado** (Neuropediatria, p. 14). Lacuna do material.",
+    "porque_erradas": {
+      "0": "Traz: 10 a 18 anos.",
+      "2": "Traz uma equação para meninos e outra para meninas.",
+      "3": "Usa o peso, em kg.",
+      "4": "Traz: a diretriz da ESPGHAN de 2017."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 14
+    },
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "Q-N5-04",
+    "modulo": "N5",
+    "bloco": "N5-b2",
+    "tema": "neuro",
+    "subtema": "TMB × 1,1",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual é a equação de energia de Romano et al. (2017) que usa a taxa metabólica basal?",
+    "alternativas": [
+      "Energia (kcal/dia) = TMB × tônus muscular × fator atividade + crescimento",
+      "Energia (kcal/dia) = altura (cm) × 15 kcal",
+      "Energia (kcal/dia) = (0,074 × peso + 2,754) × 1.000",
+      "Energia (kcal/dia) = TMB × 1,1",
+      "Energia (kcal/dia) = 50 a 70% das NET de crianças saudáveis"
+    ],
+    "correta": 3,
+    "justificativa": "Romano et al. (2017): **energia (kcal/dia) = TMB × 1,1**, com a TMB calculada por peso, altura e idade (Neuropediatria, p. 15).",
+    "porque_erradas": {
+      "0": "É a equação da linha “calorimetria indireta” da tabela II do artigo.",
+      "1": "É a fórmula da aula de PC para quem deambula sem disfunção motora.",
+      "2": "É a equação de Schofield para meninos de 10 a 18 anos.",
+      "4": "É a faixa do slide de PC grave com cadeira de rodas e/ou gastrostomia."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 15
+    },
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "Q-N5-05",
+    "modulo": "N5",
+    "bloco": "N5-b3",
+    "tema": "neuro",
+    "subtema": "Energia na PC",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Quais caminhos de estimativa da necessidade nutricional o slide da aula de PC lista?",
+    "alternativas": [
+      "Equação de Schofield, calorimetria indireta e estimativa pela altura",
+      "DRIs de crianças saudáveis × 1,1 (FD), Schofield e estimativa pela altura",
+      "DRIs de crianças saudáveis × 1,1 (FD), calorimetria indireta e 50 a 70% das NET saudáveis",
+      "DRIs de crianças saudáveis × 1,1 (FD), calorimetria indireta e estimativa pela altura",
+      "TMB × 1,1 (Romano), calorimetria indireta e estimativa pela altura"
+    ],
+    "correta": 3,
+    "justificativa": "O slide lista: estimada pela fórmula das **DRIs para crianças saudáveis × 1,1 (FD)**; **calorimetria indireta**; e **estimada pela altura** (aula de PC, p. 39). O material não diz qual prevalece.",
+    "porque_erradas": {
+      "0": "A Schofield é da aula de neuropediatria; o slide de PC lista a fórmula das DRIs × 1,1.",
+      "1": "A Schofield não está nesse slide; o segundo caminho é a calorimetria indireta.",
+      "2": "A faixa de 50 a 70% é de outro slide; o terceiro caminho é a estimativa pela altura.",
+      "4": "TMB × 1,1 é a equação da aula de neuropediatria; o slide de PC fala da fórmula das DRIs × 1,1."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 39
+    },
+    "ambiguidade": "pc-energia-metodos"
+  },
+  {
+    "id": "Q-N5-06",
+    "modulo": "N5",
+    "bloco": "N5-b4",
+    "tema": "neuro",
+    "subtema": "Energia pela altura",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Que tipo de dieta o slide de energia pela altura descreve, ao lado dos fatores 15, 14 e 11 kcal?",
+    "alternativas": [
+      "Normocalórica, normoproteica e normolipídica, rica em fibras",
+      "Hipercalórica, hiperproteica e normolipídica, rica em fibras",
+      "Normocalórica, hiperproteica e hipolipídica, pobre em fibras",
+      "Hipocalórica, normoproteica e normolipídica, rica em fibras",
+      "Normocalórica, normoproteica e hiperlipídica, pobre em fibras"
+    ],
+    "correta": 0,
+    "justificativa": "A dieta é **normocalórica, normoproteica e normolipídica, rica em fibras**, com os demais nutrientes conforme as DRIs (aula de PC, p. 41).",
+    "porque_erradas": {
+      "1": "O slide diz normocalórica e normoproteica.",
+      "2": "O slide diz normoproteica e normolipídica, rica em fibras.",
+      "3": "O slide diz normocalórica.",
+      "4": "O slide diz normolipídica e rica em fibras."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 41
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N5-07",
+    "modulo": "N5",
+    "bloco": "N5-b5",
+    "tema": "neuro",
+    "subtema": "Tabela II do artigo",
+    "prioridade": "E",
+    "dificuldade": 3,
+    "preteste": false,
+    "enunciado": "O que a linha rotulada “calorimetria indireta” da tabela II do artigo traz?",
+    "alternativas": [
+      "Uma medida obtida por calorímetro, em kcal/dia",
+      "Consumo de energia = gasto energético basal × 1,1, sem outros termos",
+      "Uma equação: [basal × tônus × atividade] + crescimento",
+      "Altura × 15, 14 ou 11 kcal por centímetro",
+      "A equação de Schofield, com peso, sexo e idade"
+    ],
+    "correta": 2,
+    "justificativa": "A linha traz **consumo energético = [gasto basal (BRM) × tônus muscular × fator atividade] + crescimento**, com a referência de Krick et al., 1992 (artigo, p. 7). O rótulo diz calorimetria indireta, mas o conteúdo é uma equação preditiva.",
+    "porque_erradas": {
+      "0": "O rótulo diz calorimetria, mas o conteúdo da linha é uma equação preditiva.",
+      "1": "É a linha da ingestão diária pelo gasto energético basal.",
+      "3": "É a linha da altura.",
+      "4": "A Schofield é da aula de neuropediatria, não da tabela II."
+    },
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 7
+    },
+    "ambiguidade": "pc-artigo-tabela2-rotulo"
+  },
+  {
+    "id": "Q-N5-08",
+    "modulo": "N5",
+    "bloco": "N5-b6",
+    "tema": "neuro",
+    "subtema": "Caso clínico: NET",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Como o slide do caso clínico escreve o cálculo da NET de 2.232 kcal/dia?",
+    "alternativas": [
+      "DRI × 1,1 (FD)",
+      "Altura × 15 kcal",
+      "50 a 70% das NET de crianças saudáveis",
+      "TMB × 1,1",
+      "RDA × PA"
+    ],
+    "correta": 4,
+    "justificativa": "O slide escreve **NET: 2.232 kcal/dia (RDA × PA)**; essa sigla não é nenhum dos métodos das pp. 39 a 42 (aula de PC, p. 64). Siga o número que o enunciado trouxer.",
+    "porque_erradas": {
+      "0": "É um dos caminhos listados no slide de necessidades da PC, mas não o escrito no caso.",
+      "1": "É fórmula do slide de energia pela altura, não a escrita no caso.",
+      "2": "É a faixa para PC grave, não a escrita no caso.",
+      "3": "É a equação de Romano et al., da aula de neuropediatria."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 64
+    },
+    "ambiguidade": "pc-caso-vct-densidade"
+  },
+  {
+    "id": "Q-N6-01",
+    "modulo": "N6",
+    "bloco": "N6-b1",
+    "tema": "neuro",
+    "subtema": "Via oral",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Segundo o slide de escolha da via, quando a via oral deve ser mantida?",
+    "alternativas": [
+      "Enquanto a criança não tiver disfagia diagnosticada por exame instrumental",
+      "Enquanto a alimentação for segura, suficiente, eficiente e confortável",
+      "Enquanto a criança aceitar qualquer consistência e volume oferecido",
+      "Enquanto a família preferir a via oral e recusar qualquer sonda",
+      "Enquanto o ganho de peso for adequado, mesmo havendo aspiração recorrente"
+    ],
+    "correta": 1,
+    "justificativa": "A via oral deve ser mantida quando a alimentação for **segura, nutricionalmente suficiente, eficiente e confortável**; se esses critérios não forem atingidos, considerar a via enteral (Neuropediatria, p. 16).",
+    "porque_erradas": {
+      "0": "O critério é a alimentação ser segura, suficiente, eficiente e confortável, não a ausência de diagnóstico.",
+      "2": "A aceitação de consistências não é o critério do slide.",
+      "3": "A preferência da família não é critério do slide.",
+      "4": "A segurança, sem risco inaceitável de aspiração, é um dos critérios."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 16
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N6-02",
+    "modulo": "N6",
+    "bloco": "N6-b2",
+    "tema": "neuro",
+    "subtema": "Terapia nutricional enteral",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "Qual é o objetivo da terapia nutricional enteral, segundo o slide?",
+    "alternativas": [
+      "Garantir aporte nutricional e hídrico adequado, só depois de confirmada a desnutrição",
+      "Garantir aporte nutricional e hídrico adequado, de preferência antes da desnutrição",
+      "Substituir a via oral de forma definitiva, sem possibilidade de retomada parcial",
+      "Aliviar o refluxo gastroesofágico antes de qualquer meta nutricional ou hídrica",
+      "Reduzir a carga medicamentosa da criança, sempre sob decisão médica"
+    ],
+    "correta": 1,
+    "justificativa": "O objetivo é garantir aporte nutricional e hídrico adequado, **preferencialmente antes da instalação da desnutrição** (Neuropediatria, p. 17).",
+    "porque_erradas": {
+      "0": "O slide diz preferencialmente antes da instalação da desnutrição.",
+      "2": "O slide manda monitorar a possibilidade de manutenção ou retomada parcial da via oral.",
+      "3": "O refluxo não é o objetivo declarado do slide.",
+      "4": "Essa é uma meta da dieta cetogênica, não da terapia enteral."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 17
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N6-03",
+    "modulo": "N6",
+    "bloco": "N6-b3",
+    "tema": "neuro",
+    "subtema": "Algoritmo da via de acesso",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual é a primeira pergunta do algoritmo “Seleção da via de acesso da TNE”?",
+    "alternativas": [
+      "Há risco de aspiração pulmonar?",
+      "A criança deambula?",
+      "Há disfagia grave?",
+      "O TGI funciona?",
+      "A via oral é suficiente?"
+    ],
+    "correta": 3,
+    "justificativa": "O algoritmo começa por **“TGI funcionante”**; só depois perguntam-se o tempo da nutrição enteral e o risco de aspiração (aula de PC, p. 48).",
+    "porque_erradas": {
+      "0": "É uma pergunta posterior do algoritmo.",
+      "1": "Não é pergunta do algoritmo.",
+      "2": "Não é pergunta do algoritmo.",
+      "4": "Não é pergunta do algoritmo; a via oral é a primeira opção no slide anterior."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 48
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N6-04",
+    "modulo": "N6",
+    "bloco": "N6-b4",
+    "tema": "neuro",
+    "subtema": "Vias de acesso",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Segundo o slide das vias de acesso, onde chega a sonda da via nasoentérica?",
+    "alternativas": [
+      "Até o intestino delgado, passada pelo nariz",
+      "Até o estômago, passada pelo nariz e sem cirurgia",
+      "Diretamente no estômago, por orifício implantado cirurgicamente",
+      "Diretamente no jejuno, por orifício implantado cirurgicamente",
+      "Até o esôfago, passada pela boca e fixada na face"
+    ],
+    "correta": 0,
+    "justificativa": "Na **via nasoentérica** a sonda é passada pelo nariz e se direciona até o intestino delgado; na nasogástrica, até o estômago (aula de PC, p. 49).",
+    "porque_erradas": {
+      "1": "É a via nasogástrica.",
+      "2": "É a gastrostomia.",
+      "3": "É a jejunostomia.",
+      "4": "O slide não traz essa via."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 49,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "Q-N6-05",
+    "modulo": "N6",
+    "bloco": "N6-b5",
+    "tema": "neuro",
+    "subtema": "Fluxograma",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Quais são os três ramos do fluxograma de planejamento da terapia nutricional da Figura 2?",
+    "alternativas": [
+      "Doença neurológica, condição nutricional e via de acesso",
+      "Doença neurológica, composição corporal e deglutição",
+      "Doença neurológica, condição nutricional e deglutição",
+      "Etiologia, condição nutricional e deglutição",
+      "Doença neurológica, ingestão alimentar e deglutição"
+    ],
+    "correta": 2,
+    "justificativa": "A Figura 2 parte da criança com doenças neurológicas e abre três ramos: **doença neurológica**, **condição nutricional** e **deglutição** (aula de PC, p. 61).",
+    "porque_erradas": {
+      "0": "O terceiro ramo é a deglutição.",
+      "1": "O segundo ramo é a condição nutricional.",
+      "3": "O primeiro ramo é a doença neurológica; a etiologia está dentro dele.",
+      "4": "O segundo ramo é a condição nutricional."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 61,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "Q-N6-06",
+    "modulo": "N6",
+    "bloco": "N6-b6",
+    "tema": "neuro",
+    "subtema": "Artigo: densidade",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual item o artigo cita para aumentar o aporte proteico da dieta por via oral?",
+    "alternativas": [
+      "Maltodextrina",
+      "Leite condensado",
+      "Mel",
+      "Óleos vegetais ou azeite",
+      "Caseinato de cálcio"
+    ],
+    "correta": 4,
+    "justificativa": "Para aumentar o aporte proteico o artigo cita queijos nas sopas, creme à base de queijo, leite em pó, ovos, carnes desfiadas ou liquidificadas, **caseinato de cálcio** e albumina (artigo, p. 4).",
+    "porque_erradas": {
+      "0": "É citada para aumentar as calorias.",
+      "1": "É citado para aumentar as calorias.",
+      "2": "É citado para aumentar as calorias.",
+      "3": "São citados para aumentar as calorias."
+    },
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N6-07",
+    "modulo": "N6",
+    "bloco": "N6-b7",
+    "tema": "neuro",
+    "subtema": "Artigo: investigação periódica",
+    "prioridade": "I",
+    "dificuldade": 3,
+    "preteste": false,
+    "enunciado": "O que o artigo recomenda investigar periodicamente e suplementar quando necessário?",
+    "alternativas": [
+      "Anemia, deficiência de ferro e de vitamina B12",
+      "Deficiência de ferro, de zinco e de selênio",
+      "Anemia, deficiência de vitamina C e de vitamina E",
+      "Deficiência de cálcio, de fósforo e de vitamina D",
+      "Anemia, deficiência de ferro e de vitamina D"
+    ],
+    "correta": 4,
+    "justificativa": "O artigo recomenda investigar periodicamente a presença de **anemia, deficiência de ferro e de vitamina D** e, quando necessário, suplementar (artigo, p. 4).",
+    "porque_erradas": {
+      "0": "A vitamina D é a que o artigo manda investigar; a B12 aparece na tabela III, com o fenobarbital.",
+      "1": "Zinco e selênio estão na lista de deficiências frequentes, não na da investigação periódica.",
+      "2": "As vitaminas C e E estão na lista de deficiências frequentes, não na da investigação periódica.",
+      "3": "Cálcio e fósforo aparecem como exames do estado mineral ósseo, na avaliação bioquímica."
+    },
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N6-08",
+    "modulo": "N6",
+    "bloco": "N6-b8",
+    "tema": "neuro",
+    "subtema": "Preparações citadas",
+    "prioridade": "C",
+    "dificuldade": 3,
+    "preteste": false,
+    "enunciado": "Entre as preparações dos slides de PC, qual tem mais ferro em 100 mL?",
+    "alternativas": [
+      "Dieta polimérica de 1 a 10 anos",
+      "Feijão",
+      "Canja/sopa",
+      "Suco de laranja",
+      "Leite de vaca"
+    ],
+    "correta": 1,
+    "justificativa": "Em 100 mL, o **feijão** traz 1,5 mg de ferro (aula de PC, p. 60); a dieta polimérica traz 1 mg (p. 58), a canja 0,5 mg (p. 60), o suco de laranja 0,3 mg e o leite de vaca 0,10 mg (p. 59).",
+    "porque_erradas": {
+      "0": "Traz 1 mg de ferro em 100 mL, contra 1,5 mg do feijão.",
+      "2": "Traz 0,5 mg de ferro em 100 mL.",
+      "3": "Traz 0,3 mg de ferro em 100 mL.",
+      "4": "Traz 0,10 mg de ferro em 100 mL."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": [
+        58,
+        59,
+        60
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N7-01",
+    "modulo": "N7",
+    "bloco": "N7-b1",
+    "tema": "neuro",
+    "subtema": "Indicações",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "Qual das condições o slide da dieta cetogênica traz como indicação de primeira escolha?",
+    "alternativas": [
+      "Síndrome de Dravet",
+      "Esclerose tuberosa",
+      "Espasmos epilépticos",
+      "Deficiência de GLUT1",
+      "Epilepsia mioclônico-atônica"
+    ],
+    "correta": 3,
+    "justificativa": "A primeira escolha é a deficiência de **GLUT1** e a deficiência do complexo piruvato desidrogenase (PDH) (Neuropediatria, p. 18).",
+    "porque_erradas": {
+      "0": "Pode ser considerada precocemente, mas não é de primeira escolha.",
+      "1": "Pode ser considerada precocemente, mas não é de primeira escolha.",
+      "2": "Podem ser considerados precocemente, mas não são de primeira escolha.",
+      "4": "Pode ser considerada precocemente, mas não é de primeira escolha."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 18
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N7-02",
+    "modulo": "N7",
+    "bloco": "N7-b1",
+    "tema": "neuro",
+    "subtema": "Indicações",
+    "prioridade": "I",
+    "dificuldade": 3,
+    "preteste": false,
+    "enunciado": "Qual das condições “pode ser considerada precocemente” para a dieta cetogênica, segundo o slide?",
+    "alternativas": [
+      "Síndrome de Dravet",
+      "Deficiência de GLUT1",
+      "Deficiência do complexo piruvato desidrogenase (PDH)",
+      "Síndrome de Rett",
+      "Síndrome de Lennox–Gastaut"
+    ],
+    "correta": 0,
+    "justificativa": "Podem ser consideradas precocemente a **síndrome de Dravet**, os espasmos epilépticos, a epilepsia mioclônico-atônica e a esclerose tuberosa (Neuropediatria, p. 18).",
+    "porque_erradas": {
+      "1": "É indicação de primeira escolha.",
+      "2": "É indicação de primeira escolha.",
+      "3": "Está no slide do espectro, entre as doenças genéticas/neurodegenerativas, não entre as indicações da dieta.",
+      "4": "Está no slide do espectro, entre as epilepsias, mas não na lista das condições a considerar precocemente."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 18
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N7-03",
+    "modulo": "N7",
+    "bloco": "N7-b1",
+    "tema": "neuro",
+    "subtema": "Cuidados",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": false,
+    "enunciado": "O que o slide diz sobre a dieta cetogênica e os medicamentos anticrises?",
+    "alternativas": [
+      "Substitui os medicamentos assim que as crises diminuem",
+      "Pode ser iniciada por qualquer equipe, se a família for engajada",
+      "Não os substitui automaticamente e exige equipe especializada",
+      "Dispensa decisão médica para reduzir a carga medicamentosa",
+      "É indicada só depois da falha de 3 esquemas de medicamentos"
+    ],
+    "correta": 2,
+    "justificativa": "A dieta cetogênica **não substitui automaticamente os medicamentos e não deve ser iniciada sem equipe especializada** (Neuropediatria, p. 18).",
+    "porque_erradas": {
+      "0": "O slide diz que não substitui automaticamente.",
+      "1": "O slide diz que não deve ser iniciada sem equipe especializada.",
+      "3": "A redução da carga medicamentosa é possível em alguns casos, sempre sob decisão médica.",
+      "4": "A farmacorresistente é considerada após a falha de 2 esquemas adequados."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 18
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N7-04",
+    "modulo": "N7",
+    "bloco": "N7-b2",
+    "tema": "neuro",
+    "subtema": "Proporção 4:1",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "O que significa a proporção 4:1 da dieta cetogênica, no exemplo do slide?",
+    "alternativas": [
+      "4 g de gordura para cada 1 g de proteína, sem contar os carboidratos",
+      "4 g de proteína + carboidratos combinados para cada 1 g de gordura",
+      "4 g de gordura para cada 1 g de proteína + carboidratos combinados",
+      "80% da energia como gordura e 20% como proteína + carboidratos juntos",
+      "4 g de gordura para cada 1 g de carboidrato, sem contar a proteína da dieta"
+    ],
+    "correta": 2,
+    "justificativa": "No exemplo 4:1, são **4 g de gordura para cada 1 g de proteína + carboidratos combinados**; é a proporção clássica, e há esquemas menos restritivos (Neuropediatria, p. 19).",
+    "porque_erradas": {
+      "0": "A proporção é entre a gordura e a soma de proteína + carboidratos.",
+      "1": "A gordura é o primeiro número.",
+      "3": "O slide dá a proporção em gramas, não em percentual de energia.",
+      "4": "A proporção é entre a gordura e a soma de proteína + carboidratos."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 19
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N7-05",
+    "modulo": "N7",
+    "bloco": "N7-b3",
+    "tema": "neuro",
+    "subtema": "Acompanhamento",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "O que o slide manda acompanhar na dieta cetogênica?",
+    "alternativas": [
+      "Crescimento, ingestão, tolerância gastrointestinal, perfil glicêmico e saúde hepática ou renal",
+      "Crescimento, ingestão, perfil lipídico e função tireoidiana",
+      "Peso, estatura, perfil lipídico e saúde cardiovascular",
+      "Ingestão, tolerância gastrointestinal, perfil lipídico e saúde neurológica",
+      "Crescimento, ingestão, tolerância gastrointestinal, perfil lipídico e saúde óssea/renal"
+    ],
+    "correta": 4,
+    "justificativa": "O acompanhamento é de **crescimento, ingestão, tolerância gastrointestinal, perfil lipídico e saúde óssea/renal** (Neuropediatria, p. 19).",
+    "porque_erradas": {
+      "0": "O slide cita perfil lipídico e saúde óssea/renal.",
+      "1": "O slide inclui a tolerância gastrointestinal e a saúde óssea/renal, não a função tireoidiana.",
+      "2": "O slide cita crescimento, ingestão, tolerância gastrointestinal, perfil lipídico e saúde óssea/renal.",
+      "3": "O slide inclui o crescimento e a saúde óssea/renal."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 19
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-N7-06",
+    "modulo": "N7",
+    "bloco": "N7-b6",
+    "tema": "neuro",
+    "subtema": "Lacuna do exercício",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "O exercício de cetogênica pede o VET pela equação das DRIs e de Freeman, 1994. O que o material traz dessas equações?",
+    "alternativas": [
+      "As duas, na aula de PC, com as constantes",
+      "Nenhuma: o material não traz a das DRIs nem a de Freeman",
+      "A de Freeman, na aula de neuropediatria, mas não a das DRIs",
+      "A das DRIs, no artigo, mas não a de Freeman",
+      "As duas, na tabela II do artigo, junto com as de energia"
+    ],
+    "correta": 1,
+    "justificativa": "O material **não traz a equação das DRIs nem a de Freeman, 1994**, nem o método das unidades calóricas, nem a meta proteica por faixa etária. Só dá a definição da proporção (Neuropediatria, p. 19). Lacuna do material.",
+    "porque_erradas": {
+      "0": "A aula de PC só escreve “fórmula da DRIs × 1,1 (FD)”, sem a fórmula.",
+      "2": "A aula de neuropediatria não traz a equação de Freeman.",
+      "3": "O artigo menciona as DRIs, sem dar a equação.",
+      "4": "A tabela II traz outros métodos de energia, não essas equações."
+    },
+    "fonte": {
+      "tipo": "exercicio",
+      "arquivo": "TNP_Exercicio_Cetogenica",
+      "pagina": 1
+    },
+    "ambiguidade": "cetogenica-lacuna-freeman"
   }
 ]

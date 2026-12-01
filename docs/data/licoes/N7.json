@@ -1,7 +1,10 @@
 {
   "id": "N7",
   "titulo": "Dieta cetogênica",
-  "preteste": [],
+  "preteste": [
+    "Q-N7-01",
+    "Q-N7-04"
+  ],
   "blocos": [
     {
       "id": "N7-b1",

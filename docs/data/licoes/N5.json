@@ -1,7 +1,10 @@
 {
   "id": "N5",
   "titulo": "Estimar energia: os quatro métodos que não coincidem",
-  "preteste": [],
+  "preteste": [
+    "Q-N5-01",
+    "Q-N5-02"
+  ],
   "blocos": [
     {
       "id": "N5-b1",

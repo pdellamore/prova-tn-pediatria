@@ -463,5 +463,436 @@
       "pagina": 55
     },
     "ambiguidade": null
+  },
+  {
+    "id": "V-N-001",
+    "modulo": "N1",
+    "bloco": "N1-b1",
+    "prioridade": "I",
+    "afirmacao": "A epilepsia farmacorresistente é listada, no slide do espectro, entre as doenças neuromusculares.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Ela está no grupo das **epilepsias**; as neuromusculares são AME, Duchenne, miopatias congênitas e neuropatias hereditárias (Neuropediatria, p. 4).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-002",
+    "modulo": "N1",
+    "bloco": "N1-b3",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide, o nutricionista define sozinho as metas e a via de terapia nutricional.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Ele define metas e via **com a equipe** (Neuropediatria, p. 5); a terapia é construída com a criança, a família e a equipe multiprofissional (p. 21).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": [
+        5,
+        21
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-003",
+    "modulo": "N2",
+    "bloco": "N2-b2",
+    "prioridade": "I",
+    "afirmacao": "Na aula de PC, a fração do pós-natal (10 a 15%) é a menor das três.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O pré-natal é 40 a 45% e o perinatal, 45% (aula de PC, p. 15).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 15
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-004",
+    "modulo": "N2",
+    "bloco": "N2-b5",
+    "prioridade": "E",
+    "afirmacao": "No GMFCS, o nível V corresponde apenas ao paciente alimentado por sonda ou gastrostomia.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O nível V é transportado por cadeira de rodas, com alimentação por via oral **ou** com sonda ou gastrostomia (aula de PC, p. 20).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 20
+    },
+    "ambiguidade": "pc-gmfcs-niveis"
+  },
+  {
+    "id": "V-N-005",
+    "modulo": "N2",
+    "bloco": "N2-b6",
+    "prioridade": "C",
+    "afirmacao": "O artigo e a aula de PC trazem o mesmo número para a incidência da PC: 2 por 1.000 nascidos vivos.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A aula dá 2:1.000 (p. 14); o artigo dá 1,5 a 2,5 por 1.000 em países desenvolvidos (artigo, p. 2). São recortes diferentes.",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 2
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-006",
+    "modulo": "N3",
+    "bloco": "N3-b4",
+    "prioridade": "I",
+    "afirmacao": "Segundo o slide de PC, lesões corticais explicariam, com certeza, os transtornos da fase oral da deglutição.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que lesões corticais e subcorticais **poderiam explicar**, respectivamente, os transtornos das fases oral e faríngea: é hipótese (aula de PC, p. 38).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 38
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-007",
+    "modulo": "N3",
+    "bloco": "N3-b5",
+    "prioridade": "I",
+    "afirmacao": "Segundo a Figura I, do slide de terapia nutricional, na posição adequada na hora da alimentação não se deve pegar a criança pela nuca.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A recomendação de postura diz: **não pegar a criança pela nuca**, manter pescoço e tronco alongados e pelve estável e simétrica (aula de PC, p. 44).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 44,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "V-N-008",
+    "modulo": "N3",
+    "bloco": "N3-b7",
+    "prioridade": "C",
+    "afirmacao": "O artigo diz que a doença do refluxo gastroesofágico e a constipação crônica podem contribuir para o baixo peso na PC.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (artigo, p. 3).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-009",
+    "modulo": "N4",
+    "bloco": "N4-b1",
+    "prioridade": "E",
+    "afirmacao": "Entre as limitações da antropometria, o slide lista que o IMC não diferencia massa magra de massa gorda.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Também são limitações a dificuldade de aferir peso e estatura e as escolioses, contraturas e deformidades (Neuropediatria, p. 9).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 9
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-010",
+    "modulo": "N4",
+    "bloco": "N4-b2",
+    "prioridade": "I",
+    "afirmacao": "O perímetro cefálico é medida principal, quando indicado pela faixa etária.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Está entre as medidas principais, junto com peso, comprimento ou estatura e IMC para idade (Neuropediatria, p. 11).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 11
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-011",
+    "modulo": "N4",
+    "bloco": "N4-b8",
+    "prioridade": "C",
+    "afirmacao": "Segundo o artigo, a albumina sérica avalia o estado mineral ósseo.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A albumina avalia a **reserva de proteína visceral**; o estado mineral ósseo é avaliado por cálcio, fósforo e fosfatase alcalina (artigo, p. 3).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-012",
+    "modulo": "N4",
+    "bloco": "N4-b9",
+    "prioridade": "I",
+    "afirmacao": "O caso clínico da aula diagnostica o estado nutricional pelas curvas de Day.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O diagnóstico do caso é “eutrofia e adequada estatura para a idade” pela **OMS, 2007** (aula de PC, p. 64). O material não diz por que o caso usa outra referência.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 64
+    },
+    "ambiguidade": "pc-referencial-crescimento"
+  },
+  {
+    "id": "V-N-013",
+    "modulo": "N4",
+    "bloco": "N4-b9",
+    "prioridade": "I",
+    "afirmacao": "O slide do caso clínico registra %PP de 2,67% em 3 dias, perda grave de peso (Blackburn).",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro: é o que o slide registra (aula de PC, p. 30). Mas “em 3 dias” não bate com nenhum par de datas do slide. Siga o número que o enunciado trouxer.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 30
+    },
+    "ambiguidade": "pc-caso-clinico-conta"
+  },
+  {
+    "id": "V-N-014",
+    "modulo": "N5",
+    "bloco": "N5-b2",
+    "prioridade": "E",
+    "afirmacao": "O slide traz a equação de Schofield só para 10 a 18 anos e manda usar, para menores, as equações da idade, que não estão no material.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A faixa é de **10 a 18 anos**; as equações para menores não estão no material (Neuropediatria, p. 14). Lacuna do material.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 14
+    },
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "V-N-015",
+    "modulo": "N5",
+    "bloco": "N5-b3",
+    "prioridade": "E",
+    "afirmacao": "Os slides da aula de PC dizem qual método de energia prevalece: DRIs × 1,1, altura × 15/14/11 ou 50 a 70% das NET.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Os slides listam os caminhos e as faixas, mas **não dizem qual prevalece**; é a divergência que dá nome ao módulo (aula de PC, pp. 39 a 42).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": [
+        39,
+        41,
+        42
+      ]
+    },
+    "ambiguidade": "pc-energia-metodos"
+  },
+  {
+    "id": "V-N-016",
+    "modulo": "N5",
+    "bloco": "N5-b4",
+    "prioridade": "I",
+    "afirmacao": "Os valores de 15, 14 e 11 kcal por centímetro são os mesmos na aula de PC e na tabela II do artigo.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Só a referência citada difere: Barbosa et al., 2013, no slide; o artigo traz Culley e Middleton, 1969, ao pé da tabela II, sem ligar a referência à linha (aula de PC, p. 41).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 41
+    },
+    "ambiguidade": "pc-autoria-15-14-11"
+  },
+  {
+    "id": "V-N-017",
+    "modulo": "N5",
+    "bloco": "N5-b5",
+    "prioridade": "I",
+    "afirmacao": "Na tabela II do artigo, o fator de tônus muscular é 0,9 se diminuído, 1,0 se normal e 1,1 se aumentado.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (artigo, p. 7).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 7
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-018",
+    "modulo": "N5",
+    "bloco": "N5-b5",
+    "prioridade": "I",
+    "afirmacao": "O artigo afirma que a hipótese de maior gasto energético por movimentos involuntários foi comprovada em estudos clínicos bem delineados.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O artigo diz que a hipótese **ainda não foi comprovada**, e por isso há dúvida sobre o melhor método (artigo, p. 4).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-019",
+    "modulo": "N6",
+    "bloco": "N6-b2",
+    "prioridade": "I",
+    "afirmacao": "Refeições excessivamente prolongadas ou estressantes estão entre as indicações de terapia nutricional enteral.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (Neuropediatria, p. 17).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 17
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-020",
+    "modulo": "N6",
+    "bloco": "N6-b1",
+    "prioridade": "E",
+    "afirmacao": "Para adequar a via oral, o slide manda aumentar a densidade energética sem elevar excessivamente o volume.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Também manda fracionar as refeições, conforme a tolerância, e ajustar postura, utensílios e ritmo (Neuropediatria, p. 16).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 16
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-021",
+    "modulo": "N6",
+    "bloco": "N6-b5",
+    "prioridade": "I",
+    "afirmacao": "No fluxograma da Figura 2, a desnutrição leva a uma redução de 20% nas necessidades energéticas.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O fluxograma traz **acréscimo** de 20% às necessidades na desnutrição (aula de PC, p. 61, só em imagem). O material não diz de onde vem esse 20%.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 61,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": "pc-fluxograma-20pct",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "V-N-022",
+    "modulo": "N6",
+    "bloco": "N6-b7",
+    "prioridade": "I",
+    "afirmacao": "Segundo o artigo, a criança deve ser alimentada apoiada em ângulo mínimo de 30º e permanecer assim até 30 minutos após a alimentação.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Esse cuidado diminui o risco de aspiração (artigo, p. 4).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-023",
+    "modulo": "N6",
+    "bloco": "N6-b7",
+    "prioridade": "I",
+    "afirmacao": "Segundo o artigo, as crianças alimentadas por sonda não têm deficiência de micronutrientes.",
+    "verdadeiro": false,
+    "explicacao": "Falso. As que se alimentam por sonda **também tendem** a ter essas deficiências, porque a maioria precisa de menos calorias que o recomendado, mas não de menos micronutrientes (artigo, p. 4).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-024",
+    "modulo": "N7",
+    "bloco": "N7-b1",
+    "prioridade": "E",
+    "afirmacao": "A dieta cetogênica é considerada na epilepsia farmacorresistente após a falha de 3 esquemas adequados de medicamentos anticrises.",
+    "verdadeiro": false,
+    "explicacao": "Falso. É após a falha de **2 esquemas adequados** (Neuropediatria, p. 18).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 18
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-025",
+    "modulo": "N7",
+    "bloco": "N7-b3",
+    "prioridade": "I",
+    "afirmacao": "O slide de monitoramento (crescimento, composição corporal, ingestão e tolerância, resposta clínica) vale só para a dieta cetogênica.",
+    "verdadeiro": false,
+    "explicacao": "Falso. É o monitoramento **geral** da aula, do módulo 6; vale para qualquer terapia nutricional do neuro (Neuropediatria, p. 20).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 20
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-026",
+    "modulo": "N7",
+    "bloco": "N7-b4",
+    "prioridade": "I",
+    "afirmacao": "Segundo a tabela III do artigo, a carbamazepina administrada com dieta enteral tem a absorção aumentada.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Com dieta enteral a absorção **diminui**; o preferível é administrar separado da dieta (artigo, p. 8).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 8
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-027",
+    "modulo": "N7",
+    "bloco": "N7-b4",
+    "prioridade": "I",
+    "afirmacao": "Segundo a tabela III do artigo, o fenobarbital e a fenitoína não devem ser administrados junto com a dieta por sonda.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (artigo, p. 8). Ambos podem exigir suplementação de vitamina D.",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 8
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-028",
+    "modulo": "N7",
+    "bloco": "N7-b5",
+    "prioridade": "I",
+    "afirmacao": "O exercício de cetogênica pede que os pacientes sejam classificados pelas curvas da OMS adequadas à idade.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (exercício, p. 1).",
+    "fonte": {
+      "tipo": "exercicio",
+      "arquivo": "TNP_Exercicio_Cetogenica",
+      "pagina": 1
+    },
+    "ambiguidade": null
   }
 ]

@@ -1,7 +1,10 @@
 {
   "id": "N2",
   "titulo": "Paralisia cerebral: etiologia e as duas classificações",
-  "preteste": [],
+  "preteste": [
+    "Q-N2-01",
+    "Q-N2-06"
+  ],
   "blocos": [
     {
       "id": "N2-b1",

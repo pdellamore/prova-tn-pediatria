@@ -378,5 +378,289 @@
       "pagina": 40
     },
     "ambiguidade": null
+  },
+  {
+    "id": "N-N-001",
+    "modulo": "N2",
+    "bloco": "N2-b1",
+    "prioridade": "E",
+    "explicacao": "**2:1.000 nascidos vivos** (aula de PC, p. 14). Os 1,5 a 2,5 por 1.000 são do artigo (países desenvolvidos); 19 por 1.000, de prematuros de 20 a 27 semanas; 30.000 a 40.000 é a estimativa anual para o Brasil (artigo, p. 2).",
+    "pergunta": "Incidência da PC na **aula de PC**",
+    "resposta": "2 por 1.000 nascidos vivos",
+    "distratores": [
+      "1,5 a 2,5 por 1.000 nascidos vivos",
+      "19 por 1.000 nascidos vivos",
+      "30.000 a 40.000 casos por ano"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 14
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-002",
+    "modulo": "N2",
+    "bloco": "N2-b2",
+    "prioridade": "E",
+    "explicacao": "**40 a 45%** (aula de PC, p. 15). O perinatal é 45% e o pós-natal, 10 a 15%; 15% a 50% é a faixa de crianças com PC com deficiência de micronutrientes (artigo, p. 4).",
+    "pergunta": "Fração das causas de PC no momento **pré-natal**",
+    "resposta": "40 a 45%",
+    "distratores": [
+      "45%",
+      "10 a 15%",
+      "15% a 50%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 15
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-003",
+    "modulo": "N3",
+    "bloco": "N3-b4",
+    "prioridade": "E",
+    "explicacao": "**19% a 99%**, em graus diversos, ligados ao comprometimento motor (aula de PC, p. 37). 15% a 50% são as deficiências de micronutrientes (artigo); mais de 90%, a disfunção motora oral no estudo de Reilly (artigo, p. 3).",
+    "pergunta": "Estimativa de pessoas com PC com **dificuldade para se alimentar**",
+    "resposta": "19% a 99%",
+    "distratores": [
+      "15% a 50%",
+      "40 a 45%",
+      "Mais de 90%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 37
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-004",
+    "modulo": "N3",
+    "bloco": "N3-b6",
+    "prioridade": "I",
+    "explicacao": "**60%** (artigo, p. 3). Dentro dos 60%: 57% com distúrbio de sucção e 38% com distúrbio de deglutição nos primeiros 12 meses; 36% é a parcela com disfunção motora oral mais grave.",
+    "pergunta": "Crianças com PC com **alguma dificuldade alimentar** no estudo de Reilly",
+    "resposta": "60%",
+    "distratores": [
+      "57%",
+      "38%",
+      "36%"
+    ],
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-005",
+    "modulo": "N3",
+    "bloco": "N3-b7",
+    "prioridade": "I",
+    "explicacao": "**67%** (artigo, p. 3). Os 60% são da constipação crônica no mesmo estudo; 59% é a desnutrição no estudo de Sullivan; 57% é o distúrbio de sucção em Reilly.",
+    "pergunta": "Crianças com PC com **DRGE** no estudo de 21 crianças",
+    "resposta": "67%",
+    "distratores": [
+      "60%",
+      "59%",
+      "57%"
+    ],
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-006",
+    "modulo": "N3",
+    "bloco": "N3-b7",
+    "prioridade": "I",
+    "explicacao": "**59%** (artigo, p. 4). 60% e 67% são outras prevalências do mesmo artigo (Reilly; DRGE); 57% é o distúrbio de sucção.",
+    "pergunta": "Prevalência de **desnutrição** encontrada por Sullivan",
+    "resposta": "59%",
+    "distratores": [
+      "60%",
+      "67%",
+      "57%"
+    ],
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-007",
+    "modulo": "N4",
+    "bloco": "N4-b5",
+    "prioridade": "E",
+    "explicacao": "**Abaixo do percentil 10**; entre 10 e 90, eutrófico; acima de 90, excesso de peso (artigo, p. 3). O percentil 50 aparece na descrição das curvas de Krick, não na classificação.",
+    "pergunta": "Corte de percentil **abaixo do qual há desnutrição** nas curvas específicas de PC, no artigo",
+    "resposta": "Abaixo do percentil 10",
+    "distratores": [
+      "Abaixo do percentil 50",
+      "Abaixo do percentil 90",
+      "Entre os percentis 10 e 90"
+    ],
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": "pc-referencial-crescimento"
+  },
+  {
+    "id": "N-N-008",
+    "modulo": "N5",
+    "bloco": "N5-b2",
+    "prioridade": "E",
+    "explicacao": "**0,074 × peso [kg] + 2,754** (Neuropediatria, p. 14). 0,056 é o das meninas; 13,75 e 9,56 são os coeficientes do peso na TMB de meninos e de meninas (p. 15).",
+    "pergunta": "Coeficiente do peso na **Schofield para meninos** de 10 a 18 anos",
+    "resposta": "0,074",
+    "distratores": [
+      "0,056",
+      "13,75",
+      "9,56"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 14
+    },
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "N-N-009",
+    "modulo": "N5",
+    "bloco": "N5-b2",
+    "prioridade": "E",
+    "explicacao": "**TMB × 1,1** (Neuropediatria, p. 15). 1,2 e 1,3 são fatores de atividade e 0,9 é o fator de tônus diminuído, na tabela II do artigo (p. 7).",
+    "pergunta": "Multiplicador aplicado à TMB na equação de **Romano et al. (2017)**",
+    "resposta": "1,1",
+    "distratores": [
+      "1,2",
+      "1,3",
+      "0,9"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 15
+    },
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "N-N-010",
+    "modulo": "N5",
+    "bloco": "N5-b3",
+    "prioridade": "E",
+    "explicacao": "**50 a 70% das NET** de crianças saudáveis da mesma idade (aula de PC, p. 42). 20% é o acréscimo do fluxograma na desnutrição; 97% é o VCT sobre a NET do caso clínico; 15% a 50% são as deficiências de micronutrientes do artigo.",
+    "pergunta": "Porcentagem das NET de crianças saudáveis para **PC grave com cadeira de rodas e/ou gastrostomia**",
+    "resposta": "50 a 70%",
+    "distratores": [
+      "20%",
+      "97%",
+      "15% a 50%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 42
+    },
+    "ambiguidade": "pc-energia-metodos"
+  },
+  {
+    "id": "N-N-011",
+    "modulo": "N5",
+    "bloco": "N5-b5",
+    "prioridade": "I",
+    "explicacao": "**1,3** se deambular; 1,2 se depende de cadeira de rodas ou rasteja; 1,1 se acamado (artigo, p. 7). 0,9 é o fator de tônus diminuído.",
+    "pergunta": "**Fator atividade** de quem deambula, na tabela II do artigo",
+    "resposta": "1,3",
+    "distratores": [
+      "1,1",
+      "1,2",
+      "0,9"
+    ],
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 7
+    },
+    "ambiguidade": "pc-artigo-tabela2-rotulo"
+  },
+  {
+    "id": "N-N-012",
+    "modulo": "N5",
+    "bloco": "N5-b6",
+    "prioridade": "I",
+    "explicacao": "**97% da NET** (aula de PC, p. 64). 2,67% é o %PP do slide da antropometria; 26% é a concentração do Nutren Jr; 20% é o acréscimo do fluxograma.",
+    "pergunta": "Porcentagem da NET que a **dieta enteral atual** do caso clínico perfaz",
+    "resposta": "97%",
+    "distratores": [
+      "2,67%",
+      "26%",
+      "20%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 64
+    },
+    "ambiguidade": "pc-caso-vct-densidade"
+  },
+  {
+    "id": "N-N-013",
+    "modulo": "N6",
+    "bloco": "N6-b8",
+    "prioridade": "C",
+    "explicacao": "**6,4 g** (aula de PC, p. 60). Feijão tem 4,4 g (p. 60); leite de vaca, 3,6 g (p. 59); a dieta polimérica de 1 a 10 anos, 3 g (p. 58).",
+    "pergunta": "Proteína, em 100 mL, da **canja/sopa** do slide",
+    "resposta": "6,4 g",
+    "distratores": [
+      "4,4 g",
+      "3,6 g",
+      "3 g"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": [
+        58,
+        59,
+        60
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-014",
+    "modulo": "N6",
+    "bloco": "N6-b7",
+    "prioridade": "I",
+    "explicacao": "**15% a 50%**, inclusive as alimentadas por sonda (artigo, p. 4). 19% a 99% é a dificuldade de se alimentar (aula de PC); 40 a 45% e 10 a 15% são frações da etiologia.",
+    "pergunta": "Faixa de crianças com PC com **deficiência de cálcio, ferro, selênio, zinco e vitaminas C, D e E**",
+    "resposta": "15% a 50%",
+    "distratores": [
+      "19% a 99%",
+      "40 a 45%",
+      "10 a 15%"
+    ],
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
   }
 ]
