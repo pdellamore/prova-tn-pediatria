@@ -27,16 +27,23 @@ export function deslocar(iso, dias) {
   return diaAnterior(iso, -dias);
 }
 
-/** Quantos dias faltam de hoje até a prova (negativo depois dela). */
+/** Quantos dias faltam de hoje até a prova (negativo depois dela); null sem data. */
 export function diasParaProva(hoje = diaISO()) {
-  return Math.round((deISO(dataDaProva()) - deISO(hoje)) / DIA_MS);
+  const prova = dataDaProva();
+  if (!prova) return null;
+  return Math.round((deISO(prova) - deISO(hoje)) / DIA_MS);
 }
 
-/** Momento em que o estudo acaba: manhã da prova. Nada é agendado depois disso. */
+/** Momento em que o estudo acaba: manhã da prova. Nada é agendado depois disso.
+    Infinity sem data e com a data já vencida: um teto no passado faria todo
+    agendamento cair antes de agora e a fila de revisão nunca esvaziaria. */
 export function limite() {
-  const d = deISO(dataDaProva());
+  const prova = dataDaProva();
+  if (!prova) return Infinity;
+  const d = deISO(prova);
   d.setHours(HORA_PROVA, 0, 0, 0);
-  return d.getTime();
+  const ts = d.getTime();
+  return ts > Date.now() ? ts : Infinity;
 }
 
 export function formatarRelogio(ms) {

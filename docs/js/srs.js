@@ -9,8 +9,9 @@ import { ler, mudar } from "./store.js";
 import { limite } from "./clock.js";
 
 const H = 3600000;
-/** Horas até a próxima revisão, por caixa alcançada. */
-const INTERVALO_H = [0.17, 20, 8, 24, 48, 72];
+/** Horas até a próxima revisão, por caixa alcançada. A última é 7 dias:
+    sem prazo, não há por que rever de 3 em 3 dias o que já está dominado. */
+const INTERVALO_H = [0.17, 20, 8, 24, 48, 168];
 export const CAIXA_MAX = INTERVALO_H.length - 1;
 
 function limitar(ts) {
