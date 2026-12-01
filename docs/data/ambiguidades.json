@@ -1,0 +1,307 @@
+[
+  {
+    "id": "pc-energia-metodos",
+    "titulo": "Energia na paralisia cerebral: quatro métodos que não coincidem",
+    "resumo": "A aula de PC e o artigo dão métodos diferentes para estimar a energia da criança com PC, e nenhum slide diz qual deles prevalece.",
+    "lados": [
+      "**DRI para crianças saudáveis × 1,1** (aula p. 39; artigo, tabela II, p. 7, escrito como gasto energético basal × 1,1).",
+      "**Altura × 15, 14 ou 11 kcal/cm**, conforme deambule sem disfunção motora, deambule com disfunção ou não deambule (aula p. 41; artigo, tabela II, p. 7).",
+      "**50 a 70% das necessidades de crianças saudáveis da mesma idade (DRIs)**, para PC grave com cadeira de rodas e/ou gastrostomia (aula p. 42).",
+      "**Fórmula de Krick**: [gasto basal × tônus muscular × fator atividade] + crescimento (artigo, tabela II, p. 7)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 39
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 41
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 42
+      },
+      {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": 7
+      }
+    ],
+    "nota": "Os materiais não fecham este ponto. Se cair na prova, siga o que o próprio enunciado citar."
+  },
+  {
+    "id": "neuro-energia-metodos",
+    "titulo": "Energia no neuro: Schofield, TMB × 1,1 e as DRIs",
+    "resumo": "A aula de neuropediatria apresenta duas equações para a mesma pergunta e, antes delas, manda partir das DRI de crianças típicas, avisando que elas podem superestimar.",
+    "lados": [
+      "**Schofield** (ESPGHAN 2017), em kcal: meninos 10-18 anos (0,074 × peso + 2,754) × 1.000; meninas (0,056 × peso + 2,898) × 1.000 (Neuropediatria p. 14).",
+      "**TMB × 1,1** (Romano et al., 2017), com a TMB calculada por peso, altura e idade (Neuropediatria p. 15).",
+      "**DRI de crianças com desenvolvimento típico como ponto de partida**, mas a própria diretriz alerta que podem superestimar nas de baixa mobilidade e crescimento comprometido (Neuropediatria p. 13)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 13
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 14
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 15
+      }
+    ],
+    "nota": "Os slides chamam todas as equações de ponto de partida e pedem reavaliação, mas não dizem qual usar primeiro."
+  },
+  {
+    "id": "cetogenica-lacuna-freeman",
+    "titulo": "Dieta cetogênica: o método do exercício não está no material",
+    "resumo": "O exercício pede o VET pela equação das DRIs e de Freeman, 1994, e o cálculo das unidades calóricas totais. Nem a equação de Freeman nem o método das unidades calóricas aparecem em nenhum outro dos sete arquivos (conferido por busca no texto extraído).",
+    "lados": [
+      "**O que o exercício pede**: VET pelas DRIs e por Freeman (1994), para comparar; depois, as unidades calóricas totais e os macronutrientes conforme a modalidade (exercício).",
+      "**O que a aula de neuropediatria traz**: só a definição da proporção, por exemplo 4:1, isto é, 4 g de gordura para cada 1 g de proteína + carboidratos (Neuropediatria p. 19)."
+    ],
+    "fontes": [
+      {
+        "tipo": "exercicio",
+        "arquivo": "TNP_Exercicio_Cetogenica",
+        "pagina": 1
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 19
+      }
+    ],
+    "nota": "Lacuna: o material não permite completar. O site não inventa a equação nem o método; vai só até onde a definição da proporção permite."
+  },
+  {
+    "id": "pc-gmfcs-niveis",
+    "titulo": "GMFCS: os níveis I e II aparecem idênticos",
+    "resumo": "No slide da classificação da função motora, as caixas dos níveis I e II trazem a mesma frase. O artigo não cobre o GMFCS (usa os cinco grupos funcionais de Day), então não há como preencher.",
+    "lados": [
+      "**Nível I**: \"Anda s/ limitações\" (aula p. 20).",
+      "**Nível II**: \"Anda s/ limitações\", a mesma frase (aula p. 20).",
+      "Os níveis III a V seguem distintos: anda com dispositivo auxiliar; automobilidade com limitações (cadeira de rodas); transportado por cadeira de rodas, com alimentação por VO ou com sonda/gastrostomia (aula p. 20)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 20
+      }
+    ],
+    "nota": "Lacuna: o nível II fica em branco. O que diferencia I de II não está no material."
+  },
+  {
+    "id": "fc-pontos-de-corte",
+    "titulo": "Fibrose cística: dois pontos de corte, e um terceiro critério",
+    "resumo": "O slide diz que há divergências entre as diretrizes quanto aos pontos de corte e traz limiares diferentes conforme o perfil clínico, além do critério da ESPEN/ESPGHAN.",
+    "lados": [
+      "**Em exacerbação, insuficiência pancreática, pré-transplante ou sem moduladores**: risco nutricional em percentil 10 a 25 (P/E ou IMC e P/I); desnutrição em percentil < 10 (FC p. 38 e p. 40).",
+      "**Estável, com suficiência pancreática, em uso de moduladores ou pós-transplante**: risco em percentil 3 a 15; desnutrição em percentil < 3 (FC p. 38 e p. 40).",
+      "**ESPEN/ESPGHAN**: desnutrição por P/E (< 2 anos) ou IMC/I (> 2 anos) abaixo do percentil 5 ou do escore Z -2 (FC p. 40)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 38
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 40
+      }
+    ],
+    "nota": "O próprio slide avisa que há divergência entre diretrizes. Se cair na prova, siga a diretriz ou o perfil que o enunciado citar."
+  },
+  {
+    "id": "fc-lipidios",
+    "titulo": "Fibrose cística: lipídios, 20 a 35% ou até 50%, e o padrão hiperlipídico a mudar",
+    "resumo": "Um slide dá a faixa de lipídios e admite 40 a 50% em certas situações; o slide seguinte apresenta o padrão hipercalórico e hiperlipídico como paradigma a ser mudado.",
+    "lados": [
+      "**20 a 35% do VET**, podendo atingir 40-50% se doença pulmonar avançada ou desnutrição (FC p. 49).",
+      "**Mudança de paradigma**: do padrão hipercalórico e hiperlipídico, frequentemente rico em ultraprocessados, açúcares e gorduras saturadas, para um padrão saudável e nutricionalmente denso, em 3 refeições principais e lanches (FC p. 50)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 49
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 50
+      }
+    ],
+    "nota": "Os slides não dizem como conciliar a faixa alta de lipídios com o padrão hiperlipídico a ser mudado."
+  },
+  {
+    "id": "fc-energia-unidades",
+    "titulo": "Fibrose cística: energia em duas unidades no mesmo slide",
+    "resumo": "O slide traz a necessidade calórica em percentual do VET e a repleção nutricional em kcal/kg/dia, sem dizer como escolher entre elas.",
+    "lados": [
+      "**Necessidade calórica: 110 a 150% do VET**, podendo chegar a 200% em exacerbações graves (FC p. 48).",
+      "**Repleção nutricional: 120 a 150 kcal/kg/dia** (FC p. 48)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 48
+      }
+    ],
+    "nota": "Os materiais não fecham este ponto. Se cair na prova, siga o que o próprio enunciado citar."
+  },
+  {
+    "id": "figado-proteina-unidades",
+    "titulo": "Fígado: proteína em três unidades que não coincidem",
+    "resumo": "O slide de distribuição de nutrientes expressa a proteína de três maneiras diferentes, sem dizer como converter uma na outra.",
+    "lados": [
+      "**130 a 150% da RDA** (Hepatopatias p. 37).",
+      "**10 a 15% do VET** (Hepatopatias p. 37).",
+      "**2,0 a 4,0 g/kg de peso atual** (Hepatopatias p. 37)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": 37
+      }
+    ],
+    "nota": "Os materiais não fecham este ponto. Se cair na prova, siga o que o próprio enunciado citar."
+  },
+  {
+    "id": "figado-encefalopatia-proteina",
+    "titulo": "Encefalopatia hepática: restrição proteica, \"casos graves\" e 2 a 4 g/kg",
+    "resumo": "O slide diz que a restrição proteica não é recomendada como tratamento padrão, admite casos graves e, na mesma caixa, mantém a recomendação de 2 a 4 g/kg/dia.",
+    "lados": [
+      "**Restrição proteica (< 2 g/kg/dia) não é recomendada** como tratamento padrão, \"apenas em casos graves\" e não deve exceder 2-3 dias (Hepatopatias p. 44).",
+      "**Mantém recomendação de 2 a 4 g/kg/dia** (Hepatopatias p. 44)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": 44
+      }
+    ],
+    "nota": "O slide não diz o que conta como caso grave nem qual oferta usar nesses dias."
+  },
+  {
+    "id": "prematuro-moderado-tardio",
+    "titulo": "Prematuro: as faixas moderado e tardio vêm \"apresentadas separadamente\"",
+    "resumo": "O slide lista quatro faixas de idade gestacional, mas o rodapé avisa que a categorização moderado/tardio é apresentada separadamente (WHO, 2023).",
+    "lados": [
+      "**Quatro faixas no slide**: menos de 28 semanas (extrema); 28 a 31+6 (muito prematuro); 32 a 33+6 (moderado); 34 a 36+6 (tardio) (Prematuro p. 9).",
+      "**Rodapé**: \"categorização moderado/tardio apresentada separadamente\" (Prematuro p. 9)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 9
+      }
+    ],
+    "nota": "Lacuna: o slide não explica o que significa \"separadamente\". Os limites das faixas são os escritos no slide."
+  },
+  {
+    "id": "pc-artigo-tabela2-rotulo",
+    "titulo": "Artigo de PC: a linha \"Calorimetria indireta\" traz a fórmula de Krick",
+    "resumo": "Na tabela II do artigo, a linha rotulada \"Calorimetria indireta\" contém uma equação (basal × tônus × atividade + crescimento), que é uma fórmula preditiva e não uma medida por calorimetria.",
+    "lados": [
+      "**Rótulo da linha**: \"Calorimetria indireta\" (artigo, tabela II, p. 7).",
+      "**Conteúdo da linha**: consumo energético = [gasto basal × tônus muscular × fator atividade] + crescimento, com a referência de Krick et al., 1992 (artigo, tabela II, p. 7)."
+    ],
+    "fontes": [
+      {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": 7
+      }
+    ],
+    "nota": "A aula (p. 39) também lista \"calorimetria indireta\" como método, sem fórmula. Se a questão citar o artigo, vale o que está na tabela."
+  },
+  {
+    "id": "pc-autoria-15-14-11",
+    "titulo": "Quem assina o 15/14/11 kcal por cm: Culley e Middleton ou Barbosa",
+    "resumo": "Os mesmos valores de energia por altura aparecem atribuídos a autores diferentes na aula e no artigo.",
+    "lados": [
+      "**Aula de PC**: altura × 15, 14 ou 11 kcal, atribuído a Barbosa et al., 2013 (aula p. 41).",
+      "**Artigo**: 15, 14 ou 11 kcal/cm, com a referência de Culley e Middleton, 1969, na tabela II (artigo p. 7)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 41
+      },
+      {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": 7
+      }
+    ],
+    "nota": "Os números são os mesmos; só a fonte citada muda. Se a questão pedir o autor, siga o material que ela citar."
+  },
+  {
+    "id": "pc-referencial-crescimento",
+    "titulo": "PC: curvas de Day ou curvas da OMS",
+    "resumo": "O artigo e os slides de curvas classificam pelas curvas de Day (< p10, p10 a p90, > p90); o caso clínico da aula diagnostica com a OMS 2007.",
+    "lados": [
+      "**Curvas de Day**: abaixo do percentil 10, desnutrição; entre 10 e 90, eutrófico; acima de 90, excesso de peso (artigo p. 3). Os slides de curvas trazem tabelas com os mesmos cortes, citando Day et al. (2007) (aula p. 35).",
+      "**OMS 2007**: o diagnóstico nutricional do caso clínico é \"Eutrofia e adequada estatura para a idade (OMS, 2007)\" (aula p. 64)."
+    ],
+    "fontes": [
+      {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": 3
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 35,
+        "confirmado_em_imagem": true
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 64
+      }
+    ],
+    "nota": "A aula não diz por que o caso usa outra referência. Se a questão citar a curva, siga a que ela citar."
+  },
+  {
+    "id": "pc-caso-clinico-conta",
+    "titulo": "Caso clínico de PC: a perda de 2,67% e a RDA × peso atual",
+    "resumo": "O caso registra uma perda de peso e uma necessidade energética cujas contas não se reconstroem com o que o slide mostra.",
+    "lados": [
+      "**%PP**: o slide registra \"2,67% em 3 dias, perda grave de peso (Blackburn)\", com peso atual de 49,1 kg e pesos anteriores de 49,4 kg (08/05) e 50,45 kg (12/05) (aula p. 30). De 49,4 para 49,1 a perda é de 0,3 kg, cerca de 0,6%; os 2,67% só se aproximam da queda de 50,45 para 49,1 kg, que é entre 12/05 e 13/05.",
+      "**NET**: o slide dá 2.232 kcal/dia, escrito como \"RDA × PA\" (aula p. 64), um cálculo que não é nenhum dos métodos listados nas pp. 39 a 42 da própria aula."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 30
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 64
+      }
+    ],
+    "nota": "Para a prova, vale o número da professora (2,67% e 2.232 kcal/dia); a conta que não fecha fica aqui, ao lado, só como aviso."
+  }
+]
