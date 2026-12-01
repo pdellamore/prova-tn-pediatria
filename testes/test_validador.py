@@ -124,6 +124,19 @@ conferir("e gera aviso de confirmação à mão", tem(a, "confirmada à mão"))
 e, _ = rodar([cartao(fonte_ok(pagina=3))])
 conferir("sem a marca, página com texto sem o termo continua erro", tem(e, "nenhum termo"))
 
+# lista mista: a marca excusa a página de imagem, mas a página com texto continua exigindo o termo
+e, a = rodar([cartao(fonte_ok(pagina=[3, 2]), confirmado_em_imagem=True)])
+conferir("lista [texto sem o termo, imagem] com a marca: erro pela página de texto", tem(e, "nenhum termo") and tem(e, "p. 3"))
+conferir("e aviso pela página de imagem", tem(a, "p. 2") and tem(a, "confirmada à mão"))
+e, a = rodar([cartao(fonte_ok(pagina=[1, 2]), confirmado_em_imagem=True)])
+conferir("lista [texto com o termo, imagem] com a marca passa, com aviso", e == [] and tem(a, "p. 2"))
+
+# marca por página: [3] excusa a p. 3 (tem texto sem o termo) e só ela
+e, a = rodar([cartao(fonte_ok(pagina=[1, 3]), confirmado_em_imagem=[3])])
+conferir("marca por página excusa a página listada, com aviso", e == [] and tem(a, "p. 3"))
+e, _ = rodar([cartao(fonte_ok(pagina=[3, 4]), confirmado_em_imagem=[4])], paginas={1: PAGINA_TEXTO, 2: "", 3: "Outro assunto totalmente distinto: mitocôndria, ribossomo.", 4: "Imagem com título curto sobre nada."})
+conferir("marca por página não excusa a outra página com texto sem o termo", tem(e, "p. 3"))
+
 # ── fonte.pagina como lista (até três páginas) ──
 PAG4 = {1: PAGINA_TEXTO, 2: "Segunda página com texto qualquer sobre mitocôndria.",
         3: "Terceira página com texto qualquer sobre ribossomo.", 4: "Quarta página sobre lisossomo e núcleo."}

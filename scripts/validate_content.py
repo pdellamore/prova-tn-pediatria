@@ -96,8 +96,9 @@ def termos(texto: str) -> set[str]:
 MAX_PAGINAS_POR_FONTE = 3
 
 
-def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado: bool = False) -> None:
+def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado=False) -> None:
     """`confirmado`: o item declarou `confirmado_em_imagem` (alguém abriu o PDF e viu).
+    Vale `true` ou uma lista de páginas (a marca por página, para listas mistas).
 
     `fonte.pagina` é um inteiro ou uma lista de até três inteiros distintos. Com lista,
     toda página tem de existir e o termo do item tem de aparecer em pelo menos uma."""
@@ -127,12 +128,20 @@ def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado: bo
         erro(f"{rotulo}: {arquivo} tem {len(paginas[arquivo])} páginas e a fonte cita a página {inexistentes[0]!r}")
         return
     do_item = termos(texto_do_item)
-    com_texto = []
+    # A marca excusa a página que depende da imagem, nunca as páginas com texto da mesma lista.
+    # `true`: com uma página só, é ela; com lista, só as quase vazias.
+    # Lista de páginas (ex.: [7]): exatamente essas, qualquer que seja o tamanho do texto.
+    marcadas = set(confirmado) if isinstance(confirmado, list) else None
+    unica = len(lista) == 1
+    exigem_termo = []
     for p in lista:
         conteudo = paginas[arquivo][p].strip()
         quase_vazia = len(conteudo) < 15
-        if confirmado:
-            # A marca vale quando o item depende da imagem, qualquer que seja o tamanho do texto.
+        if marcadas is not None:
+            excusada = p in marcadas
+        else:
+            excusada = bool(confirmado) and (unica or quase_vazia)
+        if excusada:
             # O aviso é a trilha de auditoria: lista toda página em que olhos substituíram o texto.
             tipo = "página de imagem" if quase_vazia else "página com figura ou tabela em imagem"
             aviso(f"{rotulo}: {arquivo} p. {p} é {tipo}, confirmada à mão (confirmado_em_imagem)")
@@ -143,10 +152,16 @@ def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado: bo
             )
             return
         else:
-            com_texto.append(conteudo)
-    if confirmado:
+            exigem_termo.append((p, conteudo))
+    if not exigem_termo:
         return
-    if any(termos(c) & do_item for c in com_texto):
+    if confirmado:
+        # a marca existe: cada página com texto que ela não excusa precisa do termo
+        for p, c in exigem_termo:
+            if not termos(c) & do_item:
+                erro(f"{rotulo}: nenhum termo em comum com {arquivo} p. {p} — a página citada provavelmente está errada")
+        return
+    if any(termos(c) & do_item for _, c in exigem_termo):
         return
     onde = f"p. {lista[0]}" if len(lista) == 1 else f"pp. {', '.join(map(str, lista))}"
     erro(f"{rotulo}: nenhum termo em comum com {arquivo} {onde} — a página citada provavelmente está errada")
@@ -206,7 +221,7 @@ def main() -> int:
             if vazio(a.get(campo)):
                 erro(f"{rot}: campo '{campo}' vazio")
         for f in a.get("fontes", []):
-            checar_fonte(rot, f, paginas, a.get("resumo", "") + " " + " ".join(a.get("lados", [])), bool(f.get("confirmado_em_imagem") or a.get("confirmado_em_imagem")))
+            checar_fonte(rot, f, paginas, a.get("resumo", "") + " " + " ".join(a.get("lados", [])), (f.get("confirmado_em_imagem") or a.get("confirmado_em_imagem")))
 
     ids_chefao = {x["id"] for x in chefoes}
     ids_badge = {b["id"] for b in badges}
@@ -254,7 +269,7 @@ def main() -> int:
             erro(f"{rot}: prioridade deve ser E, I ou C")
         if f.get("ambiguidade") and f["ambiguidade"] not in ids_amb:
             erro(f"{rot}: ambiguidade '{f['ambiguidade']}' não existe")
-        checar_fonte(rot, f.get("fonte"), paginas, f"{f.get('frente','')} {f.get('verso','')}", bool(f.get("confirmado_em_imagem")))
+        checar_fonte(rot, f.get("fonte"), paginas, f"{f.get('frente','')} {f.get('verso','')}", f.get("confirmado_em_imagem"))
 
     # ── questões ──
     for q in questoes:
@@ -306,7 +321,7 @@ def main() -> int:
 
         if q.get("ambiguidade") and q["ambiguidade"] not in ids_amb:
             erro(f"{rot}: ambiguidade '{q['ambiguidade']}' não existe")
-        checar_fonte(rot, q.get("fonte"), paginas, f"{q.get('enunciado','')} {q.get('justificativa','')}", bool(q.get("confirmado_em_imagem")))
+        checar_fonte(rot, q.get("fonte"), paginas, f"{q.get('enunciado','')} {q.get('justificativa','')}", q.get("confirmado_em_imagem"))
 
     # ── lições ──
     ids_bloco: set[str] = set()
@@ -355,9 +370,9 @@ def main() -> int:
                     if "**" in a:
                         erro(f"{rot}: alternativa {'ABCDE'[i]} da checagem tem negrito, o que entrega o gabarito")
                 if ch.get("fonte"):
-                    checar_fonte(f"{rot}.checagem", ch["fonte"], paginas, ch.get("justificativa", ""), bool(ch.get("confirmado_em_imagem")))
+                    checar_fonte(f"{rot}.checagem", ch["fonte"], paginas, ch.get("justificativa", ""), ch.get("confirmado_em_imagem"))
             texto = " ".join(b.get("pontos", [])) + " " + " ".join(b.get("cuidado", []) or [])
-            checar_fonte(rot, b.get("fonte"), paginas, texto, bool(b.get("confirmado_em_imagem")))
+            checar_fonte(rot, b.get("fonte"), paginas, texto, b.get("confirmado_em_imagem"))
 
     # ── mini-jogos ──
     for a in vf:
@@ -376,7 +391,7 @@ def main() -> int:
             erro(f"{rot}: a afirmação tem negrito, o que destaca a parte decisiva e entrega a resposta")
         if a.get("ambiguidade") and a["ambiguidade"] not in ids_amb:
             erro(f"{rot}: ambiguidade '{a['ambiguidade']}' não existe")
-        checar_fonte(rot, a.get("fonte"), paginas, f"{a.get('afirmacao','')} {a.get('explicacao','')}", bool(a.get("confirmado_em_imagem")))
+        checar_fonte(rot, a.get("fonte"), paginas, f"{a.get('afirmacao','')} {a.get('explicacao','')}", a.get("confirmado_em_imagem"))
     verdadeiras = sum(1 for a in vf if a.get("verdadeiro"))
     if vf and not 0.35 <= verdadeiras / len(vf) <= 0.65:
         aviso(
@@ -406,7 +421,7 @@ def main() -> int:
                 erro(f"{rot}: distrator vazio")
         if n.get("ambiguidade") and n["ambiguidade"] not in ids_amb:
             erro(f"{rot}: ambiguidade '{n['ambiguidade']}' não existe")
-        checar_fonte(rot, n.get("fonte"), paginas, f"{n.get('pergunta','')} {n.get('explicacao','')}", bool(n.get("confirmado_em_imagem")))
+        checar_fonte(rot, n.get("fonte"), paginas, f"{n.get('pergunta','')} {n.get('explicacao','')}", n.get("confirmado_em_imagem"))
 
     for t in ligar:
         rot = f"ligar.json[{t.get('id','?')}]"
@@ -426,7 +441,7 @@ def main() -> int:
                 erro(f"{rot}: há item vazio na coluna da {lado}")
             if len(set(lista)) != len(lista):
                 erro(f"{rot}: a coluna da {lado} tem itens repetidos — ficaria sem par único")
-        checar_fonte(rot, t.get("fonte"), paginas, t.get("titulo", "") + " " + (t.get("nota") or ""), bool(t.get("confirmado_em_imagem")))
+        checar_fonte(rot, t.get("fonte"), paginas, t.get("titulo", "") + " " + (t.get("nota") or ""), t.get("confirmado_em_imagem"))
 
     for x in casos:
         rot = f"casos.json[{x.get('id','?')}]"
@@ -454,7 +469,7 @@ def main() -> int:
                     erro(f"{rotp}: opção {i + 1} tem negrito, o que entrega o gabarito")
             if not isinstance(passo.get("correta"), int) or not 0 <= passo["correta"] < len(ops):
                 erro(f"{rotp}: campo 'correta' fora da faixa das opções")
-        checar_fonte(rot, x.get("fonte"), paginas, f"{x.get('abertura','')} {x.get('fecho','')}", bool(x.get("confirmado_em_imagem")))
+        checar_fonte(rot, x.get("fonte"), paginas, f"{x.get('abertura','')} {x.get('fecho','')}", x.get("confirmado_em_imagem"))
 
     # ── cronograma ──
     ids_missao: set[str] = set()

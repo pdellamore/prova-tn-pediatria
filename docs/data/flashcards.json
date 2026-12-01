@@ -2522,13 +2522,17 @@
         47,
         48
       ],
-      "confirmado_em_imagem": true
+      "confirmado_em_imagem": [
+        47
+      ]
     },
     "tags": [
       "via de acesso"
     ],
     "ambiguidade": "pc-via-limiar-semanas",
-    "confirmado_em_imagem": true
+    "confirmado_em_imagem": [
+      47
+    ]
   },
   {
     "id": "F-N6-08",
@@ -2942,14 +2946,18 @@
         6,
         7
       ],
-      "confirmado_em_imagem": true
+      "confirmado_em_imagem": [
+        7
+      ]
     },
     "tags": [
       "classes de mutação",
       "cuidado"
     ],
     "ambiguidade": "fc-classe-v",
-    "confirmado_em_imagem": true
+    "confirmado_em_imagem": [
+      7
+    ]
   },
   {
     "id": "F-F1-07",
@@ -3159,14 +3167,18 @@
         13,
         21
       ],
-      "confirmado_em_imagem": true
+      "confirmado_em_imagem": [
+        13
+      ]
     },
     "tags": [
       "diabetes",
       "cuidado"
     ],
     "ambiguidade": "fc-diabetes-prevalencia",
-    "confirmado_em_imagem": true
+    "confirmado_em_imagem": [
+      13
+    ]
   },
   {
     "id": "F-F2-09",

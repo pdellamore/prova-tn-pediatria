@@ -234,7 +234,9 @@
         ],
         "confirmado_em_imagem": true
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        44
+      ],
       "checagem": {
         "pergunta": "O que a aula de PC diz sobre a avaliação clínica da deglutição?",
         "alternativas": [

@@ -43,8 +43,7 @@
           "tipo": "slide",
           "arquivo": "TNP_Hepatopatias",
           "pagina": 16
-        },
-        "confirmado_em_imagem": true
+        }
       }
     },
     {
@@ -193,7 +192,7 @@
       },
       "cuidado": [
         "A frase dos medicamentos está incompleta no slide (“Agonistas de GLP-1 nos com idade > 12 anos”) e não diz para qual objetivo. O slide só afirma que não há medicamento específico aprovado para a MASLD.",
-        "O slide diz “pelo menos 60 minutos” sem dizer por dia ou por semana. As duas figuras da p. 18 são ilustrativas (criadas por IA, diz o slide), sem dado para estudar."
+        "O slide diz “pelo menos 60 minutos” sem dizer por dia ou por semana. A figura da curva de crescimento da p. 18 é ilustrativa (criada por IA, diz a legenda); a figura da família não tem legenda. Nenhuma traz dado para estudar."
       ],
       "apoio": null,
       "ambiguidade": null,
@@ -220,8 +219,7 @@
           "tipo": "slide",
           "arquivo": "TNP_Hepatopatias",
           "pagina": 21
-        },
-        "confirmado_em_imagem": true
+        }
       }
     }
   ],

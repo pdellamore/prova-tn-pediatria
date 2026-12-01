@@ -126,7 +126,9 @@
           27
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        27
+      ],
       "checagem": {
         "pergunta": "A partir de que idade, e com que frequência mínima, o slide indica a espirometria?",
         "alternativas": [

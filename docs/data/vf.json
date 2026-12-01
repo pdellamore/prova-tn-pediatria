@@ -925,10 +925,14 @@
         13,
         21
       ],
-      "confirmado_em_imagem": true
+      "confirmado_em_imagem": [
+        13
+      ]
     },
     "ambiguidade": "fc-diabetes-prevalencia",
-    "confirmado_em_imagem": true
+    "confirmado_em_imagem": [
+      13
+    ]
   },
   {
     "id": "V-F-005",

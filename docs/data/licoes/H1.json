@@ -77,7 +77,7 @@
       ],
       "apoio": {
         "tipo": "mnemonico",
-        "texto": "Primeiro caminho: a bile não escoa (via biliar obstruída). Segundo: o hepatócito não capta nem conjuga. Apoio de memória; o slide não usa essa frase."
+        "texto": "Primeiro caminho: a bile não escoa (via biliar obstruída). Segundo: a função do hepatócito está afetada e impede a captação e/ou a conjugação da bile. Apoio de memória; o slide não usa essa frase."
       },
       "ambiguidade": null,
       "fonte": {
@@ -147,8 +147,7 @@
           "tipo": "slide",
           "arquivo": "TNP_Hepatopatias",
           "pagina": 12
-        },
-        "confirmado_em_imagem": true
+        }
       }
     },
     {
@@ -173,7 +172,8 @@
         "arquivo": "TNP_Hepatopatias",
         "pagina": [
           9,
-          10
+          10,
+          11
         ]
       },
       "confirmado_em_imagem": true,
@@ -191,8 +191,7 @@
           "tipo": "slide",
           "arquivo": "TNP_Hepatopatias",
           "pagina": 9
-        },
-        "confirmado_em_imagem": true
+        }
       }
     }
   ],

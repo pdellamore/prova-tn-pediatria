@@ -15,7 +15,7 @@
         "**Qual peso usar** (p. 36): **peso atual** se não há edema ou ascite; **peso mais recente anterior ao acúmulo de fluidos** (informado pelos pais); **peso ideal** (percentil 50 para a idade); **peso usual** (para adolescentes após a puberdade)."
       ],
       "cuidado": [
-        "O slide dá a energia em duas unidades (kcal/kg e % do REE) sem dizer como escolher; a p. 46 ainda parte de “130% da necessidade calórica para a idade”. Se cair na prova, siga a unidade que o enunciado citar."
+        "O slide dá a energia em duas unidades (kcal/kg e % do REE) sem dizer como escolher; a p. 46 ainda parte de “130% da necessidade calórica para a idade”. Se cair na prova, siga a unidade que o enunciado citar. A tabela em imagem da p. 49 dá ainda calorias em % da RDA (130–200%): outra base, em tensão com a p. 35 (veja o ponto de atenção)."
       ],
       "apoio": null,
       "ambiguidade": "figado-energia-unidades",
@@ -43,8 +43,7 @@
           "tipo": "slide",
           "arquivo": "TNP_Hepatopatias",
           "pagina": 36
-        },
-        "confirmado_em_imagem": true
+        }
       }
     },
     {
@@ -80,7 +79,7 @@
         ]
       },
       "cuidado": [
-        "Os lipídios aparecem como “25-30” sem o símbolo de porcentagem, que só vem em “até 50% VET”. E o “PA” de “g/kg PA” não é expandido no slide. Guarde os números como estão."
+        "Os lipídios aparecem como “25-30” sem o símbolo de porcentagem, que só vem em “até 50% VET”. E o “PA” de “g/kg PA” não é expandido no slide. Guarde os números como estão. A p. 49 repete as proteínas (2 a 4 g/kg/dia) mas traz calorias e TCM que não coincidem com as pp. 37 e 40."
       ],
       "apoio": null,
       "ambiguidade": "figado-proteina-unidades",
@@ -106,8 +105,7 @@
           "tipo": "slide",
           "arquivo": "TNP_Hepatopatias",
           "pagina": 37
-        },
-        "confirmado_em_imagem": true
+        }
       }
     },
     {
@@ -154,8 +152,7 @@
           "tipo": "slide",
           "arquivo": "TNP_Hepatopatias",
           "pagina": 40
-        },
-        "confirmado_em_imagem": true
+        }
       }
     },
     {
@@ -222,8 +219,7 @@
           "tipo": "slide",
           "arquivo": "TNP_Hepatopatias",
           "pagina": 42
-        },
-        "confirmado_em_imagem": true
+        }
       }
     },
     {
@@ -304,8 +300,7 @@
           "tipo": "slide",
           "arquivo": "TNP_Hepatopatias",
           "pagina": 44
-        },
-        "confirmado_em_imagem": true
+        }
       }
     },
     {

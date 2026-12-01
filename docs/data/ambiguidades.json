@@ -616,11 +616,10 @@
   },
   {
     "id": "figado-tabela-p49",
-    "titulo": "Fígado: a tabela da p. 49 (só em imagem) dá calorias, gorduras e TCM diferentes das pp. 37 e 40",
-    "resumo": "A tabela em imagem do slide de intervenção pré-transplante traz calorias, gorduras e proporção de TCM que não coincidem com os números do slide de distribuição de nutrientes nem com o da colestase. Só as proteínas coincidem.",
+    "titulo": "Fígado: a tabela da p. 49 (só em imagem) dá calorias e proporção de TCM diferentes das pp. 37 e 40",
+    "resumo": "A tabela em imagem do slide de intervenção pré-transplante traz calorias e uma proporção de TCM que não coincidem com os números do slide de distribuição de nutrientes nem com o da colestase.",
     "lados": [
       "**Calorias**: 130–200% da RDA (Hepatopatias p. 49, na imagem) × 130 a 180 kcal/kg ou 120-150% do REE (p. 37).",
-      "**Gorduras**: 30% das calorias sob forma de gorduras (p. 49, na imagem) × 25-30%, podendo atingir até 50% do VET (p. 37).",
       "**TCM**: “TCM até 50% / TCL 50%” (p. 49, na imagem) × fórmula com 30% de TCM e 70% de TCL, e TCM que não deve ser a fonte de gordura primária (p. 40)."
     ],
     "fontes": [
@@ -641,6 +640,6 @@
         "confirmado_em_imagem": true
       }
     ],
-    "nota": "O slide não diz se a tabela da p. 49 vale só para a doença hepática terminal. As proteínas coincidem (2 a 4 g/kg). Se cair na prova, siga a página que o enunciado citar."
+    "nota": "O slide não diz se a tabela da p. 49 vale só para a doença hepática terminal. A p. 49 também fixa 30% das calorias em gorduras, valor que cabe dentro da faixa de 25-30% da p. 37, e as proteínas coincidem (2 a 4 g/kg): esses dois pontos não divergem. Se cair na prova, siga a página que o enunciado citar."
   }
 ]
