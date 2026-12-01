@@ -107,3 +107,38 @@ test("o texto vindo dos dados é escapado no SVG", () => {
   assert.doesNotMatch(html, /<script>|<b>/);
   assert.match(html, /B &amp; C/);
 });
+
+test("as lacunas e ressalvas declaradas aparecem no texto e no rótulo do diagrama a que pertencem", () => {
+  const lacunas = {
+    "gmfcs-niveis": [/repete no nível II a frase do nível I/, /não associa nenhum nível a uma repercussão nutricional/],
+    "via-alimentacao-algoritmo": [/NPT .* Não que leva à SNE.*não está desenhada/],
+    "prematuro-transicao-vias": [/não diz em qual etapa a fortificação começa/, /não há seta da etapa 3/],
+    "atresia-kasai-transplante": [/Nenhum slide liga a cirrose ao transplante com uma seta/],
+    "colestase-tcm-vitaminas": [/leitura da disposição da p\. 38/, /não ligam as recomendações específicas aos prejuízos/],
+  };
+  for (const [id, padroes] of Object.entries(lacunas)) {
+    const html = diagrama(id);
+    const texto = html.match(/<details class="dg-texto">([\s\S]*?)<\/details>/)[1].replace(/<[^>]+>/g, " ");
+    const rotulo = html.match(/aria-label="([^"]+)"/)[1];
+    for (const p of padroes) {
+      assert.match(texto, p, `${id}: falta no texto`);
+      assert.match(rotulo, p, `${id}: falta no aria-label`);
+    }
+  }
+});
+
+test("só há seta entre blocos onde o slide a sustenta (ligar: false desliga)", () => {
+  const setasEntreBlocos = (id) => {
+    const blocos = DIAGRAMAS[id].blocos;
+    return blocos.slice(0, -1).filter((b) => b.ligar !== false && b.tipo !== "paineis").length;
+  };
+  // sem seta: fortificação/sonda/prontidão, cirrose para transplante, prejuízos para recomendações
+  assert.equal(setasEntreBlocos("prematuro-transicao-vias"), 0);
+  assert.equal(setasEntreBlocos("atresia-kasai-transplante"), 0);
+  assert.equal(setasEntreBlocos("colestase-tcm-vitaminas"), 1); // só má absorção para os prejuízos (p. 38)
+  assert.equal(setasEntreBlocos("fc-tres-setas"), 1); // efeitos convergem para as deficiências (p. 35)
+  // e o desenho obedece: o SVG do prematuro tem só as duas setas internas da cadeia 1-2-3
+  const setas = (id) => (diagrama(id).match(/<path d="M [\d. -]+ L [\d. -]+ L [\d. -]+ Z"><\/path>/g) || []).length;
+  assert.equal(setas("prematuro-transicao-vias"), 2);
+  assert.equal(setas("atresia-kasai-transplante"), 3);
+});

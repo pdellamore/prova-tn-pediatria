@@ -251,7 +251,18 @@ function arvore({ raiz }, y0) {
   return r;
 }
 
-const DESENHO = { fluxo: (b, y) => fluxo(b.passos, y, { setas: b.setas !== false }), leque, pares: (b, y) => pares(b.linhas, y), paineis: (b, y) => paineis(b.paineis, y), arvore };
+function fluxoBloco(b, y) {
+  let svg = "";
+  let topo = y;
+  if (b.rotulo) {
+    svg += rotuloPequeno(L / 2, y + 12, b.rotulo);
+    topo += 20;
+  }
+  const r = fluxo(b.passos, topo, { setas: b.setas !== false });
+  return { svg: svg + r.svg, y: r.y };
+}
+
+const DESENHO = { fluxo: fluxoBloco, leque, pares: (b, y) => pares(b.linhas, y), paineis: (b, y) => paineis(b.paineis, y), arvore };
 
 /* ───────────── versão em texto ───────────── */
 
@@ -267,7 +278,7 @@ function caminhos(n, prefixo = []) {
 function textoDoBloco(b) {
   switch (b.tipo) {
     case "fluxo":
-      return [b.passos.map(rotuloItem).join(b.setas === false ? "; " : " → ")];
+      return [(b.rotulo ? `${b.rotulo}: ` : "") + b.passos.map(rotuloItem).join(b.setas === false ? "; " : " → ")];
     case "leque":
       return [(b.rotulo ? `${b.rotulo} ` : "") + b.itens.map((i) => rotuloItem(typeof i === "string" ? { txt: i } : i)).join("; ")];
     case "pares":
@@ -365,6 +376,7 @@ export const DIAGRAMAS = {
       { tipo: "fluxo", passos: [{ txt: "Distúrbio de excreção da bile" }, { txt: "Má absorção", forte: true }] },
       {
         tipo: "leque",
+        ligar: false,
         itens: [
           "Perda de calorias (gorduras) pelas fezes",
           "Redução da absorção de vitaminas lipossolúveis",
@@ -385,7 +397,11 @@ export const DIAGRAMAS = {
         ],
       },
     ],
-    nota: "O TCM tem 8,3 kcal/g e o TCL, 9 kcal/g (p. 40). A p. 38 lista os quatro prejuízos como tópicos da colestase, logo abaixo de \"má absorção\".",
+    nota: "O TCM tem 8,3 kcal/g e o TCL, 9 kcal/g (p. 40). A seta de \"má absorção\" para os quatro prejuízos é leitura da disposição da p. 38, que os lista como tópicos da colestase. Não há seta dos prejuízos para as recomendações: os slides 39 a 42 não as ligam a eles.",
+    ressalvas: [
+      "A ligação da má absorção com os quatro prejuízos é leitura da disposição da p. 38, que os lista como tópicos.",
+      "Os slides 39 a 42 não ligam as recomendações específicas aos prejuízos; por isso não há seta entre eles.",
+    ],
   },
 
   "atresia-kasai-transplante": {
@@ -406,11 +422,17 @@ export const DIAGRAMAS = {
           { txt: "Primeiras semanas de vida: icterícia (colestase), failure to thrive, deficiência de vitaminas lipossolúveis (p. 9)" },
           { titulo: "Portoenterostomia de Kasai", txt: "60 a 90 dias de vida: anastomose entre o fígado e o intestino delgado, para drenar a bile (p. 9)" },
           { txt: "Mesmo assim, 50 a 70% progridem para fibrose, cirrose e complicações da hipertensão portal (p. 9)" },
-          { titulo: "Transplante hepático", txt: "Indicado quando a doença progride e não há outros meios eficazes de tratamento (p. 47)", forte: true },
         ],
+        ligar: false,
+      },
+      {
+        tipo: "fluxo",
+        rotulo: "Outras páginas, sem seta no slide",
+        passos: [{ titulo: "Transplante hepático", txt: "Indicado quando a doença progride e não há outros meios eficazes de tratamento (p. 47)", forte: true }],
       },
     ],
-    nota: "A p. 9 termina na cirrose e na hipertensão portal. A passagem para o transplante vem de outras páginas: a p. 47 dá o critério de indicação, e a atresia aparece como a causa mais comum de transplante (44%, p. 8; 56,2% dos 73 transplantes da Santa Casa, p. 50). Nenhum slide desenha essas etapas como uma só sequência.",
+    nota: "A p. 9 termina na cirrose e na hipertensão portal. A passagem para o transplante vem de outras páginas: a p. 47 dá o critério de indicação, e a atresia aparece como a causa mais comum de transplante (44%, p. 8; 56,2% dos 73 transplantes da Santa Casa, p. 50). Por isso não há seta da cirrose para o transplante.",
+    ressalvas: ["Nenhum slide liga a cirrose ao transplante com uma seta; o transplante vem das pp. 8, 47 e 50 e fica sem seta."],
   },
 
   "gmfcs-niveis": {
@@ -432,6 +454,7 @@ export const DIAGRAMAS = {
       },
     ],
     nota: "Lacuna do material: a p. 20 não liga nenhum nível a uma repercussão nutricional, e o artigo de PC não usa o GMFCS. As necessidades de energia por mobilidade (altura × 15, 14 ou 11 kcal, p. 41; 50 a 70% das necessidades em cadeira de rodas ou gastrostomia, p. 42) não citam os níveis. Por isso o diagrama traz só o que o slide diz.",
+    ressalvas: ["O slide repete no nível II a frase do nível I.", "A p. 20 não associa nenhum nível a uma repercussão nutricional."],
   },
 
   "via-alimentacao-algoritmo": {
@@ -494,6 +517,7 @@ export const DIAGRAMAS = {
       },
     ],
     nota: "No slide, uma seta liga a caixa NPT à caixa \"Não\" que leva à SNE, sem explicar o motivo; essa ligação não foi desenhada. As siglas são as do slide, que não as desdobra.",
+    ressalvas: ["O slide liga a caixa NPT à caixa Não que leva à SNE, sem explicar; essa ligação não está desenhada."],
   },
 
   "prematuro-transicao-vias": {
@@ -509,6 +533,7 @@ export const DIAGRAMAS = {
     blocos: [
       {
         tipo: "fluxo",
+        ligar: false,
         passos: [
           { titulo: "1 · Parenteral", txt: "Suporte quando a via enteral é insuficiente; reavaliar o aporte diário" },
           { titulo: "2 · Parenteral + enteral", txt: "Durante a transição, somar os nutrientes ofertados pelas duas vias" },
@@ -526,7 +551,8 @@ export const DIAGRAMAS = {
         ],
       },
     ],
-    nota: "A p. 17 avisa: a redução de uma via exige atenção ao aporte fornecido pela outra. O slide não diz em qual das três etapas a fortificação começa: dá só a faixa de volume enteral.",
+    nota: "A p. 17 avisa: a redução de uma via exige atenção ao aporte fornecido pela outra. O slide não diz em qual das três etapas a fortificação começa: dá só a faixa de volume enteral. Por isso não há seta da etapa 3 para os itens abaixo.",
+    ressalvas: ["O slide não diz em qual etapa a fortificação começa; não há seta da etapa 3 para fortificação, sonda e prontidão."],
   },
 };
 
@@ -562,21 +588,24 @@ export function diagrama(id) {
     const r = DESENHO[b.tipo](b, y);
     svg += r.svg;
     y = r.y;
-    if (i < d.blocos.length - 1 && b.tipo !== "paineis") {
+    if (i === d.blocos.length - 1) return;
+    // A seta entre blocos é uma afirmação de sequência: só existe quando o slide a sustenta.
+    if (b.ligar !== false && b.tipo !== "paineis") {
       svg += seta(L / 2, y, ESPACO);
       y += ESPACO;
-    } else if (i < d.blocos.length - 1) y += 12;
+    } else y += 14;
   });
   const alt = y + M;
   const textos = d.blocos.flatMap(textoDoBloco);
-  const rotulo = `${d.titulo}. ${textos.join(". ")}`;
+  const ressalvas = d.ressalvas || [];
+  const rotulo = `${d.titulo}. ${textos.join(". ")}${ressalvas.length ? `. Ressalvas do material: ${ressalvas.join(" ")}` : ""}`;
   return `<figure class="diagrama" data-trilha="${esc(d.trilha)}" data-diagrama="${esc(id)}">
     <figcaption><span class="olho">Diagrama</span> ${esc(d.titulo)}</figcaption>
     <svg viewBox="0 0 ${L} ${Math.ceil(alt)}" role="img" aria-label="${esc(rotulo)}">${svg}</svg>
     <p class="dg-legenda">${esc(d.legenda)}</p>
     ${d.nota ? `<p class="dg-legenda">${esc(d.nota)}</p>` : ""}
     <p class="fonte">Fonte: ${esc(fontesTxt(d.fontes))}</p>
-    <details class="dg-texto"><summary>Ver em texto</summary>${textos.map((t) => `<p>${esc(t)}</p>`).join("")}${
+    <details class="dg-texto"><summary>Ver em texto</summary>${textos.map((t) => `<p>${esc(t)}</p>`).join("")}${ressalvas.map((r) => `<p class="dg-ressalva">${esc(r)}</p>`).join("")}${
       d.nota ? `<p>${esc(d.nota)}</p>` : ""
     }</details>
   </figure>`;
