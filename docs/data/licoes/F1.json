@@ -1,7 +1,10 @@
 {
   "id": "F1",
   "titulo": "CFTR, genética e as seis classes de mutação",
-  "preteste": [],
+  "preteste": [
+    "Q-F1-01",
+    "Q-F1-03"
+  ],
   "blocos": [
     {
       "id": "F1-b1",

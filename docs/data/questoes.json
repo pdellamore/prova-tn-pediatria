@@ -3118,5 +3118,1445 @@
       "pagina": 1
     },
     "ambiguidade": "cetogenica-lacuna-freeman"
+  },
+  {
+    "id": "Q-F1-01",
+    "modulo": "F1",
+    "bloco": "F1-b1",
+    "tema": "fc",
+    "subtema": "Definição da doença",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Qual descrição está de acordo com o slide de definição da fibrose cística?",
+    "alternativas": [
+      "Doença genética autossômica dominante, com mutações no gene da proteína CFTR",
+      "Doença infecciosa crônica, causada pela colonização das vias aéreas por Pseudomonas aeruginosa",
+      "Doença genética autossômica recessiva, com mutações no gene da proteína CFTR",
+      "Doença autoimune do pâncreas, com formação de cistos e de tecido fibroso no órgão",
+      "Doença genética autossômica recessiva, causada pela falta do tripsinogênio imunorreativo"
+    ],
+    "correta": 2,
+    "justificativa": "Doença **genética autossômica recessiva** (cromossomo 7), por mutações no gene que codifica a proteína **CFTR**; a consequência é a produção de secreções espessas e viscosas (FC p. 4).",
+    "porque_erradas": {
+      "0": "O slide diz autossômica **recessiva**, não dominante.",
+      "1": "A infecção por Pseudomonas é consequência da secreção espessa; a doença é genética, não infecciosa.",
+      "3": "Os cistos e o tecido fibroso no pâncreas são o achado histórico de 1938, não a definição; o slide define uma doença genética.",
+      "4": "O TIR é um indicador indireto dosado na triagem; a mutação está no gene da CFTR, não no TIR."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F1-02",
+    "modulo": "F1",
+    "bloco": "F1-b1",
+    "tema": "fc",
+    "subtema": "Os dois nomes históricos",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Quem deu à doença o nome de mucoviscinose, e com base em qual conclusão?",
+    "alternativas": [
+      "Dorothy Hansine Andersen, que descreveu cistos no pâncreas formados pelo bloqueio dos ductos, em 1938",
+      "Dorothy Hansine Andersen, ao concluir que o dano pulmonar dependia de muco viscoso",
+      "Sidney Farber, ao descrever cistos no pâncreas formados pelo bloqueio dos ductos por secreções espessas",
+      "Sidney Farber, em 1938, ao observar o tecido fibroso no pâncreas",
+      "Sidney Farber, ao concluir que o dano pulmonar dependia da obstrução por muco"
+    ],
+    "correta": 4,
+    "justificativa": "**1943**: o pediatra **Sidney Farber** deu o nome de **mucoviscinose**, concluindo que o dano ao tecido pulmonar dependia da obstrução por um muco viscoso/pegajoso. **1938**: a patologista **Dorothy Hansine Andersen** deu o nome de **fibrose cística**, pelos cistos no pâncreas (FC p. 3).",
+    "porque_erradas": {
+      "0": "Andersen deu o nome **fibrose cística**, a partir dos cistos no pâncreas.",
+      "1": "A conclusão sobre o muco e o pulmão é de Farber; Andersen observou os cistos no pâncreas.",
+      "2": "Os cistos no pâncreas são o achado de Andersen; Farber concluiu sobre o dano ao tecido pulmonar.",
+      "3": "O tecido fibroso no pâncreas é do achado de Andersen, em 1938; a mucoviscinose é de 1943."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F1-03",
+    "modulo": "F1",
+    "bloco": "F1-b3",
+    "tema": "fc",
+    "subtema": "A proteína CFTR",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Qual é a função da proteína CFTR, segundo o slide?",
+    "alternativas": [
+      "Canal na membrana apical das células epiteliais que controla a entrada e a saída de cloreto e bicarbonato",
+      "Enzima pancreática que digere as gorduras da dieta",
+      "Canal na membrana apical das células epiteliais que controla apenas a entrada de sódio e água, sem relação com o cloreto",
+      "Hormônio das células beta pancreáticas que regula a entrada de glicose nas células",
+      "Proteína precursora de enzimas digestivas, dosada na triagem neonatal"
+    ],
+    "correta": 0,
+    "justificativa": "A CFTR funciona como um canal (“porteiro”) na membrana **apical** das células epiteliais e controla a entrada e a saída de íons **cloreto e bicarbonato** (FC p. 6).",
+    "porque_erradas": {
+      "1": "A CFTR é um canal de íons; as enzimas digestivas vêm do pâncreas e são repostas como pancreatina.",
+      "2": "O slide diz que a CFTR controla íons **cloreto e bicarbonato**; a hiperabsorção de sódio e água é consequência da falha.",
+      "3": "As células beta produzem insulina; a CFTR é um canal, não um hormônio.",
+      "4": "Essa é a descrição do TIR (tripsinogênio imunorreativo), não da CFTR."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 6
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F1-04",
+    "modulo": "F1",
+    "bloco": "F1-b3",
+    "tema": "fc",
+    "subtema": "Classes de mutação",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual classe de mutação o slide marca como a mais comum, e o que ela afeta?",
+    "alternativas": [
+      "Classe I, que influencia a produção de proteínas",
+      "Classe III, que afeta a regulação (“abertura”) do canal",
+      "Classe IV, com redução do transporte de íons (condutância)",
+      "Classe II, relacionada ao processamento das proteínas",
+      "Classe VI, que influencia a estabilidade da CFTR na membrana plasmática"
+    ],
+    "correta": 3,
+    "justificativa": "O slide lista seis classes e marca a **classe II** (processamento das proteínas) como a **mais comum** (FC p. 6).",
+    "porque_erradas": {
+      "0": "A classe I afeta a produção das proteínas; a mais comum, segundo o slide, é a II.",
+      "1": "A classe III é a da regulação do canal, sem a marca de mais comum.",
+      "2": "A classe IV é a da condutância; a marcada como mais comum é a II.",
+      "4": "A classe VI trata da estabilidade na membrana; a mais comum é a II."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 6
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F1-05",
+    "modulo": "F1",
+    "bloco": "F1-b2",
+    "tema": "fc",
+    "subtema": "Herança autossômica recessiva",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Pai e mãe são portadores do gene, sem sintomas. Qual distribuição de filhos o desenho do slide mostra?",
+    "alternativas": [
+      "50% sem a doença, 25% portadores do gene e 25% com fibrose cística",
+      "25% sem a doença, 50% portadores do gene e 25% com fibrose cística",
+      "25% sem a doença, 25% portadores do gene e 50% com fibrose cística",
+      "Todas as crianças portadoras do gene, porque os pais são carreadores",
+      "Nenhuma criança com a doença, porque os pais não têm sintomas"
+    ],
+    "correta": 1,
+    "justificativa": "O desenho mostra **25% de crianças não afetadas, 50% portadoras do gene e 25% com fibrose cística**; os pais carreadores não apresentam sintomas (FC p. 5).",
+    "porque_erradas": {
+      "0": "Os 50% do desenho são das crianças portadoras; a não afetada é 25%.",
+      "2": "Só 25% das crianças têm a doença no desenho; 50% são portadoras.",
+      "3": "O desenho divide os filhos em três grupos; nem todos são portadores.",
+      "4": "Pais carreadores não têm sintomas, mas 25% das crianças têm fibrose cística."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 5,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "Q-F1-06",
+    "modulo": "F1",
+    "bloco": "F1-b4",
+    "tema": "fc",
+    "subtema": "Evolução da doença",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual afirmação sobre a epidemiologia está de acordo com os slides?",
+    "alternativas": [
+      "A incidência é igual em todas as regiões do Brasil, de 1 caso para 7.500 a 10.000",
+      "O registro francês mostra queda do número de adultos ao longo dos anos",
+      "Antes causava morte nos primeiros meses de vida; hoje há mais adultos",
+      "Os óbitos dos primeiros meses de vida eram causados por íleo meconial, sem relação com desnutrição",
+      "A doença sempre foi diagnosticada tardiamente, na maioria dos casos depois dos 10 anos"
+    ],
+    "correta": 2,
+    "justificativa": "A doença causava a morte **nos primeiros meses de vida** (desnutrição, insuficiência pancreática e respiratória); hoje há **aumento significativo de adultos** (FC p. 9). No Registro Brasileiro, a maior barra do diagnóstico é a de menos de 1 ano (p. 10).",
+    "porque_erradas": {
+      "0": "O slide diz que a incidência varia conforme a região e a miscigenação, com 1:1.000 nos estados do Sul.",
+      "1": "Ocorre o contrário: o slide observa aumento significativo do número de adultos.",
+      "3": "O slide cita desnutrição, insuficiência pancreática e insuficiência respiratória como causas dessas mortes.",
+      "4": "No gráfico do diagnóstico, a barra mais longa é a de menos de 1 ano, com a anotação “Diagnóstico precoce!”."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        8,
+        9,
+        10
+      ],
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "Q-F2-01",
+    "modulo": "F2",
+    "bloco": "F2-b1",
+    "tema": "fc",
+    "subtema": "Sistemas acometidos",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual associação entre sistema e manifestação está de acordo com o slide dos sistemas acometidos?",
+    "alternativas": [
+      "Pâncreas: apenas insuficiência exócrina",
+      "Sistema reprodutivo: osteopenia e osteoporose",
+      "Trato gastrointestinal: manifestações nasossinusais e pulmonares",
+      "Manifestações ósseas: infertilidade",
+      "Fígado: cirrose biliar"
+    ],
+    "correta": 4,
+    "justificativa": "O slide lista seis sistemas: respiratório, gastrointestinal, pâncreas (insuficiência endócrina e exócrina), **fígado (cirrose biliar)**, reprodutivo (infertilidade) e ósseo (osteopenia e osteoporose) (FC p. 12).",
+    "porque_erradas": {
+      "0": "O slide lista insuficiência pancreática **endócrina e exócrina**.",
+      "1": "Osteopenia e osteoporose são as manifestações ósseas; no sistema reprodutivo o slide cita infertilidade.",
+      "2": "As manifestações nasossinusais e pulmonares são do trato respiratório; no gastrointestinal o slide cita íleo meconial, constipação, DRGE e obstrução distal.",
+      "3": "A infertilidade é do sistema reprodutivo; nos ossos o slide cita osteopenia e osteoporose."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 12
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F2-02",
+    "modulo": "F2",
+    "bloco": "F2-b2",
+    "tema": "fc",
+    "subtema": "Fisiopatologia no pulmão",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual sequência descreve o que acontece nas vias respiratórias na fibrose cística, segundo os slides?",
+    "alternativas": [
+      "Hiperabsorção de Na e H2O, muco espesso, infecção crônica e obstrução das vias aéreas",
+      "Hipersecreção de água para a luz do bronquíolo, muco fluido e eliminação rápida dos microrganismos",
+      "Muco fluido e bem hidratado, que acumula microrganismos e causa bronquiectasias",
+      "Hiperabsorção de Na e H2O, muco desidratado e lesão pulmonar reversível após o tratamento da infecção",
+      "Perda de cloreto no suor, desidratação hiponatrêmica e infiltrado pulmonar"
+    ],
+    "correta": 0,
+    "justificativa": "A função do CFTR é permitir a saída de cloro para a luz do bronquíolo. Na doença há **hiperabsorção de Na e H2O**, o muco fica espesso, acumula microrganismos, causa infecção broncopulmonar crônica e obstrução das vias aéreas, e leva a bronquiectasias e lesão pulmonar crônica e **irreversível** (FC p. 15 e p. 16).",
+    "porque_erradas": {
+      "1": "É o contrário: a água é hiperabsorvida para dentro das células e o muco fica espesso.",
+      "2": "O muco fluido e bem hidratado é o normal; na doença ele fica espesso.",
+      "3": "O slide fala em lesão pulmonar crônica e **irreversível**.",
+      "4": "A perda de cloreto de sódio no suor é consequência da falha da CFTR na glândula sudorípara, não a cadeia da via respiratória."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        15,
+        16
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F2-03",
+    "modulo": "F2",
+    "bloco": "F2-b4",
+    "tema": "fc",
+    "subtema": "Íleo meconial",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": false,
+    "enunciado": "Qual descrição do íleo meconial está de acordo com o slide?",
+    "alternativas": [
+      "Obstrução dos ductos pancreáticos por secreção espessa, com pancreatites recorrentes e necessidade de reposição enzimática",
+      "Obstrução intestinal distal em crianças maiores, com constipação e DRGE",
+      "Dilatação e destruição dos brônquios por infecção crônica",
+      "Obstrução intestinal no recém-nascido por mecônio espesso e viscoso no íleo terminal",
+      "Perda de sódio no suor do recém-nascido, com desidratação hiponatrêmica"
+    ],
+    "correta": 3,
+    "justificativa": "**Íleo meconial**: obstrução intestinal no recém-nascido por acúmulo de mecônio excessivamente espesso e viscoso no **íleo terminal**, com distensão abdominal, vômitos e dificuldade para eliminar o mecônio (FC p. 19).",
+    "porque_erradas": {
+      "0": "Essa é a descrição do pâncreas exócrino, não do íleo meconial.",
+      "1": "O íleo meconial é do recém-nascido; a obstrução distal e a constipação são outras manifestações do trato gastrointestinal.",
+      "2": "Isso descreve as bronquiectasias, no pulmão.",
+      "4": "O suor salgado é efeito da CFTR na glândula sudorípara; o íleo meconial é uma obstrução intestinal."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 19
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F2-04",
+    "modulo": "F2",
+    "bloco": "F2-b5",
+    "tema": "fc",
+    "subtema": "Diabetes relacionado à FC",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual é a recomendação de rastreio do diabetes relacionado à FC citada no slide?",
+    "alternativas": [
+      "Teste de tolerância oral à glicose anual a partir dos 5 anos, em todos os pacientes",
+      "Teste de tolerância oral à glicose anual a partir dos 10 anos, em todos",
+      "Teste de tolerância oral à glicose apenas nos pacientes com sintomas de diabetes",
+      "Teste de tolerância oral à glicose duas vezes ao ano a partir dos 10 anos",
+      "Teste de tolerância oral à glicose só em gestantes com FC"
+    ],
+    "correta": 1,
+    "justificativa": "O **teste de tolerância oral à glicose** é recomendado pela ADA **anualmente a partir dos 10 anos**, em **TODOS** os pacientes com FC, ou antes a critério médico (FC p. 21).",
+    "porque_erradas": {
+      "0": "O slide indica a partir dos 10 anos; os 5 anos são da espirometria.",
+      "2": "O slide diz TODOS os pacientes com FC, ou antes a critério médico.",
+      "3": "A frequência é anual; as 2 vezes ao ano são da espirometria.",
+      "4": "O slide destaca as gestantes pela importância do tema, mas o rastreio é de todos os pacientes."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 21
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F2-05",
+    "modulo": "F2",
+    "bloco": "F2-b6",
+    "tema": "fc",
+    "subtema": "O CFTR no suor",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "Qual é o papel do CFTR nas glândulas sudoríparas, em comparação com as vias respiratórias?",
+    "alternativas": [
+      "É o mesmo: permite a saída de íons cloro para a luz da glândula, e a falha dá suor diluído",
+      "Reabsorve íons cloro, e a falha causa muco espesso no suor, sem alterar o sódio",
+      "É o inverso: reabsorve cloro do suor para dentro das células, e a falha dá suor salgado",
+      "Permite a saída de íons cloro do suor, e a falha dá obstrução dos ductos da glândula",
+      "Controla apenas o bicarbonato, e a falha não altera o suor"
+    ],
+    "correta": 2,
+    "justificativa": "Na glândula sudorípara o papel do CFTR é o **inverso** do trato respiratório e do pâncreas: **reabsorver** íons cloro do suor para o interior das células. A falha prejudica a reabsorção de sódio e produz **suor salgado (hiperosmolar)** (FC p. 22).",
+    "porque_erradas": {
+      "0": "O slide frisa que o papel na glândula sudorípara é o inverso do trato respiratório e do pâncreas.",
+      "1": "A falha prejudica a reabsorção de sódio e causa suor salgado (hiperosmolar).",
+      "3": "No suor o CFTR reabsorve cloro; a obstrução de ductos por secreção espessa é do pâncreas.",
+      "4": "O slide descreve o impacto no suor: suor salgado, por falha na reabsorção de cloro e sódio."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 22
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F2-06",
+    "modulo": "F2",
+    "bloco": "F2-b1",
+    "tema": "fc",
+    "subtema": "Principal causa de morbimortalidade",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Qual grupo de manifestações a tabela do Ministério da Saúde rotula como a principal causa de morbidade e mortalidade?",
+    "alternativas": [
+      "Gastrointestinais e nutricionais",
+      "Pancreáticas",
+      "Hepáticas",
+      "Perda salina",
+      "Pulmonares"
+    ],
+    "correta": 4,
+    "justificativa": "Na tabela do Protocolo do Ministério da Saúde de 2024, o grupo **Pulmonares** vem rotulado como a principal causa de morbidade e mortalidade (FC p. 13); o slide seguinte repete que as manifestações respiratórias crônicas e recorrentes são a principal causa de morbimortalidade (p. 14).",
+    "porque_erradas": {
+      "0": "Esse grupo traz íleo meconial, esteatorreia e desnutrição, sem o rótulo de principal causa.",
+      "1": "Esse grupo traz insuficiência pancreática e diabetes, sem o rótulo de principal causa.",
+      "2": "Esse grupo traz esteatose e cirrose, sem o rótulo de principal causa.",
+      "3": "Esse grupo traz a desidratação hiponatrêmica, sem o rótulo de principal causa."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        13,
+        14
+      ],
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "Q-F3-01",
+    "modulo": "F3",
+    "bloco": "F3-b1",
+    "tema": "fc",
+    "subtema": "Triagem neonatal",
+    "prioridade": "I",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Como o slide de triagem neonatal descreve o tripsinogênio imunorreativo (TIR)?",
+    "alternativas": [
+      "Proteína precursora de enzimas digestivas, indicador indireto da doença",
+      "Indicador direto da doença, que dispensa a confirmação diagnóstica",
+      "Enzima dosada nas fezes para diagnosticar a insuficiência pancreática exócrina",
+      "Quantidade de cloreto no suor após estímulo elétrico ou térmico",
+      "Análise molecular completa do gene CFTR"
+    ],
+    "correta": 0,
+    "justificativa": "O TIR é uma **proteína precursora de enzimas digestivas** (do pâncreas) e funciona como **indicador indireto** da doença; é positivo se > 70 ng/mL, e o segundo teste positivo leva à confirmação diagnóstica (FC p. 23).",
+    "porque_erradas": {
+      "1": "O slide diz **indireto**, e o segundo teste positivo leva à confirmação diagnóstica.",
+      "2": "A dosagem nas fezes é da elastase fecal-1; o TIR é dosado na triagem neonatal.",
+      "3": "Isso é o teste do suor, que confirma o diagnóstico.",
+      "4": "Essa é o método recomendado do teste genético."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 23
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F3-02",
+    "modulo": "F3",
+    "bloco": "F3-b2",
+    "tema": "fc",
+    "subtema": "Teste do suor",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": true,
+    "enunciado": "Um teste do suor dá cloreto de 45 mmol/L. Como o slide classifica esse resultado e o que ele indica?",
+    "alternativas": [
+      "Normal, com diagnóstico descartado em qualquer situação",
+      "Anormal, que confirma o diagnóstico e dispensa o teste genético",
+      "Normal, com indicação de teste genético para identificar a mutação",
+      "Intermediário ou suspeito, com indicação de teste genético",
+      "Anormal, com indicação apenas de nova dosagem de TIR"
+    ],
+    "correta": 3,
+    "justificativa": "Normal ≤ 39; **intermediário ou suspeito 40 a 59**; anormal ≥ 60 mmol/L. O teste do suor intermediário (inconclusivo) é indicação de **teste genético** para confirmação (FC p. 24 e p. 25).",
+    "porque_erradas": {
+      "0": "O normal é ≤ 39 mmol/L; e até um teste do suor negativo, com múltiplas manifestações clínicas, indica teste genético.",
+      "1": "O anormal é ≥ 60 mmol/L; e mesmo o teste positivo leva ao teste genético, para identificar a mutação.",
+      "2": "O normal é ≤ 39 mmol/L; 45 mmol/L está na faixa de 40 a 59.",
+      "4": "O anormal é ≥ 60 mmol/L, e o TIR é do rastreio, não da confirmação."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        24,
+        25
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F3-03",
+    "modulo": "F3",
+    "bloco": "F3-b2",
+    "tema": "fc",
+    "subtema": "Teste genético",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Em qual situação o slide indica o teste genético?",
+    "alternativas": [
+      "Primeira dosagem de TIR abaixo do corte, em um recém-nascido assintomático",
+      "Teste do suor negativo na presença de múltiplas manifestações clínicas",
+      "Teste do suor normal, sem nenhuma manifestação clínica",
+      "Espirometria alterada em criança de 5 anos",
+      "Em todos os pacientes, para substituir o teste do suor"
+    ],
+    "correta": 1,
+    "justificativa": "O teste genético é indicado no **teste do suor intermediário** (confirmação), no **teste do suor positivo** (identificar a mutação e tratar) e no **teste do suor negativo na presença de múltiplas manifestações clínicas**; o método é a análise molecular completa do gene CFTR (FC p. 25).",
+    "porque_erradas": {
+      "0": "O slide não indica teste genético para o TIR abaixo do corte; o TIR é positivo se > 70 ng/mL.",
+      "2": "O slide indica o teste genético quando o teste do suor é negativo **com múltiplas manifestações clínicas**.",
+      "3": "A espirometria avalia a função pulmonar; ela não é indicação de teste genético no slide.",
+      "4": "O teste genético tem três indicações no slide, e não substitui o teste do suor."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 25
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F3-04",
+    "modulo": "F3",
+    "bloco": "F3-b3",
+    "tema": "fc",
+    "subtema": "Função pulmonar",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual recomendação do slide sobre a espirometria está correta?",
+    "alternativas": [
+      "A partir dos 10 anos, uma vez por ano, apenas sem broncodilatador",
+      "A partir dos 2 anos, a cada 2 meses, com broncodilatador",
+      "A partir dos 5 anos, ao menos 2 vezes ao ano, com e sem broncodilatador",
+      "A partir dos 6 anos, 1 vez por ano, junto com a radiografia de tórax anual",
+      "A partir dos 5 anos, 1 vez por ano, apenas se houver exacerbação"
+    ],
+    "correta": 2,
+    "justificativa": "**Espirometria** a partir dos **5 anos**, **pelo menos 2 vezes por ano**, com e sem broncodilatadores; mede CVF, VEF1 e a razão VEF1/CVF. **Radiografia de tórax anualmente** (FC p. 26).",
+    "porque_erradas": {
+      "0": "O slide recomenda a partir dos 5 anos e pelo menos 2 vezes por ano; a radiografia de tórax é que é anual.",
+      "1": "O slide indica a partir dos 5 anos e pelo menos 2 vezes por ano.",
+      "3": "O slide indica a partir dos 5 anos e pelo menos 2 vezes por ano; a radiografia é anual, em separado.",
+      "4": "O slide diz pelo menos 2 vezes por ano, sem condicionar a exacerbação."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 26
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F3-05",
+    "modulo": "F3",
+    "bloco": "F3-b5",
+    "tema": "fc",
+    "subtema": "Moduladores da CFTR",
+    "prioridade": "I",
+    "dificuldade": 1,
+    "preteste": false,
+    "enunciado": "O que fazem os corretores, entre os moduladores da CFTR?",
+    "alternativas": [
+      "Aumentam a abertura do canal da CFTR na membrana da célula, sem mudar o tráfego da proteína",
+      "Diluem as secreções nas vias aéreas",
+      "Previnem o estreitamento das vias aéreas",
+      "Repõem as enzimas digestivas antes das refeições",
+      "Melhoram o processamento e o tráfego da CFTR até a superfície celular"
+    ],
+    "correta": 4,
+    "justificativa": "**Corretores**: melhoram o processamento e o tráfego da proteína CFTR até a superfície celular. **Potencializadores**: aumentam a abertura do canal na membrana celular (FC p. 31).",
+    "porque_erradas": {
+      "0": "Isso é o que fazem os potencializadores.",
+      "1": "Isso descreve as nebulizações do tratamento clínico, não os moduladores.",
+      "2": "Isso descreve os broncodilatadores, não os corretores.",
+      "3": "A reposição de pancreatina é outro tratamento; os moduladores atuam na proteína CFTR."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 31
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F3-06",
+    "modulo": "F3",
+    "bloco": "F3-b5",
+    "tema": "fc",
+    "subtema": "Moduladores da CFTR",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual afirmação sobre a disponibilidade dos moduladores está de acordo com o slide?",
+    "alternativas": [
+      "Quatro medicações aprovadas pela ANVISA e duas disponibilizadas pelo SUS",
+      "Duas medicações são aprovadas pela ANVISA e quatro foram incorporadas pelo SUS",
+      "Mais de 50% dos pacientes do registro brasileiro usavam moduladores em 2024",
+      "O uso é liberado a partir dos 2 anos de idade, sem restrição",
+      "Os moduladores têm efeito idêntico em todas as classes de genótipo"
+    ],
+    "correta": 0,
+    "justificativa": "**4** medicações aprovadas pela ANVISA e **2** incorporadas e disponibilizadas pelo SUS; uso restrito a partir de 6 anos; menos de 50% dos pacientes do registro brasileiro em uso em 2024 (FC p. 32).",
+    "porque_erradas": {
+      "1": "Os números estão invertidos: 4 aprovadas pela ANVISA e 2 no SUS.",
+      "2": "O slide diz que **menos de 50%** dos pacientes usavam.",
+      "3": "O slide diz uso restrito a partir de 6 anos; os dados em menores de 2 anos ainda são limitados.",
+      "4": "O slide diz que a magnitude do efeito é variável conforme a classe de genótipo e a geração do fármaco."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 32
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F3-07",
+    "modulo": "F3",
+    "bloco": "F3-b6",
+    "tema": "fc",
+    "subtema": "Exacerbações",
+    "prioridade": "I",
+    "dificuldade": 1,
+    "preteste": false,
+    "enunciado": "Qual achado está entre os sinais de exacerbação listados no slide?",
+    "alternativas": [
+      "Aumento do VEF1",
+      "Diminuição da tosse",
+      "Secreções com aspecto inalterado",
+      "Perda ponderal",
+      "Melhora da saturação"
+    ],
+    "correta": 3,
+    "justificativa": "Os sinais incluem aumento da tosse, alteração no aspecto das secreções, febre, alterações na ausculta, **queda do VEF1 e da saturação**, alterações radiológicas, **perda ponderal**, hipoxemia e esforço ventilatório (FC p. 33).",
+    "porque_erradas": {
+      "0": "O slide lista **queda** do VEF1 e da saturação.",
+      "1": "O slide lista **aumento** da tosse.",
+      "2": "O slide lista alteração no aspecto das secreções.",
+      "4": "O slide lista queda da saturação, hipoxemia e esforço ventilatório."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 33
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F4-01",
+    "modulo": "F4",
+    "bloco": "F4-b1",
+    "tema": "fc",
+    "subtema": "Causas do desequilíbrio nutricional",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Segundo o slide, quais fatores aparecem na causa “maiores perdas nutricionais (menor absorção)”?",
+    "alternativas": [
+      "Esforço ventilatório, exacerbações pulmonares agudas e inflamação crônica",
+      "Insuficiência pancreática e alterações do trato gastrointestinal",
+      "Sintomas gastrointestinais, fatores psicológicos e dispneia",
+      "Hiperabsorção de sódio e água nas vias respiratórias",
+      "Dano hepático e recusa alimentar"
+    ],
+    "correta": 1,
+    "justificativa": "O slide dá três efeitos: **maior necessidade energética** (esforço ventilatório, exacerbações, inflamação), **maiores perdas nutricionais** (insuficiência pancreática, alterações do TGI) e **menor ingestão alimentar** (sintomas GI, fatores psicológicos, dispneia) (FC p. 35).",
+    "porque_erradas": {
+      "0": "Esses fatores levam à **maior necessidade energética**.",
+      "2": "Esses fatores levam à **menor ingestão alimentar**.",
+      "3": "Isso é a fisiopatologia do muco espesso; não está entre as causas do slide de estado nutricional.",
+      "4": "Esses itens aparecem na revisão da falha de crescimento, não nas três causas deste slide."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 35
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F4-02",
+    "modulo": "F4",
+    "bloco": "F4-b2",
+    "tema": "fc",
+    "subtema": "Frequência da triagem",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Um lactente de 3 meses tem fibrose cística. Qual frequência de triagem e avaliação nutricional o slide indica?",
+    "alternativas": [
+      "A cada 2 meses",
+      "Trimestral",
+      "Mensalmente",
+      "Anualmente",
+      "Apenas no momento do diagnóstico e nas modificações do tratamento"
+    ],
+    "correta": 2,
+    "justificativa": "Linha do tempo do slide: no diagnóstico; **mensalmente** (6 meses); a cada 2 meses (6-12 meses); trimestral (12-24 meses); anualmente (> 2 anos); e diante de modificações do tratamento ou do quadro. Aos 3 meses não há dúvida de faixa (FC p. 37).",
+    "porque_erradas": {
+      "0": "Essa frequência é da faixa de 6 a 12 meses.",
+      "1": "Essa frequência é da faixa de 12 a 24 meses.",
+      "3": "Essa frequência é para maiores de 2 anos.",
+      "4": "Além do diagnóstico e das modificações, o slide indica frequências regulares por faixa de idade."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 37,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": "fc-triagem-limites",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "Q-F4-03",
+    "modulo": "F4",
+    "bloco": "F4-b3",
+    "tema": "fc",
+    "subtema": "Dois pontos de corte",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "O que o slide diz sobre os pontos de corte de risco nutricional entre as diretrizes?",
+    "alternativas": [
+      "As diretrizes concordam em um único ponto de corte, o percentil 50",
+      "A diretriz brasileira adota as curvas do CDC, com um ponto de corte único",
+      "A diretriz brasileira adota as curvas da OMS, com pontos de corte por idade (< 2 anos e > 2 anos)",
+      "As diretrizes divergem, mas o slide elege a ESPEN/ESPGHAN como a correta",
+      "Há divergências entre elas; a brasileira usa curvas da OMS e dois pontos de corte"
+    ],
+    "correta": 4,
+    "justificativa": "O slide avisa que **há divergências** entre as diretrizes; a **diretriz brasileira** adota as **curvas da OMS (0 a 19 anos)** e estabelece **dois pontos de corte**, conforme a condição clínica do paciente (FC p. 38). Se cair na prova, siga o perfil que o enunciado citar.",
+    "porque_erradas": {
+      "0": "O slide diz que há divergências; o percentil 50 é a meta do objetivo da terapia nutricional, não um ponto de corte de risco.",
+      "1": "A diretriz brasileira adota as curvas da OMS (0 a 19 anos) e dois pontos de corte.",
+      "2": "Os dois pontos de corte da diretriz brasileira são por condição clínica, não por idade.",
+      "3": "O slide apresenta o critério da ESPEN/ESPGHAN para desnutrição, sem eleger um critério."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 38
+    },
+    "ambiguidade": "fc-pontos-de-corte"
+  },
+  {
+    "id": "Q-F4-04",
+    "modulo": "F4",
+    "bloco": "F4-b3",
+    "tema": "fc",
+    "subtema": "Risco nutricional por perfil",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Pela diretriz brasileira, o paciente está em exacerbação, com insuficiência pancreática e sem moduladores. Qual faixa define o risco nutricional (P/E ou IMC e P/I)?",
+    "alternativas": [
+      "Percentil 10 a 25",
+      "Percentil 3 a 15",
+      "Percentil < 10",
+      "Percentil < 3",
+      "Abaixo do percentil 5 ou do escore Z -2"
+    ],
+    "correta": 0,
+    "justificativa": "Perfil em exacerbação, insuficiência pancreática, pré-transplante ou sem moduladores: risco nutricional em **percentil 10 a 25**. Perfil estável, suficiência pancreática, com moduladores ou pós-transplante: percentil 3 a 15 (FC p. 38). O slide avisa que as diretrizes divergem; aqui o enunciado fixou o perfil.",
+    "porque_erradas": {
+      "1": "Essa faixa é do perfil estável, com suficiência pancreática, em uso de moduladores ou pós-transplante.",
+      "2": "Esse é o limite de desnutrição do mesmo perfil, não a faixa de risco.",
+      "3": "Esse é o limite de desnutrição do perfil estável.",
+      "4": "Esse é o critério de desnutrição da ESPEN/ESPGHAN, não a faixa de risco da diretriz brasileira."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 38
+    },
+    "ambiguidade": "fc-pontos-de-corte"
+  },
+  {
+    "id": "Q-F4-05",
+    "modulo": "F4",
+    "bloco": "F4-b4",
+    "tema": "fc",
+    "subtema": "Desnutrição pela diretriz brasileira",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Pela diretriz brasileira, o paciente está estável, com suficiência pancreática e em uso de moduladores. Como se define a desnutrição (P/E ou IMC e P/I)?",
+    "alternativas": [
+      "Percentil < 10",
+      "Percentil 3 a 15",
+      "Percentil 10 a 25",
+      "Percentil < 3",
+      "Abaixo do percentil 5 ou do escore Z -2"
+    ],
+    "correta": 3,
+    "justificativa": "Perfil estável, suficiência pancreática, uso de moduladores ou pós-transplante: desnutrição por **percentil < 3** para P/E ou IMC e P/I. No perfil em exacerbação, insuficiência pancreática, pré-transplante ou sem moduladores, o limite é percentil < 10 (FC p. 40). O enunciado fixou o perfil.",
+    "porque_erradas": {
+      "0": "Esse é o limite do perfil em exacerbação, insuficiência pancreática ou sem moduladores.",
+      "1": "Essa é a faixa de **risco** nutricional desse perfil, não a de desnutrição.",
+      "2": "Essa é a faixa de risco do outro perfil.",
+      "4": "Esse é o critério da ESPEN/ESPGHAN, e não o da diretriz brasileira."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 40
+    },
+    "ambiguidade": "fc-pontos-de-corte"
+  },
+  {
+    "id": "Q-F4-06",
+    "modulo": "F4",
+    "bloco": "F4-b4",
+    "tema": "fc",
+    "subtema": "Critério ESPEN/ESPGHAN",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Pela ESPEN/ESPGHAN, como se define a desnutrição em uma criança de 3 anos?",
+    "alternativas": [
+      "IMC/I abaixo do percentil 3, em qualquer idade",
+      "IMC/I abaixo do percentil 5 ou do escore Z -2",
+      "IMC/I abaixo do percentil 10, em qualquer idade",
+      "P/E abaixo do percentil 5 ou do escore Z -2",
+      "IMC/I abaixo do percentil 25, ou abaixo do escore Z -1"
+    ],
+    "correta": 1,
+    "justificativa": "A **ESPEN/ESPGHAN** definem desnutrição conforme a idade: **P/E (< 2 anos) ou IMC/I (> 2 anos)** abaixo do **percentil 5 ou do escore Z -2** (FC p. 40).",
+    "porque_erradas": {
+      "0": "O slide dá percentil 5 ou escore Z -2; o percentil 3 é o limite do perfil estável da diretriz brasileira.",
+      "2": "O percentil 10 é o limite do perfil em exacerbação da diretriz brasileira, não da ESPEN/ESPGHAN.",
+      "3": "A ESPEN/ESPGHAN usa P/E para menores de 2 anos; aos 3 anos o índice é o IMC/I.",
+      "4": "O slide dá o limite no percentil 5 ou no escore Z -2."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 40
+    },
+    "ambiguidade": "fc-pontos-de-corte"
+  },
+  {
+    "id": "Q-F4-07",
+    "modulo": "F4",
+    "bloco": "F4-b5",
+    "tema": "fc",
+    "subtema": "Curvas de crescimento",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Quais curvas da OMS o slide lista para crianças acima de 2 anos?",
+    "alternativas": [
+      "P/I, E/I, P/C e perímetro cefálico/I",
+      "P/I, E/I e perímetro cefálico/I",
+      "P/I, E/I e IMC/I",
+      "P/C, IMC/I e perímetro cefálico/I",
+      "Apenas IMC/I, porque o IMC dispensa as demais curvas"
+    ],
+    "correta": 2,
+    "justificativa": "Curvas da OMS em **todas as consultas**: **< 2 anos**: P/I, E/I, P/C, perímetro cefálico/I; **> 2 anos**: P/I, E/I, IMC/I (FC p. 39).",
+    "porque_erradas": {
+      "0": "Esse é o conjunto dos menores de 2 anos.",
+      "1": "O perímetro cefálico/I está na lista dos menores de 2 anos.",
+      "3": "Esse conjunto mistura itens dos menores de 2 anos e não inclui P/I e E/I.",
+      "4": "O slide lista P/I, E/I e IMC/I, e diz que o IMC não é suficiente e pode não detectar perda de massa muscular."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        39,
+        41
+      ]
+    },
+    "ambiguidade": "fc-pe-pc"
+  },
+  {
+    "id": "Q-F4-08",
+    "modulo": "F4",
+    "bloco": "F4-b5",
+    "tema": "fc",
+    "subtema": "Limite do IMC",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": false,
+    "enunciado": "Qual limitação do IMC o slide aponta?",
+    "alternativas": [
+      "Só pode ser calculado depois dos 10 anos",
+      "Dispensa o uso das curvas de crescimento da OMS",
+      "Só vale no perfil estável, e não no perfil em exacerbação",
+      "Substitui o DEXA como método de composição corporal",
+      "Pode não detectar crianças com perda de massa muscular"
+    ],
+    "correta": 4,
+    "justificativa": "O slide diz que o **IMC não é suficiente e pode não detectar crianças com perda de massa muscular**; a composição corporal é avaliada por DEXA (mais recomendado) ou bioimpedância, e a MLG se correlaciona com a função pulmonar (FC p. 41).",
+    "porque_erradas": {
+      "0": "O slide usa o IMC/I para crianças acima de 2 anos; o que ele limita é a detecção de perda de massa muscular.",
+      "1": "Ao contrário: as curvas da OMS devem ser usadas em todas as consultas.",
+      "2": "O slide não limita o IMC a um perfil; os dois perfis usam P/E ou IMC e P/I.",
+      "3": "O DEXA é o método mais recomendado de composição corporal; o IMC não é suficiente."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 41
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F4-09",
+    "modulo": "F4",
+    "bloco": "F4-b7",
+    "tema": "fc",
+    "subtema": "IMC acima do percentil 50",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual frase sobre o IMC acima do percentil 50 está no slide do estudo com 5.333 pacientes?",
+    "alternativas": [
+      "Não evita, mas minimiza a queda da função pulmonar e aumenta a sobrevida",
+      "Evita a queda da função pulmonar e aumenta a sobrevida",
+      "Evita a queda da função pulmonar, sem efeito sobre a sobrevida",
+      "Aumenta a sobrevida, sem relação com a função pulmonar",
+      "Reduz a função pulmonar, mas aumenta a sobrevida livre de transplante dos pacientes"
+    ],
+    "correta": 0,
+    "justificativa": "O slide 47 conclui: “IMC > p50 não evita, mas minimiza queda na função pulmonar e aumenta a sobrevida”, no estudo com 5.333 pacientes nascidos entre 1990 e 1994 (FC p. 47). A legenda do gráfico de sobrevida usa a sigla WFL, que o slide não define; fique com a frase do slide.",
+    "porque_erradas": {
+      "1": "O slide diz que **não evita**, mas minimiza a queda.",
+      "2": "O slide diz que o IMC > p50 não evita a queda e aumenta a sobrevida.",
+      "3": "O slide associa o IMC > p50 também à menor queda da função pulmonar.",
+      "4": "O slide diz que o IMC > p50 minimiza a queda da função pulmonar, e não que a reduza."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        46,
+        47
+      ],
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": "fc-imc-wfl",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "Q-F5-01",
+    "modulo": "F5",
+    "bloco": "F5-b1",
+    "tema": "fc",
+    "subtema": "Necessidade de energia",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual descrição da necessidade de energia está de acordo com o slide 48?",
+    "alternativas": [
+      "Necessidade calórica de 110 a 150 kcal/kg/dia, e repleção nutricional de 120 a 150% do VET",
+      "Necessidade calórica de 120 a 150% do VET, e repleção nutricional de 110 a 150 kcal/kg/dia",
+      "Necessidade calórica de 110 a 150% do VET, sem aumento em exacerbações, e repleção nutricional de 120 a 150% do VET",
+      "Necessidade calórica de 110 a 150% do VET, e repleção nutricional de 120 a 150 kcal/kg/dia",
+      "Necessidade calórica igual à da população em geral, e repleção nutricional de 120 a 150 kcal/kg/dia"
+    ],
+    "correta": 3,
+    "justificativa": "**Necessidade calórica: 110 a 150% do VET**, podendo chegar a 200% em exacerbações graves; **repleção nutricional: 120 a 150 kcal/kg/dia** (FC p. 48). As duas unidades aparecem no mesmo slide, sem indicar qual usar em cada caso; siga o que o enunciado citar.",
+    "porque_erradas": {
+      "0": "As unidades estão trocadas: o slide dá a necessidade calórica em % do VET e a repleção em kcal/kg/dia.",
+      "1": "Os números e as unidades estão trocados entre as duas linhas.",
+      "2": "O slide diz que a necessidade pode chegar a 200% do VET em exacerbações graves, e dá a repleção em kcal/kg/dia.",
+      "4": "O slide dá necessidade calórica de 110 a 150% do VET; a distribuição dos macronutrientes é que segue a da população em geral."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 48
+    },
+    "ambiguidade": "fc-energia-unidades"
+  },
+  {
+    "id": "Q-F5-02",
+    "modulo": "F5",
+    "bloco": "F5-b2",
+    "tema": "fc",
+    "subtema": "Lipídios",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Segundo o slide, em qual situação os lipídios podem atingir 40 a 50% do VET?",
+    "alternativas": [
+      "Qualquer paciente com insuficiência pancreática exócrina",
+      "Doença pulmonar avançada ou desnutrição",
+      "Exacerbação leve, tratada por via oral",
+      "Uso de moduladores da CFTR",
+      "Diabetes relacionado à FC"
+    ],
+    "correta": 1,
+    "justificativa": "Os lipídios são de 20 a 35% do VET, e **podem atingir 40-50% se houver doença pulmonar avançada ou desnutrição** (FC p. 49). O slide seguinte apresenta o padrão hiperlipídico como paradigma a mudar, e o material não concilia as duas ideias.",
+    "porque_erradas": {
+      "0": "A insuficiência pancreática exige reposição de pancreatina; ela não aparece como condição para 40-50% de lipídios.",
+      "2": "O slide associa a faixa de 40-50% à doença pulmonar avançada ou à desnutrição.",
+      "3": "O slide não relaciona os moduladores a essa faixa; ele fala de ajuste da oferta calórica e proteica.",
+      "4": "No diabetes relacionado à FC, o slide manda não restringir carboidratos e manter dieta hipercalórica; ele não cita a faixa de lipídios."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 49
+    },
+    "ambiguidade": "fc-lipidios"
+  },
+  {
+    "id": "Q-F5-03",
+    "modulo": "F5",
+    "bloco": "F5-b4",
+    "tema": "fc",
+    "subtema": "Micronutrientes",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Qual micronutriente tem reposição em todos os pacientes com insuficiência pancreática?",
+    "alternativas": [
+      "Cálcio",
+      "Ferro",
+      "Vitaminas lipossolúveis",
+      "Zinco",
+      "Vitaminas hidrossolúveis"
+    ],
+    "correta": 2,
+    "justificativa": "**Vitaminas lipossolúveis**: reposição em todos os pacientes com insuficiência pancreática e monitoramento 1 vez por ano. Cálcio, ferro e zinco: monitorar 1 vez por ano e suplementar se houver a condição descrita (FC p. 54).",
+    "porque_erradas": {
+      "0": "Para o cálcio o slide manda monitorar, otimizar o consumo e suplementar se o consumo permanecer baixo.",
+      "1": "Para o ferro o slide manda monitorar e suplementar se constatada anemia, longe das refeições.",
+      "3": "Para o zinco o slide manda monitorar e, se houver suspeita de deficiência, avaliar e iniciar suplementação.",
+      "4": "O slide não cita reposição de vitaminas hidrossolúveis; a reposição universal é das lipossolúveis."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 54
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F5-04",
+    "modulo": "F5",
+    "bloco": "F5-b5",
+    "tema": "fc",
+    "subtema": "Falha de crescimento",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Em criança com falha no ganho de peso e no crescimento, o que o slide manda sempre revisar?",
+    "alternativas": [
+      "A troca da fórmula por outra sem lactose",
+      "A redução da reposição enzimática",
+      "A restrição de carboidratos",
+      "A suspensão do aconselhamento dietético",
+      "A adesão às enzimas pancreáticas"
+    ],
+    "correta": 4,
+    "justificativa": "Sempre revisar: **adesão às enzimas pancreáticas**, presença de diabetes relacionado à FC, outras causas de má absorção, dano hepático, e recusa e comportamentos relacionados à alimentação (FC p. 57).",
+    "porque_erradas": {
+      "0": "O slide não cita troca de fórmula na revisão da falha de crescimento.",
+      "1": "O slide manda revisar a **adesão** às enzimas; não manda reduzi-las.",
+      "2": "Não há restrição de carboidratos nesse slide; no diabetes relacionado à FC o slide manda **não** restringi-los.",
+      "3": "O aconselhamento dietético faz parte do manejo; o slide não manda suspendê-lo."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 57
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F5-05",
+    "modulo": "F5",
+    "bloco": "F5-b5",
+    "tema": "fc",
+    "subtema": "Indicação de TNE",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual é o critério de perda de peso que o slide associa à indicação de terapia nutricional enteral (TNE)?",
+    "alternativas": [
+      "Perda de peso por 3 a 6 meses, apesar de SNO e de reposição enzimática otimizada",
+      "Perda de peso nos últimos 2 a 4 meses",
+      "Ausência de ganho ponderal por mais de 2 meses",
+      "Perda de peso por 3 a 6 meses, antes de iniciar qualquer suporte nutricional ou enzimático",
+      "Qualquer perda de peso na primeira avaliação"
+    ],
+    "correta": 0,
+    "justificativa": "TNE: ganho ponderal inadequado; **perda de peso por 3-6 meses, apesar de SNO, reposição enzimática otimizada e aconselhamento dietético**; dificuldade em atingir IMC/I entre P10-P25 ou P/I e E/I > P10; crescimento inadequado (FC p. 58).",
+    "porque_erradas": {
+      "1": "Esse é um critério de indicação de SNO em crianças e adolescentes de 2 a 18 anos.",
+      "2": "Esse é um critério de indicação de SNO em crianças e adolescentes de 2 a 18 anos.",
+      "3": "O slide exige a perda de peso **apesar** de SNO, reposição enzimática otimizada e aconselhamento dietético.",
+      "4": "O slide não indica TNE por perda de peso isolada: exige a persistência apesar das outras medidas."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 58
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F5-06",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "tema": "fc",
+    "subtema": "Dieta enteral suplementar",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Como a dieta enteral suplementar é administrada, segundo o slide?",
+    "alternativas": [
+      "Em substituição às refeições principais, com via oral suspensa",
+      "Entre as refeições e ao deitar, em fórmulas orais hipercalóricas",
+      "Por via pós-pilórica ou jejunostomia, como primeira escolha",
+      "Complemento noturno, contínuo ou intermitente, com a via oral diurna mantida",
+      "Em infusões diurnas, com fórmula de baixa densidade, para suprir 25% da energia diária"
+    ],
+    "correta": 3,
+    "justificativa": "**Dieta enteral suplementar**: supre **40-60% das necessidades**, como complemento noturno (contínuo ou intermitente), mantendo a via oral diurna; exige boa adesão do paciente e dos familiares, com fórmulas poliméricas de 1,0 a 1,5 kcal/mL (FC p. 60).",
+    "porque_erradas": {
+      "0": "O slide diz que é complemento noturno e que a via oral diurna é mantida.",
+      "1": "Isso descreve a suplementação oral, não a dieta enteral.",
+      "2": "A via pós-pilórica ou a jejunostomia só se justificam em gastroparesia, refluxo gastroesofágico grave ou intolerância à posição gástrica.",
+      "4": "A dieta enteral supre 40-60% das necessidades, com fórmulas poliméricas de 1,0 a 1,5 kcal/mL; os 25% são da suplementação oral."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 60
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F5-07",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "tema": "fc",
+    "subtema": "Triglicerídeos de cadeia média",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual é a vantagem do TCM apontada no slide de suplementação oral?",
+    "alternativas": [
+      "Dispensar a reposição de enzimas pancreáticas em todos os pacientes",
+      "Elevar as calorias sem aumentar a dose de enzimas pancreáticas",
+      "Substituir as refeições principais, com mais calorias por volume",
+      "Aumentar a dose de enzimas, para absorver mais gordura",
+      "Corrigir a deficiência de vitaminas lipossolúveis"
+    ],
+    "correta": 1,
+    "justificativa": "O **TCM** pode ser usado para aumentar o aporte calórico **sem a necessidade de aumento da dose de enzimas pancreáticas** (FC p. 59).",
+    "porque_erradas": {
+      "0": "O slide diz que o TCM aumenta o aporte calórico sem exigir aumento da dose das enzimas; não diz que as dispensa.",
+      "2": "A suplementação oral é dada entre as refeições e ao deitar, para não substituir as refeições principais.",
+      "3": "O ponto do slide é justamente não precisar aumentar a dose das enzimas.",
+      "4": "O slide não relaciona o TCM às vitaminas lipossolúveis, cuja reposição é feita em todos com insuficiência pancreática."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 59
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F6-01",
+    "modulo": "F6",
+    "bloco": "F6-b1",
+    "tema": "fc",
+    "subtema": "Insuficiência pancreática exócrina",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Qual exame o slide indica para o diagnóstico da insuficiência pancreática exócrina?",
+    "alternativas": [
+      "Tripsinogênio imunorreativo (TIR) no sangue",
+      "Teste do suor, com dosagem de cloreto",
+      "Elastase fecal-1 em amostra de fezes",
+      "Espirometria, com VEF1 e CVF",
+      "Teste de tolerância oral à glicose"
+    ],
+    "correta": 2,
+    "justificativa": "Diagnóstico da insuficiência pancreática exócrina (que afeta 85% dos pacientes): **elastase fecal-1 (EF-1)** em amostra de fezes, com níveis < 200 µg/g. A reposição de pancreatina é indispensável (FC p. 51).",
+    "porque_erradas": {
+      "0": "O TIR é o teste de triagem neonatal, não o diagnóstico da insuficiência pancreática.",
+      "1": "O teste do suor confirma o diagnóstico de fibrose cística, não mede a função pancreática.",
+      "3": "A espirometria avalia a função pulmonar.",
+      "4": "Esse teste é o rastreio do diabetes relacionado à FC."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 51
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F6-02",
+    "modulo": "F6",
+    "bloco": "F6-b2",
+    "tema": "fc",
+    "subtema": "Quando dar as enzimas",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": true,
+    "enunciado": "Qual orientação do slide sobre o horário das enzimas pancreáticas está correta?",
+    "alternativas": [
+      "Depois do fim de cada refeição, para não atrapalhar a mastigação",
+      "Apenas nas refeições principais, e nunca nos lanches",
+      "Apenas nas refeições com carboidratos de qualidade",
+      "Uma vez ao dia, no café da manhã, para cobrir o dia todo",
+      "Antes de iniciar todas as refeições com gordura e proteínas"
+    ],
+    "correta": 4,
+    "justificativa": "As enzimas são consumidas **antes de iniciar todas as refeições que contêm gordura e proteínas** (FC p. 52).",
+    "porque_erradas": {
+      "0": "O slide manda consumir as enzimas **antes** de iniciar as refeições.",
+      "1": "O slide fala em todas as refeições que contêm gordura e proteínas, sem separar principais de lanches.",
+      "2": "O critério do slide é o conteúdo de gordura e proteínas, não de carboidratos.",
+      "3": "O slide manda usar antes de todas as refeições com gordura e proteínas."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 52
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F6-03",
+    "modulo": "F6",
+    "bloco": "F6-b2",
+    "tema": "fc",
+    "subtema": "Enzimas no lactente",
+    "prioridade": "E",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Como o slide manda dar as microesferas de enzimas ao lactente?",
+    "alternativas": [
+      "Antes das mamadas, em colher com veículo ácido ou leite/fórmula",
+      "Misturadas à fórmula na mamadeira, que pode ser aquecida antes da mamada",
+      "Depois das mamadas, em colher com alimento alcalino",
+      "Em dose única diária, longe das mamadas",
+      "Diluídas em leite aquecido, antes da mamada"
+    ],
+    "correta": 0,
+    "justificativa": "As microesferas devem ser administradas **antes das mamadas**, com colher contendo veículo ácido ou leite materno/fórmula. **Nunca** misturar ou aquecer as enzimas na mamadeira, nem misturar em alimentos alcalinos; limpar a boca do lactente após a administração, para prevenir lesões nas gengivas (FC p. 52).",
+    "porque_erradas": {
+      "1": "O slide diz para **nunca** misturar ou aquecer as enzimas na mamadeira.",
+      "2": "O slide manda dar antes das mamadas e nunca misturar a alimentos alcalinos.",
+      "3": "O slide manda administrar antes das mamadas.",
+      "4": "O slide proíbe aquecer as enzimas; elas são dadas em colher com veículo ácido ou leite materno/fórmula."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 52
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F6-04",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "tema": "fc",
+    "subtema": "Perda de sal",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": false,
+    "enunciado": "Qual risco a perda de cloreto de sódio no suor traz, especialmente em exercício físico e dias quentes?",
+    "alternativas": [
+      "Desidratação hipernatrêmica",
+      "Hiperglicemia por resistência à insulina",
+      "Sobrecarga de sódio com edema",
+      "Desidratação hiponatrêmica",
+      "Insuficiência pancreática exócrina"
+    ],
+    "correta": 3,
+    "justificativa": "A perda de cloreto de sódio no suor expõe os pacientes ao risco de **desidratação hiponatrêmica**, especialmente em situações de exercício físico e dias quentes (FC p. 55).",
+    "porque_erradas": {
+      "0": "O slide fala em desidratação **hiponatrêmica**, por perda de sódio.",
+      "1": "A perda de sal no suor não é relacionada ao diabetes no slide.",
+      "2": "O risco é de perda, não de sobrecarga de sódio.",
+      "4": "A insuficiência pancreática vem da obstrução dos ductos pancreáticos, não da perda de sal no suor."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 55
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F6-05",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "tema": "fc",
+    "subtema": "Sal no lactente",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Em quais situações o slide admite que a dose de sódio do lactente chegue a 4 mmol/kg/dia?",
+    "alternativas": [
+      "Clima frio, repouso e dieta sem sal",
+      "Clima quente, febre, diarreia ou ostomias",
+      "Uso de moduladores da CFTR e ganho de peso adequado",
+      "Exacerbação leve tratada por via oral",
+      "Início do aleitamento complementar"
+    ],
+    "correta": 1,
+    "justificativa": "Lactentes (0 a 12 meses): **1 a 2 mmol/kg/dia, podendo atingir até 4 mmol/kg/dia em clima quente, febre, diarreia ou ostomias** (FC p. 56). O slide dá a dose das crianças de 0 a 10 anos em mEq, e as faixas se sobrepõem; este item pergunta só pelas situações.",
+    "porque_erradas": {
+      "0": "O aumento é para situações de maior perda, como clima quente, febre, diarreia ou ostomias.",
+      "2": "O slide não relaciona o aumento do sódio aos moduladores.",
+      "3": "O slide não cita a exacerbação como situação para aumentar o sódio do lactente.",
+      "4": "O slide não cita a alimentação complementar como situação para aumentar o sódio."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 56
+    },
+    "ambiguidade": "fc-sal-unidades"
+  },
+  {
+    "id": "Q-F6-06",
+    "modulo": "F6",
+    "bloco": "F6-b4",
+    "tema": "fc",
+    "subtema": "Íleo meconial",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "Qual é o suporte nutricional inicial no íleo meconial, segundo o slide?",
+    "alternativas": [
+      "Nutrição enteral imediata, com fórmula polimérica, antes de resolver a oclusão",
+      "Suplemento nutricional oral hipercalórico, entre as refeições",
+      "Nutrição parenteral até a recuperação pós-operatória, e depois enteral",
+      "Jejum sem suporte, até a eliminação do mecônio",
+      "Dieta oral hipercalórica, sem reposição enzimática"
+    ],
+    "correta": 2,
+    "justificativa": "**Suporte inicial com nutrição parenteral**, para permitir ganho de peso e crescimento adequados até a recuperação pós-operatória. Resolvida a oclusão, inicia-se a **NE**, com escolha conforme a idade (leite materno, fórmula infantil ou fórmulas especializadas); a reposição enzimática provavelmente será necessária (FC p. 62).",
+    "porque_erradas": {
+      "0": "A nutrição enteral só se inicia depois de resolvida a oclusão.",
+      "1": "Isso é a suplementação oral, para quem não atinge as metas por via oral; no íleo meconial o suporte inicial é parenteral.",
+      "3": "O slide manda dar nutrição parenteral para permitir ganho de peso e crescimento adequados.",
+      "4": "O slide diz que a reposição enzimática provavelmente será necessária nesses casos."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 62
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F6-07",
+    "modulo": "F6",
+    "bloco": "F6-b4",
+    "tema": "fc",
+    "subtema": "Diabetes relacionado à FC",
+    "prioridade": "E",
+    "dificuldade": 1,
+    "preteste": false,
+    "enunciado": "Qual conduta está de acordo com o slide para o diabetes relacionado à FC?",
+    "alternativas": [
+      "Restrição de carboidratos, como no diabetes em geral",
+      "Dieta hipocalórica, para reduzir as hiperglicemias",
+      "Foco em evitar apenas as hiperglicemias, com a hipoglicemia em segundo plano",
+      "Insulinoterapia associada a restrição de gorduras",
+      "Insulinoterapia exclusiva, dieta hipercalórica, sem restringir carboidratos"
+    ],
+    "correta": 4,
+    "justificativa": "No diabetes relacionado à FC: **manejo exclusivo por insulinoterapia**; manter dieta hipercalórica; **NÃO restringir carboidratos**; monitoramento glicêmico (se possível, contínuo); evitar hiperglicemias e, principalmente, hipoglicemias (FC p. 63).",
+    "porque_erradas": {
+      "0": "O slide diz **NÃO** restringir carboidratos.",
+      "1": "O slide manda manter dieta hipercalórica.",
+      "2": "O slide manda evitar hiperglicemias e, principalmente, hipoglicemias.",
+      "3": "O manejo é exclusivo por insulinoterapia, e o slide não cita restrição de gorduras."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 63
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F6-08",
+    "modulo": "F6",
+    "bloco": "F6-b5",
+    "tema": "fc",
+    "subtema": "Moduladores e terapia nutricional",
+    "prioridade": "I",
+    "dificuldade": 2,
+    "preteste": false,
+    "enunciado": "O que o slide diz sobre a dieta de quem usa moduladores da CFTR?",
+    "alternativas": [
+      "Pouca evidência de mudanças; a demanda metabólica reduzida pede ajuste calórico e proteico",
+      "As enzimas pancreáticas devem ser suspensas assim que o modulador é iniciado",
+      "Os ganhos nutricionais se mantêm mesmo se a terapia for descontinuada",
+      "Os estudos demonstram melhora da estatura/idade, além do aumento dos z-escores de IMC/I e de P/I",
+      "A dieta deve ser mais hipercalórica, pelo aumento da demanda metabólica"
+    ],
+    "correta": 0,
+    "justificativa": "Há **pouca evidência** sobre a necessidade de mudanças na dieta; a **demanda metabólica reduzida** pede ajuste da oferta calórica e proteica; interromper as enzimas pancreáticas somente com orientação da equipe (FC p. 64). Os estudos não mostram melhora da estatura/idade, e os ganhos podem não se manter se a terapia for descontinuada (p. 65).",
+    "porque_erradas": {
+      "1": "O slide manda interromper as enzimas somente com orientação da equipe.",
+      "2": "O slide diz que os ganhos podem não ser mantidos se a terapia for descontinuada.",
+      "3": "Os estudos relatam aumento ou manutenção dos z-escores de IMC/I e P/I, mas falham em demonstrar melhora da estatura/idade.",
+      "4": "O slide fala em demanda metabólica **reduzida**, que pede ajuste da oferta calórica e proteica."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        64,
+        65
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "Q-F6-09",
+    "modulo": "F6",
+    "bloco": "F6-b6",
+    "tema": "fc",
+    "subtema": "Transplante pulmonar",
+    "prioridade": "I",
+    "dificuldade": 1,
+    "preteste": false,
+    "enunciado": "Qual é a principal causa de óbito tardio após o transplante pulmonar, segundo o slide?",
+    "alternativas": [
+      "Infecção broncopulmonar crônica por Pseudomonas aeruginosa",
+      "Cirrose biliar",
+      "Insuficiência pancreática exócrina",
+      "Bronquiolite obliterante crônica",
+      "Fratura por imobilização e uso de corticoides"
+    ],
+    "correta": 3,
+    "justificativa": "A principal causa de óbito tardio é a **bronquiolite obliterante crônica** (rejeição pulmonar tardia); a sobrevida média após o transplante é de 8 a 10 anos (FC p. 67).",
+    "porque_erradas": {
+      "0": "O slide aponta a bronquiolite obliterante crônica, a rejeição pulmonar tardia.",
+      "1": "A cirrose biliar é a manifestação hepática da doença, e não a causa de óbito tardio citada no slide.",
+      "2": "A insuficiência pancreática é tratada com reposição enzimática; não é a causa de óbito citada.",
+      "4": "O slide cita o risco de fratura como motivo de atenção à saúde óssea, não como principal causa de óbito tardio."
+    },
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 67
+    },
+    "ambiguidade": null
   }
 ]

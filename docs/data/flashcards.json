@@ -2831,5 +2831,1227 @@
       "cetogênica"
     ],
     "ambiguidade": "cetogenica-lacuna-freeman"
+  },
+  {
+    "id": "F-F1-01",
+    "modulo": "F1",
+    "bloco": "F1-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que é a fibrose cística, segundo a definição do slide? (p. 4)",
+    "verso": "Doença genética **autossômica recessiva** (**cromossomo 7**). Mutações no gene que codifica a proteína **CFTR** (*cystic fibrosis transmembrane regulator*) modificam a síntese, o processamento e a função da proteína. **Mais de 2.000 variantes** descritas. Consequência: **secreções espessas e viscosas**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 4
+    },
+    "tags": [
+      "definição",
+      "genética"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F1-02",
+    "modulo": "F1",
+    "bloco": "F1-b1",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Mucoviscinose × fibrose cística: quem, quando e o achado (p. 3)",
+    "verso": "**1943, mucoviscinose**: pediatra **Sidney Farber**, que concluiu que o dano ao tecido pulmonar dependia da obstrução por muco viscoso/pegajoso. **1938, fibrose cística**: patologista **Dorothy Hansine Andersen**, pelos cistos no pâncreas por bloqueio dos ductos com secreções espessas e tecido fibroso. O slide registra ainda “doença do beijo ou do suor salgado”.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 3
+    },
+    "tags": [
+      "nomenclatura"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F1-03",
+    "modulo": "F1",
+    "bloco": "F1-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Herança autossômica recessiva na FC: o que os slides dizem? (p. 5)",
+    "verso": "Os **pais são carreadores** do gene alterado e **não têm sintomas**. Desenho do slide: **25%** criança não afetada, **50%** criança portadora do gene, **25%** criança com fibrose cística. Fatores de risco: **casamento consanguíneo** e **etnia europeia**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 5,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "herança",
+      "genética"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F1-04",
+    "modulo": "F1",
+    "bloco": "F1-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que a CFTR faz? (p. 6)",
+    "verso": "Funciona como canal (“porteiro”) na **membrana apical das células epiteliais** e controla a entrada e a saída de íons **cloreto e bicarbonato**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 6
+    },
+    "tags": [
+      "CFTR"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F1-05",
+    "modulo": "F1",
+    "bloco": "F1-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As seis classes de mutação do gene CFTR (p. 6)",
+    "verso": "**I**: influenciam a produção de proteínas. **II**: relacionadas ao processamento das proteínas (**mais comum**). **III**: afetam a regulação (“abertura”) do canal. **IV**: redução do transporte de íons (condutância). **V**: prejudicam a atividade celular da CFTR, há função residual. **VI**: influencia a estabilidade da CFTR na membrana plasmática.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 6
+    },
+    "tags": [
+      "CFTR",
+      "classes de mutação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F1-06",
+    "modulo": "F1",
+    "bloco": "F1-b3",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Classe V: o texto da p. 6 e a figura da p. 7 dizem a mesma coisa?",
+    "verso": "O texto da p. 6 diz que a classe V prejudica a atividade celular da CFTR, com função residual; a figura da p. 7 rotula o defeito como **síntese reduzida da CFTR**. O slide não diz se são o mesmo mecanismo: guarde as duas leituras. Na classe II, o exemplo da figura é a Phe508del.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        6,
+        7
+      ],
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "classes de mutação",
+      "cuidado"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F1-07",
+    "modulo": "F1",
+    "bloco": "F1-b4",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Incidência da FC no Brasil e na região Sul (p. 8)",
+    "verso": "Brasil: **1 caso para 7.500 a 10.000**. Estados da **região Sul**: **1:1.000**. A incidência varia conforme a região e a miscigenação da população.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 8
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F1-08",
+    "modulo": "F1",
+    "bloco": "F1-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Como mudou a doença: de que se morria antes e o que se vê hoje? (p. 9)",
+    "verso": "Antes, a doença causava a morte **nos primeiros meses de vida**, por desnutrição, insuficiência pancreática e respiratória. Ao longo dos anos há **aumento significativo no número de adultos**. No gráfico francês, as crianças passam de 82,2% (1992) para 41,4% (2019) e os adultos de 17,8% para 58,6%.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 9
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F1-09",
+    "modulo": "F1",
+    "bloco": "F1-b5",
+    "tipo": "conceito",
+    "prioridade": "C",
+    "frente": "Diagnóstico precoce e sobrevida no Registro Brasileiro (pp. 10 e 11)",
+    "verso": "No gráfico da idade no diagnóstico, a barra mais longa é a de **menos de 1 ano** (“Diagnóstico precoce!”). Sobre a sobrevida, o slide anota “sobrevida de **> 60 anos**, varia conforme região”.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        10,
+        11
+      ],
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "epidemiologia",
+      "registro"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F2-01",
+    "modulo": "F2",
+    "bloco": "F2-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os seis sistemas acometidos pela FC e a manifestação de cada um (p. 12)",
+    "verso": "**Respiratório**: manifestações nasossinusais e pulmonares. **Gastrointestinal**: íleo meconial, constipação, DRGE, obstrução distal. **Pâncreas**: insuficiência endócrina e exócrina. **Fígado**: cirrose biliar. **Reprodutivo**: infertilidade. **Ósseo**: osteopenia e osteoporose.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 12
+    },
+    "tags": [
+      "manifestações"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F2-02",
+    "modulo": "F2",
+    "bloco": "F2-b1",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Três números da tabela de manifestações do Ministério da Saúde (p. 13)",
+    "verso": "**Íleo meconial**: 1ª manifestação em 15% a 20% dos casos. **Insuficiência pancreática**: 85% dos pacientes. **Diabetes mellitus**: 40% dos adultos. O grupo **pulmonares** é rotulado como a principal causa de morbidade e mortalidade.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 13,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "manifestações",
+      "epidemiologia"
+    ],
+    "ambiguidade": "fc-diabetes-prevalencia",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F2-03",
+    "modulo": "F2",
+    "bloco": "F2-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Por que a FC é uma “pneumopatia”? (p. 14)",
+    "verso": "É multissistêmica, mas as manifestações respiratórias **crônicas e recorrentes** são a **principal causa de morbimortalidade** (bronquiolites e pneumonias de repetição, insuficiência respiratória com uso de O₂, múltiplas internações). A taxa de declínio da função pulmonar é **inversamente proporcional à sobrevida**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 14
+    },
+    "tags": [
+      "pulmão"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F2-04",
+    "modulo": "F2",
+    "bloco": "F2-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "A cadeia do pulmão: do muco à lesão pulmonar (pp. 15 e 16)",
+    "verso": "CFTR com falha, hiperabsorção de Na e H₂O → muco espesso → acúmulo de microrganismos → infecção broncopulmonar crônica e obstrução das vias aéreas → *S. aureus*, *P. aeruginosa*, *B. cepacia* e *S. maltophilia* → bronquiectasias (dilatação e destruição dos brônquios) → lesão pulmonar crônica e **irreversível**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        15,
+        16
+      ]
+    },
+    "tags": [
+      "pulmão",
+      "fisiopatologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F2-05",
+    "modulo": "F2",
+    "bloco": "F2-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Íleo meconial: o que é, frequência e quadro (p. 19)",
+    "verso": "Obstrução intestinal no recém-nascido por **mecônio excessivamente espesso e viscoso no íleo terminal**. Em **15% a 20%** dos casos é a primeira manifestação da doença. Quadro: distensão abdominal, vômitos, dificuldade para eliminar o mecônio, sinais de peritonite e choque.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 19
+    },
+    "tags": [
+      "íleo meconial"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F2-06",
+    "modulo": "F2",
+    "bloco": "F2-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Pâncreas exócrino na FC: qual é a cadeia? (p. 20)",
+    "verso": "Mesmo processo do trato respiratório: a secreção pancreática espessa **obstrui os ductos pancreáticos** e causa **insuficiência pancreática**, com pancreatites recorrentes, **necessidade de reposição enzimática** e alteração da absorção de nutrientes e do desenvolvimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 20
+    },
+    "tags": [
+      "pâncreas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F2-07",
+    "modulo": "F2",
+    "bloco": "F2-b5",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Diabetes relacionado à FC: mecanismo, frequência e rastreio (p. 21)",
+    "verso": "Disfunção das **células beta** pancreáticas. **20% dos adolescentes e 40-50% dos adultos**; **mais de 75% dos adultos** têm algum grau de intolerância à glicose. Rastreio: teste de tolerância oral à glicose (ADA) **anualmente a partir dos 10 anos**, em **TODOS** os pacientes, ou antes a critério médico. Importante em gestantes com FC.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 21
+    },
+    "tags": [
+      "diabetes"
+    ],
+    "ambiguidade": "fc-diabetes-prevalencia"
+  },
+  {
+    "id": "F-F2-08",
+    "modulo": "F2",
+    "bloco": "F2-b5",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Diabetes nos adultos com FC: 40% ou 40-50%?",
+    "verso": "A tabela de manifestações (p. 13) diz **40% dos adultos**; o slide do diabetes relacionado à FC (p. 21) diz **40-50% dos adultos**. Os slides não explicam a diferença. Guarde cada número com a sua página e, na prova, siga o número da página ou o que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        13,
+        21
+      ],
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "diabetes",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-diabetes-prevalencia",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F2-09",
+    "modulo": "F2",
+    "bloco": "F2-b6",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "O CFTR nas vias respiratórias e no pâncreas × na glândula sudorípara (pp. 15, 20 e 22)",
+    "verso": "**Vias respiratórias**: permite a saída de íons cloro para a luz do bronquíolo; na falha, muco espesso. **Pâncreas**: mesmo processo; a secreção espessa obstrui os ductos. **Glândula sudorípara**: papel **inverso**, **reabsorve** cloro do suor para dentro das células; na falha, suor salgado (hiperosmolar).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        15,
+        20,
+        22
+      ]
+    },
+    "tags": [
+      "CFTR",
+      "suor"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-01",
+    "modulo": "F3",
+    "bloco": "F3-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Triagem neonatal na FC: o TIR (p. 23)",
+    "verso": "Dosagem de **tripsinogênio imunorreativo (TIR)**, em **duas dosagens, obrigatoriamente, até os 30 dias de vida**. Proteína precursora de enzimas digestivas (pâncreas), **indicador indireto**; **88%** assintomáticos na triagem. **Positivo se > 70 ng/mL**; segundo teste positivo leva à confirmação diagnóstica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 23
+    },
+    "tags": [
+      "triagem",
+      "TIR"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-02",
+    "modulo": "F3",
+    "bloco": "F3-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Teste do suor: condições e faixas de resultado (p. 24)",
+    "verso": "Mede o cloreto no suor após estímulo elétrico ou térmico. Indivíduo com **mais de duas semanas de vida e peso superior a 3 kg**; falso-positivos são incomuns. **Normal ≤ 39**; **intermediário ou suspeito 40 a 59**; **anormal ≥ 60** mmol/L.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 24
+    },
+    "tags": [
+      "teste do suor",
+      "diagnóstico"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-03",
+    "modulo": "F3",
+    "bloco": "F3-b2",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Quando está indicado o teste genético? (p. 25)",
+    "verso": "(1) Teste do suor **inconclusivo (intermediário)**: confirmação. (2) Teste do suor **positivo**: identificar a mutação e tratar. (3) Teste do suor **negativo** na presença de **múltiplas manifestações clínicas**. Método recomendado: análise molecular completa do gene CFTR.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 25
+    },
+    "tags": [
+      "teste genético",
+      "diagnóstico"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-04",
+    "modulo": "F3",
+    "bloco": "F3-b3",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Função pulmonar: espirometria e radiografia (p. 26)",
+    "verso": "**Espirometria** a partir dos **5 anos**, **pelo menos 2x/ano**, com e sem broncodilatadores; mede CVF, VEF1 e razão VEF1/CVF. **Radiografia de tórax anualmente**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 26
+    },
+    "tags": [
+      "função pulmonar"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-05",
+    "modulo": "F3",
+    "bloco": "F3-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "As cinco frentes da equipe multidisciplinar e os objetivos do tratamento (pp. 28 e 29)",
+    "verso": "**Frentes**: fisioterapia respiratória, reposição enzimática, suporte nutricional, moduladores da CFTR, higiene e controle de infecção. **Objetivos**: prevenir infecções respiratórias e exacerbações; retardar ou minimizar as complicações sistêmicas; melhorar a qualidade de vida; aumentar a expectativa de vida.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        28,
+        29
+      ]
+    },
+    "tags": [
+      "equipe",
+      "tratamento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-06",
+    "modulo": "F3",
+    "bloco": "F3-b5",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Potencializador × corretor (p. 31)",
+    "verso": "**Potencializadores**: aumentam a abertura do canal na membrana celular (ex. da figura: ivacaftor). **Corretores**: melhoram o processamento e o tráfego da proteína CFTR até a superfície celular (ex. da figura: elexacaftor e tezacaftor, junto com o potencializador).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 31
+    },
+    "tags": [
+      "moduladores"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-07",
+    "modulo": "F3",
+    "bloco": "F3-b5",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Moduladores da CFTR: números do slide (p. 32)",
+    "verso": "**4** medicações aprovadas pela ANVISA; **2** incorporadas e disponibilizadas pelo SUS; uso restrito **a partir de 6 anos**; **menos de 50%** dos pacientes do registro brasileiro em uso em 2024. Efeitos: melhoram a função pulmonar, reduzem exacerbações, aumentam o IMC e diminuem o cloreto no suor.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 32
+    },
+    "tags": [
+      "moduladores"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-08",
+    "modulo": "F3",
+    "bloco": "F3-b5",
+    "tipo": "cuidado",
+    "prioridade": "C",
+    "frente": "Moduladores: menores de 2 anos e restrição a partir de 6 anos (p. 32)",
+    "verso": "No mesmo slide, os dados em menores de 2 anos são limitados mas sugerem que o início precoce pode modificar o curso da doença e preservar a função pulmonar; e o uso é restrito a partir de 6 anos. O slide não concilia as duas frases: guarde as duas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 32
+    },
+    "tags": [
+      "moduladores",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-09",
+    "modulo": "F3",
+    "bloco": "F3-b6",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Como se identifica uma exacerbação? (p. 33)",
+    "verso": "Aumento da tosse; alteração no aspecto das secreções; febre; alterações na ausculta pulmonar; **queda do VEF1 e da saturação**; alterações radiológicas; **perda ponderal**; hipoxemia e esforço ventilatório.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 33
+    },
+    "tags": [
+      "exacerbação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-10",
+    "modulo": "F3",
+    "bloco": "F3-b6",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Manejo da exacerbação leve × grave (p. 33)",
+    "verso": "**Leve**: antimicrobianos por via oral, de acordo com a cultura de secreção respiratória. **Grave ou intolerância a medicamentos por via oral**: tratamento intravenoso e necessidade de hospitalização.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 33
+    },
+    "tags": [
+      "exacerbação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F4-01",
+    "modulo": "F4",
+    "bloco": "F4-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As três causas do desequilíbrio nutricional na FC (p. 35)",
+    "verso": "**Maior necessidade energética**: esforço ventilatório, exacerbações, inflamação. **Maiores perdas nutricionais (menor absorção)**: insuficiência pancreática, alterações do TGI. **Menor ingestão alimentar**: sintomas GI, fatores psicológicos, dispneia. Convergem para deficiências de micronutrientes, perda de peso e crescimento inadequado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 35
+    },
+    "tags": [
+      "estado nutricional"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F4-02",
+    "modulo": "F4",
+    "bloco": "F4-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Quando realizar triagem e avaliação nutricional? (p. 37)",
+    "verso": "No **momento do diagnóstico**; **mensalmente** (6 meses); **a cada 2 meses** (6-12 meses); **trimestral** (12-24 meses); **anualmente** (> 2 anos); e diante de modificações do tratamento ou do quadro. A avaliação deve ser **imediata** se houver risco nutricional.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 37,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "triagem nutricional"
+    ],
+    "ambiguidade": "fc-triagem-limites",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F4-03",
+    "modulo": "F4",
+    "bloco": "F4-b2",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Frequência da triagem: de que lado cai o mês 6 e o mês 12? (p. 37)",
+    "verso": "O slide escreve só “(6 meses)” ao lado de mensalmente e usa 6 e 12 meses em duas faixas vizinhas, sem “até”. Ele não diz de que lado cai o mês exato do limite. Se cair na prova, siga o que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 37,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "triagem nutricional",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-triagem-limites",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F4-04",
+    "modulo": "F4",
+    "bloco": "F4-b3",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Risco nutricional: os dois pontos de corte da diretriz brasileira (p. 38)",
+    "verso": "A diretriz brasileira adota as curvas da **OMS (0 a 19 anos)**. **Exacerbação, insuficiência pancreática, pré-transplante, sem moduladores**: risco em **percentil 10 a 25** para P/E ou IMC e P/I. **Estável, suficiência pancreática, uso de moduladores, pós-transplante**: risco em **percentil 3 a 15**. O slide avisa que há divergências entre as diretrizes.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 38
+    },
+    "tags": [
+      "triagem nutricional",
+      "pontos de corte"
+    ],
+    "ambiguidade": "fc-pontos-de-corte"
+  },
+  {
+    "id": "F-F4-05",
+    "modulo": "F4",
+    "bloco": "F4-b4",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Desnutrição: os dois perfis da diretriz brasileira e o critério da ESPEN/ESPGHAN (p. 40)",
+    "verso": "**Perfil em exacerbação, insuficiência pancreática, pré-transplante, sem moduladores**: percentil < 10 para P/E ou IMC e P/I. **Perfil estável, suficiência pancreática, moduladores, pós-transplante**: percentil < 3. **ESPEN/ESPGHAN**: P/E (< 2 anos) ou IMC/I (> 2 anos) abaixo do **percentil 5 ou do escore Z -2**. O slide não elege um critério.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 40
+    },
+    "tags": [
+      "desnutrição",
+      "pontos de corte"
+    ],
+    "ambiguidade": "fc-pontos-de-corte"
+  },
+  {
+    "id": "F-F4-06",
+    "modulo": "F4",
+    "bloco": "F4-b5",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Curvas da OMS por faixa etária e medidas complementares (p. 39)",
+    "verso": "Curvas da OMS em **todas as consultas**. **< 2 anos**: P/I, E/I, P/C, perímetro cefálico/I. **> 2 anos**: P/I, E/I, IMC/I. Lactentes: ganho de peso (g/dia) e estatura. Medidas complementares: CB, AMB, PCT.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 39
+    },
+    "tags": [
+      "antropometria"
+    ],
+    "ambiguidade": "fc-pe-pc"
+  },
+  {
+    "id": "F-F4-07",
+    "modulo": "F4",
+    "bloco": "F4-b5",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "P/E ou P/C para menores de 2 anos? (pp. 38, 39 e 45)",
+    "verso": "Os slides de risco e de desnutrição escrevem **P/E** (p. 38); os de curvas e de objetivos, para menores de 2 anos, escrevem **P/C** (p. 39 e p. 45). O slide não diz se é o mesmo índice nem define a sigla P/E. Se cair na prova, siga a sigla que o enunciado usar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        38,
+        39,
+        45
+      ]
+    },
+    "tags": [
+      "antropometria",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-pe-pc"
+  },
+  {
+    "id": "F-F4-08",
+    "modulo": "F4",
+    "bloco": "F4-b5",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Composição corporal e o limite do IMC (p. 41)",
+    "verso": "Massa gorda e massa livre de gordura; a **MLG está correlacionada com a função pulmonar**. **DEXA (mais recomendado)** ou bioimpedância (medidas brutas de resistência e reactância). CB e PCT servem em medidas seriadas; densidade mineral óssea em maiores de 10 anos. **O IMC não é suficiente e pode não detectar crianças com perda de massa muscular.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 41
+    },
+    "tags": [
+      "composição corporal"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F4-09",
+    "modulo": "F4",
+    "bloco": "F4-b6",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "O que entra na anamnese nutricional? (p. 42)",
+    "verso": "Medicamentos em uso (moduladores e corticoides); uso de enzimas pancreáticas; adesão à SNO e vias alternativas de alimentação; suplementação multivitamínica; dificuldades com a alimentação; recorrência de exacerbações, infecções, sintomas GI; fatores psicossociais.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 42
+    },
+    "tags": [
+      "anamnese"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F4-10",
+    "modulo": "F4",
+    "bloco": "F4-b6",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Exames bioquímicos do monitoramento (p. 43)",
+    "verso": "Hemograma completo; parâmetros glicêmicos; albumina, pré-albumina e transferrina; marcadores de status de ferro; perfil lipídico; eletrólitos e função renal; função e lesão hepática; **vitaminas A, D, E e K (1x/ano)**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 43
+    },
+    "tags": [
+      "exames"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F4-11",
+    "modulo": "F4",
+    "bloco": "F4-b7",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Objetivos da terapia nutricional (p. 45)",
+    "verso": "Consenso entre as diretrizes: manter o estado nutricional adequado; **até 2 anos: P/C > percentil 50**; **> 2 anos: IMC/I > percentil 50**. Também: padrão alimentar saudável e adequado às necessidades; manejo de sintomas gastrointestinais; prevenção e correção de deficiências de micronutrientes.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 45
+    },
+    "tags": [
+      "objetivos"
+    ],
+    "ambiguidade": "fc-pe-pc"
+  },
+  {
+    "id": "F-F4-12",
+    "modulo": "F4",
+    "bloco": "F4-b7",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "IMC > p50 e a legenda “WFL” do gráfico (pp. 46 e 47)",
+    "verso": "O slide 47 diz: “IMC > p50 **não evita, mas minimiza** queda na função pulmonar e aumenta a sobrevida” (5.333 pacientes, nascidos entre 1990 e 1994). A legenda do gráfico de sobrevida livre de transplante diz “Stratified by WFL Category”, sigla que o slide não define. Use a frase do slide e não vá além dela.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        46,
+        47
+      ],
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "objetivos",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-imc-wfl",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F5-01",
+    "modulo": "F5",
+    "bloco": "F5-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Necessidade calórica na FC em % do VET (p. 48)",
+    "verso": "**110 a 150% do VET**, podendo chegar a **200%** em exacerbações graves. Varia com o grau de má absorção, a função pulmonar, a inflamação crônica e as exacerbações pulmonares agudas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 48
+    },
+    "tags": [
+      "energia"
+    ],
+    "ambiguidade": "fc-energia-unidades"
+  },
+  {
+    "id": "F-F5-02",
+    "modulo": "F5",
+    "bloco": "F5-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Energia: % do VET ou kcal/kg/dia? (p. 48)",
+    "verso": "O mesmo slide traz **necessidade calórica 110 a 150% do VET** e **repleção nutricional 120 a 150 kcal/kg/dia**. O slide não diz como escolher entre as duas unidades: siga o que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 48
+    },
+    "tags": [
+      "energia",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-energia-unidades"
+  },
+  {
+    "id": "F-F5-03",
+    "modulo": "F5",
+    "bloco": "F5-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Macronutrientes na FC (p. 49)",
+    "verso": "Em princípio, a mesma distribuição da população em geral. **Carboidratos** 40% a 65% do VET, priorizando fontes de qualidade; **proteínas** 10% a 35% (até 1,5 a 2x a RDA em desnutrição ou infecção); **lipídios** 20 a 35% (pode atingir 40-50% se doença pulmonar avançada ou desnutrição); **fibras**: recomendações populacionais para a idade.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 49
+    },
+    "tags": [
+      "macronutrientes"
+    ],
+    "ambiguidade": "fc-lipidios"
+  },
+  {
+    "id": "F-F5-04",
+    "modulo": "F5",
+    "bloco": "F5-b2",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Lipídios de 40-50% × padrão hiperlipídico a mudar (pp. 49 e 50)",
+    "verso": "A p. 49 admite lipídios de 40-50% do VET em doença pulmonar avançada ou desnutrição; a p. 50 apresenta o padrão hipercalórico e hiperlipídico, frequentemente rico em ultraprocessados, açúcares e gorduras saturadas, como paradigma a mudar, para um padrão saudável, nutricionalmente denso, em 3 refeições principais e lanches. Os slides não conciliam as duas ideias.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        49,
+        50
+      ]
+    },
+    "tags": [
+      "macronutrientes",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-lipidios"
+  },
+  {
+    "id": "F-F5-05",
+    "modulo": "F5",
+    "bloco": "F5-b3",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Aleitamento materno na FC (p. 53)",
+    "verso": "**Amamentação exclusiva** até a introdução da alimentação complementar; **fortificação** com leite materno ordenhado ou fórmula infantil; aleitamento + alimentos complementares **até os dois anos**. SNO podem ser considerados; **nutrição enteral** se não atinge as necessidades nutricionais ou o ganho de peso esperado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 53
+    },
+    "tags": [
+      "aleitamento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-06",
+    "modulo": "F5",
+    "bloco": "F5-b4",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Micronutrientes: a conduta para cada um (p. 54)",
+    "verso": "**Cálcio**: monitorar 1x/ano, otimizar o consumo e, se baixo, suplementar. **Ferro**: monitorar 1x/ano; suspeita de deficiência, avaliar e suplementar se anemia (longe das refeições). **Zinco**: monitorar 1x/ano; suspeita, avaliar e suplementar. **Vitaminas lipossolúveis**: reposição em **todos** os pacientes com insuficiência pancreática e monitoramento 1x/ano.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 54
+    },
+    "tags": [
+      "micronutrientes"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-07",
+    "modulo": "F5",
+    "bloco": "F5-b5",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Falha de crescimento: o que revisar sempre? (p. 57)",
+    "verso": "**Adesão às enzimas pancreáticas**; presença de **diabetes relacionado à FC**; outras causas de má absorção; **dano hepático**; recusa e comportamentos relacionados à alimentação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 57
+    },
+    "tags": [
+      "falha de crescimento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-08",
+    "modulo": "F5",
+    "bloco": "F5-b5",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Indicações de SNO e de TNE (p. 58)",
+    "verso": "**SNO, ≤ 2 anos**: peso e comprimento entre P10-P50; perda de peso ou desaceleração do ganho ponderal ou do crescimento linear. **SNO, 2-18 anos**: IMC entre P10-P50; perda de peso nos últimos 2-4 meses; ausência de ganho por > 2 meses. **TNE**: ganho ponderal inadequado; perda de peso por 3-6 meses apesar de SNO, enzimas otimizadas e aconselhamento; dificuldade em atingir IMC/I entre P10-P25 ou P/I e E/I > P10; crescimento inadequado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 58
+    },
+    "tags": [
+      "SNO",
+      "TNE"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-09",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Suplementação oral × dieta enteral suplementar (pp. 59 e 60)",
+    "verso": "**SNO**: ~**25%** do valor energético diário; fórmulas hipercalóricas/hiperproteicas **entre as refeições e ao deitar**, sem substituir as refeições principais. **Dieta enteral suplementar**: **40-60%** das necessidades; **complemento noturno** (contínuo ou intermitente) com via oral diurna mantida; fórmulas poliméricas de 1,0-1,5 kcal/mL.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        59,
+        60
+      ]
+    },
+    "tags": [
+      "SNO",
+      "TNE"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-10",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "TCM na suplementação oral (p. 59)",
+    "verso": "O TCM pode aumentar o aporte calórico **sem aumentar a dose de enzimas pancreáticas**. O slide escreve “(10-20% do VET)” no fim da frase e não diz a que o parêntese se refere.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 59
+    },
+    "tags": [
+      "SNO",
+      "TCM"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-11",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Qual via para a dieta enteral na FC? (p. 60)",
+    "verso": "**SNE ou gastrostomia**, conforme a previsão de tempo de uso (o slide escreve “12 semanas”, sem dizer qual via vale para mais ou menos que isso). **Pós-pilórica ou jejunostomia** somente se gastroparesia, refluxo gastroesofágico grave ou intolerância à posição gástrica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 60
+    },
+    "tags": [
+      "TNE",
+      "vias"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-01",
+    "modulo": "F6",
+    "bloco": "F6-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Insuficiência pancreática exócrina: frequência e diagnóstico (p. 51)",
+    "verso": "Afeta **85%** dos pacientes. Diagnóstico: **elastase fecal-1 (EF-1)** em amostra de fezes, com níveis **< 200 µg/g**. A reposição de pancreatina é indispensável. **Doses superiores a 10.000 U de lipase/kg/dia são contraindicadas.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 51
+    },
+    "tags": [
+      "enzimas",
+      "insuficiência pancreática"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-02",
+    "modulo": "F6",
+    "bloco": "F6-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Como administrar as enzimas pancreáticas (p. 52)",
+    "verso": "**Antes de iniciar todas as refeições** com gordura e proteínas. Lactente: microesferas **antes das mamadas**, em colher com veículo ácido ou leite materno/fórmula. **TNE**: conforme o conteúdo de gordura da dieta; **TNE noturna**: por via oral antes da infusão e após. **Limpar a boca do lactente** depois, para prevenir lesões nas gengivas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 52
+    },
+    "tags": [
+      "enzimas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-03",
+    "modulo": "F6",
+    "bloco": "F6-b2",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "O que nunca fazer com as enzimas? (p. 52)",
+    "verso": "**Nunca misturar ou aquecer as enzimas na mamadeira**, nem misturá-las a **alimentos alcalinos**. O slide fala em “veículo ácido” sem listar exemplos, e não dá a dose por mamada ou por refeição.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 52
+    },
+    "tags": [
+      "enzimas",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-04",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Por que repor sal na FC? (p. 55)",
+    "verso": "A perda de **cloreto de sódio no suor** expõe ao risco de **desidratação hiponatrêmica**, especialmente com **exercício físico e dias quentes**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 55
+    },
+    "tags": [
+      "sal",
+      "sódio"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-05",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Como avaliar a reposição de sódio? (p. 55)",
+    "verso": "**Excreção fracionada de sódio**: manter entre **0,5% e 1,5%**. Na prática clínica, **razão sódio/creatinúria**: manter entre **17 e 52 mmol/L**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 55
+    },
+    "tags": [
+      "sal",
+      "sódio"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-06",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Doses de sódio por faixa etária (p. 56)",
+    "verso": "**Lactentes (0 a 12 meses)**: 1 a 2 mmol/kg/dia, podendo chegar a 4 mmol/kg/dia em clima quente, febre, diarreia ou ostomias. **Crianças de 0 a 10 anos**: 1 a 2,5 mEq/kg/dia. **Crianças maiores**: mais sal nas refeições, cápsulas de sal ou repositores de eletrólitos em estresse térmico, atividade física ou febre. As faixas de 0-12 meses e 0-10 anos se sobrepõem.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 56
+    },
+    "tags": [
+      "sal",
+      "sódio"
+    ],
+    "ambiguidade": "fc-sal-unidades"
+  },
+  {
+    "id": "F-F6-07",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "1 g de sal: 17 mEq ou 25 mmol? (p. 56)",
+    "verso": "O slide diz que **1 g de sal de cozinha contém ~17 mEq ou 25 mmol de sódio**, sem explicar a diferença; e dá a dose do lactente em mmol e a da criança em mEq. Se cair na prova, siga a unidade que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 56
+    },
+    "tags": [
+      "sal",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-sal-unidades"
+  },
+  {
+    "id": "F-F6-08",
+    "modulo": "F6",
+    "bloco": "F6-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Íleo meconial: conduta e nutrição (p. 62)",
+    "verso": "Cerca de **70% necessitam de cirurgia** e **30% resolvem com enema**. Suporte inicial com **nutrição parenteral** até a recuperação pós-operatória; resolvida a oclusão, inicia-se a **NE**, conforme a idade (leite materno, fórmula infantil ou fórmulas especializadas). Reposição enzimática provavelmente necessária.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 62
+    },
+    "tags": [
+      "íleo meconial"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-09",
+    "modulo": "F6",
+    "bloco": "F6-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Diabetes relacionado à FC: o que fazer na dieta? (p. 63)",
+    "verso": "Manejo **exclusivo por insulinoterapia**; dieta hipercalórica (o slide escreve 120-150% do VET, enquanto a p. 48 traz 110 a 150%); **NÃO restringir carboidratos**; monitoramento glicêmico (se possível, contínuo); evitar hiperglicemias e, **principalmente, hipoglicemias**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        63,
+        48
+      ]
+    },
+    "tags": [
+      "diabetes"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-10",
+    "modulo": "F6",
+    "bloco": "F6-b5",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Moduladores da CFTR e a terapia nutricional (pp. 64 e 65)",
+    "verso": "**Pouca evidência** sobre mudar a dieta; a **demanda metabólica reduzida** pede ajuste da oferta calórica e proteica. Acompanhar crescimento e consistência das fezes. **Interromper as enzimas somente com orientação da equipe.** Estudos: z-escores de IMC/I e P/I sobem ou se mantêm, **sem melhora da estatura/idade**; os ganhos podem não se manter se a terapia for descontinuada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        64,
+        65
+      ]
+    },
+    "tags": [
+      "moduladores"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-11",
+    "modulo": "F6",
+    "bloco": "F6-b6",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Transplante pulmonar: indicação, cuidados e prognóstico (pp. 66 e 67)",
+    "verso": "**Indicação**: VEF1 < 40-50% (considerar) e < 30% (indicação), exacerbações frequentes. **Pré-transplante**: otimizar o estado nutricional, especialmente em desnutrição grave; atenção à **saúde óssea**. **Sobrevida média pós-transplante**: 8 a 10 anos, podendo passar de 15. Causa de óbito tardio: **bronquiolite obliterante crônica**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        66,
+        67
+      ]
+    },
+    "tags": [
+      "transplante"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-12",
+    "modulo": "F6",
+    "bloco": "F6-b7",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os sete aspectos mais importantes, segundo o slide final (p. 68)",
+    "verso": "(1) Impacto da falha da CFTR nos sistemas; (2) como a doença afeta o estado nutricional; (3) por que existem duas formas de classificar risco nutricional; (4) objetivos da terapia nutricional; (5) características da alimentação (energia, macro e micronutrientes); (6) quando indicar SNO ou TNE; (7) o que os moduladores propiciam e como impactam o estado e a terapia nutricional.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 68
+    },
+    "tags": [
+      "revisão"
+    ],
+    "ambiguidade": null
   }
 ]

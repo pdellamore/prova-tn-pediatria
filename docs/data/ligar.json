@@ -618,5 +618,218 @@
       }
     ],
     "confirmado_em_imagem": true
+  },
+  {
+    "id": "L-fc-classes",
+    "titulo": "As seis classes de mutação do gene CFTR (p. 6 do PDF)",
+    "trilha": "fc",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 6
+    },
+    "nota": "A tabela usa o texto da p. 6; a figura da p. 7 rotula a classe V de outro modo (síntese reduzida), e o slide não diz se são o mesmo mecanismo.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Classe I",
+        "direita": "Influenciam a produção de proteínas"
+      },
+      {
+        "esquerda": "Classe II",
+        "direita": "Relacionadas ao processamento das proteínas"
+      },
+      {
+        "esquerda": "Classe III",
+        "direita": "Afetam a regulação (“abertura”) do canal"
+      },
+      {
+        "esquerda": "Classe IV",
+        "direita": "Redução do transporte de íons (condutância)"
+      },
+      {
+        "esquerda": "Classe V",
+        "direita": "Prejudicam a atividade celular da CFTR, com função residual"
+      },
+      {
+        "esquerda": "Classe VI",
+        "direita": "Influencia a estabilidade da CFTR na membrana plasmática"
+      }
+    ]
+  },
+  {
+    "id": "L-fc-sistemas",
+    "titulo": "Sistemas acometidos e suas manifestações (p. 12 do PDF)",
+    "trilha": "fc",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 12
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Trato respiratório",
+        "direita": "Manifestações nasossinusais e pulmonares"
+      },
+      {
+        "esquerda": "Trato gastrointestinal",
+        "direita": "Íleo meconial, constipação, DRGE, obstrução distal"
+      },
+      {
+        "esquerda": "Pâncreas",
+        "direita": "Insuficiência pancreática endócrina e exócrina"
+      },
+      {
+        "esquerda": "Fígado",
+        "direita": "Cirrose biliar"
+      },
+      {
+        "esquerda": "Sistema reprodutivo",
+        "direita": "Infertilidade"
+      },
+      {
+        "esquerda": "Manifestações ósseas",
+        "direita": "Osteopenia e osteoporose"
+      }
+    ]
+  },
+  {
+    "id": "L-fc-tratamento",
+    "titulo": "O que cada item do tratamento clínico faz (p. 30 do PDF)",
+    "trilha": "fc",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 30
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Antibióticos",
+        "direita": "Tratamento de patógenos"
+      },
+      {
+        "esquerda": "Nebulizações",
+        "direita": "Diluição das secreções nas vias aéreas"
+      },
+      {
+        "esquerda": "Broncodilatadores",
+        "direita": "Prevenção do estreitamento das vias aéreas"
+      },
+      {
+        "esquerda": "Corticosteroides",
+        "direita": "Podem ser necessários durante a exacerbação"
+      },
+      {
+        "esquerda": "Moduladores da CFTR",
+        "direita": "Em pessoas com variantes específicas"
+      }
+    ]
+  },
+  {
+    "id": "L-fc-causas",
+    "titulo": "As três causas do desequilíbrio nutricional (p. 35 do PDF)",
+    "trilha": "fc",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 35
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Maior necessidade energética",
+        "direita": "Esforço ventilatório, exacerbações, inflamação"
+      },
+      {
+        "esquerda": "Maiores perdas nutricionais (menor absorção)",
+        "direita": "Insuficiência pancreática, alterações do trato gastrointestinal"
+      },
+      {
+        "esquerda": "Menor ingestão alimentar",
+        "direita": "Sintomas gastrointestinais, fatores psicológicos, dispneia"
+      },
+      {
+        "esquerda": "Para onde as três convergem",
+        "direita": "Deficiências de micronutrientes, perda de peso, crescimento e desenvolvimento inadequados"
+      }
+    ]
+  },
+  {
+    "id": "L-fc-cortes",
+    "titulo": "Risco, desnutrição e os critérios que o slide traz (pp. 38 e 40 do PDF)",
+    "trilha": "fc",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        38,
+        40
+      ]
+    },
+    "nota": "O slide avisa que há divergências entre as diretrizes quanto aos pontos de corte; esta tabela só liga cada perfil e critério ao limiar escrito no slide.",
+    "ambiguidade": "fc-pontos-de-corte",
+    "pares": [
+      {
+        "esquerda": "Risco nutricional: exacerbação, insuficiência pancreática, pré-transplante ou sem moduladores",
+        "direita": "Percentil 10 a 25 para P/E ou IMC e P/I"
+      },
+      {
+        "esquerda": "Risco nutricional: estável, suficiência pancreática, com moduladores ou pós-transplante",
+        "direita": "Percentil 3 a 15 para P/E ou IMC e P/I"
+      },
+      {
+        "esquerda": "Desnutrição: exacerbação, insuficiência pancreática, pré-transplante ou sem moduladores",
+        "direita": "Percentil < 10 para P/E ou IMC e P/I"
+      },
+      {
+        "esquerda": "Desnutrição: estável, suficiência pancreática, com moduladores ou pós-transplante",
+        "direita": "Percentil < 3 para P/E ou IMC e P/I"
+      },
+      {
+        "esquerda": "Desnutrição pela ESPEN/ESPGHAN",
+        "direita": "Abaixo do percentil 5 ou do escore Z -2"
+      }
+    ]
+  },
+  {
+    "id": "L-fc-macros",
+    "titulo": "Macronutrientes e a faixa de cada um (p. 49 do PDF)",
+    "trilha": "fc",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 49
+    },
+    "nota": "A tabela liga só cada macronutriente à sua faixa na p. 49; o slide seguinte apresenta o padrão hiperlipídico como paradigma a mudar, e o material não concilia as duas ideias.",
+    "ambiguidade": "fc-lipidios",
+    "pares": [
+      {
+        "esquerda": "Carboidratos",
+        "direita": "40% a 65% do VET, priorizando fontes de qualidade"
+      },
+      {
+        "esquerda": "Proteínas",
+        "direita": "10% a 35% do VET, até 1,5 a 2x a RDA em desnutrição ou infecção"
+      },
+      {
+        "esquerda": "Lipídios",
+        "direita": "20 a 35%, podendo atingir 40-50% se doença pulmonar avançada ou desnutrição"
+      },
+      {
+        "esquerda": "Fibras",
+        "direita": "Recomendações populacionais adequadas para a idade"
+      }
+    ]
   }
 ]

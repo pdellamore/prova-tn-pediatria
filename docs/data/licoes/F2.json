@@ -1,7 +1,10 @@
 {
   "id": "F2",
   "titulo": "Manifestações: pulmão, pâncreas, intestino e suor",
-  "preteste": [],
+  "preteste": [
+    "Q-F2-06",
+    "Q-F2-05"
+  ],
   "blocos": [
     {
       "id": "F2-b1",

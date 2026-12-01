@@ -598,5 +598,225 @@
       "pagina": 60
     },
     "ambiguidade": null
+  },
+  {
+    "id": "N-F-001",
+    "modulo": "F2",
+    "bloco": "F2-b4",
+    "prioridade": "I",
+    "explicacao": "**15 a 20% dos casos** (FC p. 19). Diabetes relacionado à FC em adultos: 40-50% (p. 21); lipídios: 20 a 35% do VET e proteínas: 10 a 35% (p. 49).",
+    "pergunta": "Frequência do **íleo meconial como primeira manifestação** da doença",
+    "resposta": "15 a 20%",
+    "distratores": [
+      "40 a 50%",
+      "20 a 35%",
+      "10 a 35%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 19
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-002",
+    "modulo": "F2",
+    "bloco": "F2-b5",
+    "prioridade": "I",
+    "explicacao": "**Mais de 75%** dos adultos (FC p. 21). Os 40-50% são do diabetes relacionado à FC nos adultos (p. 21), os 40%, do diabetes na tabela de manifestações (p. 13) e os 20%, dos adolescentes com diabetes (p. 21).",
+    "pergunta": "Adultos com **algum grau de intolerância à glicose**",
+    "resposta": "Mais de 75%",
+    "distratores": [
+      "40 a 50%",
+      "40%",
+      "20%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 21
+    },
+    "ambiguidade": "fc-diabetes-prevalencia"
+  },
+  {
+    "id": "N-F-003",
+    "modulo": "F3",
+    "bloco": "F3-b1",
+    "prioridade": "I",
+    "explicacao": "**Até 30 dias de vida** (FC p. 23). Duas semanas é a idade mínima do teste do suor (p. 24); 6 meses, o limite da triagem nutricional mensal (p. 37); 12 semanas, a previsão de uso na escolha entre SNE e gastrostomia (p. 60).",
+    "pergunta": "Prazo para as **duas dosagens de TIR** na triagem neonatal",
+    "resposta": "30 dias de vida",
+    "distratores": [
+      "2 semanas de vida",
+      "6 meses",
+      "12 semanas"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 23
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-004",
+    "modulo": "F3",
+    "bloco": "F3-b2",
+    "prioridade": "E",
+    "explicacao": "**≥ 60 mmol/L** (FC p. 24). Normal: ≤ 39; intermediário ou suspeito: 40 a 59. O 59 é o limite superior do intermediário e o 40, o inferior.",
+    "pergunta": "Cloreto no suor **anormal**, em mmol/L",
+    "resposta": "≥ 60",
+    "distratores": [
+      "≥ 59",
+      "≥ 40",
+      "≥ 39"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 24
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-005",
+    "modulo": "F3",
+    "bloco": "F3-b3",
+    "prioridade": "I",
+    "explicacao": "**A partir dos 5 anos**, pelo menos 2 vezes por ano (FC p. 26). Seis anos é a idade de uso restrito dos moduladores (p. 32); 10 anos, a do rastreio do diabetes (p. 21); 2 anos, a divisão das curvas de crescimento (p. 39).",
+    "pergunta": "Idade a partir da qual se faz **espirometria**",
+    "resposta": "5 anos",
+    "distratores": [
+      "6 anos",
+      "10 anos",
+      "2 anos"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 26
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-006",
+    "modulo": "F3",
+    "bloco": "F3-b5",
+    "prioridade": "I",
+    "explicacao": "**A partir de 6 anos** (FC p. 32). Cinco anos é a idade da espirometria (p. 26); 10 anos, a do rastreio do diabetes (p. 21); 2 anos, o corte dos dados ainda limitados (p. 32).",
+    "pergunta": "Idade a partir da qual o **uso dos moduladores da CFTR é restrito**",
+    "resposta": "6 anos",
+    "distratores": [
+      "5 anos",
+      "10 anos",
+      "2 anos"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 32
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-007",
+    "modulo": "F5",
+    "bloco": "F5-b1",
+    "prioridade": "E",
+    "explicacao": "**200%** do VET em períodos de exacerbações graves (FC p. 48). O 150% é o limite superior da faixa habitual e o 110%, o inferior; 120% é o limite inferior da dieta hipercalórica do diabetes relacionado à FC (p. 63).",
+    "pergunta": "Até quanto a **necessidade calórica** pode chegar, em % do VET, em exacerbações graves",
+    "resposta": "200%",
+    "distratores": [
+      "150%",
+      "110%",
+      "120%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 48
+    },
+    "ambiguidade": "fc-energia-unidades"
+  },
+  {
+    "id": "N-F-008",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "prioridade": "E",
+    "explicacao": "**Cerca de 25%** do valor energético diário (FC p. 59). Os 40-60% são da dieta enteral suplementar (p. 60); 10-20% do VET aparece no fim da frase do TCM (p. 59); 20 a 35% é a faixa de lipídios (p. 49).",
+    "pergunta": "Quanto do valor energético diário a **suplementação oral** supre",
+    "resposta": "Cerca de 25%",
+    "distratores": [
+      "40 a 60%",
+      "10 a 20%",
+      "20 a 35%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 59
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-009",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "prioridade": "E",
+    "explicacao": "**40-60% das necessidades** (FC p. 60). Os 25% são da suplementação oral (p. 59); 10-20% do VET aparece no fim da frase do TCM (p. 59); 110 a 150% do VET é a necessidade calórica (p. 48).",
+    "pergunta": "Quanto das necessidades a **dieta enteral suplementar** supre",
+    "resposta": "40 a 60%",
+    "distratores": [
+      "Cerca de 25%",
+      "10 a 20%",
+      "110 a 150%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 60
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-010",
+    "modulo": "F6",
+    "bloco": "F6-b1",
+    "prioridade": "E",
+    "explicacao": "**85%** (FC p. 51). Os 88% são os pacientes assintomáticos na triagem (p. 23); 70% e 30% são os do íleo meconial que vão à cirurgia e ao enema (p. 62).",
+    "pergunta": "Proporção dos pacientes com **insuficiência pancreática exócrina**",
+    "resposta": "85%",
+    "distratores": [
+      "88%",
+      "70%",
+      "30%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 51
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-011",
+    "modulo": "F6",
+    "bloco": "F6-b4",
+    "prioridade": "I",
+    "explicacao": "**Cerca de 70%** necessitam de cirurgia; 30% resolvem com enema (FC p. 62). Os 85% são da insuficiência pancreática (p. 51) e os 88%, dos assintomáticos na triagem (p. 23).",
+    "pergunta": "Parcela dos casos de **íleo meconial que necessita de cirurgia**",
+    "resposta": "Cerca de 70%",
+    "distratores": [
+      "Cerca de 30%",
+      "85%",
+      "88%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 62
+    },
+    "ambiguidade": null
   }
 ]

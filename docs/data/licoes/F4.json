@@ -1,7 +1,10 @@
 {
   "id": "F4",
   "titulo": "Avaliação nutricional e os dois pontos de corte",
-  "preteste": [],
+  "preteste": [
+    "Q-F4-01",
+    "Q-F4-02"
+  ],
   "blocos": [
     {
       "id": "F4-b1",

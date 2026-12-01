@@ -1,7 +1,10 @@
 {
   "id": "F5",
   "titulo": "Terapia nutricional: necessidades, micronutrientes e suporte oral e enteral",
-  "preteste": [],
+  "preteste": [
+    "Q-F5-03",
+    "Q-F5-04"
+  ],
   "blocos": [
     {
       "id": "F5-b1",

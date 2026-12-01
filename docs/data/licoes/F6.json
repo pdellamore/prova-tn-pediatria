@@ -1,7 +1,10 @@
 {
   "id": "F6",
   "titulo": "Enzimas, sal e situações especiais",
-  "preteste": [],
+  "preteste": [
+    "Q-F6-01",
+    "Q-F6-02"
+  ],
   "blocos": [
     {
       "id": "F6-b1",

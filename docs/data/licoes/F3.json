@@ -1,7 +1,10 @@
 {
   "id": "F3",
   "titulo": "Rastreio, diagnóstico e tratamento clínico",
-  "preteste": [],
+  "preteste": [
+    "Q-F3-01",
+    "Q-F3-02"
+  ],
   "blocos": [
     {
       "id": "F3-b1",
