@@ -664,13 +664,13 @@
     "modulo": "F3",
     "bloco": "F3-b2",
     "prioridade": "E",
-    "explicacao": "**≥ 60 mmol/L** (FC p. 24). Normal: ≤ 39; intermediário ou suspeito: 40 a 59. O 59 é o limite superior do intermediário e o 40, o inferior.",
+    "explicacao": "**≥ 60 mmol/L** (FC p. 24). Normal: ≤ 39; intermediário ou suspeito: 40 a 59. O 40 é o limite inferior do intermediário; 52 e 17 são os limites da razão sódio/creatinúria, também em mmol/L (p. 55).",
     "pergunta": "Cloreto no suor **anormal**, em mmol/L",
     "resposta": "≥ 60",
     "distratores": [
-      "≥ 59",
       "≥ 40",
-      "≥ 39"
+      "≥ 52",
+      "≥ 17"
     ],
     "fonte": {
       "tipo": "slide",
@@ -684,13 +684,13 @@
     "modulo": "F3",
     "bloco": "F3-b3",
     "prioridade": "I",
-    "explicacao": "**A partir dos 5 anos**, pelo menos 2 vezes por ano (FC p. 26). Seis anos é a idade de uso restrito dos moduladores (p. 32); 10 anos, a do rastreio do diabetes (p. 21); 2 anos, a divisão das curvas de crescimento (p. 39).",
+    "explicacao": "**A partir dos 5 anos**, pelo menos 2 vezes por ano (FC p. 26). Dez anos é a idade do rastreio do diabetes (p. 21); 2 anos, a divisão das curvas de crescimento (p. 39); 18 anos, o limite superior da indicação de SNO em crianças e adolescentes (p. 58).",
     "pergunta": "Idade a partir da qual se faz **espirometria**",
     "resposta": "5 anos",
     "distratores": [
-      "6 anos",
       "10 anos",
-      "2 anos"
+      "2 anos",
+      "18 anos"
     ],
     "fonte": {
       "tipo": "slide",
@@ -704,13 +704,13 @@
     "modulo": "F3",
     "bloco": "F3-b5",
     "prioridade": "I",
-    "explicacao": "**A partir de 6 anos** (FC p. 32). Cinco anos é a idade da espirometria (p. 26); 10 anos, a do rastreio do diabetes (p. 21); 2 anos, o corte dos dados ainda limitados (p. 32).",
+    "explicacao": "**A partir de 6 anos** (FC p. 32). Dois anos é o corte dos dados ainda limitados (p. 32); 10 anos, a idade do rastreio do diabetes (p. 21); 19 anos, o limite das curvas da OMS adotadas pela diretriz brasileira (p. 38).",
     "pergunta": "Idade a partir da qual o **uso dos moduladores da CFTR é restrito**",
     "resposta": "6 anos",
     "distratores": [
-      "5 anos",
+      "2 anos",
       "10 anos",
-      "2 anos"
+      "19 anos"
     ],
     "fonte": {
       "tipo": "slide",
@@ -784,13 +784,13 @@
     "modulo": "F6",
     "bloco": "F6-b1",
     "prioridade": "E",
-    "explicacao": "**85%** (FC p. 51). Os 88% são os pacientes assintomáticos na triagem (p. 23); 70% e 30% são os do íleo meconial que vão à cirurgia e ao enema (p. 62).",
+    "explicacao": "**85%** (FC p. 51). Os 88% são os pacientes assintomáticos na triagem (p. 23); mais de 75% é a intolerância à glicose nos adultos (p. 21); menos de 50% é o uso de moduladores em 2024 (p. 32).",
     "pergunta": "Proporção dos pacientes com **insuficiência pancreática exócrina**",
     "resposta": "85%",
     "distratores": [
       "88%",
-      "70%",
-      "30%"
+      "Mais de 75%",
+      "Menos de 50%"
     ],
     "fonte": {
       "tipo": "slide",
@@ -804,13 +804,13 @@
     "modulo": "F6",
     "bloco": "F6-b4",
     "prioridade": "I",
-    "explicacao": "**Cerca de 70%** necessitam de cirurgia; 30% resolvem com enema (FC p. 62). Os 85% são da insuficiência pancreática (p. 51) e os 88%, dos assintomáticos na triagem (p. 23).",
+    "explicacao": "**Cerca de 70%** necessitam de cirurgia (FC p. 62). Os 30% resolvem com enema (p. 62); 15 a 20% é a frequência do íleo meconial como primeira manifestação (p. 19); mais de 75% é a intolerância à glicose nos adultos (p. 21).",
     "pergunta": "Parcela dos casos de **íleo meconial que necessita de cirurgia**",
     "resposta": "Cerca de 70%",
     "distratores": [
       "Cerca de 30%",
-      "85%",
-      "88%"
+      "15 a 20%",
+      "Mais de 75%"
     ],
     "fonte": {
       "tipo": "slide",

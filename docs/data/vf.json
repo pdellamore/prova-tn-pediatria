@@ -982,7 +982,7 @@
     "prioridade": "I",
     "afirmacao": "Na exacerbação grave, ou com intolerância a medicamentos por via oral, o slide indica tratamento intravenoso e hospitalização.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro. Na exacerbação leve o manejo é com antimicrobianos por via oral, conforme a cultura de secreção respiratória (FC p. 33).",
+    "explicacao": "Verdadeiro. Quando a exacerbação é grave ou o paciente não tolera medicamentos por via oral, o antimicrobiano oral da forma leve não basta: o slide indica tratamento intravenoso e hospitalização (FC p. 33).",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Fibrose_Cistica",
@@ -997,7 +997,7 @@
     "prioridade": "I",
     "afirmacao": "O slide manda realizar a avaliação nutricional imediatamente se for identificado risco nutricional.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro. A frase fecha o slide da linha do tempo da triagem (FC p. 37).",
+    "explicacao": "Verdadeiro. A avaliação é feita nas frequências da linha do tempo, mas, se a triagem identifica risco nutricional, deve ser realizada imediatamente (FC p. 37).",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Fibrose_Cistica",
@@ -1044,7 +1044,7 @@
     "prioridade": "I",
     "afirmacao": "O slide manda usar as curvas de crescimento da OMS em todas as consultas.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro. “Curvas de crescimento OMS ⟶ todas as consultas!!!” (FC p. 39).",
+    "explicacao": "Verdadeiro. O slide manda acompanhar o crescimento pelas curvas da OMS em todas as consultas, com índices que mudam conforme a idade (< 2 anos e > 2 anos) (FC p. 39).",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Fibrose_Cistica",
@@ -1059,7 +1059,7 @@
     "prioridade": "I",
     "afirmacao": "Em princípio, os macronutrientes seguem a mesma distribuição da população em geral.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro. É a frase de abertura do slide de macronutrientes (FC p. 49).",
+    "explicacao": "Verdadeiro. O slide dá as faixas da população em geral (carboidratos 40% a 65%, proteínas 10% a 35%, lipídios 20 a 35%), com as exceções das situações que cita, como desnutrição ou infecção (FC p. 49).",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Fibrose_Cistica",
@@ -1072,9 +1072,9 @@
     "modulo": "F5",
     "bloco": "F5-b3",
     "prioridade": "I",
-    "afirmacao": "O slide fixa em 6 meses a idade de introdução da alimentação complementar.",
-    "verdadeiro": false,
-    "explicacao": "Falso. O slide diz que a amamentação exclusiva vai até a introdução da alimentação complementar, sem dar a idade (FC p. 53). É uma lacuna do material.",
+    "afirmacao": "Para o slide, a amamentação exclusiva vai até a introdução da alimentação complementar, sem idade definida.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O marco é a introdução da alimentação complementar; o slide não dá a idade em que ela ocorre, lacuna do material (FC p. 53).",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Fibrose_Cistica",
@@ -1149,7 +1149,7 @@
     "prioridade": "I",
     "afirmacao": "Na TNE noturna, as enzimas são ingeridas por via oral antes da infusão e após.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro. Nos pacientes em TNE, a dose segue o conteúdo de gordura da dieta (FC p. 52).",
+    "explicacao": "Verdadeiro. O slide dá a conduta da TNE noturna: enzimas pela via oral antes da infusão e após; nos pacientes em TNE, a dose segue o conteúdo de gordura da dieta (FC p. 52).",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Fibrose_Cistica",
@@ -1194,7 +1194,7 @@
     "prioridade": "I",
     "afirmacao": "Para avaliar a reposição de sódio, o slide manda manter a excreção fracionada de sódio entre 0,5% e 1,5%.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro. Na prática clínica, a razão sódio/creatinúria deve ficar entre 17 e 52 mmol/L (FC p. 55).",
+    "explicacao": "Verdadeiro. A excreção fracionada de sódio entre 0,5% e 1,5% é o parâmetro que o slide dá para avaliar se a reposição de sódio está adequada; na prática clínica, usa-se a razão sódio/creatinúria entre 17 e 52 mmol/L (FC p. 55).",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Fibrose_Cistica",

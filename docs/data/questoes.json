@@ -3558,7 +3558,7 @@
     "tema": "fc",
     "subtema": "Teste do suor",
     "prioridade": "E",
-    "dificuldade": 2,
+    "dificuldade": 3,
     "preteste": true,
     "enunciado": "Em um caso hipotético, o teste do suor de um lactente dá cloreto de 45 mmol/L (valor inventado para o exercício, não consta do slide). Como o slide classifica a faixa em que esse valor cai, e o que ela indica?",
     "alternativas": [
@@ -3923,7 +3923,7 @@
       "IMC/I abaixo do percentil 5 ou do escore Z -2",
       "IMC/I abaixo do percentil 10, em qualquer idade",
       "P/E abaixo do percentil 5 ou do escore Z -2",
-      "IMC/I abaixo do percentil 25, ou abaixo do escore Z -1"
+      "IMC/I abaixo do percentil 25, sem critério de escore Z"
     ],
     "correta": 1,
     "justificativa": "A **ESPEN/ESPGHAN** definem desnutrição conforme a idade: **P/E (< 2 anos) ou IMC/I (> 2 anos)** abaixo do **percentil 5 ou do escore Z -2** (FC p. 40).",
@@ -3931,7 +3931,7 @@
       "0": "O slide dá percentil 5 ou escore Z -2; o percentil 3 é o limite do perfil estável da diretriz brasileira.",
       "2": "O percentil 10 é o limite do perfil em exacerbação da diretriz brasileira, não da ESPEN/ESPGHAN.",
       "3": "A ESPEN/ESPGHAN usa P/E para menores de 2 anos; aos 3 anos o índice é o IMC/I.",
-      "4": "O slide dá o limite no percentil 5 ou no escore Z -2."
+      "4": "O slide dá o limite no percentil 5 ou no escore Z -2; o percentil 25 é o limite superior do risco nutricional no perfil em exacerbação da diretriz brasileira."
     },
     "fonte": {
       "tipo": "slide",
@@ -4014,7 +4014,7 @@
     "tema": "fc",
     "subtema": "IMC acima do percentil 50",
     "prioridade": "E",
-    "dificuldade": 2,
+    "dificuldade": 3,
     "preteste": false,
     "enunciado": "Qual frase sobre o IMC acima do percentil 50 está no slide do estudo com 5.333 pacientes?",
     "alternativas": [
@@ -4051,7 +4051,7 @@
     "tema": "fc",
     "subtema": "Necessidade de energia",
     "prioridade": "E",
-    "dificuldade": 2,
+    "dificuldade": 3,
     "preteste": false,
     "enunciado": "Qual descrição da necessidade de energia está de acordo com o slide 48?",
     "alternativas": [
@@ -4123,7 +4123,7 @@
       "Ferro",
       "Vitaminas lipossolúveis",
       "Zinco",
-      "Vitaminas hidrossolúveis"
+      "Nenhum deles, pois todos só são monitorados 1 vez por ano"
     ],
     "correta": 2,
     "justificativa": "**Vitaminas lipossolúveis**: reposição em todos os pacientes com insuficiência pancreática e monitoramento 1 vez por ano. Cálcio, ferro e zinco: monitorar 1 vez por ano e suplementar se houver a condição descrita (FC p. 54).",
@@ -4131,7 +4131,7 @@
       "0": "Para o cálcio o slide manda monitorar, otimizar o consumo e suplementar se o consumo permanecer baixo.",
       "1": "Para o ferro o slide manda monitorar e suplementar se constatada anemia, longe das refeições.",
       "3": "Para o zinco o slide manda monitorar e, se houver suspeita de deficiência, avaliar e iniciar suplementação.",
-      "4": "O slide não cita reposição de vitaminas hidrossolúveis; a reposição universal é das lipossolúveis."
+      "4": "As vitaminas lipossolúveis têm reposição em todos os pacientes com insuficiência pancreática, além do monitoramento 1 vez por ano."
     },
     "fonte": {
       "tipo": "slide",
@@ -4151,7 +4151,7 @@
     "preteste": true,
     "enunciado": "Em criança com falha no ganho de peso e no crescimento, o que o slide manda sempre revisar?",
     "alternativas": [
-      "A troca da fórmula por outra sem lactose",
+      "A suspensão da suplementação multivitamínica",
       "A redução da reposição enzimática",
       "A restrição de carboidratos",
       "A suspensão do aconselhamento dietético",
@@ -4160,7 +4160,7 @@
     "correta": 4,
     "justificativa": "Sempre revisar: **adesão às enzimas pancreáticas**, presença de diabetes relacionado à FC, outras causas de má absorção, dano hepático, e recusa e comportamentos relacionados à alimentação (FC p. 57).",
     "porque_erradas": {
-      "0": "O slide não cita troca de fórmula na revisão da falha de crescimento.",
+      "0": "A suplementação multivitamínica aparece na anamnese; o slide da falha de crescimento não manda suspendê-la.",
       "1": "O slide manda revisar a **adesão** às enzimas; não manda reduzi-las.",
       "2": "Não há restrição de carboidratos nesse slide; no diabetes relacionado à FC o slide manda **não** restringi-los.",
       "3": "O aconselhamento dietético faz parte do manejo; o slide não manda suspendê-lo."
@@ -4375,7 +4375,7 @@
     "preteste": false,
     "enunciado": "Qual risco a perda de cloreto de sódio no suor traz, especialmente em exercício físico e dias quentes?",
     "alternativas": [
-      "Desidratação hipernatrêmica",
+      "Obstrução intestinal distal, como no íleo meconial",
       "Hiperglicemia por resistência à insulina",
       "Sobrecarga de sódio com edema",
       "Desidratação hiponatrêmica",
@@ -4384,7 +4384,7 @@
     "correta": 3,
     "justificativa": "A perda de cloreto de sódio no suor expõe os pacientes ao risco de **desidratação hiponatrêmica**, especialmente em situações de exercício físico e dias quentes (FC p. 55).",
     "porque_erradas": {
-      "0": "O slide fala em desidratação **hiponatrêmica**, por perda de sódio.",
+      "0": "A obstrução distal é manifestação do trato gastrointestinal; a perda de sal no suor causa desidratação hiponatrêmica.",
       "1": "A perda de sal no suor não é relacionada ao diabetes no slide.",
       "2": "O risco é de perda, não de sobrecarga de sódio.",
       "4": "A insuficiência pancreática vem da obstrução dos ductos pancreáticos, não da perda de sal no suor."
@@ -4449,7 +4449,7 @@
     "justificativa": "**Suporte inicial com nutrição parenteral**, para permitir ganho de peso e crescimento adequados até a recuperação pós-operatória. Resolvida a oclusão, inicia-se a **NE**, com escolha conforme a idade (leite materno, fórmula infantil ou fórmulas especializadas); a reposição enzimática provavelmente será necessária (FC p. 62).",
     "porque_erradas": {
       "0": "A nutrição enteral só se inicia depois de resolvida a oclusão.",
-      "1": "Isso é a suplementação oral, para quem não atinge as metas por via oral; no íleo meconial o suporte inicial é parenteral.",
+      "1": "Isso é a suplementação oral, dada entre as refeições e ao deitar (p. 59); no íleo meconial o suporte inicial é parenteral.",
       "3": "O slide manda dar nutrição parenteral para permitir ganho de peso e crescimento adequados.",
       "4": "O slide diz que a reposição enzimática provavelmente será necessária nesses casos."
     },
@@ -4499,7 +4499,7 @@
     "tema": "fc",
     "subtema": "Moduladores e terapia nutricional",
     "prioridade": "I",
-    "dificuldade": 2,
+    "dificuldade": 3,
     "preteste": false,
     "enunciado": "O que o slide diz sobre a dieta de quem usa moduladores da CFTR?",
     "alternativas": [

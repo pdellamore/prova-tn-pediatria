@@ -699,36 +699,39 @@
   },
   {
     "id": "L-fc-tratamento",
-    "titulo": "O que cada item do tratamento clínico faz (p. 30 do PDF)",
+    "titulo": "O que cada item do tratamento faz (pp. 30 e 31 do PDF)",
     "trilha": "fc",
     "prioridade": "I",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Fibrose_Cistica",
-      "pagina": 30
+      "pagina": [
+        30,
+        31
+      ]
     },
     "nota": null,
     "ambiguidade": null,
     "pares": [
       {
         "esquerda": "Antibióticos",
-        "direita": "Tratamento de patógenos"
+        "direita": "Tratar patógenos"
       },
       {
         "esquerda": "Nebulizações",
-        "direita": "Diluição das secreções nas vias aéreas"
+        "direita": "Diluir as secreções nas vias aéreas"
       },
       {
         "esquerda": "Broncodilatadores",
-        "direita": "Prevenção do estreitamento das vias aéreas"
+        "direita": "Prevenir o estreitamento das vias aéreas"
       },
       {
-        "esquerda": "Corticosteroides",
-        "direita": "Podem ser necessários durante a exacerbação"
+        "esquerda": "Potencializadores da CFTR",
+        "direita": "Aumentar a abertura do canal na membrana celular"
       },
       {
-        "esquerda": "Moduladores da CFTR",
-        "direita": "Em pessoas com variantes específicas"
+        "esquerda": "Corretores da CFTR",
+        "direita": "Melhorar o processamento e o tráfego da CFTR até a superfície celular"
       }
     ]
   },
