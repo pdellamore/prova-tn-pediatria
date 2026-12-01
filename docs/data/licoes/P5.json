@@ -1,0 +1,177 @@
+{
+  "id": "P5",
+  "titulo": "Avaliação e leitura das curvas (Fenton 2025)",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "P5-b1",
+      "titulo": "Medir corretamente: as três medidas",
+      "prioridade": "E",
+      "pontos": [
+        "O fio da avaliação (slide 23): **medir corretamente, interpretar tendências, decidir**.",
+        "**Peso**: aferição padronizada; considerar balanço hídrico e perda fisiológica inicial (slide 24).",
+        "**Comprimento**: técnica com antropômetro e examinadores treinados (slide 24).",
+        "**Perímetro cefálico**: medida reprodutível para avaliação longitudinal do crescimento craniano (slide 24).",
+        "Frase do slide: **a confiabilidade do dado antecede a interpretação da curva** (slide 24)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 24
+      },
+      "checagem": {
+        "pergunta": "Qual frase abre o raciocínio da avaliação, segundo o slide das três medidas?",
+        "alternativas": [
+          "A curva vem antes do dado.",
+          "A confiabilidade do dado antecede a interpretação da curva.",
+          "O peso basta para avaliar o crescimento.",
+          "O perímetro cefálico dispensa o comprimento."
+        ],
+        "correta": 1,
+        "justificativa": "O slide termina dizendo que a confiabilidade do dado antecede a interpretação da curva. Para o peso, considere balanço hídrico e perda fisiológica inicial.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 24
+        }
+      }
+    },
+    {
+      "id": "P5-b2",
+      "titulo": "Fenton 2025: o que mudou",
+      "prioridade": "E",
+      "pontos": [
+        "**3ª geração** das curvas, a partir de revisão sistemática de dados de prematuros sem crescimento fetal anormal (slide 25).",
+        "**Três medidas**: curvas específicas por sexo para peso, comprimento e perímetro cefálico (slide 25).",
+        "**Dinâmica**: velocidade estimada de crescimento decrescente com a idade pós-menstrual (slide 25)."
+      ],
+      "cuidado": [
+        "Não confundir **gráfico de referência** com **meta clínica individual** de crescimento (slide 25)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 25
+      },
+      "checagem": {
+        "pergunta": "O que a aula diz sobre as curvas Fenton 2025?",
+        "alternativas": [
+          "São uma curva única para os dois sexos.",
+          "São metas individuais de crescimento.",
+          "Cobrem apenas o peso.",
+          "São curvas específicas por sexo para peso, comprimento e perímetro cefálico."
+        ],
+        "correta": 3,
+        "justificativa": "O slide descreve a 3ª geração: curvas específicas por sexo para peso, comprimento e perímetro cefálico. E avisa para não confundir gráfico de referência com meta clínica individual de crescimento.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 25
+        }
+      }
+    },
+    {
+      "id": "P5-b3",
+      "titulo": "Classificar ao nascer e ler a trajetória",
+      "prioridade": "E",
+      "pontos": [
+        "**Classificação ao nascer** (slide 26): **PIG** < P10; **AIG** P10 a P90; **GIG** > P90.",
+        "A evolução longitudinal exige idade pós-menstrual/corrigida calculada corretamente (slide 26).",
+        "Mudança de escore-Z deve ser interpretada junto das condições clínicas e do estado hídrico (slide 26).",
+        "Mudanças de curvas podem modificar os percentis; registrar a referência utilizada (slide 26).",
+        "Frase do slide: **uma fotografia antropométrica não substitui a trajetória de crescimento**."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Sigla",
+          "Faixa de percentil"
+        ],
+        "linhas": [
+          [
+            "PIG",
+            "< P10"
+          ],
+          [
+            "AIG",
+            "P10 a P90"
+          ],
+          [
+            "GIG",
+            "> P90"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Os limites 10 e 90 são os do slide. O slide não diz como calcular a idade pós-menstrual/corrigida nem qual referência usar na classificação ao nascer; só manda calcular corretamente e registrar a referência."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 26
+      },
+      "checagem": {
+        "pergunta": "Pela aula, qual percentil define o bebê GIG?",
+        "alternativas": [
+          "Acima do P90",
+          "Entre o P10 e o P90",
+          "Abaixo do P10",
+          "Acima do P75"
+        ],
+        "correta": 0,
+        "justificativa": "GIG é acima do P90. PIG é abaixo do P10 e AIG fica entre o P10 e o P90.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 26
+        }
+      }
+    },
+    {
+      "id": "P5-b4",
+      "titulo": "Crescer é mais do que ganhar peso",
+      "prioridade": "E",
+      "pontos": [
+        "**Peso**: velocidade e evolução do escore-Z (slide 27).",
+        "**Comprimento**: crescimento linear e proporcionalidade (slide 27).",
+        "**Perímetro cefálico**: monitoramento do crescimento craniano (slide 27).",
+        "Interpretar as medidas **em conjunto e ao longo do tempo** (slide 27)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 27
+      },
+      "checagem": {
+        "pergunta": "Qual medida o slide associa a “crescimento linear e proporcionalidade”?",
+        "alternativas": [
+          "Peso",
+          "Comprimento",
+          "Perímetro cefálico",
+          "Balanço hídrico"
+        ],
+        "correta": 1,
+        "justificativa": "É o comprimento. O peso aparece com velocidade e evolução do escore-Z, e o perímetro cefálico com o monitoramento do crescimento craniano.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 27
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "O fio da avaliação: medir corretamente, interpretar tendências, decidir, e por que a confiabilidade do dado vem antes da curva.",
+    "As três medidas (peso, comprimento, perímetro cefálico) e o cuidado de cada uma.",
+    "O que muda no Fenton 2025 (3ª geração, três curvas por sexo, velocidade decrescente com a idade pós-menstrual) e por que referência não é meta individual.",
+    "Os limites de PIG, AIG e GIG e as quatro cautelas da leitura crítica.",
+    "Por que crescer é mais do que ganhar peso."
+  ]
+}

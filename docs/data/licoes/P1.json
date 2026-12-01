@@ -1,0 +1,202 @@
+{
+  "id": "P1",
+  "titulo": "Quem é o prematuro: idade gestacional e peso ao nascer",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "P1-b1",
+      "titulo": "O tamanho do problema e por que a nutrição entra",
+      "prioridade": "I",
+      "pontos": [
+        "Estimativa mundial de **13,4 milhões** de nascimentos prematuros em 2020; **cerca de 1 em 10** nascimentos ocorre antes de 37 semanas, o que dá 1 bebê a cada 2 segundos (slide 5).",
+        "No Brasil, **aproximadamente 12%** dos partos são precoces (slide 5).",
+        "A prematuridade repercute durante a internação e após a alta: impacto psicológico, na assistência social, econômico e educacional, a curto e longo prazo (slide 5).",
+        "As consequências da prematuridade são a principal causa de mortalidade infantil em menores de 5 anos e respondem por mais de uma em cada três mortes neonatais; em 2020, quase 1 milhão de recém-nascidos morreram por complicações do parto prematuro, um a cada 40 segundos (slide 7).",
+        "A frase da aula: “Sobreviver é o primeiro desafio. Crescer e desenvolver-se com qualidade é o compromisso seguinte.” A nutrição é uma intervenção central, mas integrada a outros cuidados neonatais (slide 6)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 5
+      },
+      "checagem": {
+        "pergunta": "Segundo a aula, qual é a proporção aproximada de partos precoces no Brasil?",
+        "alternativas": [
+          "Cerca de 1%",
+          "Cerca de 5%",
+          "Cerca de 12%",
+          "Cerca de 30%"
+        ],
+        "correta": 2,
+        "justificativa": "O slide traz “Brasil – aprox. 12% dos partos são precoces”. A proporção de “1 em 10” é a do mundo, para nascimentos antes de 37 semanas.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 5
+        }
+      }
+    },
+    {
+      "id": "P1-b2",
+      "titulo": "Idade gestacional: as quatro faixas",
+      "prioridade": "E",
+      "pontos": [
+        "**Prematuridade = nascimento antes de 37 semanas completas** (slide 9).",
+        "A classificação por idade gestacional tem quatro faixas, na tabela abaixo (slide 9).",
+        "O rodapé do slide avisa que a categorização moderado/tardio é “apresentada separadamente”. Use os limites escritos na tabela; o ponto de atenção abaixo mostra o que o slide não explica."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Idade gestacional",
+          "Classificação"
+        ],
+        "linhas": [
+          [
+            "Menos de 28 semanas",
+            "Prematuridade extrema"
+          ],
+          [
+            "28 a 31 semanas + 6 dias",
+            "Muito prematuro"
+          ],
+          [
+            "32 a 33 semanas + 6 dias",
+            "Moderado"
+          ],
+          [
+            "34 a 36 semanas + 6 dias",
+            "Tardio"
+          ]
+        ]
+      },
+      "cuidado": [
+        "A faixa extrema é “menos de 28 semanas”, sem o “+ dias”; as outras três trazem “+ 6 dias” no limite superior."
+      ],
+      "apoio": null,
+      "ambiguidade": "prematuro-moderado-tardio",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 9
+      },
+      "checagem": {
+        "pergunta": "Um bebê nasce com 33 semanas e 4 dias. Pela tabela da aula, como ele é classificado?",
+        "alternativas": [
+          "Moderado",
+          "Muito prematuro",
+          "Prematuridade extrema",
+          "Tardio"
+        ],
+        "correta": 0,
+        "justificativa": "A faixa de 32 a 33 semanas + 6 dias é “moderado”. Extrema é menos de 28 semanas; muito prematuro vai de 28 a 31 + 6; tardio, de 34 a 36 + 6.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 9
+        }
+      }
+    },
+    {
+      "id": "P1-b3",
+      "titulo": "Peso ao nascer: três cortes",
+      "prioridade": "E",
+      "pontos": [
+        "Os três cortes do slide, todos escritos como “menos de” (slide 10): **baixo peso** < 2.500 g; **muito baixo peso** < 1.500 g; **extremo baixo peso** < 1.000 g.",
+        "A frase do slide: idade gestacional e peso ao nascer descrevem **dimensões diferentes do risco** (slide 10)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Peso ao nascer",
+          "Classificação"
+        ],
+        "linhas": [
+          [
+            "Menos de 2.500 g",
+            "Baixo peso"
+          ],
+          [
+            "Menos de 1.500 g",
+            "Muito baixo peso"
+          ],
+          [
+            "Menos de 1.000 g",
+            "Extremo baixo peso"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Não junte os dois eixos: o slide diz que idade gestacional e peso são dimensões diferentes do risco, então cada um tem a sua classificação."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 10
+      },
+      "checagem": {
+        "pergunta": "Qual é o corte de peso ao nascer que define o “muito baixo peso” na aula?",
+        "alternativas": [
+          "Menos de 2.500 g",
+          "Menos de 2.000 g",
+          "Menos de 1.000 g",
+          "Menos de 1.500 g"
+        ],
+        "correta": 3,
+        "justificativa": "Muito baixo peso é menos de 1.500 g. Menos de 2.500 g é o baixo peso e menos de 1.000 g é o extremo baixo peso; 2.000 g não aparece no slide.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 10
+        }
+      }
+    },
+    {
+      "id": "P1-b4",
+      "titulo": "Por que o prematuro é vulnerável",
+      "prioridade": "E",
+      "pontos": [
+        "**Reservas** energéticas e minerais reduzidas (slide 11).",
+        "**Imaturidade** gastrointestinal, renal e metabólica (slide 11).",
+        "**Necessidades** de nutrientes elevadas em relação ao peso (slide 11).",
+        "**Doenças** associadas e instabilidade que limitam a oferta (slide 11).",
+        "**Separação** mãe–bebê e desafios para o acesso ao leite humano (slide 11).",
+        "Síntese do slide: a prematuridade combina **maior necessidade com menor capacidade de oferta**."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "As cinco razões, na ordem do slide: **R**eservas, **I**maturidade, **N**ecessidades, **D**oenças, **S**eparação (RINDS). Aparelho de apoio de memória; a aula não usa essa sigla."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 11
+      },
+      "checagem": {
+        "pergunta": "Qual frase resume, segundo a aula, a vulnerabilidade nutricional do prematuro?",
+        "alternativas": [
+          "Menor necessidade de nutrientes, com maior capacidade de oferta.",
+          "Maior necessidade com menor capacidade de oferta.",
+          "Reservas energéticas aumentadas, que compensam a imaturidade.",
+          "Maior necessidade e maior capacidade de oferta."
+        ],
+        "correta": 1,
+        "justificativa": "O slide conclui que a prematuridade combina maior necessidade com menor capacidade de oferta. As reservas são reduzidas, não aumentadas.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 11
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "Prematuro é o nascido antes de 37 semanas completas, e as quatro faixas por idade gestacional (extrema < 28; muito prematuro 28 a 31 + 6; moderado 32 a 33 + 6; tardio 34 a 36 + 6).",
+    "Os três cortes de peso ao nascer (< 2.500 g, < 1.500 g, < 1.000 g) e que peso e idade gestacional descrevem dimensões diferentes do risco.",
+    "As cinco razões da vulnerabilidade e a síntese: maior necessidade com menor capacidade de oferta.",
+    "Que o slide deixa em aberto o que “apresentada separadamente” significa para o moderado e o tardio."
+  ]
+}

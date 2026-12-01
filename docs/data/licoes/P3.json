@@ -1,0 +1,215 @@
+{
+  "id": "P3",
+  "titulo": "Transição das vias e progressão enteral",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "P3-b1",
+      "titulo": "As três etapas da transição das vias",
+      "prioridade": "E",
+      "pontos": [
+        "**1. Parenteral**: suporte quando a via enteral é insuficiente; reavaliar o aporte diário (slide 17).",
+        "**2. Parenteral + enteral**: durante a transição, somar os nutrientes ofertados pelas duas vias (slide 17).",
+        "**3. Enteral / oral**: progredir conforme a condição clínica até a oferta plena e o preparo para mamar (slide 17).",
+        "Regra do slide: **a redução de uma via exige atenção ao aporte fornecido pela outra** (slide 17)."
+      ],
+      "diagrama": "prematuro-transicao-vias",
+      "cuidado": [
+        "O slide não traz critério numérico para reduzir ou suspender a parenteral. O que ele dá é a regra de olhar o aporte da outra via."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 17
+      },
+      "checagem": {
+        "pergunta": "Na etapa em que o bebê recebe nutrição parenteral e enteral ao mesmo tempo, o que a aula manda fazer?",
+        "alternativas": [
+          "Contar só o que vem pela via enteral.",
+          "Suspender a parenteral no mesmo dia em que a enteral começa.",
+          "Somar os nutrientes ofertados pelas duas vias.",
+          "Ignorar o aporte parenteral até a oferta plena."
+        ],
+        "correta": 2,
+        "justificativa": "O slide diz que, durante a transição, se somam os nutrientes das duas vias, e que reduzir uma via exige atenção ao aporte da outra.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 17
+        }
+      }
+    },
+    {
+      "id": "P3-b2",
+      "titulo": "Alimentação enteral precoce",
+      "prioridade": "E",
+      "pontos": [
+        "A OMS recomenda oferecer alimentação **tão cedo quanto possível a partir do primeiro dia de vida** (slide 18).",
+        "**O leite da própria mãe é a primeira escolha**; se o bebê não pode mamar, oferecer leite ordenhado assim que disponível (slide 18).",
+        "Em bebês instáveis, o início **depende de julgamento clínico individualizado** (slide 18).",
+        "Frase do slide: **iniciar precoce ≠ progredir sem avaliar** (slide 18)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 18
+      },
+      "checagem": {
+        "pergunta": "Em um bebê instável, de que depende o início da alimentação enteral, segundo a aula?",
+        "alternativas": [
+          "De julgamento clínico individualizado.",
+          "Sempre começa no primeiro dia, sem exceção.",
+          "Só pode começar depois de suspender toda a nutrição parenteral.",
+          "Da decisão da família, sem avaliação clínica."
+        ],
+        "correta": 0,
+        "justificativa": "O slide diz que a OMS recomenda iniciar tão cedo quanto possível desde o primeiro dia, mas que em bebês instáveis o início depende de julgamento clínico individualizado.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 18
+        }
+      }
+    },
+    {
+      "id": "P3-b3",
+      "titulo": "Qual leite oferecer: a ordem de escolha",
+      "prioridade": "E",
+      "pontos": [
+        "Três opções, em ordem de preferência, na tabela abaixo (slide 19).",
+        "Frase do slide: a origem do leite e a sua composição também fazem parte da prescrição (slide 19)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Ordem",
+          "Leite",
+          "Papel no slide"
+        ],
+        "linhas": [
+          [
+            "1",
+            "Leite da própria mãe",
+            "Primeira escolha; suporte intenso à lactação e fortificação quando indicada"
+          ],
+          [
+            "2",
+            "Leite de doadora",
+            "Pasteurizado, quando o LPM está indisponível, insuficiente ou contraindicado"
+          ],
+          [
+            "3",
+            "Fórmula para prematuro",
+            "Alternativa se o leite humano não é possível/disponível ou a família recusa LHD"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 19
+      },
+      "checagem": {
+        "pergunta": "Quando a fórmula para prematuro entra como alternativa, segundo a aula?",
+        "alternativas": [
+          "Sempre que o leite da própria mãe for insuficiente, antes do leite de doadora.",
+          "Somente depois de fortificar o leite de doadora.",
+          "Como primeira escolha nos bebês de muito baixo peso.",
+          "Quando o leite humano não é possível ou disponível, ou a família recusa o leite de doadora."
+        ],
+        "correta": 3,
+        "justificativa": "A fórmula é a terceira opção: alternativa se o leite humano não é possível/disponível ou se a família recusa leite de doadora. O leite de doadora pasteurizado entra quando o da própria mãe está indisponível, insuficiente ou contraindicado.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 19
+        }
+      }
+    },
+    {
+      "id": "P3-b4",
+      "titulo": "Alimentação trófica e progressão",
+      "prioridade": "E",
+      "pontos": [
+        "**Trófica**: pequenos volumes enterais; **não é o objetivo final** da terapia nutricional (slide 20).",
+        "**Progressão**: em bebês estáveis, a ESPGHAN propõe avanços habituais de **18 a 30 mL/kg/dia** (slide 20).",
+        "**Vigilância**: condição clínica, sinais relevantes de intolerância e adequação do aporte (slide 20).",
+        "Manter dieta mínima por muitos dias sem indicação pode perpetuar déficits (slide 20)."
+      ],
+      "cuidado": [
+        "Três faixas de mL/kg/dia que se confundem: **18–30** é o quanto o volume avança; **40–100** é o volume em que se considera iniciar a fortificação (slide 38); **150–180** é o volume de referência da meta (slide 28).",
+        "O slide não diz quantos mL/kg/dia definem a dieta trófica nem por quantos dias ela dura: só que não é o objetivo final."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 20
+      },
+      "checagem": {
+        "pergunta": "Qual é o avanço habitual de volume que a ESPGHAN propõe, em bebês estáveis, na progressão da dieta?",
+        "alternativas": [
+          "3,5 a 4,0 mL/kg/dia",
+          "40 a 100 mL/kg/dia",
+          "18 a 30 mL/kg/dia",
+          "150 a 180 mL/kg/dia"
+        ],
+        "correta": 2,
+        "justificativa": "O avanço habitual é de 18 a 30 mL/kg/dia (slide 20). 40 a 100 mL/kg/dia é a faixa de volume em que se considera iniciar a fortificação (slide 38) e 150 a 180 mL/kg/dia é o volume de referência da meta (slide 28).",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 20
+        }
+      }
+    },
+    {
+      "id": "P3-b5",
+      "titulo": "Como oferecer com segurança",
+      "prioridade": "E",
+      "pontos": [
+        "**Via gástrica por sonda**, frequentemente usada antes da maturação para a via oral (slide 21).",
+        "**Via oral** quando há prontidão clínica e habilidades alimentares (slide 21).",
+        "Monitorar sinais de intolerância de significado clínico, evolução abdominal e estabilidade (slide 21).",
+        "Registrar **volume prescrito, volume recebido e justificativas** para interrupções (slide 21).",
+        "Frase do slide: a sonda é uma estratégia de alimentação, **não uma barreira à futura amamentação** (slide 21)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 21
+      },
+      "checagem": {
+        "pergunta": "O que a aula diz sobre a sonda gástrica na transição para o peito?",
+        "alternativas": [
+          "Ela atrapalha a futura amamentação e deve ser evitada.",
+          "É uma estratégia de alimentação, não uma barreira à futura amamentação.",
+          "Só se usa depois que o bebê mama no peito.",
+          "Substitui o registro do volume recebido."
+        ],
+        "correta": 1,
+        "justificativa": "O slide diz que a sonda é uma estratégia de alimentação, e não uma barreira à futura amamentação. Ela é frequentemente usada antes da maturação para a via oral.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 21
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "As três etapas da transição (parenteral, parenteral + enteral, enteral/oral) e a regra de olhar o aporte da outra via ao reduzir uma.",
+    "Que a OMS recomenda iniciar a alimentação desde o primeiro dia, e que em bebê instável depende de julgamento clínico.",
+    "A ordem de escolha do leite: própria mãe, doadora pasteurizado, fórmula para prematuro, e quando cada um entra.",
+    "A diferença entre alimentação trófica e progressão, com o avanço habitual de 18 a 30 mL/kg/dia.",
+    "Sonda e via oral: o que registrar e por que a sonda não é barreira à amamentação."
+  ]
+}

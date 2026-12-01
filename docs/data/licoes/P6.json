@@ -1,0 +1,221 @@
+{
+  "id": "P6",
+  "titulo": "Leite humano, fortificação e colostroterapia",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "P6-b1",
+      "titulo": "Leite humano: matriz biológica e o que o LPM oferece",
+      "prioridade": "E",
+      "pontos": [
+        "A matriz tem três faces (slide 34): **nutrientes** (proteínas, lipídeos, carboidratos, vitaminas e minerais); **bioativos** (imunoglobulinas, lactoferrina, enzimas e mediadores); **dinamismo** (a composição varia com a lactação, a prematuridade e as características individuais).",
+        "Nenhum produto formulado reproduz integralmente a matriz biológica do leite humano (slide 34).",
+        "O leite da própria mãe (LPM) está associado a menor risco de **enterocolite necrosante** e de **sepse tardia** e outros desfechos, em estudos observacionais; há evidência de relação dose–resposta (slide 35).",
+        "Associações com neurodesenvolvimento exigem leitura crítica do desenho dos estudos (slide 35).",
+        "**Não transformar associação observacional em causalidade comprovada** (slide 35)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 35
+      },
+      "checagem": {
+        "pergunta": "Como a aula manda interpretar a associação entre o LPM e o menor risco de enterocolite necrosante?",
+        "alternativas": [
+          "Como causalidade comprovada.",
+          "Como válida só para o leite de doadora.",
+          "Como associação observacional, sem transformá-la em causalidade comprovada.",
+          "Como válida só para o neurodesenvolvimento."
+        ],
+        "correta": 2,
+        "justificativa": "O slide pede para não transformar associação observacional em causalidade comprovada. Ele cita também a relação dose–resposta entre exposição ao LPM e benefícios.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 35
+        }
+      }
+    },
+    {
+      "id": "P6-b2",
+      "titulo": "Leite da própria mãe × leite doado",
+      "prioridade": "E",
+      "pontos": [
+        "O slide compara os dois em quatro aspectos, na tabela abaixo (slide 36).",
+        "Frase do slide: são **recursos complementares, mas não biologicamente equivalentes** (slide 36)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Aspecto",
+          "Própria mãe",
+          "Doadora pasteurizado"
+        ],
+        "linhas": [
+          [
+            "Prioridade",
+            "Primeira escolha",
+            "Alternativa quando necessário"
+          ],
+          [
+            "Composição",
+            "Variável; particularidades da lactação",
+            "Variável; geralmente leite de lactação mais avançada"
+          ],
+          [
+            "Processamento",
+            "Pode ser usado cru conforme critérios locais",
+            "Triagem e pasteurização"
+          ],
+          [
+            "Bioatividade",
+            "Preservação maior no leite fresco",
+            "Alguns componentes são reduzidos pelo processamento"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 36
+      },
+      "checagem": {
+        "pergunta": "Qual das afirmações é do leite de doadora pasteurizado, segundo a tabela?",
+        "alternativas": [
+          "Alguns componentes são reduzidos pelo processamento.",
+          "É a primeira escolha.",
+          "Pode ser usado cru conforme critérios locais.",
+          "Preserva mais a bioatividade que o leite fresco."
+        ],
+        "correta": 0,
+        "justificativa": "Os componentes bioativos reduzidos pelo processamento são do leite de doadora pasteurizado. Uso cru conforme critérios locais, primeira escolha e maior preservação no leite fresco são da própria mãe.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 36
+        }
+      }
+    },
+    {
+      "id": "P6-b3",
+      "titulo": "Fortificação: por que, para quem, quando",
+      "prioridade": "E",
+      "pontos": [
+        "**Razão**: em muito baixo peso, o leite humano não fortificado pode não suprir todos os nutrientes (slide 37).",
+        "**Finalidade**: elevar o aporte de proteína, minerais e energia conforme a necessidade (slide 37).",
+        "**Monitoramento**: crescimento, tolerância e oferta realmente administrada (slide 37).",
+        "**Ponto de decisão**: a ESPGHAN sugere considerar o início da fortificação com volumes enterais de **aproximadamente 40 a 100 mL/kg/dia**, adaptando à condição clínica e ao protocolo institucional (slide 38).",
+        "Existem fortificantes com composições e fontes proteicas diferentes. **AAP 2026**: não há evidência suficiente para preferência universal de fortificante humano sobre bovino com proteína hidrolisada (slide 38).",
+        "Fortificar não significa desvalorizar o leite da própria mãe: o leite humano é a base e a fortificação busca adequação nutricional (slides 37 e 38)."
+      ],
+      "cuidado": [
+        "O slide não dá um volume único: é uma faixa a considerar, adaptada ao protocolo da instituição."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 38
+      },
+      "checagem": {
+        "pergunta": "Com que volume enteral a ESPGHAN sugere considerar o início da fortificação?",
+        "alternativas": [
+          "Cerca de 18 a 30 mL/kg/dia",
+          "Cerca de 150 a 180 mL/kg/dia",
+          "Cerca de 115 a 140 mL/kg/dia",
+          "Cerca de 40 a 100 mL/kg/dia"
+        ],
+        "correta": 3,
+        "justificativa": "A faixa sugerida é de aproximadamente 40 a 100 mL/kg/dia, adaptada à condição clínica e ao protocolo institucional. 18–30 é o avanço habitual da progressão e 150–180 é o volume de referência da meta.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 38
+        }
+      }
+    },
+    {
+      "id": "P6-b4",
+      "titulo": "Colostroterapia: cuidado oral",
+      "prioridade": "E",
+      "pontos": [
+        "Aplicação de **pequenas quantidades de colostro na mucosa orofaríngea**, conforme protocolo (slide 39).",
+        "Plausibilidade biológica: contato local com componentes imunológicos e bioativos (slide 39).",
+        "Metanálises recentes sugerem benefícios em desfechos selecionados (slide 39).",
+        "**Não substitui a alimentação enteral nem supre a necessidade de nutrientes** (slide 39).",
+        "Frase do slide: plausibilidade, associação e benefício comprovado são conceitos diferentes (slide 39)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 39
+      },
+      "checagem": {
+        "pergunta": "O que a aula afirma sobre a colostroterapia?",
+        "alternativas": [
+          "Substitui a alimentação enteral nos bebês instáveis.",
+          "Tem benefício comprovado em todos os desfechos.",
+          "Não substitui a alimentação enteral nem supre a necessidade de nutrientes.",
+          "É uma forma de fortificar o leite."
+        ],
+        "correta": 2,
+        "justificativa": "O slide é explícito: não substitui a alimentação enteral nem supre a necessidade de nutrientes. Fala em plausibilidade biológica e em benefícios em desfechos selecionados, não em benefício comprovado em tudo.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 39
+        }
+      }
+    },
+    {
+      "id": "P6-b5",
+      "titulo": "Como a evidência da colostroterapia evolui",
+      "prioridade": "I",
+      "pontos": [
+        "**Cochrane 2018**: estudos pequenos; incerteza nos principais desfechos clínicos (slide 40).",
+        "**Revisões recentes**: metanálises maiores relatam resultados favoráveis, com heterogeneidade (slide 40).",
+        "**AAP 2026**: reconhece potencial benefício e a necessidade de seguimento da evidência (slide 40).",
+        "Frase do slide: prática baseada em evidências significa atualizar e qualificar a interpretação (slide 40)."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Três tempos, do mais incerto ao mais favorável: **Cochrane 2018** (incerteza), **revisões recentes** (favorável, com heterogeneidade), **AAP 2026** (potencial benefício, seguir acompanhando). Resumo de apoio de memória, sem acrescentar nada ao slide."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 40
+      },
+      "checagem": {
+        "pergunta": "Como o slide descreve a posição da AAP 2026 sobre a colostroterapia?",
+        "alternativas": [
+          "Recomenda em todos os prematuros.",
+          "Reconhece potencial benefício e a necessidade de seguimento da evidência.",
+          "Descarta por falta de plausibilidade biológica.",
+          "Repete a conclusão da Cochrane 2018."
+        ],
+        "correta": 1,
+        "justificativa": "A AAP 2026 reconhece o potencial benefício e a necessidade de seguimento da evidência. A Cochrane 2018 apontava estudos pequenos e incerteza; as revisões recentes, resultados favoráveis com heterogeneidade.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 40
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "As três faces do leite humano (nutrientes, bioativos, dinamismo) e por que nenhum produto formulado reproduz a matriz.",
+    "O que o LPM oferece (menor risco de enterocolite necrosante e de sepse tardia, dose–resposta) e por que associação observacional não é causalidade.",
+    "As diferenças entre LPM e leite de doadora pasteurizado nos quatro aspectos.",
+    "Por que, para quem e com que volume se considera fortificar (40–100 mL/kg/dia), e a posição da AAP 2026 sobre o fortificante.",
+    "O que é a colostroterapia, o que ela não faz e como a evidência evoluiu (Cochrane 2018, revisões recentes, AAP 2026)."
+  ]
+}
