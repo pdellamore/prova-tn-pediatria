@@ -1,0 +1,207 @@
+{
+  "id": "N1",
+  "titulo": "O espectro neurológico e os quatro eixos de risco",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "N1-b1",
+      "titulo": "Um espectro de condições, e o diagnóstico sozinho não decide",
+      "prioridade": "I",
+      "pontos": [
+        "A aula agrupa condições neurológicas e neuromusculares da infância em três blocos, na tabela abaixo (Neuropediatria p. 4).",
+        "**A condição neurológica não determina, sozinha, o estado nutricional**: fenótipo, funcionalidade, evolução e tratamento importam (p. 4).",
+        "A nota de escopo avisa que os exemplos foram escolhidos pelo impacto potencial sobre ingestão, crescimento, metabolismo e composição corporal (p. 4)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Grupo",
+          "Exemplos no slide"
+        ],
+        "linhas": [
+          [
+            "Epilepsias",
+            "Epilepsia farmacorresistente; síndromes epilépticas (ex.: Lennox–Gastaut); possível indicação de dieta cetogênica em casos selecionados"
+          ],
+          [
+            "Doenças neuromusculares",
+            "Atrofia muscular espinhal (AME); distrofia muscular de Duchenne; miopatias congênitas e neuropatias hereditárias"
+          ],
+          [
+            "Doenças genéticas / neurodegenerativas",
+            "Síndrome de Rett; doenças mitocondriais; leucodistrofias e doenças de depósito lisossômico"
+          ]
+        ]
+      },
+      "cuidado": [
+        "São exemplos selecionados, não uma lista completa. A paralisia cerebral não está neste slide; ela tem aula própria (módulo N2)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 4
+      },
+      "checagem": {
+        "pergunta": "Segundo o slide, o que determina o estado nutricional da criança com condição neurológica?",
+        "alternativas": [
+          "O diagnóstico neurológico, que decide sozinho o estado nutricional.",
+          "Apenas o tratamento medicamentoso em uso.",
+          "Fenótipo, funcionalidade, evolução e tratamento; a condição, sozinha, não determina.",
+          "Apenas o grau de mobilidade."
+        ],
+        "correta": 2,
+        "justificativa": "O slide diz que a condição neurológica não determina, sozinha, o estado nutricional: fenótipo, funcionalidade, evolução e tratamento importam.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 4
+        }
+      }
+    },
+    {
+      "id": "N1-b2",
+      "titulo": "Os quatro eixos do risco nutricional",
+      "prioridade": "E",
+      "pontos": [
+        "A doença pode afetar a ingestão, o gasto energético, o metabolismo e a capacidade de utilizar nutrientes; o slide organiza o risco em quatro eixos (Neuropediatria p. 5).",
+        "**Ingestão**: disfagia, mastigação ineficiente, fadiga, recusa alimentar e dependência para alimentação (p. 5).",
+        "**Necessidades**: mobilidade reduzida, hipotonia/hipertonia, infecções recorrentes, inflamação e crescimento atípico (p. 5).",
+        "**Trato GI**: refluxo, constipação, vômitos, distensão, saciedade precoce e alterações de motilidade (p. 5).",
+        "**Composição corporal**: baixa massa muscular, adiposidade elevada ou distribuição corporal atípica; o peso isolado pode enganar (p. 5)."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Os quatro eixos, na ordem do slide: **I**ngestão, **N**ecessidades, **T**rato GI, **C**omposição corporal (INTC). Apoio de memória; a aula não usa essa sigla."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 5
+      },
+      "checagem": {
+        "pergunta": "Qual conjunto de achados pertence ao eixo “Necessidades” no slide?",
+        "alternativas": [
+          "Disfagia, mastigação ineficiente e recusa alimentar.",
+          "Saciedade precoce, distensão e alterações de motilidade.",
+          "Mobilidade reduzida, hipotonia/hipertonia, infecções recorrentes e crescimento atípico.",
+          "Baixa massa muscular e adiposidade elevada."
+        ],
+        "correta": 2,
+        "justificativa": "Mobilidade reduzida, hipotonia/hipertonia, infecções recorrentes, inflamação e crescimento atípico são o eixo Necessidades. Disfagia e recusa são Ingestão; saciedade precoce e motilidade são Trato GI; massa muscular e adiposidade são Composição corporal.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 5
+        }
+      }
+    },
+    {
+      "id": "N1-b3",
+      "titulo": "O papel do nutricionista e o da equipe",
+      "prioridade": "E",
+      "pontos": [
+        "O nutricionista **avalia** a trajetória de crescimento e a composição corporal; **investiga** ingestão, segurança da deglutição e sintomas gastrointestinais; **define** metas e via de terapia nutricional com a equipe; **monitora** tolerância, adequação, funcionalidade e qualidade de vida (Neuropediatria p. 5).",
+        "Mensagem-chave do slide: o cuidado nutricional é **longitudinal, individualizado e centrado na criança e na família** (p. 5).",
+        "A terapia nutricional é construída com a criança, a família e a equipe multiprofissional; cada profissão tem o seu papel, na tabela abaixo (p. 21)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Profissional",
+          "Papel no slide"
+        ],
+        "linhas": [
+          [
+            "Nutricionista",
+            "Avaliação, plano alimentar e monitoramento"
+          ],
+          [
+            "Fonoaudiologia",
+            "Deglutição, consistências e segurança"
+          ],
+          [
+            "Medicina",
+            "Diagnóstico, tratamento e comorbidades"
+          ],
+          [
+            "Enfermagem",
+            "Administração da dieta e cuidados com acessos"
+          ],
+          [
+            "Terapia ocupacional",
+            "Postura, utensílios e funcionalidade"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": [
+          5,
+          21
+        ]
+      },
+      "checagem": {
+        "pergunta": "Na aula, qual profissional responde por postura, utensílios e funcionalidade?",
+        "alternativas": [
+          "Fonoaudiologia.",
+          "Enfermagem.",
+          "Medicina.",
+          "Terapia ocupacional."
+        ],
+        "correta": 3,
+        "justificativa": "O slide da equipe atribui à terapia ocupacional postura, utensílios e funcionalidade. A fonoaudiologia cuida de deglutição, consistências e segurança; a enfermagem, da administração da dieta e dos acessos; a medicina, de diagnóstico, tratamento e comorbidades.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 21
+        }
+      }
+    },
+    {
+      "id": "N1-b4",
+      "titulo": "As cinco mensagens-chave da aula",
+      "prioridade": "I",
+      "pontos": [
+        "**01** Avalie além do peso e do IMC (Neuropediatria p. 21).",
+        "**02** Identifique precocemente o risco nutricional (p. 21).",
+        "**03** Priorize segurança e adequação da alimentação (p. 21).",
+        "**04** Individualize a terapia e reavalie as metas (p. 21).",
+        "**05** Integre equipe e família nas decisões de cuidado (p. 21).",
+        "Fecho do slide: nutrir é promover crescimento, segurança, funcionalidade e qualidade de vida (p. 21)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 21
+      },
+      "checagem": {
+        "pergunta": "Qual destas frases é uma das cinco mensagens-chave do slide?",
+        "alternativas": [
+          "Prefira sempre a via enteral quando houver disfagia.",
+          "Use o IMC como a medida principal do estado nutricional.",
+          "Reduza a oferta energética nas crianças de baixa mobilidade.",
+          "Avalie além do peso e do IMC."
+        ],
+        "correta": 3,
+        "justificativa": "A primeira mensagem-chave é avaliar além do peso e do IMC. As outras três frases não estão entre as cinco do slide.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 21
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "Os três grupos de condições do slide (epilepsias, neuromusculares, genéticas/neurodegenerativas) e por que o diagnóstico sozinho não decide o estado nutricional.",
+    "Os quatro eixos do risco (ingestão, necessidades, trato GI, composição corporal), com um achado de cada um.",
+    "As quatro tarefas do nutricionista e o papel de cada profissional da equipe.",
+    "As cinco mensagens-chave, em especial avaliar além do peso e do IMC."
+  ]
+}

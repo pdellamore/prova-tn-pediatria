@@ -1,0 +1,275 @@
+{
+  "id": "N2",
+  "titulo": "Paralisia cerebral: etiologia e as duas classificações",
+  "preteste": [],
+  "blocos": [
+    {
+      "id": "N2-b1",
+      "titulo": "Definição e incidência da paralisia cerebral",
+      "prioridade": "E",
+      "pontos": [
+        "**Definição** (Barbosa et al., 2013): expressão ampla, que abriga um grupo **não progressivo, mas geralmente mutável**, de síndromes motoras, secundárias a lesão ou anormalidades do cérebro, que acontecem nos estágios precoces do desenvolvimento (aula de PC p. 13).",
+        "**Incidência**: 2 para cada 1.000 nascidos vivos (p. 14).",
+        "O slide da incidência lista causas: problemas gestacionais, asfixia neonatal, meningite bacteriana, malformações fetais, prematuridade, más condições de nutrição materna e infantil, e atendimento médico/hospitalar inadequado (p. 14)."
+      ],
+      "cuidado": [
+        "“Não progressiva” não é “imutável”: o slide diz **geralmente mutável**."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": [
+          13,
+          14
+        ],
+        "confirmado_em_imagem": true
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Como a aula de PC define a paralisia cerebral quanto à progressão?",
+        "alternativas": [
+          "Progressiva e imutável.",
+          "Não progressiva, mas geralmente mutável.",
+          "Progressiva e geralmente mutável.",
+          "Não progressiva e sempre imutável."
+        ],
+        "correta": 1,
+        "justificativa": "A definição do slide fala em grupo não progressivo, mas geralmente mutável, de síndromes motoras. “Não progressiva” não quer dizer “imutável”.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 13
+        }
+      }
+    },
+    {
+      "id": "N2-b2",
+      "titulo": "Etiologia por momento: pré, peri e pós-natal",
+      "prioridade": "E",
+      "pontos": [
+        "A aula divide as causas em três momentos, com a fração de cada um e exemplos, na tabela abaixo (aula de PC p. 15).",
+        "As duas maiores frações são a do **pré-natal** (40 a 45%) e a do **perinatal** (45%); a do **pós-natal** é a menor, 10 a 15% (p. 15)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Momento",
+          "Fração",
+          "Exemplos no slide"
+        ],
+        "linhas": [
+          [
+            "Pré-natal",
+            "40 a 45%",
+            "Herpes, citomegalovírus, sífilis, toxoplasmose, álcool, drogas"
+          ],
+          [
+            "Perinatal",
+            "45%",
+            "Anoxia perinatal, traumatismos cranianos durante o parto, icterícia, infecções, prematuridade"
+          ],
+          [
+            "Pós-natal",
+            "10 a 15%",
+            "Traumatismos cranianos por violência ou acidente, infecções virais ou bacterianas, asfixia"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Prematuridade e icterícia estão no **perinatal**; a asfixia aparece no **pós-natal**, e a anoxia, no perinatal. Na lista da p. 14, “asfixia neonatal” e “prematuridade” aparecem sem separar por momento."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 15
+      },
+      "checagem": {
+        "pergunta": "Qual momento responde pela menor fração das causas de PC, segundo a aula?",
+        "alternativas": [
+          "Pré-natal, com 40 a 45%.",
+          "Perinatal, com 45%.",
+          "Pós-natal, com 10 a 15%.",
+          "Os três têm a mesma fração."
+        ],
+        "correta": 2,
+        "justificativa": "O slide traz pré-natal 40 a 45%, perinatal 45% e pós-natal 10 a 15%. O pós-natal é o menor.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 15
+        }
+      }
+    },
+    {
+      "id": "N2-b3",
+      "titulo": "Diagnóstico e as dimensões da classificação",
+      "prioridade": "I",
+      "pontos": [
+        "**Diagnóstico** (aula de PC p. 16): atraso do desenvolvimento neuropsicomotor, com ou sem outros sinais e sintomas; reflexos indevidos para a idade; distúrbio funcional estruturado com o tempo; investigação criteriosa da história clínica e avaliação física/neurológica.",
+        "O slide da classificação encadeia cinco caixas: **momento e local da lesão → etiologia → sintomas → disfunção topográfica → síndromes motoras ou função motora** (p. 17).",
+        "As duas últimas classificações detalhadas na aula são as **síndromes motoras** (p. 18) e a **função motora**, o GMFCS (p. 20); os blocos seguintes tratam de cada uma."
+      ],
+      "cuidado": [
+        "O slide só nomeia a disfunção topográfica; ele não traz os tipos dessa classificação."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": [
+          16,
+          17
+        ]
+      },
+      "checagem": {
+        "pergunta": "Qual é a última caixa do encadeamento do slide “Classificação PC”?",
+        "alternativas": [
+          "Etiologia.",
+          "Disfunção topográfica.",
+          "Síndromes motoras ou função motora.",
+          "Sintomas."
+        ],
+        "correta": 2,
+        "justificativa": "O slide encadeia momento e local da lesão, etiologia, sintomas, disfunção topográfica e, por último, síndromes motoras ou função motora.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 17
+        }
+      }
+    },
+    {
+      "id": "N2-b4",
+      "titulo": "Classificação 1: as quatro síndromes motoras",
+      "prioridade": "E",
+      "pontos": [
+        "**Espástica**: aumento da resistência ao alongamento passivo; hipertonia elástica, hiper-reflexia e clonos, associada à redução da força muscular e da velocidade de contração muscular (aula de PC p. 18).",
+        "**Coreoatetósica**: alterações do tônus muscular (distonia) com alteração na movimentação e/ou postura; associada com disfunção da fala e do controle oral (p. 18).",
+        "**Atáxica**: incoordenação estática e cinética, com tremores e marcha irregular; falta de equilíbrio (p. 18).",
+        "**Mista**: combinação entre as formas (p. 18)."
+      ],
+      "cuidado": [
+        "O slide destaca a forma espástica com uma moldura e, logo abaixo dela, o número **88%**, sem legenda escrita. A posição sugere ligação com a espástica, mas o slide não diz a que o número se refere; não complete."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 18,
+        "confirmado_em_imagem": true
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Qual síndrome motora vem “associada com disfunção da fala e controle oral” no slide?",
+        "alternativas": [
+          "Espástica.",
+          "Atáxica.",
+          "Coreoatetósica.",
+          "Mista."
+        ],
+        "correta": 2,
+        "justificativa": "O slide associa a forma coreoatetósica (distonia, alteração do tônus com movimentação e/ou postura) à disfunção da fala e do controle oral.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 18
+        }
+      }
+    },
+    {
+      "id": "N2-b5",
+      "titulo": "Classificação 2: a função motora (GMFCS)",
+      "prioridade": "E",
+      "pontos": [
+        "O slide traz o **Gross Motor Function Classification System (GMFCS)**, do nível I ao V (aula de PC p. 20).",
+        "**Nível I** e **nível II**: o slide escreve a mesma frase nos dois, “anda s/ limitações” (p. 20).",
+        "**Nível III**: anda com dispositivo auxiliar de locomoção. **Nível IV**: automobilidade com limitações (cadeira de rodas) (p. 20).",
+        "**Nível V**: transportado por cadeira de rodas, com alimentação por via oral **ou** com sonda ou gastrostomia (p. 20).",
+        "O caso clínico da aula é de um paciente com PC em nível V GMFCS (p. 12)."
+      ],
+      "diagrama": "gmfcs-niveis",
+      "cuidado": [
+        "Os níveis I e II aparecem com a mesma frase: o material não diz o que diferencia o II do I. Também não liga nenhum nível a uma repercussão nutricional, e o artigo não usa o GMFCS. Não complete."
+      ],
+      "apoio": null,
+      "ambiguidade": "pc-gmfcs-niveis",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": [
+          12,
+          20
+        ]
+      },
+      "checagem": {
+        "pergunta": "No slide do GMFCS, qual nível traz o transporte por cadeira de rodas com alimentação por VO ou por sonda/gastrostomia?",
+        "alternativas": [
+          "Nível III.",
+          "Nível IV.",
+          "Nível II.",
+          "Nível V."
+        ],
+        "correta": 3,
+        "justificativa": "O nível V é o transportado por cadeira de rodas, com alimentação por VO ou com sonda ou gastrostomia. O nível IV é a automobilidade com limitações (cadeira de rodas).",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 20
+        }
+      }
+    },
+    {
+      "id": "N2-b6",
+      "titulo": "O artigo: incidência, os quatro tipos e a tabela I",
+      "prioridade": "C",
+      "pontos": [
+        "O artigo conta que a PC foi descrita em 1958 como um distúrbio motor qualitativo persistente, por interferência não progressiva no desenvolvimento cerebral antes dos 3 anos; hoje se define como um termo amplo, de síndromes motoras não progressivas, mas geralmente mutáveis (artigo p. 2).",
+        "Não há estudo oficial da incidência no Brasil; a estimativa mais recente é de **30.000 a 40.000 casos por ano** (artigo p. 2).",
+        "Em países desenvolvidos, **1,5 a 2,5 casos por 1.000 nascidos vivos**, com aumento provavelmente ligado à melhora da assistência aos prematuros; Robertson descreve queda da prevalência nos prematuros, com 19 casos por 1.000 nascidos vivos entre 20 e 27 semanas de idade gestacional (artigo p. 2).",
+        "O artigo classifica em quatro tipos: espástica ou piramidal, coreoatetósica, atáxica e mista (artigo p. 2).",
+        "A tabela I traz a etiologia por momento (pré-natal, perinatal, pós-natal), adaptada de Rotta, com listas de causas diferentes das da aula (artigo p. 7)."
+      ],
+      "cuidado": [
+        "A aula dá **2:1.000 nascidos vivos** (p. 14) e o artigo, **1,5 a 2,5 por 1.000** em países desenvolvidos. São recortes diferentes; se a questão citar a fonte, siga-a. As causas da tabela I do artigo também não são as mesmas listadas na p. 15 da aula."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": [
+          2,
+          7
+        ]
+      },
+      "checagem": {
+        "pergunta": "Qual é a estimativa mais recente de casos novos de PC por ano no Brasil, segundo o artigo?",
+        "alternativas": [
+          "Cerca de 3.000 a 4.000.",
+          "Cerca de 30.000 a 40.000.",
+          "Cerca de 300.000 a 400.000.",
+          "Não há estimativa alguma."
+        ],
+        "correta": 1,
+        "justificativa": "O artigo diz que não existe estudo oficial de incidência no Brasil, mas a estimativa mais recente é de 30.000 a 40.000 casos por ano.",
+        "fonte": {
+          "tipo": "artigo",
+          "arquivo": "TNP_Artigo_PC",
+          "pagina": 2
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "A definição (não progressiva, mas geralmente mutável) e a incidência de 2:1.000 nascidos vivos da aula.",
+    "As três fases da etiologia com as frações (40 a 45%, 45% e 10 a 15%) e dois exemplos de cada.",
+    "As quatro síndromes motoras e uma característica de cada, e o que o slide não explica (o 88%).",
+    "O GMFCS de I a V, e por que o nível II não se distingue do I no slide.",
+    "Que o artigo e a aula dão números e causas diferentes para a incidência e a etiologia."
+  ]
+}
