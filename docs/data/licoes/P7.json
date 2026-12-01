@@ -4,16 +4,52 @@
   "preteste": [],
   "blocos": [
     {
-      "id": "P7-b1",
-      "titulo": "Proteger quem produz: ordenha precoce e frequente",
+      "id": "P7-b4",
+      "titulo": "Regra número 1: proteger quem produz",
       "prioridade": "I",
       "pontos": [
-        "“Regra número 1”: não há amamentação se não houver a pessoa que amamenta (slide 42). Para manejar, é preciso primeiro **proteger** (slide 43).",
+        "“Regra número 1”: não há amamentação se não houver a pessoa que amamenta (slide 42).",
+        "Para manejar, é preciso primeiro **proteger** (slide 43).",
         "O que ameaça a lactação, no slide 43: **separação mãe–bebê**; não saber quanto tempo o bebê vai demorar para ir ao seio; fragilidade psíquica que reflete na produção láctea.",
         "Aconselhamento em lactação **não é somente orientar a frequentar o BLH de 3/3 h**; não se reduz a orientações rasas (slide 44).",
-        "**Ordenha precoce e frequente** (slide 46): apoio técnico à expressão nas **primeiras 6 a 8 horas** após o parto; expressão **tipicamente a cada 3 a 4 horas**, com individualização; bomba elétrica dupla eficiente e confortável, quando possível; treino de técnicas, armazenamento e transporte do leite; avaliação longitudinal do volume produzido e das dificuldades.",
         "A produção depende também do apoio (slide 47): **infraestrutura** (local de ordenha, privacidade, insumos, bomba); **acessibilidade** (transporte, permanência junto ao bebê, cuidados com outros filhos); **aconselhamento** (escuta, objetivos maternos, orientações consistentes, reavaliação).",
-        "Frase do slide 46: uma prescrição de ordenhas sem condições de realizá-las não é assistência efetiva."
+        "Frase do slide 47: lactação é fisiologia e também é organização da assistência."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 43
+      },
+      "checagem": {
+        "pergunta": "Qual é a “regra número 1” do slide sobre lactação?",
+        "alternativas": [
+          "Só orientar a mãe a frequentar o BLH de 3/3 h.",
+          "Começar a ordenha somente depois da alta.",
+          "Não há amamentação se não houver a pessoa que amamenta.",
+          "Priorizar o volume ordenhado acima do bem-estar da mãe."
+        ],
+        "correta": 2,
+        "justificativa": "O slide 42 traz a “regra número 1”: não há amamentação se não houver a pessoa que amamenta. O slide 44 diz que o aconselhamento não é somente orientar a ir ao BLH de 3/3 h nem se reduz a orientações rasas.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 42
+        }
+      }
+    },
+    {
+      "id": "P7-b1",
+      "titulo": "Ordenha precoce e frequente",
+      "prioridade": "I",
+      "pontos": [
+        "Apoio técnico à expressão de leite nas **primeiras 6 a 8 horas** após o parto (slide 46).",
+        "Expressão frequente, **tipicamente a cada 3 a 4 horas**, com individualização (slide 46).",
+        "Bomba elétrica dupla eficiente e confortável, quando possível (slide 46).",
+        "Treino de técnicas, armazenamento e transporte do leite (slide 46).",
+        "Avaliação longitudinal do volume produzido e das dificuldades (slide 46).",
+        "Frase do slide: uma prescrição de ordenhas sem condições de realizá-las não é assistência efetiva (slide 46)."
       ],
       "apoio": null,
       "ambiguidade": null,
@@ -101,14 +137,12 @@
     },
     {
       "id": "P7-b3",
-      "titulo": "Da sonda ao peito, a família e a alta",
+      "titulo": "Da sonda ao peito: a prontidão",
       "prioridade": "C",
       "pontos": [
-        "**Prontidão** para o peito (slide 50): estabilidade cardiorrespiratória e disponibilidade; sinais comportamentais de fome e estado de alerta; coordenação funcional de sucção, deglutição e respiração; oportunidades de contato pele a pele e amamentação ao seio; avaliação multidisciplinar e respeito aos objetivos da família.",
+        "**Prontidão** para o peito (slide 50): estabilidade cardiorrespiratória e disponibilidade para alimentação; sinais comportamentais de fome e estado de alerta; coordenação funcional de sucção, deglutição e respiração; oportunidades de contato pele a pele e amamentação ao seio; avaliação multidisciplinar e respeito aos objetivos da família.",
         "Frase do slide 50: **idade gestacional informa a maturidade provável; a avaliação mostra a prontidão**.",
-        "A sonda não deve ser o destino; o peito, quando possível e desejado, deve ser uma oportunidade construída com segurança (slide 51).",
-        "**FICare** (cuidado integrado à família): a família é participante ativa, com apoio e orientação da equipe; comunicação clara, decisão compartilhada e educação contínua; apoio emocional, presença e contato pele a pele (slide 52). Estudos citados no slide 53: melhora no ganho ponderal, menos estresse parental e maiores taxas de aleitamento na alta.",
-        "**Depois da alta** (slide 55): nutrição (plano individualizado, avaliar fortificação e micronutrientes), crescimento (seguimento antropométrico e reavaliação das metas) e lactação (apoio à amamentação, articulação com a rede e a atenção primária). A alta é transição, não término do cuidado nutricional."
+        "A sonda não deve ser o destino; o peito, quando possível e desejado, deve ser uma oportunidade construída com segurança. A participação da mãe depende de acesso, apoio e condições clínicas do bebê (slide 51)."
       ],
       "apoio": null,
       "ambiguidade": null,
@@ -133,12 +167,47 @@
           "pagina": 50
         }
       }
+    },
+    {
+      "id": "P7-b5",
+      "titulo": "Família (FICare) e o cuidado depois da alta",
+      "prioridade": "C",
+      "pontos": [
+        "**FICare** (cuidado integrado à família): a família é participante ativa, com apoio e orientação da equipe; comunicação clara, decisão compartilhada e educação contínua; apoio emocional, presença e contato pele a pele; planejamento da alimentação articulado aos objetivos e possibilidades reais da família (slide 52).",
+        "O slide 53 diz que o modelo envolve educação, presença contínua, participação nos rounds e apoio emocional estruturado, e afirma “estudos mostram…” melhora no ganho ponderal, redução de estresse parental e maiores taxas de aleitamento na alta, **sem citar a fonte** desses estudos.",
+        "**Depois da alta** (slide 55): nutrição (plano individualizado, avaliar fortificação e micronutrientes), crescimento (seguimento antropométrico e reavaliação das metas) e lactação (apoio à amamentação, articulação com a rede e a atenção primária).",
+        "Frase do slide 55: a alta é transição, não término do cuidado nutricional."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 52
+      },
+      "checagem": {
+        "pergunta": "O que o slide diz sobre a alta hospitalar do prematuro?",
+        "alternativas": [
+          "Encerra o cuidado nutricional.",
+          "Dispensa o apoio à amamentação.",
+          "Dispensa o seguimento antropométrico.",
+          "É transição, não término do cuidado nutricional."
+        ],
+        "correta": 3,
+        "justificativa": "O slide 55 diz que a alta é transição, não término do cuidado nutricional: continuam o plano individualizado, o seguimento do crescimento e o apoio à lactação.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 55
+        }
+      }
     }
   ],
   "feynman": [
-    "A “regra número 1” da lactação e o que ameaça a produção de leite (separação, incerteza, fragilidade psíquica).",
+    "A “regra número 1” da lactação e o que ameaça a produção de leite (separação, incerteza, fragilidade psíquica), com os três apoios: infraestrutura, acessibilidade e aconselhamento.",
     "Os componentes da ordenha precoce e frequente: 6 a 8 horas, a cada 3 a 4 horas, bomba elétrica dupla, treino, armazenamento e transporte.",
     "Os indicadores de suporte à lactação e a ressalva sobre D7, D14 e D28.",
-    "Os sinais de prontidão para o peito, o papel da família (FICare) e o que continua após a alta."
+    "Os sinais de prontidão para o peito e por que a idade gestacional só informa a maturidade provável.",
+    "O papel da família (FICare), a ressalva sobre os “estudos” do slide 53 e o que continua após a alta."
   ]
 }

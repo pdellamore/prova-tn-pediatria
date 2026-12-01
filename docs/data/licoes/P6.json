@@ -10,7 +10,7 @@
       "pontos": [
         "A matriz tem três faces (slide 34): **nutrientes** (proteínas, lipídeos, carboidratos, vitaminas e minerais); **bioativos** (imunoglobulinas, lactoferrina, enzimas e mediadores); **dinamismo** (a composição varia com a lactação, a prematuridade e as características individuais).",
         "Nenhum produto formulado reproduz integralmente a matriz biológica do leite humano (slide 34).",
-        "O leite da própria mãe (LPM) está associado a menor risco de **enterocolite necrosante** e de **sepse tardia** e outros desfechos, em estudos observacionais; há evidência de relação dose–resposta (slide 35).",
+        "O leite da própria mãe (LPM) tem **associação com menor risco de enterocolite necrosante**; também há associação com menor risco de **sepse tardia** e outros desfechos **em estudos observacionais**; há evidência de relação dose–resposta entre a exposição ao LPM e os benefícios (slide 35).",
         "Associações com neurodesenvolvimento exigem leitura crítica do desenho dos estudos (slide 35).",
         "**Não transformar associação observacional em causalidade comprovada** (slide 35)."
       ],
@@ -185,7 +185,7 @@
       ],
       "apoio": {
         "tipo": "mnemonico",
-        "texto": "Três tempos, do mais incerto ao mais favorável: **Cochrane 2018** (incerteza), **revisões recentes** (favorável, com heterogeneidade), **AAP 2026** (potencial benefício, seguir acompanhando). Resumo de apoio de memória, sem acrescentar nada ao slide."
+        "texto": "Três marcos, na ordem do slide: **Cochrane 2018**, **revisões recentes**, **AAP 2026**. Apoio de memória; a aula não usa essa sequência como sigla e o resumo não acrescenta nada ao slide."
       },
       "ambiguidade": null,
       "fonte": {
