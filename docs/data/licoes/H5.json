@@ -120,7 +120,7 @@
         "Esta tabela não concorda com outras páginas: calorias 130-200% da RDA (p. 49) × 130 a 180 kcal/kg ou 120-150% do REE (p. 37); gorduras 30% (p. 49) × 25-30%, até 50% do VET (p. 37); TCM até 50% / TCL 50% (p. 49) × 30% de TCM e 70% de TCL (p. 40). O slide não explica a diferença nem diz se a tabela vale só para a fase terminal. As proteínas coincidem com a p. 37 (2 a 4 g/kg)."
       ],
       "apoio": null,
-      "ambiguidade": null,
+      "ambiguidade": "figado-tabela-p49",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Hepatopatias",

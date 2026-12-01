@@ -128,26 +128,25 @@ def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado: bo
         return
     do_item = termos(texto_do_item)
     com_texto = []
-    imagem_confirmada = False
     for p in lista:
         conteudo = paginas[arquivo][p].strip()
-        if len(conteudo) < 15:
-            if confirmado:
-                aviso(f"{rotulo}: {arquivo} p. {p} é página de imagem, confirmada à mão (confirmado_em_imagem)")
-                imagem_confirmada = True
-            else:
-                erro(
-                    f"{rotulo}: {arquivo} p. {p} é página de imagem (sem texto extraído); "
-                    "abra o PDF e, se o item confere, marque 'confirmado_em_imagem': true"
-                )
-                return
+        quase_vazia = len(conteudo) < 15
+        if confirmado:
+            # A marca vale quando o item depende da imagem, qualquer que seja o tamanho do texto.
+            # O aviso é a trilha de auditoria: lista toda página em que olhos substituíram o texto.
+            tipo = "página de imagem" if quase_vazia else "página com figura ou tabela em imagem"
+            aviso(f"{rotulo}: {arquivo} p. {p} é {tipo}, confirmada à mão (confirmado_em_imagem)")
+        elif quase_vazia:
+            erro(
+                f"{rotulo}: {arquivo} p. {p} é página de imagem (sem texto extraído); "
+                "abra o PDF e, se o item confere, marque 'confirmado_em_imagem': true"
+            )
+            return
         else:
             com_texto.append(conteudo)
-    if imagem_confirmada and not com_texto:
+    if confirmado:
         return
     if any(termos(c) & do_item for c in com_texto):
-        return
-    if imagem_confirmada:
         return
     onde = f"p. {lista[0]}" if len(lista) == 1 else f"pp. {', '.join(map(str, lista))}"
     erro(f"{rotulo}: nenhum termo em comum com {arquivo} {onde} — a página citada provavelmente está errada")

@@ -129,7 +129,7 @@
         "tipo": "mnemonico",
         "texto": "O TCM não precisa de bile e entra pela porta. Apoio de memória; o slide não usa essa frase."
       },
-      "ambiguidade": null,
+      "ambiguidade": "figado-tabela-p49",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Hepatopatias",

@@ -115,9 +115,14 @@ e, a = rodar([cartao(fonte_ok(pagina=2), confirmado_em_imagem=True)])
 conferir("página de imagem confirmada não gera erro", e == [])
 conferir("página de imagem confirmada gera aviso", tem(a, "imagem"))
 
-# a marca não perdoa termo ausente em página com texto
-e, _ = rodar([cartao(fonte_ok(pagina=3), confirmado_em_imagem=True)])
-conferir("confirmado_em_imagem não perdoa página com texto sem o termo", tem(e, "nenhum termo"))
+# a marca vale em página com bastante texto e nenhum termo em comum (a tabela é imagem): passa, com aviso
+e, a = rodar([cartao(fonte_ok(pagina=3), confirmado_em_imagem=True)])
+conferir("confirmado_em_imagem em página com texto e sem o termo não gera erro", e == [])
+conferir("e gera aviso de confirmação à mão", tem(a, "confirmada à mão"))
+
+# sem a marca, a mesma página continua erro
+e, _ = rodar([cartao(fonte_ok(pagina=3))])
+conferir("sem a marca, página com texto sem o termo continua erro", tem(e, "nenhum termo"))
 
 # ── fonte.pagina como lista (até três páginas) ──
 PAG4 = {1: PAGINA_TEXTO, 2: "Segunda página com texto qualquer sobre mitocôndria.",
