@@ -148,7 +148,7 @@
         ]
       },
       "cuidado": [
-        "Os números são os mesmos nas duas fontes; só o autor muda (Barbosa no slide, Culley e Middleton no artigo). Se a questão pedir o autor, siga o material que ela citar."
+        "Os números são os mesmos nas duas fontes; o slide cita Barbosa et al., 2013, e o artigo traz Culley e Middleton, 1969, entre as referências ao pé da tabela II, sem ligar a referência à linha (a ordem da lista sugere, mas o artigo não diz). Se a questão pedir o autor, siga o material que ela citar."
       ],
       "apoio": {
         "tipo": "mnemonico",
@@ -179,11 +179,11 @@
     },
     {
       "id": "N5-b5",
-      "titulo": "A tabela II do artigo e a fórmula de Krick",
+      "titulo": "A tabela II do artigo: a linha “calorimetria indireta” e a equação com tônus e atividade",
       "prioridade": "E",
       "pontos": [
         "A tabela II do artigo traz três linhas: a ingestão diária pelo gasto energético basal (**consumo = gasto basal × 1,1**), uma linha rotulada **“Calorimetria indireta”** e a altura (**15, 14 ou 11 kcal/cm**) (artigo p. 7).",
-        "A linha rotulada “calorimetria indireta” traz, na verdade, a fórmula de Krick: **consumo energético = [gasto basal (BRM) × tônus muscular × fator atividade] + crescimento** (artigo p. 7).",
+        "A linha rotulada “calorimetria indireta” traz, na verdade, uma equação: **consumo energético = [gasto basal (BRM) × tônus muscular × fator atividade] + crescimento** (artigo p. 7).",
         "BRM = área de superfície corporal (m²) × taxa metabólica padrão (kcal/m²/h) × 24 h. **Tônus**: 0,9 se diminuído, 1,0 se normal, 1,1 se aumentado. **Fator atividade**: 1,1 se acamado, 1,2 se depende de cadeira de rodas ou rasteja, 1,3 se deambula. **Crescimento** = 5 kcal por grama de ganho de peso desejado (artigo p. 7).",
         "A NASPGHAN recomenda estimar as necessidades pelas DRIs para gasto basal, por calorimetria indireta ou pela altura. O artigo diz que a hipótese de maior gasto por movimentos involuntários não foi comprovada em estudos bem delineados e que ainda há dúvida sobre o melhor método (artigo p. 4)."
       ],
@@ -222,7 +222,7 @@
         ]
       },
       "checagem": {
-        "pergunta": "Na fórmula de Krick da tabela II do artigo, qual é o fator atividade de quem depende de cadeira de rodas ou rasteja?",
+        "pergunta": "Na equação da linha “calorimetria indireta” da tabela II do artigo, qual é o fator atividade de quem depende de cadeira de rodas ou rasteja?",
         "alternativas": [
           "1,0",
           "1,1",
@@ -282,8 +282,8 @@
   "feynman": [
     "Os fatores que mexem no gasto energético e por que a ESPGHAN manda tratar as DRIs como ponto de partida que pode superestimar.",
     "A Schofield (10 a 18 anos) e a TMB × 1,1, e o que o slide não diz (unidade e equações das idades menores).",
-    "Os quatro métodos da PC lado a lado: DRI × 1,1; altura × 15, 14 ou 11; 50 a 70% das necessidades; Krick.",
-    "Quem assina o 15/14/11 em cada fonte e por que a linha “calorimetria indireta” do artigo é uma equação.",
+    "Os quatro métodos da PC lado a lado: DRI × 1,1; altura × 15, 14 ou 11; 50 a 70% das necessidades; a equação de tônus × atividade da tabela II do artigo.",
+    "O que cada fonte cita para o 15/14/11 (e que o artigo não liga a referência à linha) e por que a linha “calorimetria indireta” do artigo é uma equação.",
     "No caso clínico, o que o slide registra (2.232 kcal/dia, 97%) e a conta que não fecha."
   ]
 }
