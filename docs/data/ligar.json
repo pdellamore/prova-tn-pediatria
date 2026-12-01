@@ -1,0 +1,475 @@
+[
+  {
+    "id": "L-pre-ig",
+    "titulo": "Idade gestacional e classificação",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "nota": "O rodapé do slide 9 diz que a categorização moderado/tardio é “apresentada separadamente”, sem explicar. Os limites são os da tabela.",
+    "ambiguidade": "prematuro-moderado-tardio",
+    "pares": [
+      {
+        "esquerda": "Menos de 28 semanas",
+        "direita": "Prematuridade extrema"
+      },
+      {
+        "esquerda": "28 a 31 semanas + 6 dias",
+        "direita": "Muito prematuro"
+      },
+      {
+        "esquerda": "32 a 33 semanas + 6 dias",
+        "direita": "Moderado"
+      },
+      {
+        "esquerda": "34 a 36 semanas + 6 dias",
+        "direita": "Tardio"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-cortes",
+    "titulo": "Cortes de idade gestacional e de peso ao nascer",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        9,
+        10
+      ]
+    },
+    "nota": "Idade gestacional e peso ao nascer descrevem dimensões diferentes do risco (slide 10).",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Menos de 37 semanas completas",
+        "direita": "Prematuridade"
+      },
+      {
+        "esquerda": "Menos de 2.500 g",
+        "direita": "Baixo peso"
+      },
+      {
+        "esquerda": "Menos de 1.500 g",
+        "direita": "Muito baixo peso"
+      },
+      {
+        "esquerda": "Menos de 1.000 g",
+        "direita": "Extremo baixo peso"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-equipe",
+    "titulo": "Trabalho multiprofissional: quem faz o quê (slide 15)",
+    "trilha": "prematuro",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 15
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Nutricionista",
+        "direita": "Avaliação, prescrição dietética, metas e monitoramento"
+      },
+      {
+        "esquerda": "Neonatologia",
+        "direita": "Condução clínica e planejamento conjunto da terapia nutricional"
+      },
+      {
+        "esquerda": "Enfermagem",
+        "direita": "Administração, observação da tolerância e registros"
+      },
+      {
+        "esquerda": "Fonoaudiologia",
+        "direita": "Competências orais e transição para alimentação segura"
+      },
+      {
+        "esquerda": "Equipe de lactação",
+        "direita": "Apoio à produção e à oferta de leite humano"
+      },
+      {
+        "esquerda": "Família",
+        "direita": "Participação nas decisões e objetivos de alimentação"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-prescrito",
+    "titulo": "Prescrito × administrado: item e pergunta (slide 31)",
+    "trilha": "prematuro",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 31
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Energia prescrita",
+        "direita": "Quanto planejamos oferecer?"
+      },
+      {
+        "esquerda": "Energia recebida",
+        "direita": "Quanto o bebê efetivamente recebeu?"
+      },
+      {
+        "esquerda": "Proteína recebida",
+        "direita": "A oferta atingiu a meta individual?"
+      },
+      {
+        "esquerda": "Interrupções de dieta",
+        "direita": "Por quê? Poderiam ter sido prevenidas?"
+      },
+      {
+        "esquerda": "Déficit cumulativo",
+        "direita": "Como evoluiu o aporte ao longo dos dias?"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-vias",
+    "titulo": "Vias de alimentação: o que o slide diz de cada uma",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        17,
+        21
+      ]
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Parenteral",
+        "direita": "Suporte quando a via enteral é insuficiente; reavaliar o aporte diário"
+      },
+      {
+        "esquerda": "Parenteral + enteral",
+        "direita": "Somar os nutrientes ofertados pelas duas vias"
+      },
+      {
+        "esquerda": "Enteral / oral",
+        "direita": "Progredir conforme a condição clínica até a oferta plena e o preparo para mamar"
+      },
+      {
+        "esquerda": "Via gástrica por sonda",
+        "direita": "Frequentemente utilizada antes da maturação para a via oral"
+      },
+      {
+        "esquerda": "Via oral",
+        "direita": "Quando há prontidão clínica e habilidades alimentares"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-numeros-enteral",
+    "titulo": "Valores da nutrição enteral do prematuro",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        20,
+        28,
+        38
+      ]
+    },
+    "nota": "As metas são de fase de crescimento: não extrapolar automaticamente à fase aguda/NP (slide 28).",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Meta de energia (crescimento)",
+        "direita": "115–140 kcal/kg/dia"
+      },
+      {
+        "esquerda": "Meta de proteína (crescimento)",
+        "direita": "3,5–4,0 g/kg/dia"
+      },
+      {
+        "esquerda": "Volume de referência (crescimento)",
+        "direita": "150–180 mL/kg/dia"
+      },
+      {
+        "esquerda": "Avanço habitual em bebês estáveis (ESPGHAN)",
+        "direita": "18–30 mL/kg/dia"
+      },
+      {
+        "esquerda": "Considerar iniciar a fortificação (ESPGHAN)",
+        "direita": "Aproximadamente 40–100 mL/kg/dia"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-medidas",
+    "titulo": "Peso, comprimento e perímetro cefálico: como medir e o que acompanhar",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        24,
+        27
+      ]
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Peso: como medir",
+        "direita": "Aferição padronizada; considerar balanço hídrico e perda fisiológica inicial"
+      },
+      {
+        "esquerda": "Comprimento: como medir",
+        "direita": "Técnica com antropômetro e examinadores treinados"
+      },
+      {
+        "esquerda": "Perímetro cefálico: como medir",
+        "direita": "Medida reprodutível para avaliação longitudinal do crescimento craniano"
+      },
+      {
+        "esquerda": "Peso: o que acompanhar",
+        "direita": "Velocidade e evolução do escore-Z"
+      },
+      {
+        "esquerda": "Comprimento: o que acompanhar",
+        "direita": "Crescimento linear e proporcionalidade"
+      },
+      {
+        "esquerda": "Perímetro cefálico: o que acompanhar",
+        "direita": "Monitoramento do crescimento craniano"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-curvas",
+    "titulo": "Leitura das curvas ao nascer (slide 26)",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "PIG",
+        "direita": "< P10"
+      },
+      {
+        "esquerda": "AIG",
+        "direita": "P10–P90"
+      },
+      {
+        "esquerda": "GIG",
+        "direita": "> P90"
+      },
+      {
+        "esquerda": "Mudança de escore-Z",
+        "direita": "Interpretar junto das condições clínicas e do estado hídrico"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-leite",
+    "titulo": "Leite da própria mãe × leite de doadora pasteurizado (slide 36)",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 36
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Própria mãe: processamento",
+        "direita": "Pode ser usado cru conforme critérios locais"
+      },
+      {
+        "esquerda": "Doadora: processamento",
+        "direita": "Triagem e pasteurização"
+      },
+      {
+        "esquerda": "Própria mãe: bioatividade",
+        "direita": "Preservação maior no leite fresco"
+      },
+      {
+        "esquerda": "Doadora: bioatividade",
+        "direita": "Alguns componentes são reduzidos pelo processamento"
+      },
+      {
+        "esquerda": "Própria mãe: composição",
+        "direita": "Variável; particularidades da lactação"
+      },
+      {
+        "esquerda": "Doadora: composição",
+        "direita": "Variável; geralmente leite de lactação mais avançada"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-fortificacao",
+    "titulo": "Fortificação: os quatro blocos dos slides 37 e 38",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        37,
+        38
+      ]
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Razão",
+        "direita": "Em muito baixo peso, o leite humano não fortificado pode não suprir todos os nutrientes"
+      },
+      {
+        "esquerda": "Finalidade",
+        "direita": "Elevar o aporte de proteína, minerais e energia conforme a necessidade"
+      },
+      {
+        "esquerda": "Monitoramento",
+        "direita": "Crescimento, tolerância e oferta realmente administrada"
+      },
+      {
+        "esquerda": "Ponto de decisão (ESPGHAN)",
+        "direita": "Considerar o início com volumes enterais de aproximadamente 40 a 100 mL/kg/dia"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-colostro",
+    "titulo": "Colostroterapia e a evolução da evidência",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        39,
+        40
+      ]
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Plausibilidade biológica",
+        "direita": "Contato local com componentes imunológicos e bioativos"
+      },
+      {
+        "esquerda": "Cochrane 2018",
+        "direita": "Estudos pequenos; incerteza nos principais desfechos clínicos"
+      },
+      {
+        "esquerda": "Revisões recentes",
+        "direita": "Metanálises maiores relatam resultados favoráveis, com heterogeneidade"
+      },
+      {
+        "esquerda": "AAP 2026",
+        "direita": "Reconhece potencial benefício e a necessidade de seguimento da evidência"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-lactacao",
+    "titulo": "Apoios à lactação e cuidado após a alta (slides 47 e 55)",
+    "trilha": "prematuro",
+    "prioridade": "C",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        47,
+        55
+      ]
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Apoio: infraestrutura",
+        "direita": "Local de ordenha, privacidade, insumos e disponibilidade de bomba"
+      },
+      {
+        "esquerda": "Apoio: acessibilidade",
+        "direita": "Transporte, permanência junto ao bebê, cuidados com outros filhos"
+      },
+      {
+        "esquerda": "Apoio: aconselhamento",
+        "direita": "Escuta, objetivos maternos, orientações consistentes e reavaliação"
+      },
+      {
+        "esquerda": "Após a alta: nutrição",
+        "direita": "Plano individualizado; avaliar fortificação e micronutrientes"
+      },
+      {
+        "esquerda": "Após a alta: crescimento",
+        "direita": "Seguimento antropométrico e reavaliação das metas"
+      },
+      {
+        "esquerda": "Após a alta: lactação",
+        "direita": "Apoio à amamentação; articulação com a rede e a atenção primária"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-indicadores",
+    "titulo": "Indicadores do suporte à lactação (slide 49)",
+    "trilha": "prematuro",
+    "prioridade": "C",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 49
+    },
+    "nota": "D7, D14 e D28 são marcos úteis de avaliação, não obrigação definida pela AAP.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Tempo até a 1ª ordenha",
+        "direita": "Acesso precoce a suporte e equipamento"
+      },
+      {
+        "esquerda": "Frequência diária de ordenhas",
+        "direita": "Sustentabilidade do plano de estímulo"
+      },
+      {
+        "esquerda": "Volume produzido por dia",
+        "direita": "Evolução e necessidade de apoio"
+      },
+      {
+        "esquerda": "% de LPM na dieta (D7/D14/D28)",
+        "direita": "Acesso efetivo do bebê ao próprio leite"
+      },
+      {
+        "esquerda": "Situação alimentar na alta",
+        "direita": "Continuidade do cuidado"
+      }
+    ]
+  }
+]

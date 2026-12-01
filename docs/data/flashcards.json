@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "F-P1-01",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Estimativa mundial de nascimentos prematuros em 2020",
+    "verso": "**13,4 milhões** (slide 5).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-02",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Proporção mundial de nascimentos antes de 37 semanas, e o ritmo",
+    "verso": "**~1 em 10**; 1 bebê a cada **2 segundos** (slide 5).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-03",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Brasil: proporção de partos precoces",
+    "verso": "**Aproximadamente 12%** (slide 5).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-04",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "O que o slide 7 diz sobre a mortalidade pela prematuridade?",
+    "verso": "Consequências da prematuridade = **principal causa de mortalidade infantil em menores de 5 anos**; **mais de 1 em cada 3** mortes neonatais; em 2020, **quase 1 milhão** de recém-nascidos, **um a cada 40 segundos** (slide 7).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 7
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-05",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "A frase sobre sobreviver e crescer (slide 6)",
+    "verso": "“Sobreviver é o primeiro desafio. **Crescer e desenvolver-se com qualidade** é o compromisso seguinte.” A nutrição é intervenção central, mas **integrada a outros cuidados neonatais**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 6
+    },
+    "tags": [
+      "conceito"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-06",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Definição de prematuridade",
+    "verso": "**Nascimento antes de 37 semanas completas** (slide 9).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "tags": [
+      "definição"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-07",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As quatro faixas de idade gestacional (slide 9)",
+    "verso": "Menos de 28 semanas: **extrema**. 28 a 31+6: **muito prematuro**. 32 a 33+6: **moderado**. 34 a 36+6: **tardio**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "tags": [
+      "idade gestacional"
+    ],
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "F-P1-08",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "tipo": "cuidado",
+    "prioridade": "C",
+    "frente": "O que o rodapé do slide 9 diz de moderado e tardio?",
+    "verso": "A categorização é “**apresentada separadamente**”. O slide não explica o que isso significa: use os limites escritos na tabela.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "tags": [
+      "idade gestacional"
+    ],
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "F-P1-09",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Cortes de peso ao nascer (slide 10)",
+    "verso": "**Baixo peso** < 2.500 g; **muito baixo peso** < 1.500 g; **extremo baixo peso** < 1.000 g.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "tags": [
+      "peso ao nascer"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-10",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Idade gestacional × peso ao nascer",
+    "verso": "Descrevem **dimensões diferentes do risco** (slide 10): cada um tem a sua classificação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "tags": [
+      "peso ao nascer",
+      "idade gestacional"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-11",
+    "modulo": "P1",
+    "bloco": "P1-b4",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Por que o prematuro é vulnerável? (slide 11)",
+    "verso": "**Reservas** energéticas e minerais reduzidas; **imaturidade** GI, renal e metabólica; **necessidades** elevadas em relação ao peso; **doenças** associadas e instabilidade que limitam a oferta; **separação** mãe–bebê e desafios para o leite humano.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 11
+    },
+    "tags": [
+      "vulnerabilidade"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-01",
+    "modulo": "P2",
+    "bloco": "P2-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "O ciclo do cuidado nutricional contínuo (slide 14)",
+    "verso": "**1 Avaliar** (crescimento, riscos, condições clínicas, ingestão) → **2 Planejar** (metas e vias individualizadas) → **3 Monitorar** (comparar prescrito e administrado; ajustar).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 14
+    },
+    "tags": [
+      "ciclo do cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-02",
+    "modulo": "P2",
+    "bloco": "P2-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "As três frases com “≠” do slide 14",
+    "verso": "**Prescrever ≠ administrar**; **iniciar ≠ progredir**; **crescer ≠ somente ganhar peso**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 14
+    },
+    "tags": [
+      "ciclo do cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-03",
+    "modulo": "P2",
+    "bloco": "P2-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "O que cada dia de oferta insuficiente exige? (slide 13)",
+    "verso": "**Reavaliação clínica.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 13
+    },
+    "tags": [
+      "ciclo do cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-04",
+    "modulo": "P2",
+    "bloco": "P2-b2",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os seis atores do trabalho multiprofissional (slide 15)",
+    "verso": "**Nutricionista**, **neonatologia**, **enfermagem**, **fonoaudiologia**, **equipe de lactação** e **família**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 15
+    },
+    "tags": [
+      "equipe"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-05",
+    "modulo": "P2",
+    "bloco": "P2-b2",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Nutricionista × neonatologia × enfermagem (slide 15)",
+    "verso": "**Nutricionista**: avaliação, prescrição dietética, metas e monitoramento. **Neonatologia**: condução clínica e planejamento conjunto da TN. **Enfermagem**: administração, observação da tolerância e registros.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 15
+    },
+    "tags": [
+      "equipe"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-06",
+    "modulo": "P2",
+    "bloco": "P2-b2",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Fonoaudiologia × equipe de lactação × família (slide 15)",
+    "verso": "**Fono**: competências orais e transição para alimentação segura. **Lactação**: apoio à produção e à oferta de leite humano. **Família**: participação nas decisões e objetivos de alimentação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 15
+    },
+    "tags": [
+      "equipe"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-07",
+    "modulo": "P2",
+    "bloco": "P2-b3",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os cinco itens da tabela prescrito × administrado (slide 31)",
+    "verso": "**Energia prescrita**, **energia recebida**, **proteína recebida**, **interrupções de dieta**, **déficit cumulativo**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 31
+    },
+    "tags": [
+      "prescrito x administrado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-08",
+    "modulo": "P2",
+    "bloco": "P2-b3",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Qualidade, segundo o slide 31",
+    "verso": "**Transformar informação nutricional em decisão assistencial.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 31
+    },
+    "tags": [
+      "prescrito x administrado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-01",
+    "modulo": "P3",
+    "bloco": "P3-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As três etapas da transição das vias (slide 17)",
+    "verso": "**1 Parenteral** (suporte quando a enteral é insuficiente) → **2 parenteral + enteral** (somar os aportes) → **3 enteral/oral** (progredir até a oferta plena e o preparo para mamar).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 17
+    },
+    "tags": [
+      "vias"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-02",
+    "modulo": "P3",
+    "bloco": "P3-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Regra da transição de vias (slide 17)",
+    "verso": "**A redução de uma via exige atenção ao aporte fornecido pela outra.** O slide não dá critério numérico para reduzir a parenteral.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 17
+    },
+    "tags": [
+      "vias"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-03",
+    "modulo": "P3",
+    "bloco": "P3-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Quando a OMS recomenda começar a alimentar? (slide 18)",
+    "verso": "**Tão cedo quanto possível a partir do primeiro dia de vida.** Em bebês instáveis, o início depende de julgamento clínico individualizado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 18
+    },
+    "tags": [
+      "enteral precoce"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-04",
+    "modulo": "P3",
+    "bloco": "P3-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Iniciar precoce ≠ ?",
+    "verso": "**Progredir sem avaliar** (slide 18).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 18
+    },
+    "tags": [
+      "enteral precoce"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-05",
+    "modulo": "P3",
+    "bloco": "P3-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Ordem de escolha do leite (slide 19)",
+    "verso": "**1 Leite da própria mãe** → **2 leite de doadora pasteurizado** (LPM indisponível, insuficiente ou contraindicado) → **3 fórmula para prematuro** (leite humano não possível/disponível ou família recusa o de doadora).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 19
+    },
+    "tags": [
+      "leite"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-06",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Alimentação trófica (slide 20)",
+    "verso": "**Pequenos volumes enterais; não é o objetivo final** da terapia nutricional. Manter dieta mínima por muitos dias sem indicação pode perpetuar déficits.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "tags": [
+      "trófica"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-07",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Avanço habitual do volume enteral em bebês estáveis (ESPGHAN)",
+    "verso": "**18–30 mL/kg/dia** (slide 20).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "tags": [
+      "progressão"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-08",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Três faixas de mL/kg/dia que se confundem",
+    "verso": "**18–30**: avanço do volume (slide 20). **40–100**: considerar iniciar a fortificação (slide 38). **150–180**: volume de referência da meta (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        20,
+        28,
+        38
+      ]
+    },
+    "tags": [
+      "progressão",
+      "fortificação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-09",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Quantos mL/kg/dia definem a dieta trófica, e por quantos dias?",
+    "verso": "**O slide não diz.** Só que não é o objetivo final (slide 20).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "tags": [
+      "trófica"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-10",
+    "modulo": "P3",
+    "bloco": "P3-b5",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Via gástrica por sonda × via oral (slide 21)",
+    "verso": "**Sonda**: frequentemente usada antes da maturação para a via oral. **Via oral**: quando há prontidão clínica e habilidades alimentares.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 21
+    },
+    "tags": [
+      "vias"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-11",
+    "modulo": "P3",
+    "bloco": "P3-b5",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "A sonda e a amamentação (slide 21)",
+    "verso": "A sonda é uma estratégia de alimentação, **não uma barreira à futura amamentação**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 21
+    },
+    "tags": [
+      "vias"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-12",
+    "modulo": "P3",
+    "bloco": "P3-b5",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "O que registrar ao oferecer a dieta (slide 21)",
+    "verso": "**Volume prescrito**, **volume recebido** e **justificativas para interrupções**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 21
+    },
+    "tags": [
+      "monitoramento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-01",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Meta de energia da nutrição enteral em crescimento (ESPGHAN 2023)",
+    "verso": "**115–140 kcal/kg/dia** (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-02",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Meta de proteína da nutrição enteral em crescimento",
+    "verso": "**3,5–4,0 g/kg/dia** (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-03",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Volume de referência da nutrição enteral em crescimento",
+    "verso": "**150–180 mL/kg/dia**, referência geral, com individualização (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-04",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Aviso do slide 28 sobre as metas",
+    "verso": "São metas de **fase de crescimento**: **não extrapolar automaticamente à fase aguda/NP**. O slide não traz valores para essas fases.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-05",
+    "modulo": "P4",
+    "bloco": "P4-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Cinco fatores que mudam a meta (slide 29)",
+    "verso": "**Idade gestacional e peso atual**; **estabilidade clínica** e necessidades particulares; **crescimento** linear, ponderal e craniano; **doenças associadas** (ex.: displasia broncopulmonar); **oferta total efetiva**, enteral e parenteral.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 29
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-06",
+    "modulo": "P4",
+    "bloco": "P4-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Conclusão do slide 29",
+    "verso": "**Não existe uma única prescrição adequada a todos os prematuros.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 29
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-07",
+    "modulo": "P4",
+    "bloco": "P4-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Caso: o que monitorar? (slide 30)",
+    "verso": "**Tolerância** e fatores de risco; **volume enteral administrado** nas últimas 24 h; **aporte combinado** PN + enteral; **ajuste do plano**; **disponibilidade do LPM** e plano de fortificação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 30
+    },
+    "tags": [
+      "monitoramento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-01",
+    "modulo": "P5",
+    "bloco": "P5-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As três medidas essenciais da avaliação (slide 24)",
+    "verso": "**Peso**, **comprimento** e **perímetro cefálico**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 24
+    },
+    "tags": [
+      "medidas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-02",
+    "modulo": "P5",
+    "bloco": "P5-b1",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Como medir: peso, comprimento e perímetro cefálico (slide 24)",
+    "verso": "**Peso**: aferição padronizada; considerar balanço hídrico e perda fisiológica inicial. **Comprimento**: antropômetro e examinadores treinados. **PC**: medida reprodutível para avaliação longitudinal.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 24
+    },
+    "tags": [
+      "medidas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-03",
+    "modulo": "P5",
+    "bloco": "P5-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que antecede a interpretação da curva? (slide 24)",
+    "verso": "**A confiabilidade do dado.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 24
+    },
+    "tags": [
+      "medidas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-04",
+    "modulo": "P5",
+    "bloco": "P5-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Fenton 2025: o que mudou (slide 25)",
+    "verso": "**3ª geração** (revisão sistemática de prematuros sem crescimento fetal anormal); **três medidas** com curvas por sexo (peso, comprimento, PC); **dinâmica**: velocidade de crescimento decrescente com a idade pós-menstrual.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 25
+    },
+    "tags": [
+      "Fenton"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-05",
+    "modulo": "P5",
+    "bloco": "P5-b2",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Gráfico de referência × meta clínica (slide 25)",
+    "verso": "**Não confundir** gráfico de referência com meta clínica individual de crescimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 25
+    },
+    "tags": [
+      "Fenton"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-06",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Classificação ao nascer (slide 26)",
+    "verso": "**PIG** < P10; **AIG** P10–P90; **GIG** > P90.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "tags": [
+      "curvas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-07",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Como interpretar a mudança de escore-Z? (slide 26)",
+    "verso": "**Junto das condições clínicas e do estado hídrico.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "tags": [
+      "curvas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-08",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Mudança de curva e percentis (slide 26)",
+    "verso": "Mudanças de curvas **podem modificar os percentis**: registrar a referência utilizada. A evolução longitudinal exige idade pós-menstrual/corrigida calculada corretamente.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "tags": [
+      "curvas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-09",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Fotografia × trajetória (slide 26)",
+    "verso": "Uma **fotografia antropométrica não substitui a trajetória** de crescimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "tags": [
+      "curvas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-10",
+    "modulo": "P5",
+    "bloco": "P5-b4",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "O que acompanhar em cada medida (slide 27)",
+    "verso": "**Peso**: velocidade e evolução do escore-Z. **Comprimento**: crescimento linear e proporcionalidade. **PC**: crescimento craniano. Interpretar **em conjunto e ao longo do tempo**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 27
+    },
+    "tags": [
+      "curvas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-01",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As três faces da matriz do leite humano (slide 34)",
+    "verso": "**Nutrientes** (proteínas, lipídeos, carboidratos, vitaminas, minerais); **bioativos** (imunoglobulinas, lactoferrina, enzimas, mediadores); **dinamismo** (varia com a lactação, a prematuridade e o indivíduo).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 34
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-02",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Produtos formulados × matriz do leite humano",
+    "verso": "**Nenhum produto formulado reproduz integralmente** a matriz biológica do leite humano (slide 34).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 34
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-03",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que o LPM oferece? (slide 35)",
+    "verso": "Associação com **menor risco de ECN**; com menor risco de sepse tardia e outros desfechos **em estudos observacionais**; evidência de **dose–resposta**; neurodesenvolvimento exige leitura crítica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 35
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-04",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "O aviso do slide 35",
+    "verso": "**Não transformar associação observacional em causalidade comprovada.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 35
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-05",
+    "modulo": "P6",
+    "bloco": "P6-b2",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Processamento e bioatividade: LPM × doadora (slide 36)",
+    "verso": "**LPM**: pode ser usado cru conforme critérios locais; bioatividade maior no leite fresco. **Doadora**: triagem e pasteurização; alguns componentes reduzidos pelo processamento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 36
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-06",
+    "modulo": "P6",
+    "bloco": "P6-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "LPM × leite doado, em uma frase (slide 36)",
+    "verso": "**Recursos complementares, mas não biologicamente equivalentes.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 36
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-07",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Por que e para que fortificar? (slide 37)",
+    "verso": "**Razão**: em muito baixo peso, o leite humano não fortificado pode não suprir todos os nutrientes. **Finalidade**: elevar proteína, minerais e energia. **Monitorar**: crescimento, tolerância e oferta realmente administrada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 37
+    },
+    "tags": [
+      "fortificação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-08",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Quando considerar o início da fortificação? (ESPGHAN, slide 38)",
+    "verso": "Com volumes enterais de **aproximadamente 40 a 100 mL/kg/dia**, adaptando à condição clínica e ao protocolo institucional.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 38
+    },
+    "tags": [
+      "fortificação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-09",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "AAP 2026 e os fortificantes (slide 38)",
+    "verso": "**Não há evidência suficiente** para preferência universal de fortificante humano sobre bovino com proteína hidrolisada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 38
+    },
+    "tags": [
+      "fortificação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-10",
+    "modulo": "P6",
+    "bloco": "P6-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que é colostroterapia? (slide 39)",
+    "verso": "Aplicação de **pequenas quantidades de colostro na mucosa orofaríngea**, conforme protocolo.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 39
+    },
+    "tags": [
+      "colostroterapia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-11",
+    "modulo": "P6",
+    "bloco": "P6-b4",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Limite da colostroterapia (slide 39)",
+    "verso": "**Não substitui a alimentação enteral nem supre a necessidade de nutrientes.** Plausibilidade, associação e benefício comprovado são conceitos diferentes.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 39
+    },
+    "tags": [
+      "colostroterapia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-12",
+    "modulo": "P6",
+    "bloco": "P6-b5",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Como a evidência da colostroterapia evolui (slide 40)",
+    "verso": "**Cochrane 2018**: estudos pequenos, incerteza. **Revisões recentes**: metanálises maiores favoráveis, com heterogeneidade. **AAP 2026**: potencial benefício e necessidade de seguimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 40
+    },
+    "tags": [
+      "colostroterapia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-01",
+    "modulo": "P7",
+    "bloco": "P7-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "A “regra número 1” da lactação (slide 42)",
+    "verso": "**Não há amamentação, se não houver a pessoa que amamenta.** Para manejar, é preciso primeiro **proteger** (slide 43).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        42,
+        43
+      ]
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-02",
+    "modulo": "P7",
+    "bloco": "P7-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "O que ameaça a lactação? (slide 43)",
+    "verso": "**Separação mãe–bebê**; **não saber quanto tempo** o bebê vai demorar para ir ao seio; **fragilidade psíquica** que reflete na produção láctea.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 43
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-03",
+    "modulo": "P7",
+    "bloco": "P7-b4",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Aconselhamento em lactação (slide 44)",
+    "verso": "**Não é somente orientar a frequentar o BLH de 3/3 h**; não se reduz a orientações rasas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 44
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-04",
+    "modulo": "P7",
+    "bloco": "P7-b1",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Ordenha precoce e frequente (slide 46)",
+    "verso": "Apoio à expressão **nas primeiras 6–8 horas** após o parto; frequência **tipicamente a cada 3–4 horas**, com individualização.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 46
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-05",
+    "modulo": "P7",
+    "bloco": "P7-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Uma prescrição de ordenhas sem condições de realizá-las (slide 46)",
+    "verso": "**Não é assistência efetiva.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 46
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-06",
+    "modulo": "P7",
+    "bloco": "P7-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os três apoios à produção de leite (slide 47)",
+    "verso": "**Infraestrutura** (local, privacidade, insumos, bomba); **acessibilidade** (transporte, permanência junto ao bebê, outros filhos); **aconselhamento** (escuta, objetivos maternos, orientações consistentes, reavaliação).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 47
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-07",
+    "modulo": "P7",
+    "bloco": "P7-b2",
+    "tipo": "lista",
+    "prioridade": "C",
+    "frente": "Os cinco indicadores do suporte à lactação (slide 49)",
+    "verso": "**Tempo até a 1ª ordenha**; **frequência diária de ordenhas**; **volume produzido por dia**; **% de LPM na dieta** (D7/D14/D28); **situação alimentar na alta**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 49
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-08",
+    "modulo": "P7",
+    "bloco": "P7-b2",
+    "tipo": "cuidado",
+    "prioridade": "C",
+    "frente": "D7, D14 e D28 (slide 49)",
+    "verso": "**Marcos úteis de avaliação, não obrigação definida pela AAP.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 49
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-09",
+    "modulo": "P7",
+    "bloco": "P7-b3",
+    "tipo": "conceito",
+    "prioridade": "C",
+    "frente": "Idade gestacional × prontidão para o peito (slide 50)",
+    "verso": "A idade gestacional **informa a maturidade provável**; **a avaliação mostra a prontidão**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 50
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-10",
+    "modulo": "P7",
+    "bloco": "P7-b3",
+    "tipo": "lista",
+    "prioridade": "C",
+    "frente": "Prontidão para o peito (slide 50)",
+    "verso": "Estabilidade cardiorrespiratória; sinais de fome e alerta; **coordenação de sucção, deglutição e respiração**; pele a pele e amamentação; avaliação multidisciplinar e objetivos da família.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 50
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-11",
+    "modulo": "P7",
+    "bloco": "P7-b5",
+    "tipo": "cuidado",
+    "prioridade": "C",
+    "frente": "FICare: de onde vêm os “estudos mostram”? (slide 53)",
+    "verso": "O slide afirma melhora do ganho ponderal, menos estresse parental e mais aleitamento na alta, mas **não cita a fonte** desses estudos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 53
+    },
+    "tags": [
+      "FICare"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-12",
+    "modulo": "P7",
+    "bloco": "P7-b5",
+    "tipo": "lista",
+    "prioridade": "C",
+    "frente": "O cuidado depois da alta (slide 55)",
+    "verso": "**Nutrição** (plano individualizado; fortificação e micronutrientes), **crescimento** (seguimento antropométrico; reavaliar metas), **lactação** (apoio; rede e atenção primária). A alta é transição, não término.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 55
+    },
+    "tags": [
+      "alta"
+    ],
+    "ambiguidade": null
+  }
+]

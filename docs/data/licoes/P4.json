@@ -1,7 +1,10 @@
 {
   "id": "P4",
   "titulo": "As metas: energia, proteína e volume",
-  "preteste": [],
+  "preteste": [
+    "Q-P4-01",
+    "Q-P4-04"
+  ],
   "blocos": [
     {
       "id": "P4-b1",

@@ -1,7 +1,10 @@
 {
   "id": "P2",
   "titulo": "Nutrição é urgência: avaliar, planejar, monitorar",
-  "preteste": [],
+  "preteste": [
+    "Q-P2-01",
+    "Q-P2-02"
+  ],
   "blocos": [
     {
       "id": "P2-b1",

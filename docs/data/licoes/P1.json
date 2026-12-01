@@ -1,7 +1,10 @@
 {
   "id": "P1",
   "titulo": "Quem é o prematuro: idade gestacional e peso ao nascer",
-  "preteste": [],
+  "preteste": [
+    "Q-P1-03",
+    "Q-P1-06"
+  ],
   "blocos": [
     {
       "id": "P1-b1",

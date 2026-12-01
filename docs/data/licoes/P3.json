@@ -1,7 +1,10 @@
 {
   "id": "P3",
   "titulo": "Transição das vias e progressão enteral",
-  "preteste": [],
+  "preteste": [
+    "Q-P3-01",
+    "Q-P3-03"
+  ],
   "blocos": [
     {
       "id": "P3-b1",

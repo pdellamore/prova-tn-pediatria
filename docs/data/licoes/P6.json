@@ -1,7 +1,10 @@
 {
   "id": "P6",
   "titulo": "Leite humano, fortificação e colostroterapia",
-  "preteste": [],
+  "preteste": [
+    "Q-P6-01",
+    "Q-P6-08"
+  ],
   "blocos": [
     {
       "id": "P6-b1",

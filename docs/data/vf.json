@@ -1,0 +1,737 @@
+[
+  {
+    "id": "V-P-001",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "afirmacao": "Prematuridade é o nascimento antes de 37 semanas completas.",
+    "verdadeiro": true,
+    "explicacao": "É a definição do slide 9.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-002",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "afirmacao": "Segundo a tabela do slide 9, a prematuridade extrema corresponde a 28 a 31 semanas + 6 dias.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A prematuridade extrema é **menos de 28 semanas**; 28 a 31+6 é muito prematuro (slide 9).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "V-P-003",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "afirmacao": "Segundo a tabela do slide 9, a faixa tardio vai de 34 a 36 semanas + 6 dias.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 9). O rodapé diz que a categorização moderado/tardio é “apresentada separadamente”, sem explicar; os limites a usar são os da tabela.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "V-P-004",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "afirmacao": "O slide 5 traz aproximadamente 12% de partos precoces para o mundo e 1 em 10 para o Brasil.",
+    "verdadeiro": false,
+    "explicacao": "Falso: é o contrário. **~1 em 10** é o mundo; **aproximadamente 12%** é o Brasil (slide 5).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-005",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "afirmacao": "Em 2020, estima-se que quase 1 milhão de recém-nascidos morreram por complicações do parto prematuro, um a cada 40 segundos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 7).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 7
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-006",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "afirmacao": "Segundo o slide 7, a prematuridade responde por cerca de uma em cada dez mortes neonatais.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz **mais de uma em cada três** mortes neonatais (slide 7). “1 em 10” é a proporção de nascimentos antes de 37 semanas (slide 5).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 7
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-007",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "prioridade": "E",
+    "afirmacao": "Extremo baixo peso ao nascer é menos de 1.500 g.",
+    "verdadeiro": false,
+    "explicacao": "Falso. **Menos de 1.500 g** é muito baixo peso; extremo baixo peso é **menos de 1.000 g** (slide 10).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-008",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "prioridade": "E",
+    "afirmacao": "Idade gestacional e peso ao nascer descrevem a mesma dimensão do risco.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide 10 diz que descrevem **dimensões diferentes** do risco.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-009",
+    "modulo": "P1",
+    "bloco": "P1-b4",
+    "prioridade": "E",
+    "afirmacao": "O prematuro tem reservas energéticas e minerais aumentadas.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide 11 diz **reservas reduzidas**, com elevadas necessidades de nutrientes em relação ao peso.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 11
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-010",
+    "modulo": "P2",
+    "bloco": "P2-b1",
+    "prioridade": "I",
+    "afirmacao": "Os três passos do cuidado nutricional contínuo são avaliar, prescrever e administrar.",
+    "verdadeiro": false,
+    "explicacao": "Falso. São **avaliar, planejar e monitorar** (slide 14). “Prescrever” e “administrar” aparecem na frase “prescrever ≠ administrar”.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 14
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-011",
+    "modulo": "P2",
+    "bloco": "P2-b2",
+    "prioridade": "I",
+    "afirmacao": "Segundo o slide 15, a enfermagem faz a avaliação, a prescrição dietética, as metas e o monitoramento.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Isso é o papel do **nutricionista**; a enfermagem faz administração, observação da tolerância e registros (slide 15).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 15
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-012",
+    "modulo": "P2",
+    "bloco": "P2-b2",
+    "prioridade": "I",
+    "afirmacao": "Segundo o slide 15, a fonoaudiologia cuida das competências orais e da transição para alimentação segura.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 15).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 15
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-013",
+    "modulo": "P3",
+    "bloco": "P3-b1",
+    "prioridade": "E",
+    "afirmacao": "Durante a transição das vias, soma-se o que cada via oferece de nutrientes.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 17): na etapa parenteral + enteral, somam-se os nutrientes ofertados por ambas as vias.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 17
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-014",
+    "modulo": "P3",
+    "bloco": "P3-b1",
+    "prioridade": "E",
+    "afirmacao": "O slide 17 traz o critério numérico para suspender a nutrição parenteral.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide não dá critério numérico; dá a regra: a redução de uma via exige atenção ao aporte da outra (**lacuna do material**).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 17
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-015",
+    "modulo": "P3",
+    "bloco": "P3-b2",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide 18, a OMS recomenda oferecer alimentação tão cedo quanto possível a partir do primeiro dia de vida.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 18). Em bebês instáveis, o início depende de julgamento clínico individualizado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 18
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-016",
+    "modulo": "P3",
+    "bloco": "P3-b3",
+    "prioridade": "E",
+    "afirmacao": "Na ordem de escolha do slide 19, a fórmula para prematuro vem antes do leite de doadora.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A ordem é: **leite da própria mãe, leite de doadora pasteurizado, fórmula para prematuro** (slide 19).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 19
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-017",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "prioridade": "E",
+    "afirmacao": "Alimentação trófica é feita com pequenos volumes enterais e não é o objetivo final da terapia nutricional.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 20).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-018",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "prioridade": "E",
+    "afirmacao": "O slide 20 diz quantos mL/kg/dia definem a dieta trófica e por quantos dias ela deve durar.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide não dá volume nem duração (**lacuna do material**); só avisa que manter dieta mínima por muitos dias sem indicação pode perpetuar déficits.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-019",
+    "modulo": "P3",
+    "bloco": "P3-b5",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide 21, a sonda é uma barreira à futura amamentação.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que a sonda é uma estratégia de alimentação, **não uma barreira** à futura amamentação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 21
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-020",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "prioridade": "E",
+    "afirmacao": "A meta de proteína da nutrição enteral em crescimento é de 3,5 a 4,0 g/kg/dia.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-021",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "prioridade": "E",
+    "afirmacao": "A meta de energia da nutrição enteral em crescimento é de 150 a 180 kcal/kg/dia.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A energia é **115–140 kcal/kg/dia**; **150–180** é o volume de referência, em mL/kg/dia (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-022",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "prioridade": "E",
+    "afirmacao": "As metas do slide 28 podem ser extrapoladas automaticamente à fase aguda e à nutrição parenteral.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide manda **não extrapolar automaticamente** à fase aguda/NP.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-023",
+    "modulo": "P4",
+    "bloco": "P4-b2",
+    "prioridade": "E",
+    "afirmacao": "O slide 29 conclui que existe uma prescrição única adequada a todos os prematuros.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Conclui o contrário: **não existe uma única prescrição adequada a todos**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 29
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-024",
+    "modulo": "P4",
+    "bloco": "P4-b3",
+    "prioridade": "E",
+    "afirmacao": "No caso do slide 30, o volume enteral a monitorar é o realmente administrado nas últimas 24 horas.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 30).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 30
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-025",
+    "modulo": "P5",
+    "bloco": "P5-b2",
+    "prioridade": "E",
+    "afirmacao": "As curvas de Fenton 2025 são a 3ª geração e têm curvas específicas por sexo para peso, comprimento e perímetro cefálico.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 25).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 25
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-026",
+    "modulo": "P5",
+    "bloco": "P5-b2",
+    "prioridade": "E",
+    "afirmacao": "O gráfico de Fenton 2025 serve como meta clínica individual de crescimento.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide 25 manda **não confundir** gráfico de referência com meta clínica individual.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 25
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-027",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "prioridade": "E",
+    "afirmacao": "Na classificação ao nascer do slide 26, PIG é abaixo do P10.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 26): PIG < P10; AIG P10–P90; GIG > P90.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-028",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "prioridade": "E",
+    "afirmacao": "Na classificação ao nascer do slide 26, AIG é acima do P90.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Acima do P90 é **GIG**; AIG é de P10 a P90 (slide 26).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-029",
+    "modulo": "P5",
+    "bloco": "P5-b1",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide 24, a confiabilidade do dado antecede a interpretação da curva.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 24).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 24
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-030",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "prioridade": "E",
+    "afirmacao": "A mudança de escore-Z deve ser interpretada junto das condições clínicas e do estado hídrico.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 26).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-031",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide 26, uma fotografia antropométrica substitui a trajetória de crescimento.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que a fotografia **não substitui** a trajetória.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-032",
+    "modulo": "P5",
+    "bloco": "P5-b4",
+    "prioridade": "E",
+    "afirmacao": "Para o peso, o slide 27 manda acompanhar o crescimento craniano.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O crescimento craniano é o do **perímetro cefálico**; para o peso, o slide fala em velocidade e evolução do escore-Z (slide 27).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 27
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-033",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "prioridade": "E",
+    "afirmacao": "Nenhum produto formulado reproduz integralmente a matriz biológica do leite humano.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 34).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 34
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-034",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "prioridade": "E",
+    "afirmacao": "O slide 35 estabelece que o leite da própria mãe causa menor risco de enterocolite necrosante.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide fala em **associação**, e manda não transformar associação observacional em causalidade comprovada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 35
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-035",
+    "modulo": "P6",
+    "bloco": "P6-b2",
+    "prioridade": "E",
+    "afirmacao": "O leite de doadora passa por triagem e pasteurização, e alguns componentes são reduzidos pelo processamento.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 36).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 36
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-036",
+    "modulo": "P6",
+    "bloco": "P6-b2",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide 36, o leite da própria mãe e o leite doado são biologicamente equivalentes.",
+    "verdadeiro": false,
+    "explicacao": "Falso. São “recursos complementares, mas **não biologicamente equivalentes**”.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 36
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-037",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "prioridade": "E",
+    "afirmacao": "Em bebês de muito baixo peso, o leite humano não fortificado pode não suprir todos os nutrientes.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 37).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 37
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-038",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "prioridade": "E",
+    "afirmacao": "Fortificar o leite humano significa desvalorizar o leite da própria mãe.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que fortificar **não significa** desvalorizar o leite da própria mãe (slide 37).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 37
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-039",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide 38, a AAP 2026 não vê evidência suficiente para preferência universal de fortificante humano sobre bovino com proteína hidrolisada.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 38).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 38
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-040",
+    "modulo": "P6",
+    "bloco": "P6-b4",
+    "prioridade": "E",
+    "afirmacao": "A colostroterapia supre a necessidade de nutrientes do prematuro.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Ela **não substitui** a alimentação enteral **nem supre** a necessidade de nutrientes (slide 39).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 39
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-041",
+    "modulo": "P6",
+    "bloco": "P6-b5",
+    "prioridade": "I",
+    "afirmacao": "Segundo o slide 40, a Cochrane 2018 traz estudos grandes com resultados claramente favoráveis.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A Cochrane 2018 traz **estudos pequenos e incerteza** nos principais desfechos; as metanálises maiores e favoráveis são das revisões recentes (slide 40).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 40
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-042",
+    "modulo": "P6",
+    "bloco": "P6-b5",
+    "prioridade": "I",
+    "afirmacao": "Segundo o slide 40, a AAP 2026 reconhece potencial benefício da colostroterapia e a necessidade de seguimento da evidência.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 40).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 40
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-043",
+    "modulo": "P7",
+    "bloco": "P7-b4",
+    "prioridade": "I",
+    "afirmacao": "A “regra número 1” do slide 42 é que não há amamentação se não houver a pessoa que amamenta.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 42).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 42
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-044",
+    "modulo": "P7",
+    "bloco": "P7-b4",
+    "prioridade": "I",
+    "afirmacao": "O slide 44 define aconselhamento em lactação como orientar a frequentar o BLH de 3/3 h.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que o aconselhamento **não é somente** isso, e não se reduz a orientações rasas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 44
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-045",
+    "modulo": "P7",
+    "bloco": "P7-b1",
+    "prioridade": "I",
+    "afirmacao": "O apoio técnico à expressão de leite começa nas primeiras 6 a 8 horas após o parto.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 46).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 46
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-046",
+    "modulo": "P7",
+    "bloco": "P7-b2",
+    "prioridade": "C",
+    "afirmacao": "D7, D14 e D28 são prazos obrigatórios definidos pela AAP.",
+    "verdadeiro": false,
+    "explicacao": "Falso. São marcos úteis de avaliação, **não obrigação definida pela AAP** (slide 49).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 49
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-047",
+    "modulo": "P7",
+    "bloco": "P7-b3",
+    "prioridade": "C",
+    "afirmacao": "Segundo o slide 50, a idade gestacional define a prontidão para o peito.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A idade gestacional **informa a maturidade provável**; a avaliação é que mostra a prontidão.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 50
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-048",
+    "modulo": "P7",
+    "bloco": "P7-b5",
+    "prioridade": "C",
+    "afirmacao": "O slide 53 afirma benefícios do FICare com a expressão “estudos mostram”, sem citar a fonte desses estudos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro: os benefícios afirmados são melhora do ganho ponderal, redução de estresse parental e maiores taxas de aleitamento na alta, sem referência (slide 53).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 53
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-049",
+    "modulo": "P7",
+    "bloco": "P7-b5",
+    "prioridade": "C",
+    "afirmacao": "Segundo o slide 55, a alta hospitalar é transição, não término do cuidado nutricional.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 55).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 55
+    },
+    "ambiguidade": null
+  }
+]

@@ -1,7 +1,10 @@
 {
   "id": "P7",
   "titulo": "Proteger a lactação, da sonda ao peito e à alta",
-  "preteste": [],
+  "preteste": [
+    "Q-P7-01",
+    "Q-P7-04"
+  ],
   "blocos": [
     {
       "id": "P7-b4",

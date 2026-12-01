@@ -1,0 +1,477 @@
+[
+  {
+    "id": "N-P-001",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "explicacao": "**13,4 milhões** (slide 5). “Quase 1 milhão” são as mortes em 2020 (slide 7); 12% é o Brasil; 1 em 10 é a proporção mundial.",
+    "pergunta": "Estimativa mundial de **nascimentos prematuros em 2020**",
+    "resposta": "13,4 milhões",
+    "distratores": [
+      "Quase 1 milhão",
+      "Aproximadamente 12%",
+      "~ 1 em 10"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-002",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "explicacao": "**Aproximadamente 12%** (slide 5). “~1 em 10” é o mundo.",
+    "pergunta": "Proporção de **partos precoces no Brasil**",
+    "resposta": "Aproximadamente 12%",
+    "distratores": [
+      "~ 1 em 10",
+      "Mais de 1 em 3",
+      "13,4 milhões"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-003",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "explicacao": "**~1 em 10** (slide 5). “Mais de 1 em 3” é a fração das mortes neonatais atribuída à prematuridade (slide 7).",
+    "pergunta": "Proporção dos nascimentos **no mundo** que ocorrem antes de 37 semanas",
+    "resposta": "~ 1 em 10",
+    "distratores": [
+      "Aproximadamente 12%",
+      "Mais de 1 em 3",
+      "Quase 1 milhão"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-004",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "explicacao": "**Mais de uma em cada três** (slide 7).",
+    "pergunta": "Fração das **mortes neonatais** que a prematuridade responde",
+    "resposta": "Mais de 1 em 3",
+    "distratores": [
+      "~ 1 em 10",
+      "Aproximadamente 12%",
+      "Quase 1 milhão"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 7
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-005",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "explicacao": "**Quase 1 milhão**, um a cada 40 segundos (slide 7). Os 13,4 milhões são os nascimentos prematuros (slide 5).",
+    "pergunta": "Recém-nascidos que morreram por **complicações do parto prematuro em 2020**",
+    "resposta": "Quase 1 milhão",
+    "distratores": [
+      "13,4 milhões",
+      "Mais de 1 em 3",
+      "Aproximadamente 12%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 7
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-006",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "explicacao": "**Menos de 28 semanas**; as outras três linhas são muito prematuro, moderado e tardio (slide 9).",
+    "pergunta": "Idade gestacional da **prematuridade extrema**",
+    "resposta": "Menos de 28 semanas",
+    "distratores": [
+      "28 a 31 semanas + 6 dias",
+      "32 a 33 semanas + 6 dias",
+      "34 a 36 semanas + 6 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "N-P-007",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "explicacao": "**28 a 31 semanas + 6 dias** (slide 9).",
+    "pergunta": "Idade gestacional de **muito prematuro**",
+    "resposta": "28 a 31 semanas + 6 dias",
+    "distratores": [
+      "Menos de 28 semanas",
+      "32 a 33 semanas + 6 dias",
+      "34 a 36 semanas + 6 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "N-P-008",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "explicacao": "**32 a 33 semanas + 6 dias** (slide 9). O rodapé diz que a categorização moderado/tardio é apresentada separadamente; use os limites da tabela.",
+    "pergunta": "Idade gestacional de **moderado**",
+    "resposta": "32 a 33 semanas + 6 dias",
+    "distratores": [
+      "Menos de 28 semanas",
+      "28 a 31 semanas + 6 dias",
+      "34 a 36 semanas + 6 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "N-P-009",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "explicacao": "**34 a 36 semanas + 6 dias** (slide 9).",
+    "pergunta": "Idade gestacional de **tardio**",
+    "resposta": "34 a 36 semanas + 6 dias",
+    "distratores": [
+      "Menos de 28 semanas",
+      "28 a 31 semanas + 6 dias",
+      "32 a 33 semanas + 6 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "N-P-010",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "explicacao": "**37 semanas completas** (slide 9). 28, 32 e 34 são o início de faixas dentro da prematuridade.",
+    "pergunta": "A prematuridade é o nascimento antes de quantas **semanas completas**?",
+    "resposta": "37 semanas",
+    "distratores": [
+      "28 semanas",
+      "32 semanas",
+      "34 semanas"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-011",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "prioridade": "E",
+    "explicacao": "**Menos de 2.500 g** (slide 10). 1.500 g é muito baixo peso e 1.000 g, extremo baixo peso; 28 semanas é corte de idade gestacional.",
+    "pergunta": "Peso ao nascer de **baixo peso**",
+    "resposta": "Menos de 2.500 g",
+    "distratores": [
+      "Menos de 1.500 g",
+      "Menos de 1.000 g",
+      "Menos de 28 semanas"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-012",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "prioridade": "E",
+    "explicacao": "**Menos de 1.500 g** (slide 10).",
+    "pergunta": "Peso ao nascer de **muito baixo peso**",
+    "resposta": "Menos de 1.500 g",
+    "distratores": [
+      "Menos de 2.500 g",
+      "Menos de 1.000 g",
+      "Menos de 28 semanas"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-013",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "prioridade": "E",
+    "explicacao": "**Menos de 1.000 g** (slide 10).",
+    "pergunta": "Peso ao nascer de **extremo baixo peso**",
+    "resposta": "Menos de 1.000 g",
+    "distratores": [
+      "Menos de 2.500 g",
+      "Menos de 1.500 g",
+      "Menos de 28 semanas"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-014",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "prioridade": "E",
+    "explicacao": "**18–30 mL/kg/dia** (slide 20). 40–100 é o volume para considerar a fortificação (slide 38); 150–180 é o volume de referência da meta; 115–140 é a energia, em kcal/kg/dia (slide 28).",
+    "pergunta": "**Avanço habitual** do volume enteral em bebês estáveis (ESPGHAN), em mL/kg/dia",
+    "resposta": "18–30",
+    "distratores": [
+      "40–100",
+      "150–180",
+      "115–140"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        20,
+        28,
+        38
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-015",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "prioridade": "E",
+    "explicacao": "**115–140 kcal/kg/dia** (slide 28). 150–180 é o volume (mL/kg/dia); 3,5–4,0 é a proteína (g/kg/dia).",
+    "pergunta": "**Meta de energia** da nutrição enteral em crescimento, em kcal/kg/dia",
+    "resposta": "115–140",
+    "distratores": [
+      "150–180",
+      "3,5–4,0",
+      "18–30"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-016",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "prioridade": "E",
+    "explicacao": "**3,5–4,0 g/kg/dia** (slide 28).",
+    "pergunta": "**Meta de proteína** da nutrição enteral em crescimento, em g/kg/dia",
+    "resposta": "3,5–4,0",
+    "distratores": [
+      "115–140",
+      "150–180",
+      "40–100"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-017",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "prioridade": "E",
+    "explicacao": "**150–180 mL/kg/dia**, referência geral com individualização (slide 28).",
+    "pergunta": "**Volume de referência** da nutrição enteral em crescimento, em mL/kg/dia",
+    "resposta": "150–180",
+    "distratores": [
+      "18–30",
+      "40–100",
+      "115–140"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-018",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "prioridade": "E",
+    "explicacao": "**Aproximadamente 40 a 100 mL/kg/dia**, adaptando ao protocolo institucional (slide 38).",
+    "pergunta": "Volume enteral em que a ESPGHAN sugere **considerar o início da fortificação**, em mL/kg/dia",
+    "resposta": "Aproximadamente 40–100",
+    "distratores": [
+      "18–30",
+      "150–180",
+      "115–140"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 38
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-019",
+    "modulo": "P5",
+    "bloco": "P5-b2",
+    "prioridade": "E",
+    "explicacao": "**Fenton 2025** (slides 25 e 58). 2018 é a Cochrane (slide 40); 2021 é Koletzko; 2023 é a ESPGHAN.",
+    "pergunta": "Ano das curvas de **Fenton** da 3ª geração citadas na aula",
+    "resposta": "2025",
+    "distratores": [
+      "2018",
+      "2021",
+      "2023"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        25,
+        58
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-020",
+    "modulo": "P6",
+    "bloco": "P6-b5",
+    "prioridade": "I",
+    "explicacao": "**Cochrane 2018** (slide 40). 2026 é a AAP.",
+    "pergunta": "Ano da **Cochrane** no slide da evolução da evidência da colostroterapia",
+    "resposta": "2018",
+    "distratores": [
+      "2023",
+      "2025",
+      "2026"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 40
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-021",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "prioridade": "E",
+    "explicacao": "**AAP 2026** (slide 38). 2022 é a OMS; 2023 é a ESPGHAN.",
+    "pergunta": "Ano do documento da **AAP** sobre leite humano e fortificantes citado na aula",
+    "resposta": "2026",
+    "distratores": [
+      "2018",
+      "2022",
+      "2023"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 38
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-022",
+    "modulo": "P7",
+    "bloco": "P7-b1",
+    "prioridade": "I",
+    "explicacao": "**Primeiras 6 a 8 horas** (slide 46). “A cada 3–4 horas” é a frequência típica; D7 é marco de avaliação (slide 49); 24 horas aparece no slide 30, sobre o volume administrado.",
+    "pergunta": "**Apoio técnico à expressão de leite** após o parto: em quanto tempo?",
+    "resposta": "Primeiras 6–8 horas",
+    "distratores": [
+      "A cada 3–4 horas",
+      "Primeiras 24 horas",
+      "No D7"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        30,
+        46,
+        49
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-023",
+    "modulo": "P7",
+    "bloco": "P7-b1",
+    "prioridade": "I",
+    "explicacao": "**Tipicamente a cada 3–4 horas** (slide 46). 6–8 horas é o prazo para o início; 24 horas (slide 30) e D7/D14/D28 (slide 49) aparecem em outros slides, sem relação com a frequência.",
+    "pergunta": "**Frequência típica** da expressão de leite, com individualização",
+    "resposta": "A cada 3–4 horas",
+    "distratores": [
+      "Primeiras 6–8 horas",
+      "A cada 24 horas",
+      "D7, D14 e D28"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        30,
+        46,
+        49
+      ]
+    },
+    "ambiguidade": null
+  }
+]

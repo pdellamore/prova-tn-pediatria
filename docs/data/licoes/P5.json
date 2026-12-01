@@ -1,7 +1,10 @@
 {
   "id": "P5",
   "titulo": "Avaliação e leitura das curvas (Fenton 2025)",
-  "preteste": [],
+  "preteste": [
+    "Q-P5-01",
+    "Q-P5-03"
+  ],
   "blocos": [
     {
       "id": "P5-b1",
