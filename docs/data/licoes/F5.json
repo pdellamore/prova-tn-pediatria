@@ -89,7 +89,6 @@
           50
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Qual é a faixa de carboidratos que o slide dá em % do VET?",
         "alternativas": [
@@ -245,7 +244,6 @@
           58
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Em crianças e adolescentes de 2 a 18 anos, qual faixa de IMC o slide associa à indicação de suplemento nutricional oral?",
         "alternativas": [

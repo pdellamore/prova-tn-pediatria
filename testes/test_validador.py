@@ -137,6 +137,24 @@ conferir("marca por página excusa a página listada, com aviso", e == [] and te
 e, _ = rodar([cartao(fonte_ok(pagina=[3, 4]), confirmado_em_imagem=[4])], paginas={1: PAGINA_TEXTO, 2: "", 3: "Outro assunto totalmente distinto: mitocôndria, ribossomo.", 4: "Imagem com título curto sobre nada."})
 conferir("marca por página não excusa a outra página com texto sem o termo", tem(e, "p. 3"))
 
+# guardas da marca: página fora da fonte, marca sem efeito e tipo inválido
+e, _ = rodar([cartao(fonte_ok(pagina=[1, 2]), confirmado_em_imagem=[3])])
+conferir("erro: a marca cita página que não está em fonte.pagina", tem(e, "não está em fonte.pagina") and tem(e, "p. 3"))
+e, _ = rodar([cartao(fonte_ok(pagina=1), confirmado_em_imagem=[2])])
+conferir("erro: marca de lista cita página fora da fonte de página única", tem(e, "não está em fonte.pagina"))
+e, a = rodar([cartao(fonte_ok(pagina=[1, 3]), confirmado_em_imagem=True)])
+conferir("aviso: true em lista multipágina sem página quase vazia é marca sem efeito", tem(a, "sem efeito") and tem(a, "lista de páginas"))
+e, a = rodar([cartao(fonte_ok(pagina=[1, 2]), confirmado_em_imagem=True)])
+conferir("sem aviso de marca sem efeito quando há página quase vazia", not tem(a, "sem efeito"))
+e, a = rodar([cartao(fonte_ok(pagina=1), confirmado_em_imagem=True)])
+conferir("sem aviso de marca sem efeito em página única", not tem(a, "sem efeito"))
+for rotulo, valor in (("lista aninhada", [[1]]), ("string", "sim"), ("número", 1), ("lista com texto", ["1"]), ("lista com bool", [True])):
+    try:
+        e, _ = rodar([cartao(fonte_ok(pagina=[1, 3]), confirmado_em_imagem=valor)])
+        conferir(f"tipo inválido ({rotulo}) dá erro claro, sem quebrar", tem(e, "confirmado_em_imagem"))
+    except Exception as exc:
+        conferir(f"tipo inválido ({rotulo}) dá erro claro, sem quebrar", False)
+
 # ── fonte.pagina como lista (até três páginas) ──
 PAG4 = {1: PAGINA_TEXTO, 2: "Segunda página com texto qualquer sobre mitocôndria.",
         3: "Terceira página com texto qualquer sobre ribossomo.", 4: "Quarta página sobre lisossomo e núcleo."}

@@ -288,7 +288,6 @@
           41
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Qual método o slide indica como o mais recomendado para avaliar a composição corporal?",
         "alternativas": [
@@ -388,7 +387,10 @@
           47
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        46,
+        47
+      ],
       "checagem": {
         "pergunta": "Qual meta de percentil o slide dá como objetivo do IMC/I em maiores de 2 anos?",
         "alternativas": [

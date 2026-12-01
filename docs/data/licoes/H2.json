@@ -28,7 +28,6 @@
           16
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "A partir de que idade o slide recomenda o rastreio por ultrassonografia e transaminases?",
         "alternativas": [
@@ -142,7 +141,10 @@
           20
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        19,
+        20
+      ],
       "checagem": {
         "pergunta": "Qual foi a diferença ajustada na esteatose hepática entre a dieta baixa em açúcar e a dieta habitual?",
         "alternativas": [
@@ -204,7 +206,6 @@
           21
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Qual tempo mínimo de atividade física estruturada o slide cita no manejo da MASLD?",
         "alternativas": [

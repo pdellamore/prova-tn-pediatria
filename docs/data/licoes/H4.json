@@ -28,7 +28,6 @@
           36
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Segundo a p. 36, quando o peso atual pode ser usado?",
         "alternativas": [
@@ -137,7 +136,6 @@
           40
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Qual é a proporção de TCM e TCL da fórmula que o slide recomenda na colestase?",
         "alternativas": [
@@ -204,7 +202,6 @@
           42
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Qual dose de vitamina E o slide traz para a colestase?",
         "alternativas": [
@@ -344,7 +341,9 @@
           46
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        46
+      ],
       "checagem": {
         "pergunta": "Qual é o gatilho do slide para passar de um degrau das vias de alimentação ao seguinte?",
         "alternativas": [

@@ -168,7 +168,6 @@
           30
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Qual destes é uma das cinco frentes da equipe multidisciplinar no slide?",
         "alternativas": [
@@ -233,7 +232,9 @@
           32
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        31
+      ],
       "checagem": {
         "pergunta": "O que fazem os corretores, segundo o slide?",
         "alternativas": [

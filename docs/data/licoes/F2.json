@@ -69,7 +69,9 @@
           13
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        13
+      ],
       "checagem": {
         "pergunta": "Em qual grupo da tabela do Ministério da Saúde aparece a desidratação hiponatrêmica?",
         "alternativas": [
@@ -112,7 +114,9 @@
           16
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        15
+      ],
       "checagem": {
         "pergunta": "Segundo o slide, qual é a função do CFTR nas vias respiratórias?",
         "alternativas": [
@@ -197,7 +201,10 @@
           18
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        17,
+        18
+      ],
       "checagem": {
         "pergunta": "Qual foi a causa de óbito mais frequente no Registro Brasileiro de 2024, segundo o slide?",
         "alternativas": [
@@ -237,7 +244,9 @@
           20
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        20
+      ],
       "checagem": {
         "pergunta": "Em que fração dos casos o íleo meconial é a primeira manifestação da doença, segundo o slide?",
         "alternativas": [
@@ -319,7 +328,11 @@
           22
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        15,
+        20,
+        22
+      ],
       "checagem": {
         "pergunta": "Qual é o papel do CFTR nas glândulas sudoríparas, segundo o slide?",
         "alternativas": [

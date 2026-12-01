@@ -28,7 +28,9 @@
           51
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        51
+      ],
       "checagem": {
         "pergunta": "Na coorte da Santa Casa (p. 50), que proporção dos transplantes foi por atresia de via biliar?",
         "alternativas": [

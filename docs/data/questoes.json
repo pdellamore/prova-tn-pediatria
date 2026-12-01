@@ -3317,7 +3317,9 @@
       "confirmado_em_imagem": true
     },
     "ambiguidade": null,
-    "confirmado_em_imagem": true
+    "confirmado_em_imagem": [
+      10
+    ]
   },
   {
     "id": "Q-F2-01",
@@ -3517,7 +3519,9 @@
       "confirmado_em_imagem": true
     },
     "ambiguidade": null,
-    "confirmado_em_imagem": true
+    "confirmado_em_imagem": [
+      13
+    ]
   },
   {
     "id": "Q-F3-01",
@@ -4042,7 +4046,10 @@
       "confirmado_em_imagem": true
     },
     "ambiguidade": "fc-imc-wfl",
-    "confirmado_em_imagem": true
+    "confirmado_em_imagem": [
+      46,
+      47
+    ]
   },
   {
     "id": "Q-F5-01",

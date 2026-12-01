@@ -93,7 +93,9 @@
           5
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        5
+      ],
       "checagem": {
         "pergunta": "No desenho do slide, com pai e mãe portadores do gene, que proporção dos filhos é portadora, sem ter a doença?",
         "alternativas": [
@@ -178,7 +180,9 @@
           7
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        7
+      ],
       "checagem": {
         "pergunta": "Segundo o slide, qual classe de mutação é a mais comum?",
         "alternativas": [
@@ -219,7 +223,9 @@
           9
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        9
+      ],
       "checagem": {
         "pergunta": "Que proporção o slide dá para os estados da região Sul?",
         "alternativas": [
@@ -257,7 +263,10 @@
           11
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        10,
+        11
+      ],
       "checagem": {
         "pergunta": "Que anotação o slide faz sobre a sobrevida no gráfico de 1989 a 2023?",
         "alternativas": [

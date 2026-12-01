@@ -29,7 +29,9 @@
           8
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        8
+      ],
       "checagem": {
         "pergunta": "No gráfico das causas de transplante hepático (p. 8), qual é a causa mais comum?",
         "alternativas": [
@@ -88,7 +90,6 @@
           5
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Segundo a p. 4, qual destas doenças está entre as colestáticas?",
         "alternativas": [
@@ -132,7 +133,9 @@
           13
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        12
+      ],
       "checagem": {
         "pergunta": "Na fibrose cística, que proporção dos pacientes desenvolve doença hepática, segundo a p. 12?",
         "alternativas": [
@@ -176,7 +179,10 @@
           11
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        10,
+        11
+      ],
       "checagem": {
         "pergunta": "Em que faixa de idade o slide situa a portoenterostomia de Kasai?",
         "alternativas": [

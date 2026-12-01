@@ -161,7 +161,6 @@
         ],
         "confirmado_em_imagem": true
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Qual dos itens aparece no exame físico do slide da aula de PC?",
         "alternativas": [
@@ -288,7 +287,10 @@
         ],
         "confirmado_em_imagem": true
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        35,
+        36
+      ],
       "checagem": {
         "pergunta": "Pelas tabelas de Day do slide, como se classifica o peso por idade entre os percentis 10 e 90?",
         "alternativas": [

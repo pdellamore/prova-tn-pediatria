@@ -47,7 +47,6 @@
           24
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Na p. 24, em qual caixa aparece a interrupção da alimentação para procedimentos?",
         "alternativas": [
@@ -156,7 +155,9 @@
           27
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        27
+      ],
       "checagem": {
         "pergunta": "Pela tabela da p. 27, o que indica baixa estatura-para-idade com escore Z < −3?",
         "alternativas": [
@@ -202,7 +203,6 @@
           30
         ]
       },
-      "confirmado_em_imagem": true,
       "checagem": {
         "pergunta": "Qual achado o slide atribui à ASG em comparação com as curvas de crescimento?",
         "alternativas": [
@@ -373,7 +373,10 @@
           33
         ]
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        32,
+        33
+      ],
       "checagem": {
         "pergunta": "Qual é a sobrevida livre de transplante, aos 12 meses, para ascite grau 3 na p. 33?",
         "alternativas": [

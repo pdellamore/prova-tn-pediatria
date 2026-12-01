@@ -131,8 +131,26 @@ def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado=Fal
     # A marca excusa a página que depende da imagem, nunca as páginas com texto da mesma lista.
     # `true`: com uma página só, é ela; com lista, só as quase vazias.
     # Lista de páginas (ex.: [7]): exatamente essas, qualquer que seja o tamanho do texto.
-    marcadas = set(confirmado) if isinstance(confirmado, list) else None
+    if isinstance(confirmado, list):
+        if any(not isinstance(m, int) or isinstance(m, bool) for m in confirmado):
+            erro(f"{rotulo}: confirmado_em_imagem como lista deve conter só números de página (veio {confirmado!r})")
+            return
+        fora = [m for m in confirmado if m not in lista]
+        if fora:
+            erro(f"{rotulo}: confirmado_em_imagem cita a p. {fora[0]}, que não está em fonte.pagina {lista!r}")
+            return
+        marcadas = set(confirmado)
+    elif confirmado is None or isinstance(confirmado, bool):
+        marcadas = None
+    else:
+        erro(f"{rotulo}: confirmado_em_imagem deve ser true ou uma lista de páginas (veio {confirmado!r})")
+        return
     unica = len(lista) == 1
+    if confirmado is True and not unica and all(len(paginas[arquivo][q].strip()) >= 15 for q in lista):
+        aviso(
+            f"{rotulo}: confirmado_em_imagem sem efeito em {arquivo} pp. {', '.join(map(str, lista))}: "
+            "nenhuma é página quase vazia, então a marca true não excusa nada; use a lista de páginas de imagem ou tire a marca"
+        )
     exigem_termo = []
     for p in lista:
         conteudo = paginas[arquivo][p].strip()

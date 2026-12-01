@@ -121,7 +121,9 @@
         ],
         "confirmado_em_imagem": true
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        48
+      ],
       "checagem": {
         "pergunta": "Na tabela “Posicionamento” do slide, qual é a estomia pós-pilórica?",
         "alternativas": [
@@ -161,7 +163,9 @@
         ],
         "confirmado_em_imagem": true
       },
-      "confirmado_em_imagem": true,
+      "confirmado_em_imagem": [
+        49
+      ],
       "checagem": {
         "pergunta": "Qual via o slide descreve como a sonda implantada cirurgicamente ou por via endoscópica, com orifício diretamente no intestino delgado (jejuno)?",
         "alternativas": [
