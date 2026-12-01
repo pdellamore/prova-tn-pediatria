@@ -119,6 +119,30 @@ conferir("página de imagem confirmada gera aviso", tem(a, "imagem"))
 e, _ = rodar([cartao(fonte_ok(pagina=3), confirmado_em_imagem=True)])
 conferir("confirmado_em_imagem não perdoa página com texto sem o termo", tem(e, "nenhum termo"))
 
+# ── fonte.pagina como lista (até três páginas) ──
+PAG4 = {1: PAGINA_TEXTO, 2: "Segunda página com texto qualquer sobre mitocôndria.",
+        3: "Terceira página com texto qualquer sobre ribossomo.", 4: "Quarta página sobre lisossomo e núcleo."}
+e, _ = rodar([cartao(fonte_ok(pagina=[3, 2, 1]))], paginas=PAG4)
+conferir("lista de três páginas válida passa", e == [])
+e, _ = rodar([cartao(fonte_ok(pagina=[1, 2, 3, 4]))], paginas=PAG4)
+conferir("erro: lista de quatro páginas", tem(e, "máximo é 3"))
+e, _ = rodar([cartao(fonte_ok(pagina=[1, 99]))], paginas=PAG4)
+conferir("erro: lista com página inexistente", tem(e, "99"))
+e, _ = rodar([cartao(fonte_ok(pagina=[2, 3]))], paginas=PAG4)
+conferir("erro: termo em nenhuma página da lista", tem(e, "nenhum termo"))
+e, _ = rodar([cartao(fonte_ok(pagina=[3, 1]))], paginas=PAG4)
+conferir("termo em só uma das páginas da lista basta", e == [])
+e, _ = rodar([cartao(fonte_ok(pagina=[]))], paginas=PAG4)
+conferir("erro: lista vazia", tem(e, "fonte ausente"))
+e, _ = rodar([cartao(fonte_ok(pagina=[1, 1]))], paginas=PAG4)
+conferir("erro: página repetida na lista", tem(e, "repete"))
+e, _ = rodar([cartao(fonte_ok(pagina=[1, "2"]))], paginas=PAG4)
+conferir("erro: item da lista que não é inteiro", tem(e, "inteiro"))
+e, _ = rodar([cartao(fonte_ok(pagina=[1, 2]))])
+conferir("erro: lista com página de imagem sem confirmação", tem(e, "confirmado_em_imagem"))
+e, a = rodar([cartao(fonte_ok(pagina=[1, 2]), confirmado_em_imagem=True)])
+conferir("lista com imagem confirmada passa, com aviso", e == [] and tem(a, "imagem"))
+
 print()
 if falhas:
     print(f"{len(falhas)} falha(s)")

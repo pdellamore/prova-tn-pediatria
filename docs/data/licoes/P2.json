@@ -20,7 +20,10 @@
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Prematuro",
-        "pagina": 14
+        "pagina": [
+          13,
+          14
+        ]
       },
       "checagem": {
         "pergunta": "No ciclo contínuo da aula, qual passo compara o que foi prescrito com o que foi administrado e ajusta?",

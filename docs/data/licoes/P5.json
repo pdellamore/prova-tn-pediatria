@@ -19,7 +19,10 @@
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Prematuro",
-        "pagina": 24
+        "pagina": [
+          23,
+          24
+        ]
       },
       "checagem": {
         "pergunta": "Qual frase fecha o slide das três medidas?",

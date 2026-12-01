@@ -150,7 +150,11 @@
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Prematuro",
-        "pagina": 20
+        "pagina": [
+          20,
+          28,
+          38
+        ]
       },
       "checagem": {
         "pergunta": "Qual é o avanço habitual de volume que a ESPGHAN propõe, em bebês estáveis, na progressão da dieta?",

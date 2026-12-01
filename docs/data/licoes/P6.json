@@ -19,7 +19,10 @@
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Prematuro",
-        "pagina": 35
+        "pagina": [
+          34,
+          35
+        ]
       },
       "checagem": {
         "pergunta": "Como a aula manda interpretar a associação entre o LPM e o menor risco de enterocolite necrosante?",
@@ -119,7 +122,10 @@
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Prematuro",
-        "pagina": 38
+        "pagina": [
+          37,
+          38
+        ]
       },
       "checagem": {
         "pergunta": "Com que volume enteral a ESPGHAN sugere considerar o início da fortificação?",

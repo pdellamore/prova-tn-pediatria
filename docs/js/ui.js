@@ -17,13 +17,21 @@ export function selo(p) {
   return `<span class="selo selo-${esc(p)}" title="${nome}" aria-label="Prioridade: ${nome}">${esc(p)}</span>`;
 }
 
+/** "42", "42 e 43" ou "42, 43 e 47": a página (ou lista de até três) escrita em português. */
+function paginasTxt(p) {
+  const l = [].concat(p);
+  return l.length < 2 ? String(l[0]) : `${l.slice(0, -1).join(", ")} e ${l[l.length - 1]}`;
+}
+
 export function fonteTxt(f) {
   if (!f) return "";
   // A página é sempre a do PDF (capa = 1), não o número impresso no slide.
+  // `pagina` é um inteiro ou uma lista (no máximo três) de páginas vizinhas.
+  const varias = Array.isArray(f.pagina) && f.pagina.length > 1;
   if (f.tipo === "exercicio") return `${f.arquivo} · exercício`;
-  if (f.tipo === "artigo") return `${f.arquivo} · artigo p. ${f.pagina}`;
-  if (f.tipo === "slide") return `${f.arquivo} · slide ${f.pagina}`;
-  return `${f.arquivo} · p. ${f.pagina}`;
+  if (f.tipo === "artigo") return `${f.arquivo} · artigo ${varias ? "pp." : "p."} ${paginasTxt(f.pagina)}`;
+  if (f.tipo === "slide") return `${f.arquivo} · ${varias ? "slides" : "slide"} ${paginasTxt(f.pagina)}`;
+  return `${f.arquivo} · ${varias ? "pp." : "p."} ${paginasTxt(f.pagina)}`;
 }
 
 export function caixaFonte(f) {

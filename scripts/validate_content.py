@@ -93,8 +93,14 @@ def termos(texto: str) -> set[str]:
     return saida
 
 
+MAX_PAGINAS_POR_FONTE = 3
+
+
 def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado: bool = False) -> None:
-    """`confirmado`: o item declarou `confirmado_em_imagem` (alguém abriu o PDF e viu)."""
+    """`confirmado`: o item declarou `confirmado_em_imagem` (alguém abriu o PDF e viu).
+
+    `fonte.pagina` é um inteiro ou uma lista de até três inteiros distintos. Com lista,
+    toda página tem de existir e o termo do item tem de aparecer em pelo menos uma."""
     if not isinstance(fonte, dict) or not fonte.get("arquivo") or not fonte.get("pagina"):
         erro(f"{rotulo}: fonte ausente ou incompleta")
         return
@@ -105,23 +111,46 @@ def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado: bo
     if arquivo not in paginas:
         erro(f"{rotulo}: fonte aponta para '{arquivo}', que não existe em material-texto/")
         return
-    if not isinstance(pagina, int) or isinstance(pagina, bool) or pagina not in paginas[arquivo]:
-        erro(f"{rotulo}: {arquivo} tem {len(paginas[arquivo])} páginas e a fonte cita a página {pagina!r}")
+    lista = pagina if isinstance(pagina, list) else [pagina]
+    if isinstance(pagina, list):
+        if len(lista) > MAX_PAGINAS_POR_FONTE:
+            erro(f"{rotulo}: fonte lista {len(lista)} páginas; o máximo é {MAX_PAGINAS_POR_FONTE} (divida o item)")
+            return
+        if len(set(map(repr, lista))) != len(lista):
+            erro(f"{rotulo}: fonte repete página na lista {lista!r}")
+            return
+    if any(not isinstance(p, int) or isinstance(p, bool) for p in lista):
+        erro(f"{rotulo}: fonte.pagina deve ser inteiro ou lista de inteiros (veio {pagina!r})")
         return
-    conteudo = paginas[arquivo][pagina].strip()
-    if len(conteudo) < 15:
-        if confirmado:
-            aviso(f"{rotulo}: {arquivo} p. {pagina} é página de imagem, confirmada à mão (confirmado_em_imagem)")
-        else:
-            erro(
-                f"{rotulo}: {arquivo} p. {pagina} é página de imagem (sem texto extraído); "
-                "abra o PDF e, se o item confere, marque 'confirmado_em_imagem': true"
-            )
+    inexistentes = [p for p in lista if p not in paginas[arquivo]]
+    if inexistentes:
+        erro(f"{rotulo}: {arquivo} tem {len(paginas[arquivo])} páginas e a fonte cita a página {inexistentes[0]!r}")
         return
-    da_pagina = termos(conteudo)
     do_item = termos(texto_do_item)
-    if not (da_pagina & do_item):
-        erro(f"{rotulo}: nenhum termo em comum com {arquivo} p. {pagina} — a página citada provavelmente está errada")
+    com_texto = []
+    imagem_confirmada = False
+    for p in lista:
+        conteudo = paginas[arquivo][p].strip()
+        if len(conteudo) < 15:
+            if confirmado:
+                aviso(f"{rotulo}: {arquivo} p. {p} é página de imagem, confirmada à mão (confirmado_em_imagem)")
+                imagem_confirmada = True
+            else:
+                erro(
+                    f"{rotulo}: {arquivo} p. {p} é página de imagem (sem texto extraído); "
+                    "abra o PDF e, se o item confere, marque 'confirmado_em_imagem': true"
+                )
+                return
+        else:
+            com_texto.append(conteudo)
+    if imagem_confirmada and not com_texto:
+        return
+    if any(termos(c) & do_item for c in com_texto):
+        return
+    if imagem_confirmada:
+        return
+    onde = f"p. {lista[0]}" if len(lista) == 1 else f"pp. {', '.join(map(str, lista))}"
+    erro(f"{rotulo}: nenhum termo em comum com {arquivo} {onde} — a página citada provavelmente está errada")
 
 
 def vazio(v) -> bool:

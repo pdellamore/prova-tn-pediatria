@@ -19,7 +19,11 @@
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Prematuro",
-        "pagina": 5
+        "pagina": [
+          5,
+          6,
+          7
+        ]
       },
       "checagem": {
         "pergunta": "Segundo a aula, qual é a proporção aproximada de partos precoces no Brasil?",

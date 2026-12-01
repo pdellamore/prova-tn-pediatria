@@ -11,16 +11,18 @@
         "“Regra número 1”: não há amamentação se não houver a pessoa que amamenta (slide 42).",
         "Para manejar, é preciso primeiro **proteger** (slide 43).",
         "O que ameaça a lactação, no slide 43: **separação mãe–bebê**; não saber quanto tempo o bebê vai demorar para ir ao seio; fragilidade psíquica que reflete na produção láctea.",
-        "Aconselhamento em lactação **não é somente orientar a frequentar o BLH de 3/3 h**; não se reduz a orientações rasas (slide 44).",
-        "A produção depende também do apoio (slide 47): **infraestrutura** (local de ordenha, privacidade, insumos, bomba); **acessibilidade** (transporte, permanência junto ao bebê, cuidados com outros filhos); **aconselhamento** (escuta, objetivos maternos, orientações consistentes, reavaliação).",
-        "Frase do slide 47: lactação é fisiologia e também é organização da assistência."
+        "Aconselhamento em lactação **não é somente orientar a frequentar o BLH de 3/3 h**; não se reduz a orientações rasas (slide 44)."
       ],
       "apoio": null,
       "ambiguidade": null,
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Prematuro",
-        "pagina": 43
+        "pagina": [
+          42,
+          43,
+          44
+        ]
       },
       "checagem": {
         "pergunta": "Qual é a “regra número 1” do slide sobre lactação?",
@@ -41,7 +43,7 @@
     },
     {
       "id": "P7-b1",
-      "titulo": "Ordenha precoce e frequente",
+      "titulo": "Ordenha precoce e frequente, e as condições para realizá-la",
       "prioridade": "I",
       "pontos": [
         "Apoio técnico à expressão de leite nas **primeiras 6 a 8 horas** após o parto (slide 46).",
@@ -49,6 +51,8 @@
         "Bomba elétrica dupla eficiente e confortável, quando possível (slide 46).",
         "Treino de técnicas, armazenamento e transporte do leite (slide 46).",
         "Avaliação longitudinal do volume produzido e das dificuldades (slide 46).",
+        "A produção depende também do apoio (slide 47): **infraestrutura** (local de ordenha, privacidade, insumos, bomba); **acessibilidade** (transporte, permanência junto ao bebê, cuidados com outros filhos); **aconselhamento** (escuta, objetivos maternos, orientações consistentes, reavaliação).",
+        "Frase do slide 47: lactação é fisiologia e também é organização da assistência.",
         "Frase do slide: uma prescrição de ordenhas sem condições de realizá-las não é assistência efetiva (slide 46)."
       ],
       "apoio": null,
@@ -56,7 +60,10 @@
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Prematuro",
-        "pagina": 46
+        "pagina": [
+          46,
+          47
+        ]
       },
       "checagem": {
         "pergunta": "Quando o slide manda dar apoio técnico à primeira expressão de leite?",
@@ -149,7 +156,10 @@
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Prematuro",
-        "pagina": 50
+        "pagina": [
+          50,
+          51
+        ]
       },
       "checagem": {
         "pergunta": "O que o slide diz sobre a idade gestacional na decisão de levar o bebê ao peito?",
@@ -183,7 +193,11 @@
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Prematuro",
-        "pagina": 52
+        "pagina": [
+          52,
+          53,
+          55
+        ]
       },
       "checagem": {
         "pergunta": "O que o slide diz sobre a alta hospitalar do prematuro?",
@@ -204,8 +218,8 @@
     }
   ],
   "feynman": [
-    "A “regra número 1” da lactação e o que ameaça a produção de leite (separação, incerteza, fragilidade psíquica), com os três apoios: infraestrutura, acessibilidade e aconselhamento.",
-    "Os componentes da ordenha precoce e frequente: 6 a 8 horas, a cada 3 a 4 horas, bomba elétrica dupla, treino, armazenamento e transporte.",
+    "A “regra número 1” da lactação e o que ameaça a produção de leite (separação, incerteza, fragilidade psíquica).",
+    "Os componentes da ordenha precoce e frequente (6 a 8 horas, a cada 3 a 4 horas, bomba elétrica dupla, treino, armazenamento e transporte) e os três apoios: infraestrutura, acessibilidade e aconselhamento.",
     "Os indicadores de suporte à lactação e a ressalva sobre D7, D14 e D28.",
     "Os sinais de prontidão para o peito e por que a idade gestacional só informa a maturidade provável.",
     "O papel da família (FICare), a ressalva sobre os “estudos” do slide 53 e o que continua após a alta."
