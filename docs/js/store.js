@@ -49,7 +49,7 @@ export function estadoNovo() {
     missoes: {},
     chefoes: {},
     feynman: {},
-    prefs: { som: false, pomodoro: [25, 5], diaManual: null, cortarC: false, ultimoExport: 0 },
+    prefs: { som: false, pomodoro: [25, 5], etapaManual: null, cortarC: false, ultimoExport: 0 },
   };
 }
 
@@ -58,6 +58,9 @@ function migrar(bruto) {
   if (!bruto || typeof bruto !== "object") return base;
   const e = { ...base, ...bruto };
   e.prefs = { ...base.prefs, ...(bruto.prefs || {}) };
+  // diaManual guardava uma data; foi trocado por etapaManual, que guarda um id de etapa.
+  delete e.prefs.diaManual;
+  if (typeof e.prefs.etapaManual !== "string") e.prefs.etapaManual = null;
   for (const campo of ["licoes", "cards", "questoes", "vf", "missoes", "chefoes", "feynman", "tempoPorDia"]) {
     if (!e[campo] || typeof e[campo] !== "object" || Array.isArray(e[campo])) e[campo] = {};
   }

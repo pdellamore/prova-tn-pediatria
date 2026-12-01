@@ -52,3 +52,25 @@ test("trilhaPorId devolve a primeira trilha para id desconhecido", () => {
   assert.equal(cfg.trilhaPorId("neuro").id, "neuro");
   assert.equal(cfg.trilhaPorId("inexistente").id, "prematuro");
 });
+
+// Sem armazenamento (aba privada, dados bloqueados): os módulos envolvem o acesso em try/catch.
+test("sem armazenamento, dataDaProva devolve null em vez de lançar", () => {
+  const original = globalThis.localStorage;
+  globalThis.localStorage = { ...original, getItem: () => { throw new Error("bloqueado"); } };
+  try {
+    assert.equal(cfg.dataDaProva(), null);
+    assert.equal(cfg.temData(), false);
+  } finally {
+    globalThis.localStorage = original;
+  }
+});
+
+test("sem armazenamento, definirDataDaProva devolve false em vez de lançar", () => {
+  const original = globalThis.localStorage;
+  globalThis.localStorage = { ...original, setItem: () => { throw new Error("cheio"); } };
+  try {
+    assert.equal(cfg.definirDataDaProva("2027-03-15"), false);
+  } finally {
+    globalThis.localStorage = original;
+  }
+});

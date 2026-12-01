@@ -614,10 +614,6 @@ main {
 .pri-C {
   fill: var(--complementar);
 }
-.no.atras .no-circ {
-  stroke-dasharray: 4 3;
-  stroke: var(--essencial);
-}
 .no-txt {
   font-family: var(--serif);
   font-size: 13px;

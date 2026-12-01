@@ -1,20 +1,43 @@
-/* Tela Hoje: o dia do cronograma e as missões daquele dia. */
+/* Tela Hoje: a etapa sugerida (ou a escolhida) e as missões dela, com ou sem data de prova. */
 
 import { ler, mudar } from "../store.js";
-import { diaISO, diasParaProva, rotuloData } from "../clock.js";
+import { diaISO, diasParaProva } from "../clock.js";
 import { streak } from "../xp.js";
 import { contagemHoje } from "../srs.js";
-import { cardsDoModulo } from "../content.js";
+import { cardsDoModulo, etapaAtual, etapaPorId } from "../content.js";
 import { esc, rico, selo, ICONE, anunciar } from "../ui.js";
-import { TRILHA_PADRAO } from "../config.js";
+import { TRILHA_PADRAO, temData } from "../config.js";
 
-export function diaDoCronograma(c, escolhido) {
-  const hoje = diaISO();
-  const idx = c.cronograma.findIndex((d) => d.data === (escolhido || hoje));
-  if (idx >= 0) return idx;
-  // antes do primeiro dia → primeiro; depois do último → último
-  if (hoje < c.cronograma[0].data) return 0;
-  return c.cronograma.length - 1;
+/** A etapa a mostrar: a que a estudante escolheu à mão, se o id ainda existir
+    (o conteúdo pode ter sido editado); senão a sugerida. Nunca devolve undefined,
+    nem com o estado vazio (aba anônima grava e devolve vazio na leitura seguinte). */
+export function etapaEscolhida(c, estado) {
+  const manual = estado?.prefs?.etapaManual;
+  return (manual && etapaPorId(c, manual)) || etapaAtual(c, estado);
+}
+
+/** Quantas etapas ainda têm lição pendente. */
+function etapasRestantes(c, estado) {
+  const licoes = estado?.licoes || {};
+  return c.etapas.filter((e) => (e.modulos || []).some((m) => !licoes[m]?.concluida)).length;
+}
+
+/** Só aritmética do que a estudante informou: etapas que faltam e dias que faltam.
+    Sem data devolve null. Com a prova hoje ou já passada não divide por nada. */
+export function ritmoSugerido(c, estado) {
+  const dias = diasParaProva();
+  if (dias === null) return null;
+  const etapas = etapasRestantes(c, estado);
+  let texto;
+  if (etapas === 0) texto = "Todas as lições já estão feitas.";
+  else if (dias < 0) texto = "A data da prova que você informou já passou.";
+  else if (dias === 0) texto = `A prova é hoje; ${etapas === 1 ? "falta 1 etapa" : `faltam ${etapas} etapas`}.`;
+  else {
+    const passo = Math.max(1, Math.round(dias / etapas));
+    const eta = etapas === 1 ? "falta 1 etapa" : `faltam ${etapas} etapas`;
+    texto = `${eta[0].toUpperCase()}${eta.slice(1)} em ${dias} ${dias === 1 ? "dia" : "dias"}: uma a cada ${passo} ${passo === 1 ? "dia" : "dias"}.`;
+  }
+  return { etapas, dias, texto };
 }
 
 /** Quanto de uma missão já foi feito. Devolve {feito, alvo}. */
@@ -54,37 +77,50 @@ export function progressoMissao(c, m, e = ler()) {
 
 export async function desenhar(raiz, { c, args }) {
   const e = ler();
-  const idx = diaDoCronograma(c, e.prefs.diaManual);
-  const dia = c.cronograma[idx];
-  const hojeReal = diaISO();
+  const etapa = etapaEscolhida(c, e);
+  const idx = c.etapas.indexOf(etapa);
   const liberados = c.modulos.filter((m) => m.disponivel).map((m) => m.id);
   const cont = contagemHoje(cardsDoModulo(c, liberados));
   const dias = streak();
+  const ritmo = ritmoSugerido(c, e);
+  const tudoFeito = etapasRestantes(c, e) === 0;
+  const modulosFeitos = c.modulos.filter((m) => e.licoes[m.id]?.concluida).length;
 
-  const faltam = diasParaProva(hojeReal);
-  const missoes = (dia.missoes || []).map((m) => ({ ...m, ...progressoMissao(c, m, e) }));
+  const missoes = (etapa.missoes || []).map((m) => ({ ...m, ...progressoMissao(c, m, e) }));
   const feitas = missoes.filter((m) => m.feito >= m.alvo).length;
 
-  raiz.dataset.trilha = dia.trilha || TRILHA_PADRAO;
+  const quartoMedidor = temData()
+    ? (() => {
+        const f = diasParaProva();
+        return `<div class="medidor"><div class="rot">Falta</div><div class="val">${f < 0 ? "—" : f}</div><div class="obs">${f < 0 ? "a prova já passou" : f === 0 ? "é hoje" : f === 1 ? "dia para a prova" : "dias para a prova"}</div></div>`;
+      })()
+    : `<div class="medidor"><div class="rot">Módulos</div><div class="val">${modulosFeitos}<span style="font-size:1rem;color:var(--tinta-fraca)">/${c.modulos.length}</span></div><div class="obs">concluídos</div></div>`;
+
+  raiz.dataset.trilha = etapa.trilha || TRILHA_PADRAO;
   raiz.innerHTML = `
     <section aria-labelledby="t-hoje">
-      <p class="olho">${esc(dia.rotulo)}${dia.data === hojeReal ? " · hoje" : ""}</p>
-      <h1 id="t-hoje">${esc(dia.titulo)}</h1>
-      <p style="color:var(--tinta-fraca)">${rico(dia.foco)}</p>
+      <p class="olho">Etapa ${idx + 1} de ${c.etapas.length}</p>
+      <h1 id="t-hoje">${esc(etapa.titulo)}</h1>
+      <p style="color:var(--tinta-fraca)">${rico(etapa.foco)}</p>
+      ${ritmo ? `<p class="fonte" style="margin:.25rem 0 0">${esc(ritmo.texto)}</p>` : ""}
 
       <div class="medidores" style="margin:1rem 0">
-        <div class="medidor"><div class="rot">Missões</div><div class="val">${feitas}<span style="font-size:1rem;color:var(--tinta-fraca)">/${missoes.length}</span></div><div class="obs">do dia</div></div>
+        <div class="medidor"><div class="rot">Missões</div><div class="val">${feitas}<span style="font-size:1rem;color:var(--tinta-fraca)">/${missoes.length}</span></div><div class="obs">da etapa</div></div>
         <div class="medidor"><div class="rot">Vencem hoje</div><div class="val">${cont.vencidos}</div><div class="obs">${cont.novos} novos</div></div>
         <div class="medidor"><div class="rot">Sequência</div><div class="val">${dias}</div><div class="obs">${dias === 1 ? "dia" : "dias"} seguidos</div></div>
-        <div class="medidor"><div class="rot">Falta</div><div class="val">${faltam < 0 ? "—" : faltam}</div><div class="obs">${faltam < 0 ? "a prova já passou" : faltam === 0 ? "é hoje" : faltam === 1 ? "dia para a prova" : "dias para a prova"}</div></div>
+        ${quartoMedidor}
       </div>
 
-      ${dia.atrasada ? `<div class="aviso-local">${rico(dia.atrasada)}</div>` : ""}
+      ${
+        tudoFeito
+          ? `<div class="aviso-local">Você terminou todas as lições. Siga para os <a href="#/chefao">chefões</a> e para o <a href="#/erros">caderno de erros</a>.</div>`
+          : ""
+      }
       ${lembreteDeBackup(e)}
 
       <div class="cartao">
         <div class="linha-entre" style="margin-bottom:.4rem">
-          <h2 style="margin:0">Missões do dia</h2>
+          <h2 style="margin:0">Missões da etapa</h2>
           <span class="fonte">${feitas} de ${missoes.length}</span>
         </div>
         <ul class="missoes">
@@ -92,15 +128,15 @@ export async function desenhar(raiz, { c, args }) {
         </ul>
       </div>
 
-      <div class="secao-titulo"><h2>Outro dia</h2></div>
-      <div class="flex-chips" role="group" aria-label="Escolher o dia do cronograma">
-        ${c.cronograma
+      <div class="secao-titulo"><h2>Outra etapa</h2></div>
+      <div class="flex-chips" role="group" aria-label="Escolher a etapa">
+        ${c.etapas
           .map(
-            (d, i) =>
-              `<button class="btn btn-pequeno${i === idx ? " btn-forte" : ""}" data-dia="${esc(d.data)}" type="button">${esc(d.curto)}</button>`,
+            (et, i) =>
+              `<button class="btn btn-pequeno${i === idx ? " btn-forte" : ""}" data-etapa="${esc(et.id)}" type="button">${esc(et.titulo)}</button>`,
           )
           .join("")}
-        ${e.prefs.diaManual ? `<button class="btn btn-pequeno" data-dia="auto" type="button">Voltar para hoje</button>` : ""}
+        ${e.prefs.etapaManual ? `<button class="btn btn-pequeno" data-etapa="auto" type="button">Voltar à sugerida</button>` : ""}
       </div>
 
       <div class="secao-titulo"><h2>Se faltar tempo</h2></div>
@@ -115,11 +151,11 @@ export async function desenhar(raiz, { c, args }) {
       <p class="rodape">Todo o conteúdo vem dos slides da disciplina. <a href="#/config">Exportar ou importar progresso</a></p>
     </section>`;
 
-  for (const b of raiz.querySelectorAll("[data-dia]")) {
+  for (const b of raiz.querySelectorAll("[data-etapa]")) {
     b.addEventListener("click", () => {
-      const v = b.dataset.dia;
+      const v = b.dataset.etapa;
       mudar((st) => {
-        st.prefs.diaManual = v === "auto" ? null : v;
+        st.prefs.etapaManual = v === "auto" ? null : v;
       });
       location.hash = "#/hoje";
       desenhar(raiz, { c, args });
@@ -136,9 +172,6 @@ export async function desenhar(raiz, { c, args }) {
   });
 }
 
-/* A data da prova é o eixo de tudo (cronograma e repetição espaçada). Enquanto
-   ela for a do padrão, a tela pede para conferir — errar a data desalinha a
-   semana inteira sem dar nenhum sinal. */
 /** Depois que já há trabalho feito, lembra de guardar um arquivo — uma vez por dia. */
 function lembreteDeBackup(e) {
   const ultimo = Number(e.prefs && e.prefs.ultimoExport) || 0;

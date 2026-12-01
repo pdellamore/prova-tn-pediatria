@@ -2,7 +2,6 @@
    Nada é bloqueado de verdade: o nó mostra o que ficou para trás. */
 
 import { ler } from "../store.js";
-import { diaISO } from "../clock.js";
 import { esc, selo } from "../ui.js";
 import { TRILHAS, TRILHA_PADRAO, trilhaPorId } from "../config.js";
 
@@ -35,8 +34,8 @@ export function situacao(c, mod, e = ler()) {
   if (!mod.disponivel) return "futuro";
   if (l?.concluida) return "dominado";
   if (l?.blocosVistos?.length) return "andamento";
-  const atrasado = (c.cronograma.find((d) => (d.modulos || []).includes(mod.id))?.data || "") < diaISO();
-  return atrasado ? "atras" : "novo";
+  // Sem dia de calendário não existe atraso: o que não foi feito ainda é só "novo".
+  return "novo";
 }
 
 function trilhaSVG(c, trilhaId, mods, amp) {
@@ -53,13 +52,11 @@ function trilhaSVG(c, trilhaId, mods, amp) {
       const extra =
         st === "futuro"
           ? m.chega
-          : st === "atras"
-            ? "ficou para trás"
-            : st === "dominado"
-              ? "concluída"
-              : st === "andamento"
-                ? "em andamento"
-                : `${m.duracao_min} min`;
+          : st === "dominado"
+            ? "concluída"
+            : st === "andamento"
+              ? "em andamento"
+              : `${m.duracao_min} min`;
       return `<g class="no ${st}" role="listitem">
         <a href="${m.disponivel ? `#/licao/${esc(m.id)}` : "#/hoje"}" aria-label="${esc(m.id)} ${esc(m.titulo)} — ${esc(extra)}">
           <circle class="no-circ" cx="${p.x}" cy="${p.y}" r="${RAIO}"></circle>
@@ -94,7 +91,7 @@ export async function desenhar(raiz, { c }) {
     raiz.dataset.trilha = TRILHA_PADRAO;
     raiz.innerHTML = `
       <h1>Trilhas</h1>
-      <p style="color:var(--tinta-fraca)">${selo("E")} essencial · ${selo("I")} importante · ${selo("C")} complementar. Você pode pular: o que ficou para trás aparece com a borda tracejada.</p>
+      <p style="color:var(--tinta-fraca)">${selo("E")} essencial · ${selo("I")} importante · ${selo("C")} complementar. Você pode seguir a ordem que quiser: todos os módulos estão abertos.</p>
       ${porTrilha.map(([id, mods]) => trilhaSVG(c, id, mods, amp)).join("")}
       <div class="cartao">
         <div class="linha-entre"><h2 style="margin:0">Chefões</h2><span class="fonte">simulados cronometrados</span></div>
