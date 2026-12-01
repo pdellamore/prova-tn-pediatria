@@ -147,15 +147,15 @@
         ]
       },
       "checagem": {
-        "pergunta": "Quais itens o slide da dieta cetogênica lista como acompanhamento?",
+        "pergunta": "Qual destes itens o slide da dieta cetogênica lista no acompanhamento?",
         "alternativas": [
-          "Apenas o número de crises por semana.",
-          "Crescimento, ingestão, tolerância GI, perfil lipídico e saúde óssea/renal.",
-          "Só a glicemia capilar e o peso.",
-          "Somente o perfil lipídico, a cada consulta."
+          "Bioimpedância.",
+          "Perfil lipídico.",
+          "Videofluoroscopia.",
+          "Perímetro cefálico."
         ],
         "correta": 1,
-        "justificativa": "O slide lista crescimento, ingestão, tolerância GI, perfil lipídico e saúde óssea/renal. O slide seguinte, do monitoramento geral, acrescenta que uma medida isolada não define a resposta nutricional.",
+        "justificativa": "O acompanhamento da dieta cetogênica no slide é crescimento, ingestão, tolerância GI, perfil lipídico e saúde óssea/renal. Bioimpedância, videofluoroscopia e perímetro cefálico aparecem em outros slides da aula, não nesse quadro.",
         "fonte": {
           "tipo": "slide",
           "arquivo": "TNP_Neuropediatria",

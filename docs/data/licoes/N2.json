@@ -152,11 +152,8 @@
         "**Atáxica**: incoordenação estática e cinética, com tremores e marcha irregular; falta de equilíbrio (p. 18).",
         "**Mista**: combinação entre as formas (p. 18)."
       ],
-      "cuidado": [
-        "O slide destaca a forma espástica com uma moldura e, logo abaixo dela, o número **88%**, sem legenda escrita. A posição sugere ligação com a espástica, mas o slide não diz a que o número se refere; não complete."
-      ],
       "apoio": null,
-      "ambiguidade": null,
+      "ambiguidade": "pc-espastica-88",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Paralisia_Cerebral",

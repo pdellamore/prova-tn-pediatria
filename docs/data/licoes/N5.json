@@ -248,10 +248,10 @@
         "O slide seguinte pergunta “Plano terapêutico?” e não traz a resposta (p. 65)."
       ],
       "cuidado": [
-        "“RDA × PA” não é nenhum dos métodos das pp. 39 a 42. Há outra conta que não fecha com o que o slide mostra: 1,03 kcal/mL × 1.800 mL dá cerca de 1.854 kcal, não 2.180. Para a prova, vale o número da professora; a conta fica aqui só como aviso."
+        "“RDA × PA” não é nenhum dos métodos das pp. 39 a 42; o ponto de atenção do caso, no módulo N4, trata disso. Para a prova, vale o número da professora."
       ],
       "apoio": null,
-      "ambiguidade": "pc-caso-clinico-conta",
+      "ambiguidade": "pc-caso-vct-densidade",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Paralisia_Cerebral",

@@ -354,5 +354,97 @@
       }
     ],
     "nota": "Lacuna: o slide não explica por que 1 g de sal aparece como 17 mEq e como 25 mmol. A calculadora usa cada fator na unidade em que a faixa foi escrita e não escolhe por você. Se cair na prova, siga a unidade que o enunciado citar."
+  },
+  {
+    "id": "pc-via-limiar-semanas",
+    "titulo": "Via enteral na PC: ≤ 8 semanas ou > 6 semanas para decidir sonda ou ostomia",
+    "resumo": "A tabela \"Posicionamento\" e o algoritmo de seleção da via de acesso, em slides consecutivos, usam cortes de tempo diferentes para a mesma decisão entre sonda e ostomia.",
+    "lados": [
+      "**Tabela \"Posicionamento\"**: sondas para tempo estimado de ≤ 8 semanas (oro/nasogástrica pré-pilórica; nasojejunal pós-pilórica) e estomias para > 8 semanas (gastrostomia pré-pilórica; jejunostomia pós-pilórica) (aula de PC p. 47, só em imagem).",
+      "**Algoritmo \"Seleção via acesso TNE\"**: a pergunta é \"NE > 6 semanas\"; sim leva à ostomia e não, à SNE (aula de PC p. 48)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 47,
+        "confirmado_em_imagem": true
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 48
+      }
+    ],
+    "nota": "Os slides não conciliam 6 e 8 semanas. Se cair na prova, siga o corte que o próprio enunciado citar."
+  },
+  {
+    "id": "pc-caso-vct-densidade",
+    "titulo": "Caso clínico de PC: o VCT de 2.180 kcal não bate com a densidade calórica e o volume",
+    "resumo": "O slide da dieta enteral do caso traz volume total, densidade calórica e VCT que não se reconciliam entre si. É da mesma família da entrada sobre a conta do caso clínico.",
+    "lados": [
+      "**O que o slide registra**: volume total de 1.800 mL (300 mL × 6), densidade calórica de 1,03 kcal/mL e VCT de 2.180 kcal/dia, \"perfazendo 97% da NET\" de 2.232 kcal/dia (aula de PC p. 64).",
+      "**A conta de um jeito**: 1,03 kcal/mL × 1.800 mL = cerca de 1.854 kcal/dia.",
+      "**A conta do outro**: 2.180 kcal ÷ 1.800 mL = cerca de 1,21 kcal/mL. E 2.180 ÷ 2.232 dá cerca de 97,7%, que o slide escreve como 97%."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 64
+      }
+    ],
+    "nota": "Para a prova, vale o número da professora (2.180 kcal/dia, 97% da NET); a conta fica aqui só como aviso. O material não diz qual dos dois valores, a densidade ou o VCT, está diferente do real."
+  },
+  {
+    "id": "pc-espastica-88",
+    "titulo": "Síndromes motoras da PC: o \"88%\" sob a forma espástica não tem legenda",
+    "resumo": "No slide das síndromes motoras, a caixa da forma espástica vem emoldurada e, logo abaixo, aparece o número 88%, sem frase que diga a que ele se refere.",
+    "lados": [
+      "**O que o slide mostra**: moldura vermelha em volta da forma espástica e o número \"88%\" logo abaixo dela, em destaque (aula de PC p. 18; o número só existe na imagem).",
+      "**O que o slide não diz**: de que é a porcentagem (de casos de PC, da amostra de um estudo ou outra coisa). A posição sugere ligação com a espástica, mas isso é leitura, não texto do slide."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 18,
+        "confirmado_em_imagem": true
+      }
+    ],
+    "nota": "Lacuna: o material não explica o 88%. Se cair na prova, siga o que o enunciado trouxer."
+  },
+  {
+    "id": "pc-fluxograma-20pct",
+    "titulo": "Desnutrição na PC: o acréscimo de 20% às necessidades aparece só no fluxograma",
+    "resumo": "O fluxograma de planejamento da terapia nutricional manda acrescentar 20% às necessidades energéticas na desnutrição; nenhum slide de texto cita esse acréscimo.",
+    "lados": [
+      "**Fluxograma (Figura 2)**: o ramo da desnutrição leva a \"acréscimo de 20% às necessidades energéticas\", e o da eutrofia, às fórmulas de 15, 14 ou 11 kcal/cm (aula de PC p. 61, só em imagem).",
+      "**Slides de energia**: dão DRI × 1,1, altura × 15/14/11 e, para PC grave com cadeira de rodas e/ou gastrostomia, 50 a 70% das necessidades das crianças saudáveis, sem citar acréscimo para desnutrição (aula de PC pp. 39, 41 e 42)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 61,
+        "confirmado_em_imagem": true
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 39
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 41
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 42
+      }
+    ],
+    "nota": "O material não diz de onde vem o 20% nem a que base ele se aplica. Se cair na prova, siga o que o enunciado citar."
   }
 ]

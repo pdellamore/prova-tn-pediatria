@@ -70,10 +70,7 @@
         "**Trato GI**: refluxo, constipação, vômitos, distensão, saciedade precoce e alterações de motilidade (p. 5).",
         "**Composição corporal**: baixa massa muscular, adiposidade elevada ou distribuição corporal atípica; o peso isolado pode enganar (p. 5)."
       ],
-      "apoio": {
-        "tipo": "mnemonico",
-        "texto": "Os quatro eixos, na ordem do slide: **I**ngestão, **N**ecessidades, **T**rato GI, **C**omposição corporal (INTC). Apoio de memória; a aula não usa essa sigla."
-      },
+      "apoio": null,
       "ambiguidade": null,
       "fonte": {
         "tipo": "slide",
@@ -181,15 +178,15 @@
         "pagina": 21
       },
       "checagem": {
-        "pergunta": "Qual destas frases é uma das cinco mensagens-chave do slide?",
+        "pergunta": "Qual é a terceira das cinco mensagens-chave do slide?",
         "alternativas": [
-          "Prefira sempre a via enteral quando houver disfagia.",
-          "Use o IMC como a medida principal do estado nutricional.",
-          "Reduza a oferta energética nas crianças de baixa mobilidade.",
-          "Avalie além do peso e do IMC."
+          "Avalie além do peso e do IMC.",
+          "Identifique precocemente o risco nutricional.",
+          "Priorize segurança e adequação da alimentação.",
+          "Individualize a terapia e reavalie as metas."
         ],
-        "correta": 3,
-        "justificativa": "A primeira mensagem-chave é avaliar além do peso e do IMC. As outras três frases não estão entre as cinco do slide.",
+        "correta": 2,
+        "justificativa": "A terceira mensagem é priorizar segurança e adequação da alimentação. A 01 é avaliar além do peso e do IMC; a 02, identificar precocemente o risco; a 04, individualizar a terapia e reavaliar as metas.",
         "fonte": {
           "tipo": "slide",
           "arquivo": "TNP_Neuropediatria",
