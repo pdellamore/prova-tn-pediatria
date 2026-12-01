@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pódio">
+  <rect width="512" height="512" rx="112" fill="#12171d"/>
+  <g>
+    <rect x="76"  y="300" width="112" height="136" rx="16" fill="#06707f"/>
+    <rect x="200" y="214" width="112" height="222" rx="16" fill="#3b45b8"/>
+    <rect x="324" y="258" width="112" height="178" rx="16" fill="#c0410d"/>
+  </g>
+  <circle cx="256" cy="130" r="46" fill="none" stroke="#f4f6f8" stroke-width="18"/>
+  <path d="M256 104v28l20 14" fill="none" stroke="#f4f6f8" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M238 66h36" stroke="#f4f6f8" stroke-width="18" stroke-linecap="round"/>
+</svg>
