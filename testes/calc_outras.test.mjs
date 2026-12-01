@@ -114,6 +114,11 @@ test("sal na FC: dose fora da faixa do material é sinalizada, e o teto de 4 mmo
   const s = sal.resolver({ faixa: "lactente", peso: 6, dose: 3 });
   assert.equal(s.naFaixa, false);
   assert.match(s.detalhe, /4 mmol/);
+  // o material admite até 4 em situações específicas: a redação não pode dizer só "fora da faixa"
+  const txt = s.passos.join(" ");
+  assert.match(txt, /acima de 1 a 2 mmol\/kg\/dia/);
+  assert.match(txt, /até 4 em clima quente, febre, diarreia ou ostomias/);
+  assert.doesNotMatch(txt, /fora da faixa do material/);
 });
 
 test("corte_fc com perfil instável devolve risco p10-25 e desnutrição < p10", () => {
@@ -134,6 +139,16 @@ test("corte_fc não elege um conjunto: os dois aparecem e o critério ESPEN/ESPG
   assert.equal(s.escolhido, undefined);
   assert.ok(s.passos.some((p) => /ESPEN/.test(p) && /percentil 5/.test(p)));
   assert.match(s.detalhe, /diverg/i);
+  // a tela renderiza os passos, não os conjuntos: os dois pares têm de estar neles
+  for (const perfil of ["instavel", "estavel"]) {
+    const txt = corte.resolver({ perfil }).passos.join(" ");
+    assert.match(txt, /percentil 10 a 25/);
+    assert.match(txt, /percentil 3 a 15/);
+    assert.match(txt, /(percentil|desnutrição) < 10/);
+    assert.match(txt, /(percentil|desnutrição) < 3/);
+  }
+  assert.notEqual(corte.classificar("instavel", 8), corte.classificar("estavel", 8));
+  assert.notEqual(corte.classificar("instavel", 20), corte.classificar("estavel", 20));
   assert.equal(corte.meta.ambiguidade, "fc-pontos-de-corte");
 });
 

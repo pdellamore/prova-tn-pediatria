@@ -26,6 +26,23 @@ test("Stevenson não soma o 1,1/1,4/1,7 que o slide traz depois da constante", (
   assert.ok(s.passos.some((p) => p.includes("1,4")));
 });
 
+test("Stevenson mostra os dois resultados, sem o termo e com o termo, e não elege nenhum", () => {
+  const s = estatura.resolver({ medida: "joelho", valor: 30 });
+  perto(s.semTermo, 104.9, 1e-6);
+  perto(s.comTermo, 106, 1e-6);
+  const txt = s.passos.join(" ");
+  assert.match(txt, /104,9 cm/);
+  assert.match(txt, /106 cm/);
+  assert.equal(s.escolhido, undefined);
+  perto(estatura.resolver({ medida: "tibia", valor: 30 }).comTermo, 130, 1e-6);
+  perto(estatura.resolver({ medida: "braco", valor: 20 }).comTermo, 4.35 * 20 + 21.8 + 1.7, 1e-6);
+  // as duas respostas são aceitas na prática
+  const caso = { medida: "joelho", valor: 30 };
+  assert.equal(estatura.conferir(caso, "104,9").ok, true);
+  assert.equal(estatura.conferir(caso, "106").ok, true);
+  assert.equal(estatura.conferir(caso, "110").ok, false);
+});
+
 test("energia pela altura devolve 15, 14 e 11 kcal/cm conforme a marcha", () => {
   assert.equal(energia.energiaPelaAltura(100, "deambula").kcal, 1500);
   assert.equal(energia.energiaPelaAltura(100, "deambula_disfuncao").kcal, 1400);

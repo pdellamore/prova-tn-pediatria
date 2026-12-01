@@ -61,7 +61,7 @@ export function resolver({ faixa, peso, dose }) {
     esperado: Math.round(sodio * 100) / 100,
     passos: [
       `${f.nome}: faixa do material de ${lim} ${f.unidade}/kg/dia.`,
-      `Sódio do dia: ${n(p, 1)} kg × ${n(d, 2)} = <b>${n(sodio, 2)} ${f.unidade}</b>${naFaixa ? "" : " (fora da faixa do material)"}.`,
+      `Sódio do dia: ${n(p, 1)} kg × ${n(d, 2)} = <b>${n(sodio, 2)} ${f.unidade}</b>${naFaixa ? "" : faixa === "lactente" ? " (acima de 1 a 2 mmol/kg/dia; o slide admite até 4 em clima quente, febre, diarreia ou ostomias)" : " (fora da faixa de 1 a 2,5 mEq/kg/dia do material)"}.`,
       `Em sal de cozinha, com 1 g = ${f.porGrama} ${f.unidade}: ${n(sodio, 2)} ÷ ${f.porGrama} = ${n(sal, 2)} g de sal por dia.`,
     ],
     rotulo: `${n(sodio, 2)} ${f.unidade}/dia`,
