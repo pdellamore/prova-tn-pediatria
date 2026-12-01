@@ -550,5 +550,45 @@
       }
     ],
     "nota": "O slide não escreve “até” e não diz de que lado cai o mês exato (6 ou 12 meses). Se cair na prova, siga o que o enunciado citar."
+  },
+  {
+    "id": "fc-energia-diabetes",
+    "titulo": "Fibrose cística: energia do diabetes relacionado à FC, 120-150% ou 110-150% do VET",
+    "resumo": "Dois slides dão uma faixa de energia em % do VET e as duas faixas têm limite inferior diferente: o slide da necessidade calórica e o do diabetes relacionado à FC. O material não diz se o diabetes tem uma faixa própria.",
+    "lados": [
+      "**110 a 150% do VET**, podendo chegar a 200% em exacerbações graves, como necessidade calórica (FC p. 48).",
+      "**120 a 150% do VET**, na dieta hipercalórica do diabetes relacionado à FC (FC p. 63)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 48
+      },
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 63
+      }
+    ],
+    "nota": "Os slides não explicam a diferença de 110% para 120%. Se cair na prova, siga a faixa da página ou do contexto que o enunciado citar."
+  },
+  {
+    "id": "fc-sno-tne-faixas",
+    "titulo": "Fibrose cística: faixas de SNO e de TNE que se sobrepõem",
+    "resumo": "O slide de indicações dá faixas de percentil e critérios de peso que se sobrepõem entre a SNO e a TNE, e não diz como escolher entre elas só por esses critérios.",
+    "lados": [
+      "**SNO, 2 a 18 anos**: IMC entre P10-P50; perda de peso nos últimos 2-4 meses; ausência de ganho ponderal por > 2 meses (FC p. 58).",
+      "**TNE**: ganho ponderal inadequado; dificuldade em atingir IMC/I entre P10-P25 ou P/I e E/I > P10; crescimento inadequado; e perda de peso por 3-6 meses apesar de SNO, reposição enzimática otimizada e aconselhamento dietético (FC p. 58).",
+      "**Sobreposição**: IMC/I entre P10-P25 cabe nas duas faixas, e “ganho ponderal inadequado” (TNE) não se separa de “ausência de ganho ponderal por > 2 meses” (SNO). Só o critério de perda de peso por 3-6 meses cita a falha da SNO (FC p. 58)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 58
+      }
+    ],
+    "nota": "O slide não separa os dois critérios. Se cair na prova, siga o que o enunciado citar, em especial a falha da SNO."
   }
 ]

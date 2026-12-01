@@ -3761,7 +3761,7 @@
       "SNO",
       "TNE"
     ],
-    "ambiguidade": null
+    "ambiguidade": "fc-sno-tne-faixas"
   },
   {
     "id": "F-F5-09",
@@ -3992,7 +3992,7 @@
     "tags": [
       "diabetes"
     ],
-    "ambiguidade": null
+    "ambiguidade": "fc-energia-diabetes"
   },
   {
     "id": "F-F6-10",
@@ -4053,5 +4053,25 @@
       "revisão"
     ],
     "ambiguidade": null
+  },
+  {
+    "id": "F-F5-12",
+    "modulo": "F5",
+    "bloco": "F5-b5",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "SNO ou TNE? As faixas se sobrepõem (p. 58)",
+    "verso": "IMC/I entre **P10-P50** (SNO, 2 a 18 anos) e entre **P10-P25** (TNE) se sobrepõem, e “ganho ponderal inadequado” (TNE) não se separa de “ausência de ganho por > 2 meses” (SNO). O slide não diz como escolher só por esses critérios; só a **perda de peso por 3-6 meses apesar de SNO** cita a falha da SNO. Siga o que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 58
+    },
+    "tags": [
+      "SNO",
+      "TNE",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-sno-tne-faixas"
   }
 ]

@@ -236,7 +236,7 @@
         "As faixas de percentil da SNO (P10-P50) e da TNE (IMC/I entre P10-P25) se sobrepõem. O slide não diz como escolher entre elas só pelo percentil: apenas o critério de perda de peso de 3 a 6 meses cita a falha da SNO."
       ],
       "apoio": null,
-      "ambiguidade": null,
+      "ambiguidade": "fc-sno-tne-faixas",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Fibrose_Cistica",

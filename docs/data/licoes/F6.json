@@ -154,7 +154,7 @@
         "Monitoramento glicêmico (se possível, contínuo); evitar hiperglicemias e, principalmente, hipoglicemias (p. 63)."
       ],
       "apoio": null,
-      "ambiguidade": null,
+      "ambiguidade": "fc-energia-diabetes",
       "fonte": {
         "tipo": "slide",
         "arquivo": "TNP_Fibrose_Cistica",

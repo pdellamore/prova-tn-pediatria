@@ -3560,7 +3560,7 @@
     "prioridade": "E",
     "dificuldade": 2,
     "preteste": true,
-    "enunciado": "Um teste do suor dá cloreto de 45 mmol/L. Como o slide classifica esse resultado e o que ele indica?",
+    "enunciado": "Em um caso hipotético, o teste do suor de um lactente dá cloreto de 45 mmol/L (valor inventado para o exercício, não consta do slide). Como o slide classifica a faixa em que esse valor cai, e o que ela indica?",
     "alternativas": [
       "Normal, com diagnóstico descartado em qualquer situação",
       "Anormal, que confirma o diagnóstico e dispensa o teste genético",
@@ -3569,7 +3569,7 @@
       "Anormal, com indicação apenas de nova dosagem de TIR"
     ],
     "correta": 3,
-    "justificativa": "Normal ≤ 39; **intermediário ou suspeito 40 a 59**; anormal ≥ 60 mmol/L. O teste do suor intermediário (inconclusivo) é indicação de **teste genético** para confirmação (FC p. 24 e p. 25).",
+    "justificativa": "O valor de 45 mmol/L é hipotético; o que o slide afirma são as faixas. Normal ≤ 39; **intermediário ou suspeito 40 a 59**; anormal ≥ 60 mmol/L. O teste do suor intermediário (inconclusivo) é indicação de **teste genético** para confirmação (FC p. 24 e p. 25).",
     "porque_erradas": {
       "0": "O normal é ≤ 39 mmol/L; e até um teste do suor negativo, com múltiplas manifestações clínicas, indica teste genético.",
       "1": "O anormal é ≥ 60 mmol/L; e mesmo o teste positivo leva ao teste genético, para identificar a mutação.",
@@ -4085,7 +4085,7 @@
     "prioridade": "I",
     "dificuldade": 2,
     "preteste": false,
-    "enunciado": "Segundo o slide, em qual situação os lipídios podem atingir 40 a 50% do VET?",
+    "enunciado": "Segundo o slide de macronutrientes (p. 49), em qual situação os lipídios podem atingir 40 a 50% do VET?",
     "alternativas": [
       "Qualquer paciente com insuficiência pancreática exócrina",
       "Doença pulmonar avançada ou desnutrição",
@@ -4202,7 +4202,7 @@
       "arquivo": "TNP_Fibrose_Cistica",
       "pagina": 58
     },
-    "ambiguidade": null
+    "ambiguidade": "fc-sno-tne-faixas"
   },
   {
     "id": "Q-F5-06",
@@ -4490,7 +4490,7 @@
       "arquivo": "TNP_Fibrose_Cistica",
       "pagina": 63
     },
-    "ambiguidade": null
+    "ambiguidade": "fc-energia-diabetes"
   },
   {
     "id": "Q-F6-08",
