@@ -320,5 +320,22 @@
       }
     ],
     "nota": "Para a prova, vale o número da professora (2,67% e 2.232 kcal/dia); a conta que não fecha fica aqui, ao lado, só como aviso."
+  },
+  {
+    "id": "pc-stevenson-termo-final",
+    "titulo": "Estatura na PC: um termo somado ao fim de cada equação, sem explicação",
+    "resumo": "No slide das equações de estimativa da altura, cada fórmula traz, depois da constante, mais um número somado que o slide não explica. A calculadora de estatura usa só o coeficiente e a constante.",
+    "lados": [
+      "**A equação sem o termo**: coeficiente × medida + constante, ou seja, 2,69 × AJ + 24,2 (altura do joelho), 3,26 × CT + 30,8 (comprimento da tíbia) e 4,35 × CB + 21,8 (comprimento do braço) (aula de PC p. 40).",
+      "**O termo que aparece sem explicação**: as mesmas linhas do slide escrevem 2,69 × AJ + 24,2 **+ 1,1**, 3,26 × CT + 30,8 **+ 1,4** e 4,35 × CB + 21,8 **+ 1,7**. O slide não diz o que são o 1,1, o 1,4 e o 1,7 (aula de PC p. 40)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 40
+      }
+    ],
+    "nota": "Lacuna: o slide não explica o último termo, então ele não entra na conta da calculadora. Se cair na prova, siga a fórmula que o enunciado trouxer."
   }
 ]

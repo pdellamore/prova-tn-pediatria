@@ -17,6 +17,7 @@ export const meta = {
   titulo: "Estatura estimada na paralisia cerebral",
   descricao: "As três fórmulas de Stevenson: altura do joelho, comprimento da tíbia e comprimento do braço.",
   fonte: { tipo: "slide", arquivo: "TNP_Paralisia_Cerebral", pagina: 40 },
+  ambiguidade: "pc-stevenson-termo-final",
 };
 
 export const campos = [

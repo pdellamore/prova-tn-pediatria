@@ -10,9 +10,28 @@ import * as estatura_pc from "../calc/estatura_pc.js";
 import * as energia_pc from "../calc/energia_pc.js";
 import * as schofield from "../calc/schofield.js";
 import * as cetogenica from "../calc/cetogenica.js";
+import * as classifica_prematuro from "../calc/classifica_prematuro.js";
+import * as metas_prematuro from "../calc/metas_prematuro.js";
+import * as enzimas_fc from "../calc/enzimas_fc.js";
+import * as sal_fc from "../calc/sal_fc.js";
+import * as corte_fc from "../calc/corte_fc.js";
+import * as sodio_ascite from "../calc/sodio_ascite.js";
+import * as tcm_colestase from "../calc/tcm_colestase.js";
 import { TRILHA_PADRAO } from "../config.js";
 
-const CALCS = { estatura_pc, energia_pc, schofield, cetogenica };
+const CALCS = {
+  estatura_pc,
+  energia_pc,
+  schofield,
+  cetogenica,
+  classifica_prematuro,
+  metas_prematuro,
+  enzimas_fc,
+  sal_fc,
+  corte_fc,
+  sodio_ascite,
+  tcm_colestase,
+};
 
 export async function desenhar(raiz, { args }) {
   const id = args[0];
