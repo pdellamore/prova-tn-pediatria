@@ -38,7 +38,7 @@
     "titulo": "Energia no neuro: Schofield, TMB × 1,1 e as DRIs",
     "resumo": "A aula de neuropediatria apresenta duas equações para a mesma pergunta e, antes delas, manda partir das DRI de crianças típicas, avisando que elas podem superestimar.",
     "lados": [
-      "**Schofield** (ESPGHAN 2017), em kcal: meninos 10-18 anos (0,074 × peso + 2,754) × 1.000; meninas (0,056 × peso + 2,898) × 1.000 (Neuropediatria p. 14).",
+      "**Schofield** (ESPGHAN 2017): meninos 10-18 anos (0,074 × peso + 2,754) × 1.000; meninas (0,056 × peso + 2,898) × 1.000 (Neuropediatria p. 14).",
       "**TMB × 1,1** (Romano et al., 2017), com a TMB calculada por peso, altura e idade (Neuropediatria p. 15).",
       "**DRI de crianças com desenvolvimento típico como ponto de partida**, mas a própria diretriz alerta que podem superestimar nas de baixa mobilidade e crescimento comprometido (Neuropediatria p. 13)."
     ],
@@ -59,14 +59,14 @@
         "pagina": 15
       }
     ],
-    "nota": "Os slides chamam todas as equações de ponto de partida e pedem reavaliação, mas não dizem qual usar primeiro."
+    "nota": "Os slides chamam todas as equações de ponto de partida e pedem reavaliação, mas não dizem qual usar primeiro. Lacuna: o slide da Schofield (p. 14) não informa a unidade do resultado."
   },
   {
     "id": "cetogenica-lacuna-freeman",
     "titulo": "Dieta cetogênica: o método do exercício não está no material",
-    "resumo": "O exercício pede o VET pela equação das DRIs e de Freeman, 1994, e o cálculo das unidades calóricas totais. Nem a equação de Freeman nem o método das unidades calóricas aparecem em nenhum outro dos sete arquivos (conferido por busca no texto extraído).",
+    "resumo": "O exercício pede o VET pela equação das DRIs e de Freeman, 1994, e o cálculo das unidades calóricas totais, e manda definir a meta proteica conforme a faixa etária. Nem a equação de Freeman, nem o método das unidades calóricas, nem uma meta proteica por faixa etária para a dieta cetogênica aparecem em nenhum outro dos sete arquivos (conferido por busca no texto extraído).",
     "lados": [
-      "**O que o exercício pede**: VET pelas DRIs e por Freeman (1994), para comparar; depois, as unidades calóricas totais e os macronutrientes conforme a modalidade (exercício).",
+      "**O que o exercício pede**: VET pelas DRIs e por Freeman (1994), para comparar; a meta proteica conforme a faixa etária; depois, as unidades calóricas totais e os macronutrientes conforme a modalidade (exercício).",
       "**O que a aula de neuropediatria traz**: só a definição da proporção, por exemplo 4:1, isto é, 4 g de gordura para cada 1 g de proteína + carboidratos (Neuropediatria p. 19)."
     ],
     "fontes": [
@@ -99,7 +99,7 @@
         "pagina": 20
       }
     ],
-    "nota": "Lacuna: o nível II fica em branco. O que diferencia I de II não está no material."
+    "nota": "Lacuna: a caixa do nível II repete o texto do nível I. O que diferencia o nível II do I não está no material."
   },
   {
     "id": "fc-pontos-de-corte",
@@ -182,9 +182,26 @@
     "nota": "Os materiais não fecham este ponto. Se cair na prova, siga o que o próprio enunciado citar."
   },
   {
+    "id": "figado-energia-unidades",
+    "titulo": "Fígado: energia em duas unidades no mesmo slide",
+    "resumo": "O slide de distribuição de nutrientes traz a necessidade calórica em kcal/kg e em percentual do REE, sem dizer como escolher entre elas.",
+    "lados": [
+      "**130 a 180 kcal/kg** (Hepatopatias p. 37).",
+      "**120 a 150% do REE** (Hepatopatias p. 37)."
+    ],
+    "fontes": [
+      {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": 37
+      }
+    ],
+    "nota": "Os materiais não fecham este ponto. Se cair na prova, siga o que o próprio enunciado citar."
+  },
+  {
     "id": "figado-encefalopatia-proteina",
     "titulo": "Encefalopatia hepática: restrição proteica, \"casos graves\" e 2 a 4 g/kg",
-    "resumo": "O slide diz que a restrição proteica não é recomendada como tratamento padrão, admite casos graves e, na mesma caixa, mantém a recomendação de 2 a 4 g/kg/dia.",
+    "resumo": "O slide diz que a restrição proteica não é recomendada como tratamento padrão, admite casos graves e, no mesmo slide, sob o rótulo da encefalopatia hepática, mantém a recomendação de 2 a 4 g/kg/dia.",
     "lados": [
       "**Restrição proteica (< 2 g/kg/dia) não é recomendada** como tratamento padrão, \"apenas em casos graves\" e não deve exceder 2-3 dias (Hepatopatias p. 44).",
       "**Mantém recomendação de 2 a 4 g/kg/dia** (Hepatopatias p. 44)."
@@ -285,9 +302,9 @@
   {
     "id": "pc-caso-clinico-conta",
     "titulo": "Caso clínico de PC: a perda de 2,67% e a RDA × peso atual",
-    "resumo": "O caso registra uma perda de peso e uma necessidade energética cujas contas não se reconstroem com o que o slide mostra.",
+    "resumo": "O caso registra uma perda de peso e uma necessidade energética cujas contas não se reconstroem com o que o slide mostra. Além disso, \"em 3 dias\" não corresponde a nenhum par de datas do slide: de 12/05 para 13/05 é 1 dia, e de 08/05 para 13/05 são 5.",
     "lados": [
-      "**%PP**: o slide registra \"2,67% em 3 dias, perda grave de peso (Blackburn)\", com peso atual de 49,1 kg e pesos anteriores de 49,4 kg (08/05) e 50,45 kg (12/05) (aula p. 30). De 49,4 para 49,1 a perda é de 0,3 kg, cerca de 0,6%; os 2,67% só se aproximam da queda de 50,45 para 49,1 kg, que é entre 12/05 e 13/05.",
+      "**%PP**: o slide registra \"2,67% em 3 dias, perda grave de peso (Blackburn)\", com peso atual de 49,1 kg e pesos anteriores de 49,4 kg (08/05) e 50,45 kg (12/05) (aula p. 30). De 49,4 para 49,1 a perda é de 0,3 kg, cerca de 0,6%; os 2,67% só se aproximam da queda de 50,45 para 49,1 kg, que é entre 12/05 e 13/05 (1 dia). \"Em 3 dias\" não bate com nenhum par de datas do slide: 12/05 a 13/05 é 1 dia e 08/05 a 13/05 são 5.",
       "**NET**: o slide dá 2.232 kcal/dia, escrito como \"RDA × PA\" (aula p. 64), um cálculo que não é nenhum dos métodos listados nas pp. 39 a 42 da própria aula."
     ],
     "fontes": [
