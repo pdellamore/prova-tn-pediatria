@@ -7,13 +7,15 @@ de confiança, revisar flashcards, resolver um cálculo, recarregar e conferir q
 o progresso persistiu, exportar e importar o progresso, e repetir o essencial com
 o localStorage bloqueado. Confere também os dois modos do site (sem data de prova
 e com data), a lista de verificação da tela Hoje e a trilha, e varre todas as telas
-do conteúdo (20 lições, 27 casos, 32 tabelas de ligar, 5 chefões, 11 calculadoras).
+do conteúdo (25 módulos, cada um com uma lição, 27 casos, 32 tabelas de ligar, 5 chefões,
+11 calculadoras, 7 diagramas).
 Falha se houver erro no console.
 
 Uso:
     pip install playwright && python3 -m playwright install chromium
     python3 scripts/test_browser.py            # roda tudo
     python3 scripts/test_browser.py --fotos    # roda e grava as telas em capturas/
+    python3 scripts/test_browser.py --so=modos_de_data,service_worker   # só esses blocos
 
 Variáveis de ambiente:
     TNP_PUBLICO   diretório servido localmente (padrão: docs/)
@@ -78,6 +80,13 @@ class Silencioso(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *a, **kw):
         super().__init__(*a, directory=str(PUBLICO), **kw)
 
+    def translate_path(self, path):
+        # Com TNP_SUBPASTA o site fica numa subpasta, como no GitHub Pages: tira o prefixo
+        # antes de procurar o arquivo em docs/.
+        if SUBPASTA and (path == SUBPASTA or path.startswith(SUBPASTA + "/") or path.startswith(SUBPASTA + "?")):
+            path = path[len(SUBPASTA):] or "/"
+        return super().translate_path(path)
+
     def log_message(self, *a):
         pass
 
@@ -99,14 +108,20 @@ def esperar_tela(page: Page, seletor: str, timeout: int = 8000) -> None:
     page.wait_for_selector(seletor, timeout=timeout)
 
 
-def completar_licao(page: Page, base: str, modulo: str, fotos: bool = False, rotulo: str = "") -> int:
-    """Responde o pré-teste e todos os blocos. Devolve quantas perguntas respondeu."""
+def completar_licao(page: Page, base: str, modulo: str, fotos: bool = False, rotulo: str = "", diagramas: set | None = None) -> int:
+    """Responde o pré-teste e todos os blocos. Devolve quantas perguntas respondeu.
+    Se `diagramas` for dado, nele entram os ids dos diagramas que apareceram na tela."""
     page.goto(f"{base}/#/licao/{modulo}", wait_until="networkidle")
     # a troca de rota só muda o hash: é preciso esperar a tela ser montada
     page.wait_for_selector("#conteudo .alt, #conteudo #feyn, #conteudo #seguir", timeout=8000)
     respondidas = 0
     bloco_fotografado = False
+    def anotar_diagramas() -> None:
+        if diagramas is not None:
+            diagramas.update(page.evaluate("[...document.querySelectorAll('.diagrama[data-diagrama]')].map(f => f.dataset.diagrama)"))
+
     for _ in range(60):
+        anotar_diagramas()
         if page.locator("#feyn").count():
             break
         if fotos and not bloco_fotografado and page.locator(".bloco-pontos").count():
@@ -128,6 +143,7 @@ def completar_licao(page: Page, base: str, modulo: str, fotos: bool = False, rot
             seguir.click()
             continue
         break
+    anotar_diagramas()
     return respondidas
 
 
@@ -582,6 +598,28 @@ def resiliencia_do_progresso(page: Page, base: str) -> None:
     checar(not erros, "sem erros no console" if not erros else f"erros no console: {erros[:2]}")
 
 
+def diagramas_declarados() -> dict[str, list[str]]:
+    """Os diagramas que cada lição declara em data/licoes/*.json (em qualquer bloco)."""
+    achados: dict[str, list[str]] = {}
+
+    def andar(x, acum: list[str]) -> None:
+        if isinstance(x, dict):
+            if "diagrama" in x:
+                acum.extend([x["diagrama"]] if isinstance(x["diagrama"], str) else list(x["diagrama"]))
+            for v in x.values():
+                andar(v, acum)
+        elif isinstance(x, list):
+            for v in x:
+                andar(v, acum)
+
+    for arq in sorted((RAIZ / "docs" / "data" / "licoes").glob("*.json")):
+        acum: list[str] = []
+        andar(json.loads(arq.read_text(encoding="utf-8")), acum)
+        if acum:
+            achados[arq.stem] = acum
+    return achados
+
+
 def hoje_iso(page: Page, deslocamento: int = 0) -> str:
     """Dia AAAA-MM-DD do relógio do navegador, deslocado em dias (o mesmo cálculo do site)."""
     return page.evaluate(
@@ -643,8 +681,7 @@ def modos_de_data(page: Page, base: str, rotulo: str, fotos: bool) -> None:
     q = quarto_medidor(page)
     checar("30" in q and "dias para a prova" in q, f"com data: quarto medidor vira contagem regressiva ({q})")
     texto = page.inner_text("#conteudo")
-    import re as _re
-    ritmo = _re.search(r"Faltam (\d+) etapas em 30 dias: uma a cada (\d+) dias\.", texto)
+    ritmo = re.search(r"Faltam (\d+) etapas em 30 dias: uma a cada (\d+) dias\.", texto)
     checar(bool(ritmo), "com data: aparece 'Faltam N etapas em 30 dias: uma a cada K dias.'")
     if ritmo:
         n, k = int(ritmo.group(1)), int(ritmo.group(2))
@@ -711,7 +748,7 @@ def modos_de_data(page: Page, base: str, rotulo: str, fotos: bool) -> None:
     segunda = TITULOS_DAS_ETAPAS[1]
     page.locator("[data-etapa]:not([data-etapa='auto'])").nth(1).click()
     page.wait_for_function("(t) => document.querySelector('h1').innerText.includes(t)", arg=segunda)
-    checar(True, f"clicar na segunda etapa abre '{segunda}'")
+    checar(segunda in page.inner_text("h1"), f"clicar na segunda etapa abre '{segunda}'")
     page.reload(wait_until="networkidle")
     esperar_tela(page, ".missoes")
     checar(segunda in page.inner_text("h1"), "a etapa escolhida sobrevive ao recarregamento")
@@ -823,10 +860,12 @@ def lista_herdada(page: Page, base: str, rotulo: str, fotos: bool) -> None:
     checar(not graves, f"sem erros no console{'' if not graves else ': ' + ' | '.join(graves[:3])}")
 
 
-def service_worker(page: Page, base: str) -> None:
-    """Tudo o que o sw.js manda guardar tem de existir: um 404 faz a instalação inteira falhar
-    e o site deixa de abrir offline sem nenhum aviso. E o que o site carrega tem de estar na lista."""
-    print("\n── service worker ──")
+def service_worker(ctx, page: Page, base: str) -> None:
+    """Tudo o que o sw.js manda guardar tem de existir: um 404 faz o addAll falhar, o install
+    engole o erro e o worker fica com o pré-cache da casca vazio, sem nenhum aviso. Por isso a
+    checagem estática vem primeiro; depois, com o worker no ar, confere o cache arquivo por
+    arquivo e prova o offline de verdade."""
+    print("\n── service worker e offline ──")
     texto = (PUBLICO / "sw.js").read_text(encoding="utf-8")
     listados = re.findall(r'"\./([^"]+\.(?:js|css|json|png|svg|woff2|webmanifest|html))"', texto)
     faltam = [f for f in listados if not (PUBLICO / f).exists()]
@@ -834,21 +873,71 @@ def service_worker(page: Page, base: str) -> None:
     js = {str(p.relative_to(PUBLICO)) for p in (PUBLICO / "js").rglob("*.js")}
     sobram = sorted(js - set(listados))
     checar(not sobram, "sw.js: todo módulo JS do site está no pré-cache" + (f" (fora da lista: {sobram})" if sobram else ""))
+    versao = re.search(r'const VERSAO = "([^"]+)"', texto).group(1)
+
     erros: list[str] = []
     vigiar_console(page, erros)
     page.goto(f"{base}/#/hoje", wait_until="networkidle")
+    # `ready` nunca rejeita: sem o limite, um registro que falhasse penduraria a suíte.
     pronto = page.evaluate(
-        "navigator.serviceWorker.ready.then(() => true, () => false)"
+        "Promise.race([navigator.serviceWorker.ready.then(() => true), new Promise(r => setTimeout(() => r(false), 15000))])"
     )
-    checar(pronto, "o service worker instala e assume o controle")
-    guardados = page.evaluate("caches.keys().then(async ks => { let n = 0; for (const k of ks) n += (await (await caches.open(k)).keys()).length; return n })")
-    checar(guardados >= len(listados), f"o pré-cache guardou os arquivos ({guardados})")
+    if not checar(pronto, "o service worker instala e fica ativo (em até 15 s)"):
+        return
+    # `ready` resolve mesmo com o pré-cache vazio: o que prova é o cache conter cada arquivo da lista.
+    guardados = page.evaluate(
+        "caches.open(%s).then(c => c.keys()).then(ks => ks.map(r => new URL(r.url).pathname))" % json.dumps(versao)
+    )
+    ausentes = [f for f in listados if not any(g.endswith("/" + f) for g in guardados)]
+    checar(
+        not ausentes and any(g.endswith("/js/app.js") for g in guardados),
+        f"o cache '{versao}' contém os {len(listados)} arquivos da lista, a começar por js/app.js"
+        + (f" (ausentes: {ausentes[:4]})" if ausentes else ""),
+    )
+
+    # Offline de verdade: com o worker no controle, recarregar sem rede tem de abrir.
+    page.reload(wait_until="networkidle")
+    page.wait_for_function("navigator.serviceWorker.controller !== null", timeout=8000)
+    ctx.set_offline(True)
+    try:
+        page.reload(wait_until="load")
+        esperar_tela(page, ".missoes")
+        checar(TITULOS_DAS_ETAPAS[0] in page.inner_text("h1"), "offline: a tela Hoje abre e mostra a etapa")
+        page.goto(f"{base}/#/licao/P1", wait_until="load")
+        page.wait_for_selector("#conteudo .alt, #conteudo #seguir", timeout=8000)
+        checar(page.locator("#conteudo .alt, #conteudo #seguir").count() >= 1, "offline: uma lição abre")
+        page.goto(f"{base}/#/calculos/schofield", wait_until="load")
+        esperar_tela(page, ".passos")
+        checar(page.locator(".passos li").count() >= 3, "offline: uma calculadora abre")
+    finally:
+        ctx.set_offline(False)
+    graves = [e for e in erros if "favicon" not in e.lower() and "ERR_INTERNET_DISCONNECTED" not in e]
+    checar(not graves, f"sem erros no console{'' if not graves else ': ' + ' | '.join(graves[:3])}")
+
+
+def cabecalho_320(page: Page, base: str) -> None:
+    """O celular mais estreito: o defeito do cabeçalho apareceu em 390 px e piora abaixo disso."""
+    print("\n── 320 px ──")
+    erros: list[str] = []
+    vigiar_console(page, erros)
+    for rota in ("hoje", "trilha", "painel", "config", "calculos", "jogos", "chefao"):
+        page.goto(f"{base}/#/{rota}", wait_until="networkidle")
+        page.wait_for_timeout(250)
+        sem_transbordo(page, f"320 px, tela {rota}")
+    page.goto(f"{base}/#/trilha", wait_until="networkidle")
+    cortados = page.evaluate(
+        """[...document.querySelectorAll('.no-txt, .no-sub')].filter(t => {
+          const r = t.getBoundingClientRect(); return r.right > window.innerWidth + 1; }).length"""
+    )
+    checar(cortados == 0, "320 px: nenhum título da trilha passa da borda")
+    cab = page.evaluate("(() => { const r = document.getElementById('btn-tema').getBoundingClientRect(); return r.right <= window.innerWidth; })()")
+    checar(cab, "320 px: o botão de tema continua dentro da tela")
     graves = [e for e in erros if "favicon" not in e.lower()]
     checar(not graves, f"sem erros no console{'' if not graves else ': ' + ' | '.join(graves[:3])}")
 
 
 def varredura_do_conteudo(page: Page, base: str, rotulo: str) -> None:
-    """Abre tudo o que o conteúdo criou: as 20 lições, os 27 casos, as 32 tabelas, os
+    """Abre tudo o que o conteúdo criou: as 25 lições (uma por módulo), os 27 casos, as 32 tabelas, os
     5 chefões e os 25 conjuntos de questões. Console limpo, sem NaN, sem transbordo."""
     print(f"\n── varredura do conteúdo ({rotulo}) ──")
     erros: list[str] = []
@@ -875,14 +964,25 @@ def varredura_do_conteudo(page: Page, base: str, rotulo: str) -> None:
             problemas.append(f"{onde}: rolagem horizontal ({larg[0]} > {larg[1]})")
 
     # as lições: cada uma até a Feynman, e os diagramas que ela traz
-    diagramas = 0
+    declarados = diagramas_declarados()
+    divergentes = []
     sem_fim = []
+    total_vistos = 0
     for mod in ids["modulos"]:
-        n = completar_licao(page, base, mod)
+        vistos: set = set()
+        completar_licao(page, base, mod, diagramas=vistos)
+        total_vistos += len(vistos)
+        if vistos != set(declarados.get(mod, [])):
+            divergentes.append(f"{mod}: declara {sorted(declarados.get(mod, []))}, a tela mostrou {sorted(vistos)}")
         if not page.locator("#feyn").count():
             sem_fim.append(mod)
         sujo(f"lição {mod}")
     checar(not sem_fim, f"as {len(ids['modulos'])} lições chegam ao fim" + (f" (travaram: {sem_fim})" if sem_fim else ""))
+    checar(
+        not divergentes and total_vistos == sum(len(v) for v in declarados.values()),
+        f"cada lição mostra exatamente os diagramas que o JSON declara ({total_vistos} no total)"
+        + (f": {divergentes[:3]}" if divergentes else ""),
+    )
 
     # os conjuntos de questões
     for mod in ids["modulos"]:
@@ -964,49 +1064,57 @@ def foto(page: Page, nome: str) -> None:
     page.screenshot(path=str(CAPTURAS / f"{nome}.png"), full_page=False)
 
 
+def so_blocos() -> set[str] | None:
+    """--so=modos_de_data,service_worker roda só esses blocos (útil no ensaio com subpasta)."""
+    for arg in sys.argv[1:]:
+        if arg.startswith("--so="):
+            return {x for x in arg[5:].split(",") if x}
+    return None
+
+
 def main() -> int:
     fotos = "--fotos" in sys.argv
+    escolhidos = so_blocos()
     if BASE_EXTERNA:
         servidor, base = None, BASE_EXTERNA
         print(f"testando o site publicado em {base}")
     else:
         servidor, base = servir()
+    if SUBPASTA:
+        print(f"servindo na subpasta {SUBPASTA}: {base}")
+
+    def bloco(navegador, nome: str, fn, viewport: dict, *extra, com_ctx: bool = False, **opcoes) -> None:
+        """Roda um bloco isolado: se ele lançar (um seletor que não aparece, por exemplo), a falha
+        vira uma linha do resumo e a rodada segue para os blocos seguintes."""
+        if escolhidos is not None and nome not in escolhidos:
+            return
+        ctx = navegador.new_context(viewport=viewport, locale="pt-BR", **opcoes)
+        try:
+            pagina = ctx.new_page()
+            (fn(ctx, pagina, base, *extra) if com_ctx else fn(pagina, base, *extra))
+        except Exception as exc:  # noqa: BLE001 — o objetivo é justamente não perder o resumo
+            primeira = str(exc).strip().splitlines()[0] if str(exc).strip() else type(exc).__name__
+            falhou(f"{nome} ({viewport['width']}px) quebrou antes de terminar: {type(exc).__name__}: {primeira[:200]}")
+        finally:
+            ctx.close()
+
     try:
         with sync_playwright() as pw:
             navegador = pw.chromium.launch()
-            for rotulo, viewport in (("celular", CELULAR), ("desktop", DESKTOP)):
-                ctx = navegador.new_context(viewport=viewport, locale="pt-BR", accept_downloads=True)
-                fluxo(ctx.new_page(), base, rotulo, fotos)
-                ctx.close()
-
-            for rotulo, viewport in (("celular", CELULAR), ("desktop", DESKTOP)):
-                ctx = navegador.new_context(viewport=viewport, locale="pt-BR")
-                chefao_jogos_e_calculos(ctx.new_page(), base, rotulo, fotos and rotulo == "celular")
-                ctx.close()
-
-            for rotulo, viewport in (("celular", CELULAR), ("desktop", DESKTOP)):
-                ctx = navegador.new_context(viewport=viewport, locale="pt-BR")
-                modos_de_data(ctx.new_page(), base, rotulo, fotos)
-                ctx.close()
-                ctx = navegador.new_context(viewport=viewport, locale="pt-BR")
-                lista_herdada(ctx.new_page(), base, rotulo, fotos)
-                ctx.close()
+            tamanhos = (("celular", CELULAR), ("desktop", DESKTOP))
+            for rotulo, vp in tamanhos:
+                bloco(navegador, "fluxo", fluxo, vp, rotulo, fotos, accept_downloads=True)
+            for rotulo, vp in tamanhos:
+                bloco(navegador, "chefao_jogos_e_calculos", chefao_jogos_e_calculos, vp, rotulo, fotos and rotulo == "celular")
+            for rotulo, vp in tamanhos:
+                bloco(navegador, "modos_de_data", modos_de_data, vp, rotulo, fotos)
+                bloco(navegador, "lista_herdada", lista_herdada, vp, rotulo, fotos)
                 # movimento reduzido: o site respeita, e a varredura (25 lições) roda bem mais rápido
-                ctx = navegador.new_context(viewport=viewport, locale="pt-BR", reduced_motion="reduce")
-                varredura_do_conteudo(ctx.new_page(), base, rotulo)
-                ctx.close()
-
-            ctx = navegador.new_context(viewport=CELULAR, locale="pt-BR")
-            service_worker(ctx.new_page(), base)
-            ctx.close()
-
-            ctx = navegador.new_context(viewport=CELULAR, locale="pt-BR")
-            sem_armazenamento(ctx.new_page(), base)
-            ctx.close()
-
-            ctx = navegador.new_context(viewport=CELULAR, locale="pt-BR")
-            resiliencia_do_progresso(ctx.new_page(), base)
-            ctx.close()
+                bloco(navegador, "varredura_do_conteudo", varredura_do_conteudo, vp, rotulo, reduced_motion="reduce")
+            bloco(navegador, "service_worker", service_worker, CELULAR, com_ctx=True)
+            bloco(navegador, "cabecalho_320", cabecalho_320, {"width": 320, "height": 640})
+            bloco(navegador, "sem_armazenamento", sem_armazenamento, CELULAR)
+            bloco(navegador, "resiliencia_do_progresso", resiliencia_do_progresso, CELULAR)
 
             # Navegador embutido de app: o progresso pode sumir ao fechar a janela.
             ua_app = (
@@ -1017,18 +1125,20 @@ def main() -> int:
                 "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
                 "AppleWebKit/605.1.15 Version/17.0 Mobile/15E148 Safari/604.1"
             )
-            print("\n── navegador embutido de aplicativo ──")
-            for ua, esperado, nome in ((ua_app, True, "WebView do Facebook"), (ua_safari, False, "Safari")):
-                ctx = navegador.new_context(viewport=CELULAR, locale="pt-BR", user_agent=ua)
-                page = ctx.new_page()
-                page.goto(f"{base}/#/hoje", wait_until="networkidle")
+
+            def embutido(page: Page, base_: str, ua_esperado: bool, nome_ua: str) -> None:
+                page.goto(f"{base_}/#/hoje", wait_until="networkidle")
                 page.wait_for_timeout(400)
                 tem = page.locator("#aviso-embutido").count() > 0
                 checar(
-                    tem is esperado,
-                    f"{nome}: {'avisa para abrir no navegador' if esperado else 'não mostra aviso desnecessário'}",
+                    tem is ua_esperado,
+                    f"{nome_ua}: {'avisa para abrir no navegador' if ua_esperado else 'não mostra aviso desnecessário'}",
                 )
-                ctx.close()
+
+            if escolhidos is None or "navegador_embutido" in escolhidos:
+                print("\n── navegador embutido de aplicativo ──")
+                bloco(navegador, "navegador_embutido", embutido, CELULAR, True, "WebView do Facebook", user_agent=ua_app)
+                bloco(navegador, "navegador_embutido", embutido, CELULAR, False, "Safari", user_agent=ua_safari)
             navegador.close()
     finally:
         if servidor is not None:

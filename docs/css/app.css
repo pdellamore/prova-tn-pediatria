@@ -1303,3 +1303,14 @@ main {
   margin: 0.35rem 0 0;
   color: var(--tinta-fraca);
 }
+
+/* Em 320 px a tabela do painel (módulo, lição, acerto, cards) passava 13 px da tela. */
+@media (max-width: 23rem) {
+  table {
+    font-size: 0.84rem;
+  }
+  th,
+  td {
+    padding: 0.45rem 0.3rem;
+  }
+}
