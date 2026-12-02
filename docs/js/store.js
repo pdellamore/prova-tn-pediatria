@@ -202,6 +202,19 @@ function gravar(forcarCopia) {
     }
   }
 
+  // O ponto de desfazer vale para "acabei de escolher o arquivo errado", não
+  // para uma semana depois: a primeira gravação normal (um card, uma questão)
+  // já é progresso novo dela, e manter o desfazer passaria a significar jogar
+  // esse progresso fora. `importar`, `desfazerImportacao` e a recuperação
+  // gravam com `forcarCopia`, então não caem aqui.
+  if (!forcarCopia) {
+    try {
+      if (deposito.getItem(ANTES) !== null) deposito.removeItem(ANTES);
+    } catch {
+      /* não deu para limpar o ponto de desfazer: não é motivo para perder a gravação */
+    }
+  }
+
   gravadoEm = Date.now();
   if (falhou) {
     falhou = false;

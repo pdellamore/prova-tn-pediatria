@@ -251,3 +251,22 @@ test("entradas que não são objeto em cards são descartadas ao carregar", asyn
   const s = await carregar();
   assert.deepEqual(Object.keys(s.ler().cards), ["c"]);
 });
+
+test("o ponto de desfazer expira na primeira gravação normal depois do import", async () => {
+  const s = await comProgresso();
+  const outro = s.exportar();
+  s.importar(outro);
+  assert.equal(s.haImportacaoAnterior(), true, "logo após importar, dá para desfazer");
+
+  // Uma gravação normal — ela respondeu alguma coisa. A partir daqui o que está
+  // no aparelho é progresso novo dela, e "desfazer a importação" passaria a
+  // significar jogar esse progresso fora.
+  s.mudar((e) => {
+    e.xp += 1;
+  });
+  assert.equal(s.haImportacaoAnterior(), false, "depois de gravar, o desfazer sai");
+  assert.equal(guardado.has("tnp:estado:antes-import"), false);
+
+  // E a tentativa de desfazer recusa, em vez de descartar o progresso novo.
+  assert.equal(s.desfazerImportacao().ok, false);
+});
