@@ -88,7 +88,7 @@
       {
         "pergunta": "Para o bebê de 2 kg, qual é a faixa de proteína por dia, pela meta de 3,5 a 4,0 g/kg/dia?",
         "opcoes": [
-          "5,25 a 6,0 g por dia",
+          "115 a 140 g por dia",
           "7,0 a 8,0 g por dia",
           "3,5 a 4,0 g por dia",
           "14 a 16 g por dia"
@@ -238,7 +238,7 @@
         "pergunta": "Com que volume enterais a ESPGHAN sugere considerar o início da fortificação, segundo o slide 38?",
         "opcoes": [
           "Aproximadamente 40 a 100 mL/kg/dia",
-          "Só com alimentação enteral plena de 200 mL/kg/dia",
+          "Aproximadamente 1 a 2 mL/kg/dia",
           "Aproximadamente 150 a 180 mL/kg/dia",
           "Aproximadamente 18 a 30 mL/kg/dia"
         ],
@@ -355,10 +355,10 @@
   },
   {
     "id": "caso-pc-bmdr",
-    "titulo": "O caso da aula: B.M.D.R., 15 anos, PC nível V",
+    "titulo": "O caso da aula: B.M.D.R., avaliação (GMFCS, perda de peso e IMC)",
     "trilha": "neuro",
     "prioridade": "E",
-    "modulo": "N5",
+    "modulo": "N4",
     "abertura": "**Caso da aula de Paralisia Cerebral**: B.M.D.R., sexo masculino, 15 anos 7 meses e 25 dias, paralisia cerebral nível V do GMFCS, retardo do desenvolvimento neuropsicomotor e disfagia orofaríngea. Internado por sonolência, recebe dieta por SNE com boa tolerância. Peso atual **49,1 kg** (aferido em 13/05), estatura **1,63 m**, pesos anteriores **49,4 kg** (08/05) e **50,45 kg** (12/05). O slide deixa o IMC como “?”.",
     "passos": [
       {
@@ -393,7 +393,29 @@
         ],
         "correta": 1,
         "justificativa": "IMC = peso ÷ estatura²: 49,1 ÷ (1,63 × 1,63) = 49,1 ÷ 2,6569 ≈ **18,5 kg/m²**. O slide deixa “IMC/I” em branco e o material não traz aqui a classificação por idade; o caso para na conta."
-      },
+      }
+    ],
+    "fecho": "O slide 30 deixa em branco A/I, P/I e IMC/I, e o material não traz aqui a classificação por idade; o caso para na conta do IMC. O %PP registrado, 2,67% “em 3 dias”, não se reconstrói com as datas do slide (ver ambiguidade).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": [
+        20,
+        30
+      ]
+    },
+    "ambiguidades": [
+      "pc-caso-clinico-conta"
+    ]
+  },
+  {
+    "id": "caso-pc-bmdr-energia",
+    "titulo": "O caso da aula: B.M.D.R., energia e dieta enteral",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "modulo": "N5",
+    "abertura": "**Caso da aula de Paralisia Cerebral**: B.M.D.R., 15 anos, paralisia cerebral nível V do GMFCS, com disfagia orofaríngea, em dieta por SNE com boa tolerância. Peso atual **49,1 kg**, estatura **1,63 m**.",
+    "passos": [
       {
         "pergunta": "Pelo método da altura do slide 41, e sabendo que o nível V é “transportado por cadeiras de rodas”, quanto dá a necessidade de energia?",
         "opcoes": [
@@ -411,9 +433,9 @@
       "tipo": "slide",
       "arquivo": "TNP_Paralisia_Cerebral",
       "pagina": [
-        30,
         41,
-        64
+        64,
+        65
       ]
     },
     "ambiguidades": [
@@ -426,17 +448,9 @@
         "tipo": "slide",
         "arquivo": "TNP_Paralisia_Cerebral",
         "pagina": [
-          20,
           39,
-          40
-        ]
-      },
-      {
-        "tipo": "slide",
-        "arquivo": "TNP_Paralisia_Cerebral",
-        "pagina": [
-          42,
-          65
+          40,
+          42
         ]
       }
     ]
@@ -558,7 +572,7 @@
         "justificativa": "O slide 17 lista: alimentação oral insegura ou ineficiente; ingestão insuficiente apesar das intervenções; ganho ponderal inadequado ou comprometimento do crescimento; refeições excessivamente prolongadas ou estressantes; disfagia grave, aspiração recorrente ou complicações respiratórias. Aceitar bem a comida e ganhar peso não é indicação."
       },
       {
-        "pergunta": "Qual é o objetivo da terapia nutricional enteral, segundo o slide 17, e o que monitorar?",
+        "pergunta": "Qual é o objetivo da terapia nutricional enteral, segundo o slide 17?",
         "opcoes": [
           "Apenas fazer a criança ganhar peso rapidamente, qualquer que seja a tolerância",
           "Garantir aporte nutricional e hídrico, de preferência antes da desnutrição",
@@ -960,7 +974,7 @@
         "pergunta": "Qual é a faixa de lipídios do slide 49?",
         "opcoes": [
           "Sempre 50% do VET, qualquer que seja o estado nutricional da criança",
-          "10 a 15% do VET, como é o caso das proteínas na população geral",
+          "40 a 65% do VET, que é a faixa dos carboidratos",
           "20 a 35% do VET, até 40 a 50% na doença avançada ou desnutrição",
           "Menos de 10% do VET, para reduzir a carga de gordura saturada"
         ],
@@ -1362,7 +1376,7 @@
     "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Criança de 10 anos com **obesidade**, sem sintomas, com alteração de glicemia e do perfil lipídico. A equipe considera esteatose hepática associada à disfunção metabólica (MASLD).",
     "passos": [
       {
-        "pergunta": "Como a MASLD costuma ser identificada na infância, e quando o slide 16 recomenda o rastreamento?",
+        "pergunta": "Como a MASLD costuma ser identificada na infância, segundo o slide 16?",
         "opcoes": [
           "Só por biópsia hepática, feita em todas as crianças com obesidade",
           "Por sintomas intensos, que costumam aparecer a partir dos 2 anos",
@@ -1455,7 +1469,7 @@
         "justificativa": "Slide 36: **peso atual se ausência de edema ou ascite**; peso mais recente anterior ao acúmulo de fluidos (informado pelos pais); peso ideal (percentil 50 para idade); peso usual (para adolescentes após a puberdade)."
       },
       {
-        "pergunta": "Por que CB e PCT são úteis aqui, e qual é o critério de desnutrição do slide 28?",
+        "pergunta": "Por que CB e PCT são úteis aqui, segundo o slide 28?",
         "opcoes": [
           "Porque só valem para menores de 1 ano, que não têm ascite",
           "Porque dispensam qualquer seriação ao longo do acompanhamento",
@@ -1733,7 +1747,7 @@
         "justificativa": "Slide 48: o PELD **estima o risco de mortalidade em três meses das crianças (< 12 anos) com hepatopatia crônica incluídas em lista de espera**."
       },
       {
-        "pergunta": "Qual destes é componente do PELD, e por que importa à nutrição?",
+        "pergunta": "Qual destes é componente do PELD, segundo o slide 48?",
         "opcoes": [
           "A cor dos olhos, avaliada ao exame físico da criança",
           "A glicemia de jejum, aferida na internação do paciente",

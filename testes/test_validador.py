@@ -207,6 +207,11 @@ e, _ = rodar([], extras={"casos": [caso(fontes_extra=[fonte_ok(pagina=99)])]})
 conferir("erro: fontes_extra com página inexistente", tem(e, "fontes_extra[0]") and tem(e, "99"))
 e, _ = rodar([], extras={"casos": [caso(fontes_extra=[fonte_ok(pagina=3)])]}, paginas={1: PAGINA_TEXTO, 3: "mitocôndria ribossomo"})
 conferir("erro: fontes_extra sem termo em comum com o caso", tem(e, "fontes_extra[0]") and tem(e, "nenhum termo"))
+PAG7 = {n: PAGINA_TEXTO for n in range(1, 9)}
+e, _ = rodar([], extras={"casos": [caso(fonte=fonte_ok(pagina=[1, 2, 3]), fontes_extra=[fonte_ok(pagina=[4, 5, 6])])]}, paginas=PAG7)
+conferir("caso com 6 páginas no total passa", e == [])
+e, _ = rodar([], extras={"casos": [caso(fonte=fonte_ok(pagina=[1, 2, 3]), fontes_extra=[fonte_ok(pagina=[4, 5, 6]), fonte_ok(pagina=7)])]}, paginas=PAG7)
+conferir("erro: caso com 7 páginas no total", tem(e, "7 páginas") and tem(e, "divida o caso"))
 e, _ = rodar([], extras={"casos": [caso(fontes_extra="x")]})
 conferir("erro: fontes_extra que não é lista", tem(e, "fontes_extra"))
 

@@ -94,6 +94,8 @@ def termos(texto: str) -> set[str]:
 
 
 MAX_PAGINAS_POR_FONTE = 3
+# teto de páginas de um caso clínico (fonte + fontes_extra): acima disso o caso cobre material demais e deve ser dividido
+MAX_PAGINAS_POR_CASO = 6
 
 
 def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado=False) -> None:
@@ -504,6 +506,12 @@ def main() -> int:
                 [x.get("abertura", ""), x.get("fecho", "")]
                 + [f"{p.get('pergunta','')} {p.get('justificativa','')} {' '.join(p.get('opcoes') or [])}" for p in x.get("passos") or []]
             )
+            def n_pag(fx):
+                pg = fx.get("pagina") if isinstance(fx, dict) else None
+                return len(pg) if isinstance(pg, list) else 1
+            total = n_pag(x.get("fonte")) + sum(n_pag(fx) for fx in extras or [])
+            if total > MAX_PAGINAS_POR_CASO:
+                erro(f"{rot}: cita {total} páginas (fonte + fontes_extra); o máximo é {MAX_PAGINAS_POR_CASO} (divida o caso)")
             for k, fx in enumerate(extras or []):
                 checar_fonte(f"{rot}.fontes_extra[{k}]", fx, paginas, texto_caso, fx.get("confirmado_em_imagem") if isinstance(fx, dict) else None)
 
