@@ -4,7 +4,7 @@ Registro de como o conteúdo do site foi conferido contra o material e do que mu
 
 ## Em uma frase
 
-Quatro auditores somente-leitura, um por trilha, conferiram os itens contra o texto extraído e contra as páginas renderizadas em imagem (cerca de 70). **Não houve erro de número, dose, faixa ou unidade em nenhuma trilha.** Nenhum item decide uma ambiguidade; a lacuna da dieta cetogênica continua intacta. O que apareceu foi rótulo, atribuição, marca de página e o comprimento das alternativas.
+Quatro auditores somente-leitura, um por trilha, conferiram os itens contra o texto extraído e contra as páginas renderizadas em imagem (cerca de 70). **Em prematuro, neuro e fibrose cística, a conferência foi item a item e não houve erro de número, dose, faixa ou unidade.** No fígado a cobertura foi menor (os 9 números dos mini-jogos, as siglas expandidas, os itens que citam ambiguidades e os mnemônicos; ver a fronteira) e também não achou erro desse tipo, mas não vale como conferência da trilha inteira. Nenhum item decide uma ambiguidade; a lacuna da dieta cetogênica continua intacta. O que apareceu foi rótulo, atribuição, marca de página e o comprimento das alternativas.
 
 ## O que foi conferido
 
@@ -35,7 +35,7 @@ Nas imagens, o que se via bateu com a camada de texto, salvo onde está dito aba
 | D | O mnemônico de `F1-b3` dizia "V é produzida em pouca quantidade", só a leitura da figura da p. 7, enquanto a tabela e o `cuidado` do bloco mandam guardar as duas leituras da classe V (p. 6: atividade celular com função residual; p. 7: síntese reduzida). | A frase passou a carregar as duas leituras e a dizer que o slide não esclarece se é o mesmo mecanismo. |
 | E | `Q-N6-03`: "a via oral é a primeira opção no slide anterior"; o slide anterior (p. 47) é a 2ª opção, a via oral como 1ª está na p. 43. E o título do algoritmo da p. 48, entre aspas, era parafraseado. | Frase corrigida; o título passou a ser "Seleção via acesso TNE", literal, em `Q-N6-03`, `F-N6-08` e na lição `N6-b3`. |
 | F | `H5-b5`: `fonte.pagina` `[53, 54]`, mas `confirmado_em_imagem` só `[54]`; o conteúdo vem da figura da p. 53. | Marca passou a `[53, 54]`. |
-| G | **Viés do comprimento**, ver a seção seguinte. | 36 questões reescritas só na redação. |
+| G | **Viés do comprimento**, ver a seção seguinte. | 40 questões reescritas só na redação (6 + 7 + 11 + 16). |
 | H | Comentário de `docs/js/ui.js` dizia que `pagina` é lista de páginas "vizinhas"; `P3-b4` usa `[20, 28, 38]`. | Comentário corrigido. |
 
 ### O viés do comprimento
@@ -62,7 +62,7 @@ Nenhuma questão deixou de ser equilibrada por falta de material: todas as alter
 ## O que foi visto e deixado, com o motivo
 
 - **Nenhuma ambiguidade nova.** As quatro auditorias deram zero "Vira ambiguidade". A sugestão do auditor do prematuro, de registrar a p. 40 como ambiguidade, foi descartada: a p. 40 repete as referências da p. 39 e a decisão foi só citar as duas páginas.
-- **Nenhuma afirmação saiu por erro de conteúdo**, a não ser a expansão "AMB" (C).
+- **Afirmações corrigidas por erro de conteúdo ou por não se sustentarem no material:** A (o artigo pareia, sim, referência e linha), D (mnemônico que escolhia um lado), E ("slide anterior" e título entre aspas) e a expansão "AMB" (C). Nenhuma outra foi retirada.
 - Notas de baixo risco, **deixadas como estão**, todas paráfrases ou inferências razoáveis e já rotuladas como apoio, não erros: "ameaça à lactação" (slide 43, a palavra é do item); `Q-P3-04`, opção 3, mistura dois casos na explicação; `Q-P6-06` opção 0 ("em relação ao dia anterior" é do distrator); `P1-b1` ("o que dá" liga duas informações que o slide só põe lado a lado); "sem citar a fonte" vale só para o slide 53; "NP" expandida em `Q-P4-02`; grupos de Day sem o "pelo menos" em `F-N4-08` e `L-neu-day`; "PA" lido como peso atual, "NE/TNE" sem expansão no slide (`N5-b6`, `N4-b9`, `F-N6-08`, `N6-b3`); "RDA × PA não é nenhum dos métodos" (`Q-N5-08`, `N5-b6`); `N7-b3` e `N7-b4` (frase agrupada atribui "separado da dieta" também ao valproico); `F-N6-14`/`N6-b7` (15 a 50% e crianças alimentadas por sonda); `N-N-004` ("dentro dos 60%"); ids com saltos na neuro (só informativo); expansões emprestadas de outra aula em `Q-F5-07` e `F4-b5` (CB e PCT, vindas do artigo de PC); `Q-F6-06` ("só" no início da NE); `F4-b4` ("instável"); grafia "creatininúria" em `caso-fc-sal`.
   Quem for revisar de novo pode começar por elas, se quiser apertar mais.
 - **Sal e enzimas na FC**: sem troca de unidade e sem dose inventada. O fator de conversão em gramas de sal (25 mmol/g para o lactente, 17 mEq/g para a criança) é escolha do site, dita no `detalhe` e na ambiguidade `fc-sal-unidades`.
@@ -70,6 +70,9 @@ Nenhuma questão deixou de ser equilibrada por falta de material: todas as alter
 - **`N-H-004`** (JAMA 2019, p. 19) é o exemplo do que o projeto quer: a resposta e os três distratores saem todos da mesma figura.
 
 ## A fronteira: o que não foi conferido
+
+- **O texto das 40 questões reescritas no item G não foi auditado depois da reescrita.** As quatro auditorias conferiram o conteúdo antes; a reescrita veio depois. Ela foi lida, questão a questão, por uma revisão de tarefa (a certa continua certa e única nas 40, nenhum distrator ficou defensável, nenhum conteúdo mudou), mas isso é revisão da mudança, não conferência de fidelidade contra o material. Quem auditar de novo deve partir da lista de questões tocadas em `.superpowers`/histórico do commit `0faf2c5`, não das auditorias antigas.
+- **P. 48 da aula de PC:** o título "Seleção via acesso TNE" foi conferido na imagem depois da correção (E).
 
 - **Fígado: escopo reduzido de propósito.** Dois agentes travaram na mesma tarefa, e a auditoria da trilha foi feita pelo controlador, cobrindo só o que a revisão anterior não havia coberto: os 9 números dos mini-jogos (100%), uma varredura por script das siglas expandidas, os itens que citam as duas ambiguidades da trilha e os sete mnemônicos. **Não se reliam item a item as 38 questões, os 57 flashcards e os 24 V/F** (a revisão anterior os havia lido por inteiro, sem achado), foram renderizadas só duas páginas (19 e 53) e não se reconferiram as tabelas de `ligar.json` da trilha. As demais páginas de imagem do fígado seguem com uma só leitura.
 - **Prematuro:** a p. 33 foi renderizada e não vista (nenhum item a cita); os slides só de texto (15, 17, 19, 24–27, 30, 31, 34, 35, 37, 39, 46, 47, 52, 55) foram conferidos pela camada de texto, sem ver o render de cada um. Não se conferiu a coerência de ids de `preteste`/`bloco`.
