@@ -521,7 +521,7 @@ def main() -> int:
     modulo_trilha = {m["id"]: m.get("trilha") for m in modulos}
     cobertos: dict[str, int] = {}  # módulo -> quantas etapas o listam
     tipos_missao = ("licoes", "questoes", "cards", "calculo", "feynman", "chefao", "jogo")
-    for d in etapas:
+    for i_etapa, d in enumerate(etapas):
         rot0 = f"etapas.json[{d.get('id','?')}]"
         if d.get("id") in ids_etapa:
             erro(f"{rot0}: id de etapa repetido")
@@ -588,6 +588,8 @@ def main() -> int:
                     erro(f"{rot}: missão de chefão aponta para '{ms.get('chefao')}', que não existe")
                 else:
                     tr_ch = next(x.get("trilha") for x in chefoes if x["id"] == ms["chefao"])
+                    if tr_ch is None and i_etapa != len(etapas) - 1:
+                        erro(f"{rot}: o chefão '{ms['chefao']}' (sem trilha) só pode ficar na última etapa")
                     if tr_ch not in (None, d.get("trilha")):
                         erro(f"{rot}: chefão '{ms['chefao']}' é da trilha '{tr_ch}', não de '{d.get('trilha')}'")
             if tipo == "jogo" and ms.get("jogo") not in ("vf", "numero", "ligar", "caso"):

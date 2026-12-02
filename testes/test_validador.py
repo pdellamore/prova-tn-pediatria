@@ -247,7 +247,7 @@ conferir("erro: trilha inválida", tem(erros_etapas(etapa(trilha="esporte")), "t
 conferir("erro: id de etapa repetido", tem(erros_etapas(etapa(), etapa()), "id de etapa repetido"))
 conferir("erro: módulo da etapa que não existe", tem(erros_etapas(etapa(modulos=["M1", "Z9"])), "'Z9'"))
 conferir("erro: módulo de outra trilha", tem(erros_etapas(etapa(trilha="fc")), "não de 'fc'"))
-conferir("erro: foco cita módulo que não existe", tem(erros_etapas(etapa(cortar="Largue P9 primeiro.")), "'P9'"))
+conferir("erro: cortar cita módulo que não existe", tem(erros_etapas(etapa(cortar="Largue P9 primeiro.")), "'P9'"))
 conferir("erro: cortar cita módulo de outra etapa",
          tem(erros_etapas(etapa(cortar="Largue M2 primeiro."), modulos=[
              {"id": "M1", "trilha": "prematuro", "titulo": "T", "prioridade": "E", "duracao_min": 5, "disponivel": False, "chega": "d"},
@@ -272,6 +272,44 @@ conferir("missão de cards com módulos passa", erros_etapas(com_missao(tipo="ca
 conferir("erro: pré-teste com alvo maior que as questões de pré-teste",
          tem(erros_etapas(com_missao(tipo="questoes", modulos=["M1"], alvo=3, preteste=True)), "nunca fecharia"))
 conferir("erro: 'preteste' fora de missão de questões", tem(erros_etapas(com_missao(tipo="cards", alvo=1, modulos=["M1"], preteste=True)), "só vale em missão de questões"))
+def mod(i, p="E"):
+    return {"id": i, "trilha": "prematuro", "titulo": "T", "prioridade": p, "duracao_min": 5, "disponivel": False, "chega": "d"}
+
+
+def etapa2(i, mods, **extra):
+    lic = {"id": f"lic-{i}", "tipo": "licoes", "titulo": "L", "desc": "d", "rota": "#/hoje", "modulos": mods}
+    return etapa(id=f"etapa-{i}", modulos=mods, missoes=[lic] + extra.pop("mais", []))
+
+
+# pré-teste: a regra separa alvo possível de alvo impossível
+QPRE = [{"id": f"q{i}", "modulo": "M1", "preteste": True} for i in range(2)]
+pre = lambda alvo: com_missao(tipo="questoes", modulos=["M1"], alvo=alvo, preteste=True)
+conferir("pré-teste com alvo igual às questões de pré-teste não acusa 'nunca fecharia'",
+         not tem(erros_etapas(pre(2), questoes=QPRE), "nunca fecharia"))
+conferir("pré-teste com alvo uma acima das questões de pré-teste acusa", tem(erros_etapas(pre(3), questoes=QPRE), "nunca fecharia"))
+conferir("pré-teste não conta questão de treino",
+         tem(erros_etapas(pre(2), questoes=[QPRE[0], {"id": "qx", "modulo": "M1"}]), "nunca fecharia"))
+
+# cobertura exata: cada módulo em exatamente uma etapa
+M12 = [mod("M1"), mod("M2")]
+conferir("cobertura: cada módulo em uma etapa passa",
+         not tem(erros_etapas(etapa2("a", ["M1"]), etapa2("b", ["M2"]), modulos=M12), "exatamente 1"))
+conferir("erro: módulo em duas etapas", tem(erros_etapas(etapa2("a", ["M1", "M2"]), etapa2("b", ["M2"]), modulos=M12), "'M2' aparece em 2 etapas"))
+conferir("erro: módulo em nenhuma etapa", tem(erros_etapas(etapa2("a", ["M1"]), modulos=M12), "'M2' aparece em 0 etapas"))
+
+# alvo inteiro positivo em cards e jogo
+for tipo, extra in (("cards", {"modulos": ["M1"]}), ("jogo", {"jogo": "vf"})):
+    conferir(f"alvo 5 em {tipo} passa", not tem(erros_etapas(com_missao(tipo=tipo, alvo=5, **extra)), "'alvo'"))
+    for ruim in (0, -1, "5", 2.5, None):
+        conferir(f"erro: alvo {ruim!r} em {tipo}", tem(erros_etapas(com_missao(tipo=tipo, alvo=ruim, **extra)), "'alvo'"))
+
+# o chefão sem trilha (Final) só vale na última etapa
+CHF = CH | {"id": "chefao-final", "trilha": None}
+ef = lambda i, mods: etapa2(i, mods, mais=[{"id": f"fin-{i}", "tipo": "chefao", "titulo": "F", "desc": "d", "rota": "#/chefao", "chefao": "chefao-final"}])
+conferir("chefão Final na última etapa passa",
+         not tem(erros_etapas(etapa2("a", ["M1"]), ef("b", ["M2"]), modulos=M12, chefoes=[CHF], badges=[BD]), "última etapa"))
+conferir("erro: chefão Final fora da última etapa",
+         tem(erros_etapas(ef("a", ["M1"]), etapa2("b", ["M2"]), modulos=M12, chefoes=[CHF], badges=[BD]), "última etapa"))
 conferir("erro: mini-jogo que não existe", tem(erros_etapas(com_missao(tipo="jogo", jogo="xadrez", alvo=1)), "'xadrez'"))
 
 print()
