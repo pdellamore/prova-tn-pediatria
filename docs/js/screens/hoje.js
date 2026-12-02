@@ -47,13 +47,18 @@ export function progressoMissao(c, m, e = ler()) {
     return { feito: m.modulos.filter((id) => e.licoes[id]?.concluida).length, alvo };
   }
   if (m.tipo === "questoes") {
-    const lista = c.questoes.filter((q) => (m.modulos || []).includes(q.modulo));
+    // Pré-teste conta só as questões marcadas como pré-teste; responder as de treino não fecha a missão.
+    const lista = c.questoes.filter((q) => (m.modulos || []).includes(q.modulo) && (!m.preteste || q.preteste));
     const respondidas = lista.filter((q) => e.questoes[q.id]?.tentativas?.length).length;
     return { feito: Math.min(respondidas, m.alvo), alvo: m.alvo };
   }
   if (m.tipo === "cards") {
     const hoje = diaISO();
-    const feitos = Object.values(e.cards).filter((s) => s.ultima && diaISO(new Date(s.ultima)) === hoje).length;
+    // Só os cards dos módulos da missão (o da etapa); sem `modulos`, vale qualquer card, como antes.
+    const dela = m.modulos ? new Set(cardsDoModulo(c, m.modulos).map((f) => f.id)) : null;
+    const feitos = Object.entries(e.cards).filter(
+      ([id, s]) => (!dela || dela.has(id)) && s.ultima && diaISO(new Date(s.ultima)) === hoje,
+    ).length;
     return { feito: Math.min(feitos, m.alvo), alvo: m.alvo };
   }
   if (m.tipo === "calculo") {
@@ -139,14 +144,7 @@ export async function desenhar(raiz, { c, args }) {
         ${e.prefs.etapaManual ? `<button class="btn btn-pequeno" data-etapa="auto" type="button">Voltar à sugerida</button>` : ""}
       </div>
 
-      <div class="secao-titulo"><h2>Se faltar tempo</h2></div>
-      <div class="cartao">
-        <p style="margin:0 0 .5rem">A ordem de corte dos slides é: primeiro os itens ${selo("C")} complementares, depois os ${selo("I")} importantes. Os ${selo("E")} essenciais nunca saem.</p>
-        <label style="display:flex;gap:.5rem;align-items:flex-start;font-size:.92rem">
-          <input type="checkbox" id="cortar-c" ${e.prefs.cortarC ? "checked" : ""} style="margin-top:.25rem" />
-          <span>Esconder o conteúdo complementar das lições, questões e cards${e.prefs.cortarC ? " <b>(ligado)</b>" : ""}</span>
-        </label>
-      </div>
+      ${secaoFaltarTempo(etapa, e.prefs.cortarC)}
 
       <p class="rodape">Todo o conteúdo vem dos slides da disciplina. <a href="#/config">Exportar ou importar progresso</a></p>
     </section>`;
@@ -170,6 +168,22 @@ export async function desenhar(raiz, { c, args }) {
     anunciar(corte.checked ? "Conteúdo complementar escondido." : "Conteúdo complementar visível.");
     desenhar(raiz, { c, args });
   });
+}
+
+/** "Se faltar tempo": o `cortar` da etapa aberta (o que largar primeiro, escrito etapa a etapa)
+    e o interruptor que esconde o conteúdo complementar. Sem `cortar`, cai na regra geral. */
+export function secaoFaltarTempo(etapa, cortarC) {
+  const texto = etapa?.cortar
+    ? rico(etapa.cortar)
+    : `A ordem de corte dos slides é: primeiro os itens ${selo("C")} complementares, depois os ${selo("I")} importantes. Os ${selo("E")} essenciais nunca saem.`;
+  return `<div class="secao-titulo"><h2>Se faltar tempo</h2></div>
+      <div class="cartao">
+        <p style="margin:0 0 .5rem">${texto}</p>
+        <label style="display:flex;gap:.5rem;align-items:flex-start;font-size:.92rem">
+          <input type="checkbox" id="cortar-c" ${cortarC ? "checked" : ""} style="margin-top:.25rem" />
+          <span>Esconder o conteúdo complementar das lições, questões e cards${cortarC ? " <b>(ligado)</b>" : ""}</span>
+        </label>
+      </div>`;
 }
 
 /** Depois que já há trabalho feito, lembra de guardar um arquivo — uma vez por dia. */

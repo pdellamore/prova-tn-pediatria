@@ -267,6 +267,11 @@ conferir("erro: missão de chefão que não existe",
          tem(erros_etapas(com_missao(tipo="chefao", chefao="chefao-fantasma"), chefoes=[CH], badges=[BD]), "'chefao-fantasma'"))
 conferir("missão de chefão real passa", erros_etapas(com_missao(tipo="chefao", chefao="chefao-prematuro"), chefoes=[CH], badges=[BD]) == [])
 conferir("erro: chefão de outra trilha", tem(erros_etapas(com_missao(tipo="chefao", chefao="chefao-prematuro"), chefoes=[CH | {"trilha": "fc"}], badges=[BD]), "não de 'prematuro'"))
+conferir("erro: missão de cards sem módulos", tem(erros_etapas(com_missao(tipo="cards", alvo=5)), "sem 'modulos'"))
+conferir("missão de cards com módulos passa", erros_etapas(com_missao(tipo="cards", alvo=5, modulos=["M1"])) == [])
+conferir("erro: pré-teste com alvo maior que as questões de pré-teste",
+         tem(erros_etapas(com_missao(tipo="questoes", modulos=["M1"], alvo=3, preteste=True)), "nunca fecharia"))
+conferir("erro: 'preteste' fora de missão de questões", tem(erros_etapas(com_missao(tipo="cards", alvo=1, modulos=["M1"], preteste=True)), "só vale em missão de questões"))
 conferir("erro: mini-jogo que não existe", tem(erros_etapas(com_missao(tipo="jogo", jogo="xadrez", alvo=1)), "'xadrez'"))
 
 print()

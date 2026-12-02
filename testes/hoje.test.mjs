@@ -75,3 +75,55 @@ test("ritmoSugerido não quebra com a data vencida nem com tudo feito", () => {
   assert.equal(r.etapas, 0);
   assert.ok(!/Infinity|NaN/.test(r.texto));
 });
+
+// ── progresso das missões e seção "Se faltar tempo" ──
+const { progressoMissao, secaoFaltarTempo } = await import("../docs/js/screens/hoje.js");
+
+const hojeMs = Date.now();
+const conteudo = {
+  questoes: [
+    { id: "q1", modulo: "A1", preteste: true },
+    { id: "q2", modulo: "A1" },
+    { id: "q3", modulo: "A1" },
+  ],
+  flashcards: [
+    { id: "f1", modulo: "A1" },
+    { id: "f2", modulo: "B1" },
+  ],
+};
+const estadoVazio = (extra = {}) => ({ licoes: {}, questoes: {}, cards: {}, chefoes: {}, feynman: {}, missoes: {}, ...extra });
+const tent = { tentativas: [{}] };
+
+test("pré-teste: responder só questões de treino não avança a missão", () => {
+  const m = { tipo: "questoes", modulos: ["A1"], alvo: 1, preteste: true };
+  const e = estadoVazio({ questoes: { q2: tent, q3: tent } });
+  assert.deepEqual(progressoMissao(conteudo, m, e), { feito: 0, alvo: 1 });
+  e.questoes.q1 = tent;
+  assert.deepEqual(progressoMissao(conteudo, m, e), { feito: 1, alvo: 1 });
+});
+
+test("missão de questões sem a marca preteste segue contando todas", () => {
+  const m = { tipo: "questoes", modulos: ["A1"], alvo: 3 };
+  assert.equal(progressoMissao(conteudo, m, estadoVazio({ questoes: { q2: tent, q3: tent } })).feito, 2);
+});
+
+test("cards: só contam os cards dos módulos da missão", () => {
+  const m = { tipo: "cards", modulos: ["A1"], alvo: 2 };
+  const e = estadoVazio({ cards: { f2: { ultima: hojeMs }, f1: { ultima: hojeMs - 3 * 864e5 } } });
+  assert.equal(progressoMissao(conteudo, m, e).feito, 0); // f2 é de outra etapa; f1 não foi hoje
+  e.cards.f1 = { ultima: hojeMs };
+  assert.equal(progressoMissao(conteudo, m, e).feito, 1);
+});
+
+test("secaoFaltarTempo mostra o cortar da etapa aberta, e não o texto fixo", () => {
+  const html = secaoFaltarTempo({ cortar: "Largue P7 primeiro." }, false);
+  assert.match(html, /Largue P7 primeiro\./);
+  assert.ok(!/nunca saem/.test(html));
+  assert.match(secaoFaltarTempo({ cortar: "Outro texto." }, false), /Outro texto\./);
+});
+
+test("secaoFaltarTempo sem cortar cai na regra geral e mantém o interruptor", () => {
+  const html = secaoFaltarTempo({}, true);
+  assert.match(html, /nunca saem/);
+  assert.match(html, /id="cortar-c" checked/);
+});

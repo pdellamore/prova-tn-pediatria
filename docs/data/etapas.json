@@ -30,7 +30,8 @@
           "P6",
           "P7"
         ],
-        "alvo": 14
+        "alvo": 14,
+        "preteste": true
       },
       {
         "id": "prematuro-licoes-e",
@@ -71,16 +72,25 @@
       {
         "id": "prematuro-cards",
         "tipo": "cards",
-        "titulo": "Cards do dia",
-        "desc": "Os cards que vencem hoje, mais alguns novos. O contador conta todos os cards revisados hoje, de qualquer trilha.",
+        "titulo": "Cards da etapa",
+        "desc": "Os cards desta etapa que você revisa hoje, mais alguns novos. Conta só os cards dos módulos da etapa.",
         "rota": "#/flashcards",
-        "alvo": 15
+        "alvo": 15,
+        "modulos": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7"
+        ]
       },
       {
         "id": "prematuro-jogo",
         "tipo": "jogo",
         "titulo": "Mini-jogo: Qual é o número?",
-        "desc": "Uma rodada de g/kg, mg/kg, mL/kg e percentuais. Conta as rodadas do jogo, de qualquer trilha.",
+        "desc": "Uma rodada de g/kg, mg/kg, mL/kg e percentuais. Esta missão fecha com qualquer rodada deste jogo, de qualquer trilha: o app não guarda em que etapa a rodada foi jogada.",
         "rota": "#/jogos/numero",
         "jogo": "numero",
         "alvo": 1
@@ -126,7 +136,8 @@
           "N6",
           "N7"
         ],
-        "alvo": 14
+        "alvo": 14,
+        "preteste": true
       },
       {
         "id": "neuro-licoes-e",
@@ -169,16 +180,25 @@
       {
         "id": "neuro-cards",
         "tipo": "cards",
-        "titulo": "Cards do dia",
-        "desc": "Os cards que vencem hoje, mais alguns novos. O contador conta todos os cards revisados hoje, de qualquer trilha.",
+        "titulo": "Cards da etapa",
+        "desc": "Os cards desta etapa que você revisa hoje, mais alguns novos. Conta só os cards dos módulos da etapa.",
         "rota": "#/flashcards",
-        "alvo": 15
+        "alvo": 15,
+        "modulos": [
+          "N1",
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7"
+        ]
       },
       {
         "id": "neuro-jogo",
         "tipo": "jogo",
         "titulo": "Mini-jogo: Pegadinha ou não?",
-        "desc": "Uma rodada de verdadeiro ou falso contra o relógio. Conta as rodadas do jogo, de qualquer trilha.",
+        "desc": "Uma rodada de verdadeiro ou falso contra o relógio. Esta missão fecha com qualquer rodada deste jogo, de qualquer trilha: o app não guarda em que etapa a rodada foi jogada.",
         "rota": "#/jogos/vf",
         "jogo": "vf",
         "alvo": 1
@@ -222,7 +242,8 @@
           "F5",
           "F6"
         ],
-        "alvo": 12
+        "alvo": 12,
+        "preteste": true
       },
       {
         "id": "fc-licoes-e",
@@ -263,16 +284,24 @@
       {
         "id": "fc-cards",
         "tipo": "cards",
-        "titulo": "Cards do dia",
-        "desc": "Os cards que vencem hoje, mais alguns novos. O contador conta todos os cards revisados hoje, de qualquer trilha.",
+        "titulo": "Cards da etapa",
+        "desc": "Os cards desta etapa que você revisa hoje, mais alguns novos. Conta só os cards dos módulos da etapa.",
         "rota": "#/flashcards",
-        "alvo": 15
+        "alvo": 15,
+        "modulos": [
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6"
+        ]
       },
       {
         "id": "fc-jogo",
         "tipo": "jogo",
         "titulo": "Mini-jogo: Ligar colunas",
-        "desc": "Uma tabela comparativa para ligar. Conta as rodadas do jogo, de qualquer trilha.",
+        "desc": "Uma tabela comparativa para ligar. Esta missão fecha com qualquer rodada deste jogo, de qualquer trilha: o app não guarda em que etapa a rodada foi jogada.",
         "rota": "#/jogos/ligar",
         "jogo": "ligar",
         "alvo": 1
@@ -314,7 +343,8 @@
           "H4",
           "H5"
         ],
-        "alvo": 10
+        "alvo": 10,
+        "preteste": true
       },
       {
         "id": "figado-licoes-e",
@@ -353,16 +383,23 @@
       {
         "id": "figado-cards",
         "tipo": "cards",
-        "titulo": "Cards do dia",
-        "desc": "Os cards que vencem hoje, mais alguns novos. O contador conta todos os cards revisados hoje, de qualquer trilha.",
+        "titulo": "Cards da etapa",
+        "desc": "Os cards desta etapa que você revisa hoje, mais alguns novos. Conta só os cards dos módulos da etapa.",
         "rota": "#/flashcards",
-        "alvo": 15
+        "alvo": 15,
+        "modulos": [
+          "H1",
+          "H2",
+          "H3",
+          "H4",
+          "H5"
+        ]
       },
       {
         "id": "figado-jogo",
         "tipo": "jogo",
         "titulo": "Mini-jogo: Monte o caso",
-        "desc": "Um caso clínico decidido passo a passo. Conta as rodadas do jogo, de qualquer trilha.",
+        "desc": "Um caso clínico decidido passo a passo. Esta missão fecha com qualquer rodada deste jogo, de qualquer trilha: o app não guarda em que etapa a rodada foi jogada.",
         "rota": "#/jogos/caso",
         "jogo": "caso",
         "alvo": 1

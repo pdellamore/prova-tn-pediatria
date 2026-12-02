@@ -573,6 +573,14 @@ def main() -> int:
                 erro(f"{rot}: missão de {tipo} sem 'modulos'")
             if tipo in ("questoes", "cards", "jogo") and not (isinstance(ms.get("alvo"), int) and ms["alvo"] > 0):
                 erro(f"{rot}: missão de {tipo} precisa de 'alvo' inteiro positivo")
+            if tipo == "cards" and not mods_ms:
+                erro(f"{rot}: missão de cards sem 'modulos' (o progresso seria de todas as etapas)")
+            if ms.get("preteste"):
+                n_pre = sum(1 for q in questoes if q.get("modulo") in mods_ms and q.get("preteste"))
+                if tipo != "questoes":
+                    erro(f"{rot}: 'preteste' só vale em missão de questões")
+                elif isinstance(ms.get("alvo"), int) and ms["alvo"] > n_pre:
+                    erro(f"{rot}: alvo {ms['alvo']} maior que as {n_pre} questões de pré-teste dos módulos (a missão nunca fecharia)")
             if tipo == "licoes":
                 licoes_cobertas |= set(mods_ms)
             if tipo == "chefao":
