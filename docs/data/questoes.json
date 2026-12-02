@@ -4772,7 +4772,7 @@
     "alternativas": [
       "Anastomose entre o fígado e uma porção do intestino delgado, para drenar a bile",
       "Transplante de parte do fígado de um doador vivo, como no programa pediátrico da Santa Casa de Porto Alegre",
-      "Passagem de sonda para TNE complementar em posição pós-pilórica, se houver risco de aspiração",
+      "Passagem de sonda para TNE complementar em posição gástrica ou pós-pilórica, se houver risco de aspiração",
       "Suplementação de TCM de 1 a 2 mL/kg/dia, para compensar a má absorção de gorduras",
       "Reposição de vitaminas lipossolúveis com doses por faixa de peso, para prevenir deficiências"
     ],
@@ -4844,7 +4844,7 @@
     "justificativa": "A MASLD é **assintomática**, em geral identificada por **busca ativa** em crianças com **obesidade** e alterações de glicemia, perfil lipídico e pressão arterial (Hepatopatias p. 16).",
     "porque_erradas": {
       "0": "A MASLD é assintomática (p. 16); icterícia, colúria e acolia são sinais da colestase (p. 6).",
-      "1": "O slide fala em busca ativa em crianças com obesidade, não em triagem de todas as crianças.",
+      "1": "O slide não fala em triagem desde o nascimento; o rastreio por ultrassonografia e transaminases é recomendado a partir dos 9 anos.",
       "2": "A MASLD é assintomática; dor e distensão abdominal constam da lista geral da p. 23, não da p. 16.",
       "3": "O slide não cita ascite nem fezes acinzentadas para identificar a MASLD; ela é assintomática."
     },
@@ -5577,7 +5577,7 @@
     "subtema": "Perfil dos doadores",
     "prioridade": "C",
     "dificuldade": 1,
-    "preteste": true,
+    "preteste": false,
     "enunciado": "No perfil dos doadores da p. 51, quem foi o doador mais frequente?",
     "alternativas": [
       "Mãe",
@@ -5610,7 +5610,7 @@
     "subtema": "Componentes do PELD",
     "prioridade": "I",
     "dificuldade": 2,
-    "preteste": false,
+    "preteste": true,
     "enunciado": "Qual conjunto lista os componentes do PELD na p. 48?",
     "alternativas": [
       "Bilirrubina total, INR, albumina, presença de ascite e idade (< 12 anos)",

@@ -966,13 +966,13 @@
     "modulo": "H4",
     "bloco": "H4-b5",
     "prioridade": "E",
-    "explicacao": "**2.000 mg de Na/dia = 5 g de sal** (Hepatopatias p. 43). 1-2 mEq/kg/dia é a faixa das crianças mais velhas; 1 mEq = 23 mg de sódio (a conversão, não uma dose diária); 2,5 a 5 mg/dia é a dose da vitamina K (p. 42).",
-    "pergunta": "**Sódio por dia nos adolescentes** com ascite (cirrose descompensada)",
-    "resposta": "2.000 mg de Na/dia",
+    "explicacao": "**1-2 mEq/kg/dia** nas crianças mais velhas (Hepatopatias p. 43). Os adolescentes têm outra faixa: 2.000 mg de Na/dia = 5 g de sal (mesma p. 43); 1 a 2 mL/kg/dia é a suplementação de TCM (p. 40); 15-25 UI/kg/dia é a vitamina E (p. 42). Para converter, 1 mEq = 23 mg de sódio.",
+    "pergunta": "**Restrição de sódio** nas crianças mais velhas com ascite (cirrose descompensada)",
+    "resposta": "1 a 2 mEq/kg/dia",
     "distratores": [
-      "1 a 2 mEq/kg/dia",
-      "23 mg/dia",
-      "2,5 a 5 mg/dia"
+      "2.000 mg de Na/dia",
+      "1 a 2 mL/kg/dia",
+      "15-25 UI/kg/dia"
     ],
     "fonte": {
       "tipo": "slide",
