@@ -2,7 +2,7 @@
    de conteúdo (assim uma correção no conteúdo aparece sem esperar o cache expirar).
    Se algo falhar, o site continua funcionando online. */
 
-const VERSAO = "tnp-v1";
+const VERSAO = "tnp-v2";
 const CASCA = [
   "./",
   "./index.html",
