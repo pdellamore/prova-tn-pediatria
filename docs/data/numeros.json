@@ -818,5 +818,187 @@
       "pagina": 62
     },
     "ambiguidade": null
+  },
+  {
+    "id": "N-H-001",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "prioridade": "E",
+    "explicacao": "**20%** dos transplantes são por doenças monogênicas (Hepatopatias p. 8). ~50% é a proporção com causa genética; 44% é a atresia biliar no gráfico; 7% é o valor de falência aguda, Alagille e deficiência de alfa-1-antitripsina.",
+    "pergunta": "Parcela dos **transplantes hepáticos por doenças monogênicas**",
+    "resposta": "20%",
+    "distratores": [
+      "~50%",
+      "44%",
+      "7%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 8
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "N-H-002",
+    "modulo": "H1",
+    "bloco": "H1-b4",
+    "prioridade": "E",
+    "explicacao": "**60-90 dias de vida** (Hepatopatias p. 9). 2 a 4 semanas é o gatilho de não tolerância da escada de alimentação (p. 46); 3 a 6 meses é o monitoramento da vitamina D pós-transplante (p. 54); 5 a 7 dias é o prazo para considerar TNP (p. 52).",
+    "pergunta": "Idade de vida em que se faz a **portoenterostomia de Kasai**",
+    "resposta": "60-90 dias de vida",
+    "distratores": [
+      "2 a 4 semanas",
+      "3 a 6 meses",
+      "5 a 7 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 9
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-003",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "prioridade": "I",
+    "explicacao": "**1 em cada 3** crianças com obesidade (Hepatopatias p. 15). 1 em cada 10.000 é a frequência da atresia de vias biliares (p. 9); 5 a 10% é a proporção de mortes na fibrose cística (p. 12); 20% é a parcela de transplantes por doenças monogênicas (p. 8).",
+    "pergunta": "Estimativa de crianças **com obesidade que têm MASLD**",
+    "resposta": "1 em cada 3",
+    "distratores": [
+      "1 em cada 10.000",
+      "5 a 10%",
+      "20%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 15
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-004",
+    "modulo": "H2",
+    "bloco": "H2-b3",
+    "prioridade": "I",
+    "explicacao": "**−6,2%** (IC 95%, −9,5% a −3,0%) (Hepatopatias p. 19). −7,6% é a redução média não ajustada da dieta baixa em açúcar; −3,0% é o limite superior do IC; 0,8% é a redução média da dieta habitual.",
+    "pergunta": "**Diferença ajustada** da esteatose entre a dieta baixa em açúcar e a dieta habitual",
+    "resposta": "−6,2%",
+    "distratores": [
+      "−7,6%",
+      "−3,0%",
+      "−0,8%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 19
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "N-H-005",
+    "modulo": "H3",
+    "bloco": "H3-b2",
+    "prioridade": "E",
+    "explicacao": "**60%** (Hepatopatias p. 25); até 80% no estágio terminal. 40% é a proporção de pacientes com fibrose cística que desenvolvem doença hepática (p. 12); 26% é o sobrepeso ou obesidade cerca de 6 anos pós-transplante (p. 54).",
+    "pergunta": "Parcela das crianças com hepatopatias crônicas que têm **desnutrição grave** (fora do estágio terminal)",
+    "resposta": "60%",
+    "distratores": [
+      "80%",
+      "40%",
+      "26%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 25
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-006",
+    "modulo": "H4",
+    "bloco": "H4-b3",
+    "prioridade": "E",
+    "explicacao": "**1 a 2 mL/kg/dia** (Hepatopatias p. 40). 1-2 mEq/kg/dia é a restrição de sódio nas crianças mais velhas (p. 43); 15-25 UI/kg/dia é a vitamina E (p. 42); 2,0 a 4,0 g/kg é a proteína (p. 37).",
+    "pergunta": "**Suplementação de TCM** para crianças mais velhas ou como alternativa",
+    "resposta": "1 a 2 mL/kg/dia",
+    "distratores": [
+      "1 a 2 mEq/kg/dia",
+      "15-25 UI/kg/dia",
+      "2,0 a 4,0 g/kg"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 40
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-007",
+    "modulo": "H4",
+    "bloco": "H4-b4",
+    "prioridade": "E",
+    "explicacao": "**Pelo menos 10% do VET** (Hepatopatias p. 41). 30% é a proporção de TCM na fórmula (p. 40); 15% é o limite superior da proteína em % do VET (p. 37); 50% é o limite superior dos lipídios (p. 37).",
+    "pergunta": "**Ácidos graxos essenciais**: proporção mínima do VET",
+    "resposta": "Pelo menos 10% do VET",
+    "distratores": [
+      "Pelo menos 30% do VET",
+      "Pelo menos 15% do VET",
+      "Pelo menos 50% do VET"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 41
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-008",
+    "modulo": "H4",
+    "bloco": "H4-b5",
+    "prioridade": "E",
+    "explicacao": "**2.000 mg de Na/dia = 5 g de sal** (Hepatopatias p. 43). 1-2 mEq/kg/dia é a faixa das crianças mais velhas; 1 mEq = 23 mg de sódio (a conversão, não uma dose diária); 2,5 a 5 mg/dia é a dose da vitamina K (p. 42).",
+    "pergunta": "**Sódio por dia nos adolescentes** com ascite (cirrose descompensada)",
+    "resposta": "2.000 mg de Na/dia",
+    "distratores": [
+      "1 a 2 mEq/kg/dia",
+      "23 mg/dia",
+      "2,5 a 5 mg/dia"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 43
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-009",
+    "modulo": "H5",
+    "bloco": "H5-b4",
+    "prioridade": "I",
+    "explicacao": "**Assim que chega à UTIP ou até 48 horas** (Hepatopatias p. 52). 24 h é o prazo para iniciar TNE após a presença de ruídos hidroaéreos; 5 a 7 dias é o prazo para considerar TNP; 4 a 7 dias é a progressão lenta pelo risco de realimentação.",
+    "pergunta": "Prazo para **extubar** o paciente ainda em intubação orotraqueal no pós-transplante imediato",
+    "resposta": "Até 48 horas",
+    "distratores": [
+      "24 horas",
+      "5 a 7 dias",
+      "4 a 7 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 52
+    },
+    "ambiguidade": null
   }
 ]

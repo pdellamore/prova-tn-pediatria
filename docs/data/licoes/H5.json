@@ -1,7 +1,10 @@
 {
   "id": "H5",
   "titulo": "Transplante hepático e o PELD",
-  "preteste": [],
+  "preteste": [
+    "Q-H5-01",
+    "Q-H5-05"
+  ],
   "blocos": [
     {
       "id": "H5-b1",

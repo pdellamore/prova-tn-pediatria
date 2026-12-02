@@ -1,7 +1,10 @@
 {
   "id": "H3",
   "titulo": "Impacto nutricional e avaliação",
-  "preteste": [],
+  "preteste": [
+    "Q-H3-02",
+    "Q-H3-05"
+  ],
   "blocos": [
     {
       "id": "H3-b1",

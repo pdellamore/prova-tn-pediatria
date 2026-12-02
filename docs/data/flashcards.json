@@ -4091,5 +4091,1114 @@
       "cuidado"
     ],
     "ambiguidade": "fc-sno-tne-faixas"
+  },
+  {
+    "id": "F-H1-01",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Por que as hepatopatias crônicas pediátricas importam (p. 3)?",
+    "verso": "Três razões no slide: são **precursoras de cirrose e de carcinoma hepatocelular no adulto**; o **tratamento e a prevenção no contexto pediátrico são altamente custo-efetivos**; têm **impacto significativo na qualidade de vida**. A **prevalência exata é desconhecida** (dados de centros de transplante ou serviços hospitalares).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 3
+    },
+    "tags": [
+      "relevância",
+      "prevalência"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-02",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Causa mais comum de transplante hepático no gráfico da p. 8",
+    "verso": "**Atresia biliar, 44%**. Depois: colestase intra-hepática familiar, 8%; falência aguda, síndrome de Alagille e deficiência de alfa-1-antitripsina, 7% cada. No mesmo slide: **~50%** têm causa genética e **20%** dos transplantes são por doenças monogênicas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 8
+    },
+    "tags": [
+      "transplante",
+      "atresia"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H1-03",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Atresia: 44% ou 56,2%?",
+    "verso": "**44%** é a atresia no gráfico das causas de transplante hepático (p. 8). **56,2%** é a atresia na coorte de 73 transplantes da Santa Casa de Porto Alegre (p. 50). São amostras diferentes: cada número fica com a sua página.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        8,
+        50
+      ]
+    },
+    "tags": [
+      "atresia",
+      "transplante",
+      "cuidado"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      8
+    ]
+  },
+  {
+    "id": "F-H1-04",
+    "modulo": "H1",
+    "bloco": "H1-b2",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Doenças colestáticas × hepatocelulares (p. 4)",
+    "verso": "**Colestáticas**: atresia biliar, fibrose cística, colangite esclerosante, colestase intra-hepática familiar, síndrome de Alagille e deficiência de alfa-1 antitripsina. **Hepatocelulares**: hepatites virais, esteatose associada à disfunção metabólica, doença de Wilson e hepatites autoimunes. Entre os dois grupos o slide põe uma seta de **sobreposição**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 4
+    },
+    "tags": [
+      "colestáticas",
+      "hepatocelulares"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-05",
+    "modulo": "H1",
+    "bloco": "H1-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "As duas origens da colestase (p. 5)",
+    "verso": "**1) Defeito primário** (doenças colestáticas): diminuição ou interrupção do fluxo biliar para o duodeno, por **obstrução da árvore biliar intra ou extra-hepática**. **2) Consequência de doenças que afetam a função dos hepatócitos**, que impedem a **captação e/ou a conjugação** da bile. O slide não nomeia as doenças da segunda origem.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 5
+    },
+    "tags": [
+      "colestase"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-06",
+    "modulo": "H1",
+    "bloco": "H1-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Os três sinais da colestase (p. 6)",
+    "verso": "**Prurido**, **icterícia** e **colúria e acolia** (ilustrados por fotos).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 6
+    },
+    "tags": [
+      "colestase",
+      "sinais"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-07",
+    "modulo": "H1",
+    "bloco": "H1-b3",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Fibrose cística e o fígado (p. 12)",
+    "verso": "**40%** dos pacientes desenvolvem doença hepática, por inflamação e obstrução de ductos e vias biliares, e ela é responsável pela morte de **5 a 10%** dos pacientes. A fibrose cística é o exemplo de doença colestática: defeitos genéticos que afetam a síntese, o processamento ou a secreção da bile.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 12
+    },
+    "tags": [
+      "fibrose cística",
+      "colestáticas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-08",
+    "modulo": "H1",
+    "bloco": "H1-b3",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Lista hepatocelular: p. 4 × p. 13",
+    "verso": "A p. 13 traz hepatites virais, **hepatites medicamentosas**, doença de Wilson, **esteatose hepática** e hepatites autoimunes. A p. 4 não tem as medicamentosas e escreve **esteatose associada à disfunção metabólica**. O slide não explica a diferença: guarde cada lista com a sua página.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        4,
+        13
+      ]
+    },
+    "tags": [
+      "hepatocelulares",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-09",
+    "modulo": "H1",
+    "bloco": "H1-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Atresia de vias biliares: o que é e como se apresenta (p. 9)",
+    "verso": "**Inflamação dos ductos biliares** que causa obstrução progressiva e retenção da bile no fígado, com dano que pode evoluir rapidamente para cirrose e óbito. **Doença idiopática**, com manifestação nas primeiras semanas de vida (1 em cada 10.000). Achados: icterícia (colestase), *failure to thrive* e deficiência de vitaminas lipossolúveis.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 9
+    },
+    "tags": [
+      "atresia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-10",
+    "modulo": "H1",
+    "bloco": "H1-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Portoenterostomia de Kasai (p. 9)",
+    "verso": "Feita aos **60-90 dias de vida**: **anastomose entre o fígado e uma porção do intestino delgado**, que permite a **drenagem direta da bile**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 9
+    },
+    "tags": [
+      "atresia",
+      "Kasai"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-11",
+    "modulo": "H1",
+    "bloco": "H1-b4",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Atresia: o 'mesmo assim' dos 50-70% (p. 9)",
+    "verso": "O slide diz que, **mesmo assim, 50-70% progride para fibrose, cirrose e complicações da hipertensão portal**. Ele escreve 'mesmo assim' logo depois do Kasai, mas não diz se os 50-70% são dos operados nem em que idade a cirurgia foi feita. Guarde a frase como está.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 9
+    },
+    "tags": [
+      "atresia",
+      "Kasai",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-01",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "MASLD: como aparece e quando rastrear (p. 16)",
+    "verso": "**Assintomática**, em geral identificada por **busca ativa** em crianças com **obesidade** e alterações de glicemia, perfil lipídico e pressão arterial. **Rastreio por ultrassonografia e transaminases a partir dos 9 anos**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 16
+    },
+    "tags": [
+      "MASLD",
+      "rastreio"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-02",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Sinais da MASLD na p. 16",
+    "verso": "**Acanthosis nigricans**, **ciclo menstrual irregular** e **sonolência diurna** devida à apneia obstrutiva do sono.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 16
+    },
+    "tags": [
+      "MASLD",
+      "sinais"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-03",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "tipo": "cuidado",
+    "prioridade": "C",
+    "frente": "86 países e 1 em cada 3: o que cada número diz (pp. 14 e 15)",
+    "verso": "**86 países** registraram aumento na prevalência de **sobrepeso** desde 2010 entre **crianças menores de 5 anos** (p. 14, Atlas Mundial da Obesidade 2026). **1 em cada 3 crianças com obesidade** tem MASLD (p. 15). O mapa trata de sobrepeso, e a estimativa vale para crianças com obesidade; o slide não liga os países a dados de MASLD.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        14,
+        15
+      ]
+    },
+    "tags": [
+      "MASLD",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-04",
+    "modulo": "H2",
+    "bloco": "H2-b2",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os cinco componentes da tabela da p. 17",
+    "verso": "**IMC ou CC**; **glicemia de jejum**; **pressão arterial**; **triglicerídeos**; **HDL-colesterol**. O slide não dá título à tabela, não diz de que critério se trata e não diz quantos componentes precisam estar presentes.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 17
+    },
+    "tags": [
+      "MASLD",
+      "tabela"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-05",
+    "modulo": "H2",
+    "bloco": "H2-b2",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Limites que mudam com a idade na p. 17",
+    "verso": "**Pressão arterial**: < 13 anos, PA ≥ percentil 95 ou ≥ 130/80 mmHg (o que for menor); ≥ 13 anos, 130/85 mmHg ou tratamento anti-hipertensivo específico. **Triglicerídeos**: < 10 anos, ≥ 100 mg/dL; ≥ 10 anos, ≥ 150 mg/dL ou tratamento hipolipemiante.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 17
+    },
+    "tags": [
+      "MASLD",
+      "tabela"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-06",
+    "modulo": "H2",
+    "bloco": "H2-b3",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Ensaio da dieta baixa em açúcar: desenho (p. 19)",
+    "verso": "Ensaio clínico randomizado (JAMA 2019) com **40 meninos adolescentes de 11 a 16 anos** (idade média 13), com doença hepática gordurosa (sigla DHGNA no estudo) diagnosticada por histologia e doença ativa, em **2 centros** (Geórgia e Califórnia). **20** na dieta baixa em açúcar (açúcar livre **< 3%**) e **20** na dieta habitual. Desfecho primário: mudança na esteatose às **8 semanas**, por ressonância magnética.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 19
+    },
+    "tags": [
+      "MASLD",
+      "ensaio",
+      "açúcar"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H2-07",
+    "modulo": "H2",
+    "bloco": "H2-b3",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Resultado do ensaio: esteatose nos dois grupos (p. 19)",
+    "verso": "**Dieta baixa em açúcar**: 24,9% → 17,3% (redução média não ajustada de 7,6%). **Dieta habitual**: 20,8% → 20,0% (0,8%). **Diferença ajustada: −6,2%** (IC 95%, −9,5% a −3,0%).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 19
+    },
+    "tags": [
+      "MASLD",
+      "ensaio",
+      "açúcar"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H2-08",
+    "modulo": "H2",
+    "bloco": "H2-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "MASLD: reversível, mas... (p. 18)",
+    "verso": "É uma **condição reversível**, porém a **prevenção e a intervenção precoce são fundamentais**. A **progressão para cirrose na infância não é comum**, mas pode ocorrer já em adultos jovens.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 18
+    },
+    "tags": [
+      "MASLD",
+      "prognóstico"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-09",
+    "modulo": "H2",
+    "bloco": "H2-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Manejo da MASLD: as três caixas (p. 21)",
+    "verso": "**Dieta**: Dieta Mediterrânea; redução de açúcares simples; aumento de grãos integrais, proteínas vegetais e peixes; redução de refinados e ultraprocessados. **Atividade física**: intensidade moderada a vigorosa; esportes e/ou atividades escolares; pelo menos 60 minutos de atividade física estruturada (o slide não diz por dia ou por semana); pode envolver exercício de força. **Medicamentos**: agonistas de GLP-1 'nos com idade > 12 anos' (frase incompleta no slide); **sem medicamentos específicos aprovados para MASLD**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 21
+    },
+    "tags": [
+      "MASLD",
+      "manejo"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-01",
+    "modulo": "H3",
+    "bloco": "H3-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As quatro causas da desnutrição na doença hepática crônica (p. 22)",
+    "verso": "**Má digestão e metabolismo de nutrientes**; **baixa ingestão alimentar**; **hipermetabolismo e catabolismo proteico acelerado**; **impacto negativo de tratamentos**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 22
+    },
+    "tags": [
+      "desnutrição"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-02",
+    "modulo": "H3",
+    "bloco": "H3-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As três caixas das consequências da disfunção hepática (p. 24)",
+    "verso": "**Baixa ingestão alimentar**: anorexia, esvaziamento gástrico retardado, náusea/vômito, distensão abdominal; disgeusia; iatrogênicos (interrupção da alimentação para procedimentos, falta de reinício precoce da nutrição, restrições inadequadas, efeitos colaterais de medicamentos). **Má digestão e metabolismo de nutrientes**: redução de ácidos biliares intraluminais, insuficiência pancreática, trânsito intestinal acelerado, enteropatias, perdas aumentadas. **Gasto energético e catabolismo**: contexto inflamatório e infecções recorrentes; resistência à insulina e limitação da síntese proteica; limitação de estoques de glicogênio e aceleração do jejum.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 24
+    },
+    "tags": [
+      "desnutrição"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-03",
+    "modulo": "H3",
+    "bloco": "H3-b1",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Quatro causas (p. 22) × três caixas (p. 24)",
+    "verso": "A p. 22 tem **quatro causas** da desnutrição; a p. 24 reorganiza as consequências em **três caixas**. Os tratamentos da p. 22 reaparecem na p. 24 como 'iatrogênicos', dentro de baixa ingestão, mas o slide não faz essa correspondência por escrito. Guarde cada página com o seu esquema.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        22,
+        24
+      ]
+    },
+    "tags": [
+      "desnutrição",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-04",
+    "modulo": "H3",
+    "bloco": "H3-b2",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Desnutrição grave nas hepatopatias crônicas (p. 25)",
+    "verso": "Afeta **60%** das crianças com hepatopatias crônicas e **até 80% no estágio terminal** (JPGN 2019). A p. 29 traz outra distribuição (ASG C, 20,6%), de outro estudo: cada número fica com a sua página.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 25
+    },
+    "tags": [
+      "desnutrição"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-05",
+    "modulo": "H3",
+    "bloco": "H3-b2",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Por que a criança sofre mais (p. 25)?",
+    "verso": "As alterações nutricionais são **agravadas pelas maiores exigências nutricionais para crescimento e desenvolvimento**. Há **impacto negativo** nos desfechos clínicos e no período pós-transplante.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 25
+    },
+    "tags": [
+      "desnutrição",
+      "crescimento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-06",
+    "modulo": "H3",
+    "bloco": "H3-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As cinco frentes da avaliação nutricional (p. 26)",
+    "verso": "**História clínica** (doença de base, consumo alimentar, medicações, condição socioeconômica); **antropometria** (peso, estatura, CB e PCT em medidas seriadas); **exame físico** (deficiências nutricionais, acúmulo de fluidos, manifestações da doença hepática); **funcionalidade** (força do aperto de mão, teste de sentar e levantar da cadeira); **composição corporal** (DEXA e tomografia computadorizada).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 26
+    },
+    "tags": [
+      "avaliação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-07",
+    "modulo": "H3",
+    "bloco": "H3-b3",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Peso × estatura (p. 27)",
+    "verso": "**Peso**: mais suscetível a edema, ascite e organomegalia, mas reflete alterações **mais agudas**. **Estatura**: fundamental, tende a refletir alterações **crônicas**. O acompanhamento da **circunferência da cintura** pode ajudar a discriminar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 27
+    },
+    "tags": [
+      "avaliação",
+      "antropometria"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-08",
+    "modulo": "H3",
+    "bloco": "H3-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Classificação pelas curvas da OMS (p. 27)",
+    "verso": "**Emagrecimento** (baixo peso-para-estatura): moderado, escore Z de −2 a −3; grave, < −3; implica **desnutrição aguda**. **Retardo de crescimento** (baixa estatura-para-idade): moderado, escore Z de −2 a −3; grave, < −3; implica **desnutrição crônica**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 27
+    },
+    "tags": [
+      "avaliação",
+      "escore Z"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H3-09",
+    "modulo": "H3",
+    "bloco": "H3-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "CB e PCT na avaliação (p. 28)",
+    "verso": "Medidas dos **membros superiores**, com menor propensão a acúmulo de fluidos; **preditoras de desnutrição** e **sensíveis a modificações agudas**. Desnutrição: **percentil < 5** na classificação por Frisancho e **escore Z −2** (sem conectivo entre os dois no slide). Realizar de forma **seriada**, 'a cada 2 semanas ou a cada 3 meses em pacientes estáveis' (o slide não diz qual intervalo vale para quem).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 28
+    },
+    "tags": [
+      "avaliação",
+      "CB",
+      "PCT"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-10",
+    "modulo": "H3",
+    "bloco": "H3-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "ASG × curvas de crescimento (pp. 29 e 30)",
+    "verso": "Estudo prospectivo com crianças de 3 meses a 18 anos: a **ASG identificou maior número de crianças com desnutrição do que as curvas de crescimento**. Distribuição: **ASG A 51,1%**, **ASG B 28,3%**, **ASG C 20,6%**. Pacientes com desnutrição apresentam maior frequência de complicações da doença hepática crônica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        29,
+        30
+      ]
+    },
+    "tags": [
+      "avaliação",
+      "ASG"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-11",
+    "modulo": "H3",
+    "bloco": "H3-b5",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Exame físico: achado → deficiência (p. 31, seleção)",
+    "verso": "Edema: proteína. Queilite angular: ferro. Glossite: complexo B. Olhos secos: vitamina A. Hiperplasia gengival: vitamina C. Punhos alargados e rosário raquítico: vitamina D. Alopecia e erupções periorificiais: zinco. Pele seca/áspera: deficiência de ácidos graxos essenciais. O slide traz a tabela em inglês; a tradução é nossa. Na dor óssea, o slide escreve 'vitamin A (excess)'.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 31
+    },
+    "tags": [
+      "exame físico",
+      "deficiências"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H3-12",
+    "modulo": "H3",
+    "bloco": "H3-b6",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Sobrevida livre de transplante aos 12 meses, por grau de ascite (p. 33)",
+    "verso": "Sem ascite **97,1%**; com ascite **56,9%**; grau 1 **80,8%**; grau 2 **52,0%**; grau 3 **13,6%**. Quanto maior o grau de ascite, menor a sobrevida. O slide não define os graus nem o tamanho da amostra.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 33
+    },
+    "tags": [
+      "ascite",
+      "sobrevida"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H4-01",
+    "modulo": "H4",
+    "bloco": "H4-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Objetivos da terapia nutricional (p. 34)",
+    "verso": "**Prevenir ou tratar a desnutrição**; **favorecer a aceitação da dieta e melhorar o aproveitamento dos nutrientes**; **promover crescimento e desenvolvimento puberal adequado**; **melhorar a qualidade de vida**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 34
+    },
+    "tags": [
+      "terapia nutricional"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-02",
+    "modulo": "H4",
+    "bloco": "H4-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Como definir a necessidade energética (p. 35)",
+    "verso": "Depende do **gasto em repouso** (demanda metabólica), do **nível de atividade física** e do **grau de má digestão e absorção**, que o slide agrupa sob a severidade da colestase e da cirrose. **Ideal**: calorimetria indireta. **Alternativa**: equações da FAO/OMS, **monitorando a evolução** do paciente.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 35
+    },
+    "tags": [
+      "energia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-03",
+    "modulo": "H4",
+    "bloco": "H4-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Energia: kcal/kg ou % do REE? (p. 35)",
+    "verso": "O slide dá **130 a 180 kcal/kg ou 120-150% do REE** (repetido na p. 37): duas unidades, sem dizer como escolher. A p. 46 parte de '130% da necessidade calórica para a idade'. Se cair na prova, siga a unidade que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 35
+    },
+    "tags": [
+      "energia",
+      "cuidado"
+    ],
+    "ambiguidade": "figado-energia-unidades"
+  },
+  {
+    "id": "F-H4-04",
+    "modulo": "H4",
+    "bloco": "H4-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Qual peso usar (p. 36)",
+    "verso": "**Peso atual** se ausência de edema ou ascite; **peso mais recente anterior ao acúmulo de fluidos** (informado pelos pais); **peso ideal** (percentil 50 para a idade); **peso usual** (para adolescentes após a puberdade).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 36
+    },
+    "tags": [
+      "peso",
+      "ascite"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-05",
+    "modulo": "H4",
+    "bloco": "H4-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Distribuição de nutrientes (p. 37)",
+    "verso": "**Lipídios**: 25-30, podendo atingir até 50% do VET. **Proteínas**: 130-150% da RDA ou 10-15% do VET ou 2,0-4,0 g/kg (três unidades, sem conversão no slide). **Carboidratos**: 40-60% do VET. **Vitaminas e minerais**: 100% da RDA.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 37
+    },
+    "tags": [
+      "macronutrientes"
+    ],
+    "ambiguidade": "figado-proteina-unidades"
+  },
+  {
+    "id": "F-H4-06",
+    "modulo": "H4",
+    "bloco": "H4-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Colestase e má absorção (p. 38)",
+    "verso": "O **distúrbio de excreção da bile** leva à má absorção: **perda de calorias (gorduras) pelas fezes**; **redução da absorção de vitaminas lipossolúveis**; **impacto no crescimento ósseo e na estatura**; **deficiência de ácidos graxos essenciais**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 38
+    },
+    "tags": [
+      "colestase"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-07",
+    "modulo": "H4",
+    "bloco": "H4-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "TCM: o que é e por que ajuda (p. 39)",
+    "verso": "Triglicerídeo de cadeia média, formado por ácidos graxos **cáprico, caprílico e capróico**. Sofre ação das **lipases lingual e gástrica**, **não depende da bile** para a digestão e é **absorvido diretamente nos enterócitos**, indo ao fígado pela **circulação portal**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 39
+    },
+    "tags": [
+      "TCM",
+      "colestase"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-08",
+    "modulo": "H4",
+    "bloco": "H4-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Como usar o TCM (p. 40)",
+    "verso": "Fórmula com **30% de TCM e 70% de TCL**, com **aumento da proporção** se houver quedas nas curvas de crescimento. **Alternativa ou em crianças mais velhas**: suplementação de TCM de **1 a 2 mL/kg/dia**. O TCM tem **menos calorias (8,3 kcal/g)** que o TCL (9 kcal/g) e **não deve ser a fonte de gordura primária** da dieta. A tabela em imagem da p. 49 traz outra proporção (ponto de atenção).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 40
+    },
+    "tags": [
+      "TCM",
+      "colestase"
+    ],
+    "ambiguidade": "figado-tabela-p49"
+  },
+  {
+    "id": "F-H4-09",
+    "modulo": "H4",
+    "bloco": "H4-b4",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Ácidos graxos essenciais: quanto e de onde (p. 41)",
+    "verso": "**Pelo menos 10% do VET** em ácidos graxos essenciais (AGE). Fontes: óleos de **soja, canola, milho**, nozes ou peixe, e gemas de ovo.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 41
+    },
+    "tags": [
+      "AGE",
+      "colestase"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-10",
+    "modulo": "H4",
+    "bloco": "H4-b4",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Vitaminas lipossolúveis e minerais: doses (p. 42)",
+    "verso": "**A**: 5.000 UI (peso < 10 kg) ou 10.000 UI (peso > 10 kg). **D**: colecalciferol (vit D3), dose 2 a 5.000 UI/dia. **E**: 15-25 UI/kg/dia. **K**: 2,5 a 5 mg/dia. **Minerais**: ferro, zinco, cálcio, selênio e magnésio, avaliados individualmente (RDA/idade). A dose da D está escrita '2 a 5.000 UI/dia' e a da A não diz 'por dia'.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 42
+    },
+    "tags": [
+      "vitaminas",
+      "colestase"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-11",
+    "modulo": "H4",
+    "bloco": "H4-b5",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Ascite: sódio e líquidos (p. 43)",
+    "verso": "Na **cirrose descompensada com ascite**: **restrição de sódio** nas crianças mais velhas, **1-2 mEq/kg/dia**; adolescentes, **2.000 mg de Na/dia = 5 g de sal**; **1 mEq = 23 mg de sódio**. **Restrição de líquidos** só em **casos graves de ascite refratária e não responsiva às demais intervenções** ou na **hiponatremia dilucional**. Rodapé: promover o aumento da natriurese com o uso de diuréticos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 43
+    },
+    "tags": [
+      "ascite",
+      "sódio"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-12",
+    "modulo": "H4",
+    "bloco": "H4-b6",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Encefalopatia: restrição proteica e 2 a 4 g/kg (p. 44)",
+    "verso": "A restrição proteica (**< 2 g/kg/dia**) **não é recomendada como tratamento padrão**: só em **casos graves**, sem exceder **2-3 dias**. Na caixa da encefalopatia o slide **mantém a recomendação de 2 a 4 g/kg/dia**. Ele não diz o que é caso grave nem qual oferta usar nesses dias. BCAA é mais controverso na pediatria.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 44
+    },
+    "tags": [
+      "encefalopatia",
+      "proteína",
+      "cuidado"
+    ],
+    "ambiguidade": "figado-encefalopatia-proteina"
+  },
+  {
+    "id": "F-H4-13",
+    "modulo": "H4",
+    "bloco": "H4-b7",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Hiper e hipoglicemia na cirrose descompensada (p. 45)",
+    "verso": "**Ajustar a oferta e o perfil de carboidratos**; **aumentar a frequência das refeições**; **evitar jejum noturno prolongado** (SNO ou TNE complementar noturna podem ser usados); se os episódios de hipoglicemia forem **muito recorrentes**, pode-se **iniciar TNE contínua**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 45
+    },
+    "tags": [
+      "glicemia",
+      "cirrose"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-14",
+    "modulo": "H4",
+    "bloco": "H4-b7",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "A escada de vias de alimentação (p. 46)",
+    "verso": "**1) Alimentação regular** conforme a faixa etária, com 130% da necessidade calórica para a idade (lactentes: aleitamento materno ordenhado, fórmula com TCM, menores volumes e maior frequência; crianças: aumentar a frequência das refeições, lanche noturno ou SNO HCHP; monitoramento antropométrico). **2) TNE complementar** em posição gástrica ou pós-pilórica se risco de aspiração (contínua ou noturna). **3) Considerar hospitalização para nutrição parenteral**, com monitoramento antropométrico a cada 2 a 4 semanas. Gatilho de cada passagem: **não tolerada por 2 a 4 semanas ou tendências de crescimento insuficientes**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 46
+    },
+    "tags": [
+      "vias de alimentação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-15",
+    "modulo": "H4",
+    "bloco": "H4-b7",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "'Fórmula com TCM (-30% lipídios)' (p. 46)",
+    "verso": "O slide escreve '(-30% lipídios)' para a fórmula do lactente sem dizer se é um corte de 30% na gordura; compare com os 30% de TCM da p. 40. A sigla 'SNO HCHP' também não é expandida. Não complete: guarde como está.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 46
+    },
+    "tags": [
+      "TCM",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-01",
+    "modulo": "H5",
+    "bloco": "H5-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Quando indicar o transplante hepático (p. 47)",
+    "verso": "Indicado **após o reconhecimento da progressão da doença** para a qual **não se dispõe de outros meios eficazes de tratamento**; a **qualidade de vida** deve estar **comprometida de forma suficiente para compensar o risco de mortalidade** associado ao transplante.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 47
+    },
+    "tags": [
+      "transplante"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-02",
+    "modulo": "H5",
+    "bloco": "H5-b1",
+    "tipo": "numero",
+    "prioridade": "C",
+    "frente": "A coorte da Santa Casa de Porto Alegre (p. 50)",
+    "verso": "Transplantes entre dez/2013 e dez/2023, **N = 73** (maior parte pelo SUS). **53,4%** meninos; peso **12,13 kg**; estatura/idade **−1,17**; peso/idade **−1,65**; **56,2% por atresia de via biliar**. O slide não diz se os 12,13 kg são média ou mediana.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 50
+    },
+    "tags": [
+      "transplante",
+      "coorte"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-03",
+    "modulo": "H5",
+    "bloco": "H5-b1",
+    "tipo": "numero",
+    "prioridade": "C",
+    "frente": "Transplantes por ano e perfil dos doadores (p. 51)",
+    "verso": "Doadores vivos por ano: 2013, 1; 2014, 3; 2015, 5; 2016, 6; 2017, 6; 2018, 4; 2019, 6; 2020, 7; 2021, 9; **2022, 14** (o maior); 2023, 12. Doadores: **pai 34**, **mãe 20**, tio/tia 8, não aparentado 6, avós 3, primos 2.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 51
+    },
+    "tags": [
+      "transplante",
+      "coorte"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H5-04",
+    "modulo": "H5",
+    "bloco": "H5-b2",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "O que é o PELD (p. 48)",
+    "verso": "*Pediatric Liver Disease Severity Score*: estima o **risco de mortalidade em três meses** das crianças (**< 12 anos**) com hepatopatia crônica **incluídas em lista de espera** para o transplante hepático.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 48
+    },
+    "tags": [
+      "PELD"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-05",
+    "modulo": "H5",
+    "bloco": "H5-b2",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Componentes do PELD e o papel do crescimento (p. 48)",
+    "verso": "**Bilirrubina total**, **INR**, **albumina**, **presença de retardo de crescimento** (déficit de peso/altura) e **idade (< 1 ano)**. O déficit de crescimento é um **componente direto do escore**, o que reforça a importância da avaliação nutricional em crianças em fila de transplante. O slide não dá a fórmula nem pontos de corte.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 48
+    },
+    "tags": [
+      "PELD",
+      "crescimento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-06",
+    "modulo": "H5",
+    "bloco": "H5-b3",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Intervenção pré-transplante (p. 49)",
+    "verso": "**Oferta calórica e proteica adequada** para atingir **CB e PCT > percentil 10**; **correção de deficiências de micronutrientes**; **rastreamento para sobrepeso/obesidade e HAS**. O slide lista ainda 'complicações relacionadas à síndrome metabólica', sem verbo.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 49
+    },
+    "tags": [
+      "pré-transplante"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-07",
+    "modulo": "H5",
+    "bloco": "H5-b3",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Tabela da p. 49 × pp. 37 e 40",
+    "verso": "A tabela em imagem da p. 49 traz **calorias 130-200% da RDA**, **proteínas 2-4 g/kg/dia** e **gorduras 30% das calorias, com TCM até 50% / TCL 50%**. Divergem: calorias, com **130 a 180 kcal/kg ou 120-150% do REE** (p. 37), e TCM, com **30% de TCM e 70% de TCL** (p. 40). Não divergem: proteínas (2 a 4 g/kg) e gorduras de 30%, dentro da faixa de 25-30% da p. 37. O slide não diz se a tabela vale só para a fase terminal.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        37,
+        40,
+        49
+      ]
+    },
+    "tags": [
+      "pré-transplante",
+      "cuidado"
+    ],
+    "ambiguidade": "figado-tabela-p49",
+    "confirmado_em_imagem": [
+      49
+    ]
+  },
+  {
+    "id": "F-H5-08",
+    "modulo": "H5",
+    "bloco": "H5-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Pós-transplante imediato (p. 52)",
+    "verso": "Paciente ainda em intubação orotraqueal: **extubado assim que chega à UTIP ou em até 48 horas**. **Requerimento energético e proteico elevado**. **TNE o mais breve possível**: **< 24 h** após a presença de ruídos hidroaéreos. **TNP** pode ser necessária se não for possível iniciar TNE em **5 a 7 dias**; posicionamentos mais antigos traziam a indicação direta de TNP. **Risco de síndrome de realimentação**: monitorar e corrigir **potássio, fósforo e magnésio**, com **progressão lenta em 4 a 7 dias** (não confunda as duas janelas).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 52
+    },
+    "tags": [
+      "pós-transplante",
+      "TNE",
+      "TNP"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-09",
+    "modulo": "H5",
+    "bloco": "H5-b5",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "A inversão do risco pós-transplante (p. 54)",
+    "verso": "**26%** das crianças têm sobrepeso ou obesidade cerca de 6 anos pós-Tx, impulsionado pela imunossupressão; **5× risco maior de síndrome metabólica**; **hipertensão 44%**, **hipertrigliceridemia 39%**, **resistência à insulina 27%**. **Doença óssea silenciosa**: **53%** com deficiência de vitamina D seis anos pós-Tx, com monitoramento laboratorial a cada **3-6 meses nos 2 primeiros anos**. O slide não diz com o que compara o '5×'.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 54
+    },
+    "tags": [
+      "pós-transplante",
+      "metabólico"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H5-10",
+    "modulo": "H5",
+    "bloco": "H5-b5",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Imunossupressão (p. 53)",
+    "verso": "**Balanço adequado** entre evitar a rejeição e os efeitos adversos dos fármacos imunossupressores; **adesão rigorosa** às medicações e às consultas de acompanhamento; **prevenção de exposição a infecções** e medo de rejeição do enxerto.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 53
+    },
+    "tags": [
+      "pós-transplante",
+      "imunossupressão"
+    ],
+    "ambiguidade": null
   }
 ]

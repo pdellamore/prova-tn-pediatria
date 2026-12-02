@@ -1,7 +1,10 @@
 {
   "id": "H2",
   "titulo": "MASLD na infância",
-  "preteste": [],
+  "preteste": [
+    "Q-H2-01",
+    "Q-H2-05"
+  ],
   "blocos": [
     {
       "id": "H2-b1",

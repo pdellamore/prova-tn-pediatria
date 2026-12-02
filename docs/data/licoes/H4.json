@@ -1,7 +1,10 @@
 {
   "id": "H4",
   "titulo": "Terapia nutricional e as complicações",
-  "preteste": [],
+  "preteste": [
+    "Q-H4-01",
+    "Q-H4-02"
+  ],
   "blocos": [
     {
       "id": "H4-b1",

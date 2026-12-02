@@ -834,5 +834,284 @@
         "direita": "Recomendações populacionais adequadas para a idade"
       }
     ]
+  },
+  {
+    "id": "L-fig-nutrientes",
+    "titulo": "Distribuição de nutrientes (p. 37 do PDF)",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 37
+    },
+    "nota": "Liga cada nutriente à sua faixa na p. 37. A proteína vem em três unidades sem conversão no slide; o material não fecha esse ponto, e o enunciado da prova é que manda.",
+    "ambiguidade": "figado-proteina-unidades",
+    "pares": [
+      {
+        "esquerda": "Lipídios",
+        "direita": "25-30, podendo atingir até 50% do VET"
+      },
+      {
+        "esquerda": "Proteínas",
+        "direita": "130-150% da RDA ou 10-15% do VET ou 2,0-4,0 g/kg"
+      },
+      {
+        "esquerda": "Carboidratos",
+        "direita": "40-60% do VET"
+      },
+      {
+        "esquerda": "Vitaminas e minerais",
+        "direita": "100% da RDA"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-vitaminas",
+    "titulo": "Vitaminas lipossolúveis na colestase (p. 42 do PDF)",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 42
+    },
+    "nota": "Liga cada vitamina à dose do slide. A dose da D está escrita '2 a 5.000 UI/dia' e a da A não diz 'por dia'; guarde como o slide escreve.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Vitamina A",
+        "direita": "5.000 UI (peso < 10 kg) ou 10.000 UI (peso > 10 kg)"
+      },
+      {
+        "esquerda": "Vitamina D",
+        "direita": "Colecalciferol (vit D3), dose 2 a 5.000 UI/dia"
+      },
+      {
+        "esquerda": "Vitamina E",
+        "direita": "15-25 UI/kg/dia"
+      },
+      {
+        "esquerda": "Vitamina K",
+        "direita": "2,5 a 5 mg/dia"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-tcm",
+    "titulo": "TCM e TCL: o que a p. 40 do PDF diz de cada número",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 40
+    },
+    "nota": "Liga cada item da p. 40 ao seu valor. A tabela em imagem da p. 49 traz outra proporção (TCM até 50% / TCL 50%), e o material não concilia; esta tabela segue só a p. 40.",
+    "ambiguidade": "figado-tabela-p49",
+    "pares": [
+      {
+        "esquerda": "Calorias do TCM",
+        "direita": "8,3 kcal/g"
+      },
+      {
+        "esquerda": "Calorias do TCL",
+        "direita": "9 kcal/g"
+      },
+      {
+        "esquerda": "Proporção na fórmula (TCM e TCL)",
+        "direita": "30% de TCM e 70% de TCL"
+      },
+      {
+        "esquerda": "Suplementação de TCM",
+        "direita": "1 a 2 mL/kg/dia"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-frentes",
+    "titulo": "As cinco frentes da avaliação nutricional (p. 26 do PDF)",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 26
+    },
+    "nota": "Liga cada frente da p. 26 ao que o slide lista nela.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "História clínica",
+        "direita": "Doença de base, impacto no consumo alimentar, medicações, condição socioeconômica"
+      },
+      {
+        "esquerda": "Antropometria",
+        "direita": "Peso, estatura, CB e PCT em medidas seriadas"
+      },
+      {
+        "esquerda": "Exame físico",
+        "direita": "Deficiências nutricionais, acúmulo de fluidos, manifestações da doença hepática"
+      },
+      {
+        "esquerda": "Funcionalidade",
+        "direita": "Força do aperto de mão e teste de sentar e levantar da cadeira"
+      },
+      {
+        "esquerda": "Composição corporal",
+        "direita": "DEXA e tomografia computadorizada"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-exame",
+    "titulo": "Achado do exame físico e deficiência (p. 31 do PDF)",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 31
+    },
+    "nota": "Seleção de sete linhas da tabela do slide, que está em inglês (tradução nossa). A tabela original tem outras linhas; aqui entram só as que têm uma deficiência própria dentro da seleção.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Queilite angular",
+        "direita": "Ferro"
+      },
+      {
+        "esquerda": "Glossite",
+        "direita": "Complexo B"
+      },
+      {
+        "esquerda": "Hiperplasia gengival",
+        "direita": "Vitamina C"
+      },
+      {
+        "esquerda": "Punhos alargados e rosário raquítico",
+        "direita": "Vitamina D"
+      },
+      {
+        "esquerda": "Perda de reflexos tendinosos profundos e ataxia de tronco e de membros",
+        "direita": "Vitamina E"
+      },
+      {
+        "esquerda": "Alopecia e erupções periorificiais",
+        "direita": "Zinco"
+      },
+      {
+        "esquerda": "Pele seca/áspera",
+        "direita": "Deficiência de ácidos graxos essenciais"
+      }
+    ],
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "L-fig-ascite",
+    "titulo": "Sobrevida livre de transplante aos 12 meses, por ascite (p. 33 do PDF)",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 33
+    },
+    "nota": "Liga cada grupo ao valor rotulado no fim da curva, aos 12 meses. O slide não define os graus de ascite nem o tamanho da amostra.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Sem ascite",
+        "direita": "97,1%"
+      },
+      {
+        "esquerda": "Ascite grau 1",
+        "direita": "80,8%"
+      },
+      {
+        "esquerda": "Com ascite (sem separar o grau)",
+        "direita": "56,9%"
+      },
+      {
+        "esquerda": "Ascite grau 2",
+        "direita": "52,0%"
+      },
+      {
+        "esquerda": "Ascite grau 3",
+        "direita": "13,6%"
+      }
+    ],
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "L-fig-masld",
+    "titulo": "Limites da tabela de cinco componentes (p. 17 do PDF)",
+    "trilha": "figado",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 17
+    },
+    "nota": "Liga cada componente ao limite do slide, na faixa de idade indicada. O slide não dá título à tabela nem diz quantos componentes precisam estar presentes.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "IMC ou CC",
+        "direita": "IMC ≥ percentil 85 para a idade/sexo (escore Z do IMC ≥ +1); CC > percentil 95 OU ajustado à etnia"
+      },
+      {
+        "esquerda": "Glicemia de jejum",
+        "direita": "Glic. jejum ≥ 100 mg/dL OU glicemia ≥ 200 mg/dL OU 2 horas pós-TOTG ≥ 140 mg/dL OU HbA1c ≥ 5,7% OU diagnóstico/tratamento para DM2"
+      },
+      {
+        "esquerda": "Pressão arterial (≥ 13 anos)",
+        "direita": "130/85 mmHg OU tratamento anti-hipertensivo específico"
+      },
+      {
+        "esquerda": "Triglicerídeos (≥ 10 anos)",
+        "direita": "≥ 150 mg/dL OU tratamento hipolipemiante"
+      },
+      {
+        "esquerda": "HDL-colesterol",
+        "direita": "HDL-c ≤ 40 mg/dL ou tratamento hipolipemiante"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-pos-tx",
+    "titulo": "A inversão do risco pós-transplante (p. 54 do PDF)",
+    "trilha": "figado",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 54
+    },
+    "nota": "Liga cada item ao percentual do slide. O slide não diz o denominador dos percentuais nem com o que compara o '5×'.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Sobrepeso ou obesidade cerca de 6 anos pós-Tx",
+        "direita": "26%"
+      },
+      {
+        "esquerda": "Hipertensão",
+        "direita": "44%"
+      },
+      {
+        "esquerda": "Hipertrigliceridemia",
+        "direita": "39%"
+      },
+      {
+        "esquerda": "Resistência à insulina",
+        "direita": "27%"
+      },
+      {
+        "esquerda": "Deficiência de vitamina D seis anos pós-Tx",
+        "direita": "53%"
+      }
+    ],
+    "confirmado_em_imagem": true
   }
 ]

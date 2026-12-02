@@ -1220,5 +1220,373 @@
       "pagina": 66
     },
     "ambiguidade": null
+  },
+  {
+    "id": "V-H-001",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "prioridade": "E",
+    "afirmacao": "A atresia biliar corresponde a 56,2% das causas de transplante hepático no gráfico da p. 8.",
+    "verdadeiro": false,
+    "explicacao": "Falso. No gráfico da p. 8 a atresia biliar tem 44%. Os 56,2% são da coorte de 73 transplantes da Santa Casa de Porto Alegre (p. 50): amostras diferentes, cada número com a sua página.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        8,
+        50
+      ]
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      8
+    ]
+  },
+  {
+    "id": "V-H-002",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "prioridade": "I",
+    "afirmacao": "A prevalência exata da doença hepática crônica pediátrica é desconhecida, porque os dados vêm de centros de transplante ou de serviços hospitalares.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. É o que a p. 3 diz: a prevalência exata é desconhecida, e os dados vêm de centros de transplante ou serviços hospitalares (Hepatopatias p. 3).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-003",
+    "modulo": "H1",
+    "bloco": "H1-b2",
+    "prioridade": "E",
+    "afirmacao": "Segundo a p. 5, a colestase só pode decorrer de obstrução da árvore biliar intra ou extra-hepática.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 5 dá duas origens: o defeito primário, com obstrução da árvore biliar, e a consequência de doenças que afetam a função dos hepatócitos, que impedem a captação e/ou a conjugação da bile.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-004",
+    "modulo": "H1",
+    "bloco": "H1-b3",
+    "prioridade": "I",
+    "afirmacao": "As doenças colestáticas são defeitos genéticos que afetam o processo de síntese, processamento ou secreção da bile.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. É a definição da p. 12, que usa a fibrose cística como exemplo (Hepatopatias p. 12).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 12
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-005",
+    "modulo": "H1",
+    "bloco": "H1-b4",
+    "prioridade": "E",
+    "afirmacao": "O slide da atresia de vias biliares afirma que 50-70% progridem para fibrose, cirrose e complicações da hipertensão portal.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A p. 9 escreve 'mesmo assim, 50-70% progride', logo depois do Kasai; o slide não diz se esses 50-70% são dos operados.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 9
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-006",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "prioridade": "I",
+    "afirmacao": "A MASLD costuma causar sintomas evidentes, como icterícia, que levam ao diagnóstico.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 16 diz que a MASLD é assintomática e, em geral, identificada por busca ativa em crianças com obesidade e alterações de glicemia, perfil lipídico e pressão arterial.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 16
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-007",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "prioridade": "I",
+    "afirmacao": "O rastreio da MASLD por ultrassonografia e transaminases é recomendado a partir dos 9 anos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A p. 16 recomenda o rastreio por ultrassonografia e transaminases a partir dos 9 anos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 16
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-008",
+    "modulo": "H2",
+    "bloco": "H2-b2",
+    "prioridade": "I",
+    "afirmacao": "Na tabela da p. 17, o limite de triglicerídeos é o mesmo (≥ 150 mg/dL) em todas as idades.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Em menores de 10 anos o limite é ≥ 100 mg/dL; a partir dos 10 anos, ≥ 150 mg/dL ou tratamento hipolipemiante.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 17
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-009",
+    "modulo": "H2",
+    "bloco": "H2-b3",
+    "prioridade": "I",
+    "afirmacao": "No ensaio da p. 19, a dieta habitual reduziu a esteatose tanto quanto a dieta baixa em açúcar.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Na dieta baixa em açúcar a esteatose caiu de 24,9% para 17,3%; na dieta habitual, de 20,8% para 20,0%. A diferença ajustada foi de −6,2%.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 19
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "V-H-010",
+    "modulo": "H2",
+    "bloco": "H2-b4",
+    "prioridade": "I",
+    "afirmacao": "Segundo a p. 18, a MASLD é uma condição reversível, mas a progressão para cirrose na infância não é comum e pode ocorrer já em adultos jovens.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide diz que é reversível, que prevenção e intervenção precoce são fundamentais e que a cirrose na infância não é comum, mas pode ocorrer em adultos jovens.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 18
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-011",
+    "modulo": "H2",
+    "bloco": "H2-b4",
+    "prioridade": "I",
+    "afirmacao": "Para o manejo da MASLD, a p. 21 recomenda atividade física de intensidade leve, só em esportes de competição.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide traz atividade física de intensidade moderada a vigorosa, em esportes e/ou atividades escolares, com pelo menos 60 minutos de atividade física estruturada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 21
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-012",
+    "modulo": "H3",
+    "bloco": "H3-b1",
+    "prioridade": "I",
+    "afirmacao": "Na p. 24, os efeitos colaterais de medicamentos aparecem na caixa de má digestão e metabolismo de nutrientes.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Estão na caixa de baixa ingestão alimentar, entre os iatrogênicos (junto com a interrupção da alimentação para procedimentos e as restrições alimentares inadequadas).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 24
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-013",
+    "modulo": "H3",
+    "bloco": "H3-b2",
+    "prioridade": "I",
+    "afirmacao": "Segundo a p. 25, as alterações nutricionais são mais leves nas crianças, porque o crescimento e o desenvolvimento exigem menos nutrientes.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 25 diz que, em pacientes pediátricos, as alterações nutricionais são agravadas pelas maiores exigências nutricionais para crescimento e desenvolvimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 25
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-014",
+    "modulo": "H3",
+    "bloco": "H3-b4",
+    "prioridade": "E",
+    "afirmacao": "O slide manda medir a CB e a PCT uma única vez, na avaliação inicial.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 28 manda realizar as medidas de forma seriada ('a cada 2 semanas ou a cada 3 meses em pacientes estáveis'; o slide não diz qual intervalo vale para quem).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-015",
+    "modulo": "H3",
+    "bloco": "H3-b4",
+    "prioridade": "I",
+    "afirmacao": "A p. 30 afirma que pacientes com desnutrição apresentam maior frequência de complicações da doença hepática crônica.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. É a frase do slide, que vale em geral e não complicação a complicação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 30
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-016",
+    "modulo": "H4",
+    "bloco": "H4-b1",
+    "prioridade": "E",
+    "afirmacao": "A p. 35 dá a necessidade calórica em kcal/kg e em percentual do REE, sem dizer como escolher entre as duas unidades.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide traz 130 a 180 kcal/kg ou 120-150% do REE e não explica a escolha. Se cair na prova, siga a unidade que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 35
+    },
+    "ambiguidade": "figado-energia-unidades"
+  },
+  {
+    "id": "V-H-017",
+    "modulo": "H4",
+    "bloco": "H4-b5",
+    "prioridade": "I",
+    "afirmacao": "Para a ascite, a p. 43 traz no rodapé a promoção do aumento da natriurese com o uso de diuréticos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A frase está no rodapé do slide, sem ligação visível ao item de sódio nem ao de líquidos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 43
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-018",
+    "modulo": "H4",
+    "bloco": "H4-b6",
+    "prioridade": "I",
+    "afirmacao": "Na p. 44, o BCAA é apresentado como o tratamento padrão da encefalopatia hepática na pediatria.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que o uso de BCAA é mais controverso na pediatria, embora possa ser usado em crianças com encefalopatia hepática concomitante ao tratamento farmacológico, quando disponível.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 44
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-019",
+    "modulo": "H4",
+    "bloco": "H4-b7",
+    "prioridade": "I",
+    "afirmacao": "Para evitar o jejum noturno prolongado, a p. 45 admite o uso de SNO ou de TNE complementar noturna.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide manda evitar jejum noturno prolongado e diz que SNO ou TNE complementar noturna podem ser utilizados.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 45
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-020",
+    "modulo": "H5",
+    "bloco": "H5-b1",
+    "prioridade": "I",
+    "afirmacao": "Para o slide, o transplante hepático só se justifica quando a qualidade de vida está preservada.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 47 pede qualidade de vida comprometida de forma suficiente para compensar o risco de mortalidade associado ao transplante, depois de reconhecida a progressão da doença sem outros meios eficazes de tratamento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 47
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-021",
+    "modulo": "H5",
+    "bloco": "H5-b2",
+    "prioridade": "I",
+    "afirmacao": "O PELD estima o risco de mortalidade em três meses de crianças de qualquer idade que estão na lista de espera.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O PELD vale para crianças com menos de 12 anos com hepatopatia crônica incluídas em lista de espera (p. 48).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 48
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-022",
+    "modulo": "H5",
+    "bloco": "H5-b1",
+    "prioridade": "C",
+    "afirmacao": "Na coorte da Santa Casa de Porto Alegre, a maioria dos 73 transplantes foi de meninas.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 50 traz 53,4% de meninos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 50
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-023",
+    "modulo": "H5",
+    "bloco": "H5-b4",
+    "prioridade": "I",
+    "afirmacao": "Após o transplante, o slide manda iniciar a TNE o mais breve possível, em menos de 24 h após a presença de ruídos hidroaéreos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide diz TNE o mais breve possível, < 24 h após a presença de ruídos hidroaéreos; a TNP só entra se a TNE não puder começar em 5 a 7 dias.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 52
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-024",
+    "modulo": "H5",
+    "bloco": "H5-b5",
+    "prioridade": "I",
+    "afirmacao": "Segundo a p. 54, a doença óssea silenciosa exige monitoramento laboratorial a cada 3-6 meses nos 2 primeiros anos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide dá 53% de deficiência de vitamina D seis anos pós-Tx e pede monitoramento laboratorial a cada 3-6 meses nos 2 primeiros anos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 54
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
   }
 ]

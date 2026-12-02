@@ -1,7 +1,10 @@
 {
   "id": "H1",
   "titulo": "Colestáticas e hepatocelulares; atresia de vias biliares",
-  "preteste": [],
+  "preteste": [
+    "Q-H1-01",
+    "Q-H1-03"
+  ],
   "blocos": [
     {
       "id": "H1-b1",
