@@ -7,32 +7,32 @@
   {
     "id": "metade-das-licoes",
     "titulo": "Metade das lições",
-    "desc": "Conclua metade das lições (arredondada para cima: 13 das 25)."
+    "desc": "Conclua metade das lições (arredondada para cima)."
   },
   {
     "id": "todas-as-licoes",
     "titulo": "Todas as lições",
-    "desc": "Conclua as 25 lições, das quatro trilhas."
+    "desc": "Conclua todas as lições, das quatro trilhas."
   },
   {
     "id": "trilha-prematuro",
     "titulo": "Trilha Prematuro completa",
-    "desc": "Conclua as 7 lições da trilha Prematuro (P1 a P7)."
+    "desc": "Conclua todas as lições da trilha Prematuro."
   },
   {
     "id": "trilha-neuro",
     "titulo": "Trilha Neuro e PC completa",
-    "desc": "Conclua as 7 lições da trilha Neuro e PC (N1 a N7)."
+    "desc": "Conclua todas as lições da trilha Neuro e PC."
   },
   {
     "id": "trilha-fc",
     "titulo": "Trilha Fibrose cística completa",
-    "desc": "Conclua as 6 lições da trilha Fibrose cística (F1 a F6)."
+    "desc": "Conclua todas as lições da trilha Fibrose cística."
   },
   {
     "id": "trilha-figado",
     "titulo": "Trilha Fígado completa",
-    "desc": "Conclua as 5 lições da trilha Fígado na infância (H1 a H5)."
+    "desc": "Conclua todas as lições da trilha Fígado na infância."
   },
   {
     "id": "streak-3",
@@ -152,151 +152,151 @@
   {
     "id": "venceu-prematuro",
     "titulo": "Chefão do Prematuro vencido",
-    "desc": "Alcance 70% ou mais no Chefão do Prematuro."
+    "desc": "Seja aprovada no Chefão do Prematuro."
   },
   {
     "id": "venceu-neuro",
     "titulo": "Chefão de Neuro e PC vencido",
-    "desc": "Alcance 70% ou mais no Chefão de Neuro e PC."
+    "desc": "Seja aprovada no Chefão de Neuro e PC."
   },
   {
     "id": "venceu-fc",
     "titulo": "Chefão da Fibrose cística vencido",
-    "desc": "Alcance 70% ou mais no Chefão da Fibrose cística."
+    "desc": "Seja aprovada no Chefão da Fibrose cística."
   },
   {
     "id": "venceu-figado",
     "titulo": "Chefão do Fígado vencido",
-    "desc": "Alcance 70% ou mais no Chefão do Fígado na infância."
+    "desc": "Seja aprovada no Chefão do Fígado na infância."
   },
   {
     "id": "venceu-final",
     "titulo": "Chefão Final vencido",
-    "desc": "Alcance 70% ou mais no Chefão Final, de 40 questões e 90 minutos."
+    "desc": "Seja aprovada no Chefão Final, que mistura as quatro trilhas."
   },
   {
     "id": "explicou-P1",
     "titulo": "Explicou P1",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P1: Quem é o prematuro: idade gestacional e peso ao nascer."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P1."
   },
   {
     "id": "explicou-P2",
     "titulo": "Explicou P2",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P2: Nutrição é urgência: avaliar, planejar, monitorar."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P2."
   },
   {
     "id": "explicou-P3",
     "titulo": "Explicou P3",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P3: Transição das vias e progressão enteral."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P3."
   },
   {
     "id": "explicou-P4",
     "titulo": "Explicou P4",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P4: As metas: energia, proteína e volume."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P4."
   },
   {
     "id": "explicou-P5",
     "titulo": "Explicou P5",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P5: Avaliação e leitura das curvas (Fenton 2025)."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P5."
   },
   {
     "id": "explicou-P6",
     "titulo": "Explicou P6",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P6: Leite humano, fortificação e colostroterapia."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P6."
   },
   {
     "id": "explicou-P7",
     "titulo": "Explicou P7",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P7: Proteger a lactação, da sonda ao peito e à alta."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P7."
   },
   {
     "id": "explicou-N1",
     "titulo": "Explicou N1",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N1: O espectro neurológico e os quatro eixos de risco."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N1."
   },
   {
     "id": "explicou-N2",
     "titulo": "Explicou N2",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N2: Paralisia cerebral: etiologia e as duas classificações."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N2."
   },
   {
     "id": "explicou-N3",
     "titulo": "Explicou N3",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N3: Deglutição e trato gastrointestinal."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N3."
   },
   {
     "id": "explicou-N4",
     "titulo": "Explicou N4",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N4: Avaliar: antropometria, estatura estimada e curvas de Day."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N4."
   },
   {
     "id": "explicou-N5",
     "titulo": "Explicou N5",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N5: Estimar energia: os quatro métodos que não coincidem."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N5."
   },
   {
     "id": "explicou-N6",
     "titulo": "Explicou N6",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N6: Escolha da via e condutas."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N6."
   },
   {
     "id": "explicou-N7",
     "titulo": "Explicou N7",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N7: Dieta cetogênica."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N7."
   },
   {
     "id": "explicou-F1",
     "titulo": "Explicou F1",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F1: CFTR, genética e as seis classes de mutação."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F1."
   },
   {
     "id": "explicou-F2",
     "titulo": "Explicou F2",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F2: Manifestações: pulmão, pâncreas, intestino e suor."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F2."
   },
   {
     "id": "explicou-F3",
     "titulo": "Explicou F3",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F3: Rastreio, diagnóstico e tratamento clínico."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F3."
   },
   {
     "id": "explicou-F4",
     "titulo": "Explicou F4",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F4: Avaliação nutricional e os dois pontos de corte."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F4."
   },
   {
     "id": "explicou-F5",
     "titulo": "Explicou F5",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F5: Terapia nutricional: necessidades, micronutrientes e suporte oral e enteral."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F5."
   },
   {
     "id": "explicou-F6",
     "titulo": "Explicou F6",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F6: Enzimas, sal e situações especiais."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F6."
   },
   {
     "id": "explicou-H1",
     "titulo": "Explicou H1",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H1: Colestáticas e hepatocelulares; atresia de vias biliares."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H1."
   },
   {
     "id": "explicou-H2",
     "titulo": "Explicou H2",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H2: MASLD na infância."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H2."
   },
   {
     "id": "explicou-H3",
     "titulo": "Explicou H3",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H3: Impacto nutricional e avaliação."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H3."
   },
   {
     "id": "explicou-H4",
     "titulo": "Explicou H4",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H4: Terapia nutricional e as complicações."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H4."
   },
   {
     "id": "explicou-H5",
     "titulo": "Explicou H5",
-    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H5: Transplante hepático e o PELD."
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H5."
   }
 ]

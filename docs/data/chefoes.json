@@ -7,7 +7,7 @@
     "minutos": 35,
     "aprovacao": 70,
     "badge": "venceu-prematuro",
-    "desc": "18 questões sorteadas dos módulos P1 a P7, em 35 minutos. Passa com 70% ou mais.",
+    "desc": "Questões sorteadas dos módulos da trilha Prematuro, com cronômetro. O gabarito só aparece no fim.",
     "cor": "prematuro"
   },
   {
@@ -18,7 +18,7 @@
     "minutos": 35,
     "aprovacao": 70,
     "badge": "venceu-neuro",
-    "desc": "18 questões sorteadas dos módulos N1 a N7, em 35 minutos. Passa com 70% ou mais.",
+    "desc": "Questões sorteadas dos módulos da trilha Neuro e PC, com cronômetro. O gabarito só aparece no fim.",
     "cor": "neuro"
   },
   {
@@ -29,7 +29,7 @@
     "minutos": 35,
     "aprovacao": 70,
     "badge": "venceu-fc",
-    "desc": "18 questões sorteadas dos módulos F1 a F6, em 35 minutos. Passa com 70% ou mais.",
+    "desc": "Questões sorteadas dos módulos da trilha Fibrose cística, com cronômetro. O gabarito só aparece no fim.",
     "cor": "fc"
   },
   {
@@ -40,7 +40,7 @@
     "minutos": 35,
     "aprovacao": 70,
     "badge": "venceu-figado",
-    "desc": "18 questões sorteadas dos módulos H1 a H5, em 35 minutos. Passa com 70% ou mais.",
+    "desc": "Questões sorteadas dos módulos da trilha Fígado na infância, com cronômetro. O gabarito só aparece no fim.",
     "cor": "figado"
   },
   {
@@ -51,7 +51,7 @@
     "minutos": 90,
     "aprovacao": 70,
     "badge": "venceu-final",
-    "desc": "40 questões sorteadas das quatro trilhas, em 90 minutos. Passa com 70% ou mais.",
+    "desc": "Questões sorteadas das quatro trilhas, com cronômetro. O gabarito só aparece no fim.",
     "cor": "prematuro"
   }
 ]

@@ -61,6 +61,11 @@ export function atencao(amb) {
     <p class="fonte" style="margin:.2rem 0 0">${esc(amb.nota || "Os slides não fecham este ponto. Se cair na prova, siga o que o próprio enunciado citar.")}</p></div>`;
 }
 
+/** As caixas de atenção de um caso clínico: uma por id em `caso.ambiguidades`; id desconhecido é ignorado. */
+export function atencoesDoCaso(caso, ambiguidades) {
+  return (caso?.ambiguidades || []).map((id) => atencao(ambiguidades?.[id])).join("");
+}
+
 /** Versão recolhida, para o verso do flashcard: o aviso não pode roubar a tela do card. */
 export function atencaoDobra(amb) {
   if (!amb) return "";

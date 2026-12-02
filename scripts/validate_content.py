@@ -471,6 +471,12 @@ def main() -> int:
             erro(f"{rot}: trilha deve ser prematuro, neuro, fc ou figado")
         if x.get("modulo") not in ids_modulo:
             erro(f"{rot}: módulo '{x.get('modulo')}' não existe")
+        amb_caso = x.get("ambiguidades")
+        if amb_caso is not None and not isinstance(amb_caso, list):
+            erro(f"{rot}: 'ambiguidades' deve ser uma lista de ids")
+        for aid in amb_caso if isinstance(amb_caso, list) else []:
+            if aid not in ids_amb:
+                erro(f"{rot}: ambiguidade '{aid}' não existe em ambiguidades.json")
         for k, passo in enumerate(x.get("passos") or []):
             rotp = f"{rot}.passo{k + 1}"
             if vazio(passo.get("pergunta")) or vazio(passo.get("justificativa")):
@@ -488,6 +494,18 @@ def main() -> int:
             if not isinstance(passo.get("correta"), int) or not 0 <= passo["correta"] < len(ops):
                 erro(f"{rotp}: campo 'correta' fora da faixa das opções")
         checar_fonte(rot, x.get("fonte"), paginas, f"{x.get('abertura','')} {x.get('fecho','')}", x.get("confirmado_em_imagem"))
+        # páginas citadas nos passos que não cabem em `fonte` (teto de 3 páginas, um só arquivo):
+        # `fontes_extra` é uma lista de fontes, cada uma checada como a principal, contra o texto de todo o caso
+        extras = x.get("fontes_extra")
+        if extras is not None and not isinstance(extras, list):
+            erro(f"{rot}: 'fontes_extra' deve ser uma lista de fontes")
+        else:
+            texto_caso = " ".join(
+                [x.get("abertura", ""), x.get("fecho", "")]
+                + [f"{p.get('pergunta','')} {p.get('justificativa','')} {' '.join(p.get('opcoes') or [])}" for p in x.get("passos") or []]
+            )
+            for k, fx in enumerate(extras or []):
+                checar_fonte(f"{rot}.fontes_extra[{k}]", fx, paginas, texto_caso, fx.get("confirmado_em_imagem") if isinstance(fx, dict) else None)
 
     # ── cronograma ──
     ids_missao: set[str] = set()

@@ -1,7 +1,7 @@
 // node --test testes/ui.test.mjs  (ou `node --test` da raiz)
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { fonteTxt } from "../docs/js/ui.js";
+import { fonteTxt, atencoesDoCaso } from "../docs/js/ui.js";
 
 test("fonteTxt escreve conforme o tipo da fonte", () => {
   assert.equal(fonteTxt({ tipo: "slide", arquivo: "TNP_Prematuro", pagina: 9 }), "TNP_Prematuro · slide 9");
@@ -26,4 +26,13 @@ test("fonteTxt com lista de uma só página escreve como inteiro", () => {
   assert.equal(fonteTxt({ tipo: "slide", arquivo: "X", pagina: [9] }), "X · slide 9");
   assert.equal(fonteTxt({ tipo: "artigo", arquivo: "Y", pagina: [7] }), "Y · artigo p. 7");
   assert.equal(fonteTxt({ arquivo: "X", pagina: [3, 4] }), "X · pp. 3 e 4");
+});
+
+test("atencoesDoCaso desenha uma caixa de atenção por ambiguidade do caso", () => {
+  const amb = { a: { resumo: "R-A", lados: ["lado 1"], fontes: [] }, b: { resumo: "R-B", lados: [], fontes: [] } };
+  const html = atencoesDoCaso({ ambiguidades: ["a", "b"] }, amb);
+  assert.equal(html.match(/class="atencao"/g).length, 2);
+  assert.ok(html.includes("R-A") && html.includes("R-B"));
+  assert.equal(atencoesDoCaso({}, amb), "");
+  assert.equal(atencoesDoCaso({ ambiguidades: ["x"] }, amb), "");
 });

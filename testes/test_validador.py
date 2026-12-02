@@ -32,7 +32,7 @@ def cartao(fonte, **extra):
     return c
 
 
-def rodar(flashcards, paginas=None, trilha="prematuro"):
+def rodar(flashcards, paginas=None, trilha="prematuro", extras=None):
     """Roda o validador numa pasta temporária; devolve (erros, avisos)."""
     with tempfile.TemporaryDirectory() as tmp:
         tmp = pathlib.Path(tmp)
@@ -44,6 +44,8 @@ def rodar(flashcards, paginas=None, trilha="prematuro"):
                   "duracao_min": 5, "disponivel": False, "chega": "depois"}
         (tmp / "data" / "modulos.json").write_text(json.dumps([modulo]), encoding="utf-8")
         (tmp / "data" / "flashcards.json").write_text(json.dumps(flashcards), encoding="utf-8")
+        for nome, valor in (extras or {}).items():
+            (tmp / "data" / f"{nome}.json").write_text(json.dumps(valor), encoding="utf-8")
         if paginas is None:
             paginas = {1: PAGINA_TEXTO, 2: "", 3: "Outro assunto totalmente distinto: mitocôndria, ribossomo."}
         corpo = "".join(f"=== p{n} ===\n{t}\n" for n, t in paginas.items())
@@ -178,6 +180,35 @@ e, _ = rodar([cartao(fonte_ok(pagina=[1, 2]))])
 conferir("erro: lista com página de imagem sem confirmação", tem(e, "confirmado_em_imagem"))
 e, a = rodar([cartao(fonte_ok(pagina=[1, 2]), confirmado_em_imagem=True)])
 conferir("lista com imagem confirmada passa, com aviso", e == [] and tem(a, "imagem"))
+
+# casos: ids em `ambiguidades` precisam existir em ambiguidades.json
+def caso(**extra):
+    c = {"id": "C1", "titulo": "T", "trilha": "prematuro", "prioridade": "E", "modulo": "M1",
+         "abertura": "O leite materno fortificado do prematuro.", "fecho": "Proteína suficiente.",
+         "fonte": fonte_ok(),
+         "passos": [{"pergunta": "P?", "opcoes": ["a", "b", "c"], "correta": 0, "justificativa": "J"}]}
+    c.update(extra)
+    return c
+
+AMB = {"id": "amb-um", "titulo": "T", "resumo": "Leite materno fortificado.", "lados": ["Proteína suficiente."], "fontes": [fonte_ok()]}
+e, _ = rodar([], extras={"casos": [caso(ambiguidades=["amb-um"])], "ambiguidades": [AMB]})
+conferir("caso com ambiguidade existente passa", e == [])
+e, _ = rodar([], extras={"casos": [caso(ambiguidades=["amb-fantasma"])], "ambiguidades": [AMB]})
+conferir("erro: caso cita ambiguidade que não existe", tem(e, "amb-fantasma"))
+e, _ = rodar([], extras={"casos": [caso(ambiguidades="amb-um")], "ambiguidades": [AMB]})
+conferir("erro: 'ambiguidades' do caso não é lista", tem(e, "lista de ids"))
+e, _ = rodar([], extras={"casos": [caso()], "ambiguidades": [AMB]})
+conferir("caso sem o campo continua válido", e == [])
+
+# casos: `fontes_extra` é checada como a fonte principal
+e, _ = rodar([], extras={"casos": [caso(fontes_extra=[fonte_ok(pagina=1)])]})
+conferir("fontes_extra válida passa", e == [])
+e, _ = rodar([], extras={"casos": [caso(fontes_extra=[fonte_ok(pagina=99)])]})
+conferir("erro: fontes_extra com página inexistente", tem(e, "fontes_extra[0]") and tem(e, "99"))
+e, _ = rodar([], extras={"casos": [caso(fontes_extra=[fonte_ok(pagina=3)])]}, paginas={1: PAGINA_TEXTO, 3: "mitocôndria ribossomo"})
+conferir("erro: fontes_extra sem termo em comum com o caso", tem(e, "fontes_extra[0]") and tem(e, "nenhum termo"))
+e, _ = rodar([], extras={"casos": [caso(fontes_extra="x")]})
+conferir("erro: fontes_extra que não é lista", tem(e, "fontes_extra"))
 
 print()
 if falhas:

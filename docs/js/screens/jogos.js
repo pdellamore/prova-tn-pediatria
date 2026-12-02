@@ -6,7 +6,7 @@
 import { ler, mudar } from "../store.js";
 import { ganhar, darBadge } from "../xp.js";
 import { registrar } from "../metrics.js";
-import { esc, rico, selo, caixaFonte, atencao, anunciar, bip } from "../ui.js";
+import { esc, rico, selo, caixaFonte, atencao, atencoesDoCaso, anunciar, bip } from "../ui.js";
 import { TRILHA_PADRAO } from "../config.js";
 
 const JOGOS = {
@@ -463,7 +463,8 @@ function jogoCaso(raiz, c, id) {
         <p style="margin:.2rem 0 0">passos certos neste caso</p></div>
       ${escaparam.length ? `<p class="olho" style="margin-top:1rem">O que escapou</p><ul class="erros-jogo">${escaparam.map((x) => `<li>${rico(x)}</li>`).join("")}</ul>` : `<p style="margin-top:1rem">Caso redondo.</p>`}
       <p style="margin-top:.8rem">${rico(caso.fecho)}</p>
-      ${caixaFonte(caso.fonte)}
+      ${atencoesDoCaso(caso, c.ambiguidades)}
+      ${[caso.fonte, ...(caso.fontes_extra || [])].map((f) => caixaFonte(f)).join("")}
       <div class="acoes"><a class="btn btn-forte" href="#/jogos/caso">Outro caso</a>
       <a class="btn" href="#/jogos">Voltar aos jogos</a></div>
     </div>`;
