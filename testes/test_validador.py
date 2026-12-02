@@ -14,7 +14,7 @@ vc = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(vc)
 
 PAGINA_TEXTO = "O leite materno fortificado oferece proteína suficiente para o prematuro extremo."
-COLECOES = ("modulos", "cronograma", "flashcards", "questoes", "ambiguidades",
+COLECOES = ("modulos", "etapas", "flashcards", "questoes", "ambiguidades",
             "badges", "chefoes", "vf", "numeros", "ligar", "casos")
 
 
@@ -214,6 +214,60 @@ e, _ = rodar([], extras={"casos": [caso(fonte=fonte_ok(pagina=[1, 2, 3]), fontes
 conferir("erro: caso com 7 páginas no total", tem(e, "7 páginas") and tem(e, "divida o caso"))
 e, _ = rodar([], extras={"casos": [caso(fontes_extra="x")]})
 conferir("erro: fontes_extra que não é lista", tem(e, "fontes_extra"))
+
+# ── etapas: o validador cobra de etapas.json o que cobrava do cronograma ──
+def etapa(**extra):
+    e = {"id": "etapa-t", "trilha": "prematuro", "titulo": "T", "foco": "Foco da etapa.", "cortar": "Largue o que for I.",
+         "modulos": ["M1"], "missoes": [{"id": "m-lic", "tipo": "licoes", "titulo": "Lições", "desc": "d",
+                                        "rota": "#/licao/M1", "modulos": ["M1"]}]}
+    e.update(extra)
+    return e
+
+
+def com_missao(**m):
+    base = {"id": "m-x", "titulo": "t", "desc": "d", "rota": "#/hoje"}
+    base.update(m)
+    return etapa(missoes=etapa()["missoes"] + [base])
+
+
+def erros_etapas(*lista, **extras):
+    e, _ = rodar([], extras={"etapas": list(lista), **extras})
+    return e
+
+
+CH = {"id": "chefao-prematuro", "titulo": "C", "trilha": "prematuro", "questoes": 5, "minutos": 5,
+      "aprovacao": 70, "badge": "b", "desc": "d", "cor": "prematuro"}
+BD = {"id": "b", "titulo": "B", "desc": "d"}
+conferir("etapa válida passa", erros_etapas(etapa()) == [])
+conferir("sem etapas não há erro (nem cronograma.json)", erros_etapas() == [])
+conferir("erro: foco provisório", tem(erros_etapas(etapa(foco="(provisório; texto na Tarefa 21)")), "provisório"))
+conferir("erro: cortar vazio", tem(erros_etapas(etapa(cortar="")), "'cortar' vazio"))
+conferir("erro: sem missões", tem(erros_etapas(etapa(missoes=[])), "'missoes' vazio"))
+conferir("erro: trilha inválida", tem(erros_etapas(etapa(trilha="esporte")), "trilha"))
+conferir("erro: id de etapa repetido", tem(erros_etapas(etapa(), etapa()), "id de etapa repetido"))
+conferir("erro: módulo da etapa que não existe", tem(erros_etapas(etapa(modulos=["M1", "Z9"])), "'Z9'"))
+conferir("erro: módulo de outra trilha", tem(erros_etapas(etapa(trilha="fc")), "não de 'fc'"))
+conferir("erro: foco cita módulo que não existe", tem(erros_etapas(etapa(cortar="Largue P9 primeiro.")), "'P9'"))
+conferir("erro: cortar cita módulo de outra etapa",
+         tem(erros_etapas(etapa(cortar="Largue M2 primeiro."), modulos=[
+             {"id": "M1", "trilha": "prematuro", "titulo": "T", "prioridade": "E", "duracao_min": 5, "disponivel": False, "chega": "d"},
+             {"id": "M2", "trilha": "prematuro", "titulo": "T", "prioridade": "I", "duracao_min": 5, "disponivel": False, "chega": "d"}]),
+             "não é desta etapa"))
+conferir("erro: lição da etapa sem missão de lições", tem(erros_etapas(etapa(missoes=[etapa()["missoes"][0] | {"modulos": []}])), "não está em nenhuma missão de lições"))
+conferir("erro: missão com módulo fora da etapa", tem(erros_etapas(com_missao(tipo="feynman", modulos=["Z9"])), "'Z9'"))
+conferir("erro: id de missão repetido", tem(erros_etapas(com_missao(id="m-lic", tipo="cards", alvo=5)), "id de missão repetido"))
+conferir("erro: tipo de missão desconhecido", tem(erros_etapas(com_missao(tipo="marcar")), "tipo de missão desconhecido"))
+conferir("erro: rota sem '#/'", tem(erros_etapas(com_missao(tipo="cards", alvo=5, rota="hoje")), "'#/'"))
+conferir("erro: missão de questões sem alvo", tem(erros_etapas(com_missao(tipo="questoes", modulos=["M1"])), "'alvo'"))
+conferir("erro: missão de cálculo que aponta para arquivo inexistente",
+         tem(erros_etapas(com_missao(tipo="calculo", calculos=["fantasma"])), "'fantasma'"))
+conferir("erro: missão de cálculo sem cálculos", tem(erros_etapas(com_missao(tipo="calculo")), "sem 'calculos'"))
+conferir("missão de cálculo com arquivo real passa", erros_etapas(com_missao(tipo="calculo", calculos=["schofield"])) == [])
+conferir("erro: missão de chefão que não existe",
+         tem(erros_etapas(com_missao(tipo="chefao", chefao="chefao-fantasma"), chefoes=[CH], badges=[BD]), "'chefao-fantasma'"))
+conferir("missão de chefão real passa", erros_etapas(com_missao(tipo="chefao", chefao="chefao-prematuro"), chefoes=[CH], badges=[BD]) == [])
+conferir("erro: chefão de outra trilha", tem(erros_etapas(com_missao(tipo="chefao", chefao="chefao-prematuro"), chefoes=[CH | {"trilha": "fc"}], badges=[BD]), "não de 'prematuro'"))
+conferir("erro: mini-jogo que não existe", tem(erros_etapas(com_missao(tipo="jogo", jogo="xadrez", alvo=1)), "'xadrez'"))
 
 print()
 if falhas:

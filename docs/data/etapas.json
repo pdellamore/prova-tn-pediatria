@@ -3,7 +3,7 @@
     "id": "etapa-prematuro",
     "trilha": "prematuro",
     "titulo": "Prematuro",
-    "foco": "(provisório; texto na Tarefa 21)",
+    "foco": "Os sete módulos do prematuro, na ordem da trilha: quem é o prematuro (P1), a urgência nutricional (P2), a transição das vias e a progressão enteral (P3), as metas de energia, proteína e volume (P4), as curvas de Fenton 2025 (P5), o leite humano e a fortificação (P6) e a proteção da lactação até a alta (P7). Os módulos P1, P3, P4, P5 e P6 são essenciais; é aqui que estão os dois cálculos da trilha.",
     "modulos": [
       "P1",
       "P2",
@@ -13,14 +13,93 @@
       "P6",
       "P7"
     ],
-    "cortar": "",
-    "missoes": []
+    "cortar": "Se o tempo apertar, largue primeiro P7 (complementar) e depois P2 (importante). Os cinco essenciais — P1, P3, P4, P5 e P6 — ficam.",
+    "missoes": [
+      {
+        "id": "prematuro-preteste",
+        "tipo": "questoes",
+        "titulo": "Pré-teste da trilha",
+        "desc": "Questões para medir de onde você parte, antes de abrir as lições. Errar aqui é esperado: o pré-teste serve para mostrar o que estudar.",
+        "rota": "#/questoes/preteste-prematuro",
+        "modulos": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7"
+        ],
+        "alvo": 14
+      },
+      {
+        "id": "prematuro-licoes-e",
+        "tipo": "licoes",
+        "titulo": "Lições essenciais",
+        "desc": "P1, P3, P4, P5 e P6: a base da trilha.",
+        "rota": "#/licao/P1",
+        "modulos": [
+          "P1",
+          "P3",
+          "P4",
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "prematuro-licoes-ic",
+        "tipo": "licoes",
+        "titulo": "Lições importantes e complementares",
+        "desc": "P2 e P7: o que se larga primeiro se o tempo apertar.",
+        "rota": "#/licao/P2",
+        "modulos": [
+          "P2",
+          "P7"
+        ]
+      },
+      {
+        "id": "prematuro-calculos",
+        "tipo": "calculo",
+        "titulo": "Cálculos da trilha",
+        "desc": "Classificação do prematuro e metas do dia: exemplo resolvido e casos novos.",
+        "rota": "#/calculos/classifica_prematuro",
+        "calculos": [
+          "classifica_prematuro",
+          "metas_prematuro"
+        ]
+      },
+      {
+        "id": "prematuro-cards",
+        "tipo": "cards",
+        "titulo": "Cards do dia",
+        "desc": "Os cards que vencem hoje, mais alguns novos. O contador conta todos os cards revisados hoje, de qualquer trilha.",
+        "rota": "#/flashcards",
+        "alvo": 15
+      },
+      {
+        "id": "prematuro-jogo",
+        "tipo": "jogo",
+        "titulo": "Mini-jogo: Qual é o número?",
+        "desc": "Uma rodada de g/kg, mg/kg, mL/kg e percentuais. Conta as rodadas do jogo, de qualquer trilha.",
+        "rota": "#/jogos/numero",
+        "jogo": "numero",
+        "alvo": 1
+      },
+      {
+        "id": "prematuro-chefao",
+        "tipo": "chefao",
+        "titulo": "Chefão do Prematuro",
+        "desc": "Prova cronometrada com questões sorteadas dos módulos da trilha. O gabarito só aparece no fim; a missão conta como feita na primeira tentativa, passando ou não.",
+        "rota": "#/chefao",
+        "chefao": "chefao-prematuro"
+      }
+    ]
   },
   {
     "id": "etapa-neuro",
     "trilha": "neuro",
     "titulo": "Neuro e PC",
-    "foco": "(provisório; texto na Tarefa 21)",
+    "foco": "Os sete módulos de neuro e paralisia cerebral: o espectro neurológico (N1), a etiologia e as duas classificações (N2), a deglutição e o trato gastrointestinal (N3), a antropometria e as curvas de Day (N4), a estimativa de energia pelos quatro métodos (N5), a via e as condutas (N6) e a dieta cetogênica (N7). Seis são essenciais. Esta é a trilha com mais cálculos: quatro.",
     "modulos": [
       "N1",
       "N2",
@@ -30,14 +109,95 @@
       "N6",
       "N7"
     ],
-    "cortar": "",
-    "missoes": []
+    "cortar": "Se o tempo apertar, largue primeiro N1 (importante). Não há módulo complementar nesta trilha, e os outros seis são essenciais: depois de N1, cortar é abrir mão de conteúdo essencial.",
+    "missoes": [
+      {
+        "id": "neuro-preteste",
+        "tipo": "questoes",
+        "titulo": "Pré-teste da trilha",
+        "desc": "Questões para medir de onde você parte, antes de abrir as lições. Errar aqui é esperado: o pré-teste serve para mostrar o que estudar.",
+        "rota": "#/questoes/preteste-neuro",
+        "modulos": [
+          "N1",
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7"
+        ],
+        "alvo": 14
+      },
+      {
+        "id": "neuro-licoes-e",
+        "tipo": "licoes",
+        "titulo": "Lições essenciais",
+        "desc": "N2 a N7: classificação, deglutição, avaliação, energia, via e dieta cetogênica.",
+        "rota": "#/licao/N2",
+        "modulos": [
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7"
+        ]
+      },
+      {
+        "id": "neuro-licoes-ic",
+        "tipo": "licoes",
+        "titulo": "Lição importante",
+        "desc": "N1: o espectro neurológico. É o que se larga primeiro se o tempo apertar.",
+        "rota": "#/licao/N1",
+        "modulos": [
+          "N1"
+        ]
+      },
+      {
+        "id": "neuro-calculos",
+        "tipo": "calculo",
+        "titulo": "Cálculos da trilha",
+        "desc": "Estatura estimada, Schofield, os quatro métodos de energia e a proporção cetogênica. Na energia, o material não diz qual método usar: o cálculo mostra os quatro lado a lado.",
+        "rota": "#/calculos/estatura_pc",
+        "calculos": [
+          "estatura_pc",
+          "schofield",
+          "energia_pc",
+          "cetogenica"
+        ]
+      },
+      {
+        "id": "neuro-cards",
+        "tipo": "cards",
+        "titulo": "Cards do dia",
+        "desc": "Os cards que vencem hoje, mais alguns novos. O contador conta todos os cards revisados hoje, de qualquer trilha.",
+        "rota": "#/flashcards",
+        "alvo": 15
+      },
+      {
+        "id": "neuro-jogo",
+        "tipo": "jogo",
+        "titulo": "Mini-jogo: Pegadinha ou não?",
+        "desc": "Uma rodada de verdadeiro ou falso contra o relógio. Conta as rodadas do jogo, de qualquer trilha.",
+        "rota": "#/jogos/vf",
+        "jogo": "vf",
+        "alvo": 1
+      },
+      {
+        "id": "neuro-chefao",
+        "tipo": "chefao",
+        "titulo": "Chefão de Neuro e PC",
+        "desc": "Prova cronometrada com questões sorteadas dos módulos da trilha. O gabarito só aparece no fim; a missão conta como feita na primeira tentativa, passando ou não.",
+        "rota": "#/chefao",
+        "chefao": "chefao-neuro"
+      }
+    ]
   },
   {
     "id": "etapa-fc",
     "trilha": "fc",
     "titulo": "Fibrose cística",
-    "foco": "(provisório; texto na Tarefa 21)",
+    "foco": "Os seis módulos da fibrose cística: o CFTR e as seis classes de mutação (F1), as manifestações (F2), o rastreio, o diagnóstico e o tratamento clínico (F3), a avaliação nutricional e os dois pontos de corte (F4), a terapia nutricional (F5) e as enzimas, o sal e as situações especiais (F6). Cinco são essenciais. Em F4 o material traz dois conjuntos de pontos de corte e não elege um; o cálculo da trilha mostra os dois.",
     "modulos": [
       "F1",
       "F2",
@@ -46,14 +206,92 @@
       "F5",
       "F6"
     ],
-    "cortar": "",
-    "missoes": []
+    "cortar": "Se o tempo apertar, largue primeiro F3 (importante). Não há módulo complementar nesta trilha, e os outros cinco são essenciais: depois de F3, cortar é abrir mão de conteúdo essencial.",
+    "missoes": [
+      {
+        "id": "fc-preteste",
+        "tipo": "questoes",
+        "titulo": "Pré-teste da trilha",
+        "desc": "Questões para medir de onde você parte, antes de abrir as lições. Errar aqui é esperado: o pré-teste serve para mostrar o que estudar.",
+        "rota": "#/questoes/preteste-fc",
+        "modulos": [
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6"
+        ],
+        "alvo": 12
+      },
+      {
+        "id": "fc-licoes-e",
+        "tipo": "licoes",
+        "titulo": "Lições essenciais",
+        "desc": "F1, F2, F4, F5 e F6: CFTR, manifestações, avaliação, terapia nutricional, enzimas e sal.",
+        "rota": "#/licao/F1",
+        "modulos": [
+          "F1",
+          "F2",
+          "F4",
+          "F5",
+          "F6"
+        ]
+      },
+      {
+        "id": "fc-licoes-ic",
+        "tipo": "licoes",
+        "titulo": "Lição importante",
+        "desc": "F3: rastreio, diagnóstico e tratamento clínico. É o que se larga primeiro se o tempo apertar.",
+        "rota": "#/licao/F3",
+        "modulos": [
+          "F3"
+        ]
+      },
+      {
+        "id": "fc-calculos",
+        "tipo": "calculo",
+        "titulo": "Cálculos da trilha",
+        "desc": "Ponto de corte, teto de lipase e dose de sal.",
+        "rota": "#/calculos/corte_fc",
+        "calculos": [
+          "corte_fc",
+          "enzimas_fc",
+          "sal_fc"
+        ]
+      },
+      {
+        "id": "fc-cards",
+        "tipo": "cards",
+        "titulo": "Cards do dia",
+        "desc": "Os cards que vencem hoje, mais alguns novos. O contador conta todos os cards revisados hoje, de qualquer trilha.",
+        "rota": "#/flashcards",
+        "alvo": 15
+      },
+      {
+        "id": "fc-jogo",
+        "tipo": "jogo",
+        "titulo": "Mini-jogo: Ligar colunas",
+        "desc": "Uma tabela comparativa para ligar. Conta as rodadas do jogo, de qualquer trilha.",
+        "rota": "#/jogos/ligar",
+        "jogo": "ligar",
+        "alvo": 1
+      },
+      {
+        "id": "fc-chefao",
+        "tipo": "chefao",
+        "titulo": "Chefão da Fibrose cística",
+        "desc": "Prova cronometrada com questões sorteadas dos módulos da trilha. O gabarito só aparece no fim; a missão conta como feita na primeira tentativa, passando ou não.",
+        "rota": "#/chefao",
+        "chefao": "chefao-fc"
+      }
+    ]
   },
   {
     "id": "etapa-figado",
     "trilha": "figado",
     "titulo": "Fígado na infância",
-    "foco": "(provisório; texto na Tarefa 21)",
+    "foco": "Os cinco módulos de fígado na infância: colestáticas, hepatocelulares e atresia de vias biliares (H1), MASLD (H2), o impacto nutricional e a avaliação (H3), a terapia nutricional e as complicações (H4) e o transplante hepático com o PELD (H5). Três são essenciais: H1, H3 e H4. Esta é a última trilha: ao fim dela fica o Chefão Final, com questões das quatro.",
     "modulos": [
       "H1",
       "H2",
@@ -61,7 +299,90 @@
       "H4",
       "H5"
     ],
-    "cortar": "",
-    "missoes": []
+    "cortar": "Se o tempo apertar, largue primeiro H2 e H5 (importantes). Não há módulo complementar nesta trilha. H1, H3 e H4 são essenciais e ficam.",
+    "missoes": [
+      {
+        "id": "figado-preteste",
+        "tipo": "questoes",
+        "titulo": "Pré-teste da trilha",
+        "desc": "Questões para medir de onde você parte, antes de abrir as lições. Errar aqui é esperado: o pré-teste serve para mostrar o que estudar.",
+        "rota": "#/questoes/preteste-figado",
+        "modulos": [
+          "H1",
+          "H2",
+          "H3",
+          "H4",
+          "H5"
+        ],
+        "alvo": 10
+      },
+      {
+        "id": "figado-licoes-e",
+        "tipo": "licoes",
+        "titulo": "Lições essenciais",
+        "desc": "H1, H3 e H4: as síndromes, a avaliação e a terapia nutricional com as complicações.",
+        "rota": "#/licao/H1",
+        "modulos": [
+          "H1",
+          "H3",
+          "H4"
+        ]
+      },
+      {
+        "id": "figado-licoes-ic",
+        "tipo": "licoes",
+        "titulo": "Lições importantes",
+        "desc": "H2 e H5: MASLD e transplante com o PELD. É o que se larga primeiro se o tempo apertar.",
+        "rota": "#/licao/H2",
+        "modulos": [
+          "H2",
+          "H5"
+        ]
+      },
+      {
+        "id": "figado-calculos",
+        "tipo": "calculo",
+        "titulo": "Cálculos da trilha",
+        "desc": "Sódio na ascite e TCM na colestase.",
+        "rota": "#/calculos/sodio_ascite",
+        "calculos": [
+          "sodio_ascite",
+          "tcm_colestase"
+        ]
+      },
+      {
+        "id": "figado-cards",
+        "tipo": "cards",
+        "titulo": "Cards do dia",
+        "desc": "Os cards que vencem hoje, mais alguns novos. O contador conta todos os cards revisados hoje, de qualquer trilha.",
+        "rota": "#/flashcards",
+        "alvo": 15
+      },
+      {
+        "id": "figado-jogo",
+        "tipo": "jogo",
+        "titulo": "Mini-jogo: Monte o caso",
+        "desc": "Um caso clínico decidido passo a passo. Conta as rodadas do jogo, de qualquer trilha.",
+        "rota": "#/jogos/caso",
+        "jogo": "caso",
+        "alvo": 1
+      },
+      {
+        "id": "figado-chefao",
+        "tipo": "chefao",
+        "titulo": "Chefão do Fígado na infância",
+        "desc": "Prova cronometrada com questões sorteadas dos módulos da trilha. O gabarito só aparece no fim; a missão conta como feita na primeira tentativa, passando ou não.",
+        "rota": "#/chefao",
+        "chefao": "chefao-figado"
+      },
+      {
+        "id": "final-chefao",
+        "tipo": "chefao",
+        "titulo": "Chefão Final",
+        "desc": "Prova cronometrada com 40 questões sorteadas das quatro trilhas. Fica por último: só vale a pena depois dos quatro chefões de trilha. A missão conta como feita na primeira tentativa, passando ou não.",
+        "rota": "#/chefao",
+        "chefao": "chefao-final"
+      }
+    ]
   }
 ]

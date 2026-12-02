@@ -39,8 +39,8 @@ SUBPASTA = os.environ.get("NE_SUBPASTA", "")
 # Com NE_BASE o teste roda contra o site já publicado, sem servidor local.
 BASE_EXTERNA = os.environ.get("NE_BASE", "").rstrip("/")
 
-DIAS_DO_CRONOGRAMA = [
-    d["titulo"] for d in json.loads((RAIZ / "docs" / "data" / "cronograma.json").read_text(encoding="utf-8"))
+TITULOS_DAS_ETAPAS = [
+    d["titulo"] for d in json.loads((RAIZ / "docs" / "data" / "etapas.json").read_text(encoding="utf-8"))
 ]
 N_MODULOS = len(json.loads((RAIZ / "docs" / "data" / "modulos.json").read_text(encoding="utf-8")))
 CAPTURAS = RAIZ / "capturas"
@@ -132,10 +132,10 @@ def fluxo(page: Page, base: str, rotulo: str, fotos: bool) -> None:
     page.goto(f"{base}/#/hoje", wait_until="networkidle")
     esperar_tela(page, ".missoes")
     checar(
-        any(t in page.inner_text("h1") for t in DIAS_DO_CRONOGRAMA),
-        f'tela Hoje abre no dia do cronograma ({page.inner_text("h1").splitlines()[0]})',
+        any(t in page.inner_text("h1") for t in TITULOS_DAS_ETAPAS),
+        f'tela Hoje abre numa etapa ({page.inner_text("h1").splitlines()[0]})',
     )
-    checar(page.locator(".missao").count() >= 4, "missões do dia listadas")
+    checar(page.locator(".missao").count() >= 4, "missões da etapa listadas")
     if fotos:
         foto(page, f"{rotulo}-01-hoje")
 
@@ -485,7 +485,7 @@ def sem_armazenamento(page: Page, base: str) -> None:
     page.goto(f"{base}/#/hoje", wait_until="networkidle")
     esperar_tela(page, ".missoes")
     checar(
-        any(t in page.inner_text("h1") for t in DIAS_DO_CRONOGRAMA),
+        any(t in page.inner_text("h1") for t in TITULOS_DAS_ETAPAS),
         "tela Hoje abre mesmo sem armazenamento",
     )
     checar(page.locator(".aviso-local").count() >= 1, "o site avisa que o progresso não será salvo")

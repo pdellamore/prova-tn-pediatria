@@ -197,7 +197,7 @@ def main() -> int:
         erro("material-texto/ está vazio: sem como conferir as fontes")
 
     modulos = ler("modulos.json") or []
-    cronograma = ler("cronograma.json") or []
+    etapas = ler("etapas.json") or []
     flashcards = ler("flashcards.json") or []
     questoes = ler("questoes.json") or []
     ambiguidades = ler("ambiguidades.json") or []
@@ -515,48 +515,100 @@ def main() -> int:
             for k, fx in enumerate(extras or []):
                 checar_fonte(f"{rot}.fontes_extra[{k}]", fx, paginas, texto_caso, fx.get("confirmado_em_imagem") if isinstance(fx, dict) else None)
 
-    # ── cronograma ──
+    # ── etapas (substituem o antigo cronograma por dia) ──
     ids_missao: set[str] = set()
-    for d in cronograma:
-        rot0 = f"cronograma.json[{d.get('id','?')}]"
-        for campo in ("titulo", "trilha", "foco"):
+    ids_etapa: set[str] = set()
+    modulo_trilha = {m["id"]: m.get("trilha") for m in modulos}
+    cobertos: dict[str, int] = {}  # módulo -> quantas etapas o listam
+    tipos_missao = ("licoes", "questoes", "cards", "calculo", "feynman", "chefao", "jogo")
+    for d in etapas:
+        rot0 = f"etapas.json[{d.get('id','?')}]"
+        if d.get("id") in ids_etapa:
+            erro(f"{rot0}: id de etapa repetido")
+        ids_etapa.add(d.get("id"))
+        for campo in ("id", "titulo", "trilha", "foco", "cortar", "modulos", "missoes"):
             if vazio(d.get(campo)):
                 erro(f"{rot0}: campo '{campo}' vazio")
-        if not isinstance(d.get("offset"), int) or d["offset"] > 0:
-            erro(f"{rot0}: 'offset' deve ser um inteiro ≤ 0 (dias antes da prova)")
-        if d.get("trilha") not in TRILHAS_OU_NULO:
-            erro(f"{rot0}: trilha deve ser prematuro, neuro, fc, figado ou null")
-        for mid in d.get("modulos", []):
+        for campo in ("foco", "cortar"):
+            if "provisório" in (d.get(campo) or "").lower():
+                erro(f"{rot0}: '{campo}' ainda é texto provisório")
+        if d.get("trilha") not in TRILHAS:
+            erro(f"{rot0}: trilha deve ser prematuro, neuro, fc ou figado")
+        mods_etapa = d.get("modulos") or []
+        for mid in mods_etapa:
             if mid not in ids_modulo:
                 erro(f"{rot0}: módulo '{mid}' não existe")
-        for ms in d.get("missoes", []):
+                continue
+            cobertos[mid] = cobertos.get(mid, 0) + 1
+            if modulo_trilha.get(mid) != d.get("trilha"):
+                erro(f"{rot0}: módulo '{mid}' é da trilha '{modulo_trilha.get(mid)}', não de '{d.get('trilha')}'")
+        # ids de módulo citados no texto de foco/cortar precisam existir e pertencer à etapa
+        for campo in ("foco", "cortar"):
+            for mid in re.findall(r"\b(?:[PNFH][1-9]\d?|" + "|".join(map(re.escape, ids_modulo)) + r")\b", d.get(campo) or ""):
+                if mid not in ids_modulo:
+                    erro(f"{rot0}: '{campo}' cita o módulo '{mid}', que não existe")
+                elif mid not in mods_etapa:
+                    erro(f"{rot0}: '{campo}' cita o módulo '{mid}', que não é desta etapa")
+        licoes_cobertas: set[str] = set()
+        for ms in d.get("missoes") or []:
             rot = f"{rot0}[{ms.get('id','?')}]"
             if ms.get("id") in ids_missao:
                 erro(f"{rot}: id de missão repetido")
             ids_missao.add(ms.get("id"))
-            for campo in ("titulo", "desc", "rota", "tipo"):
+            for campo in ("id", "titulo", "desc", "rota", "tipo"):
                 if vazio(ms.get(campo)):
                     erro(f"{rot}: campo '{campo}' vazio")
-            if ms.get("tipo") not in ("licoes", "questoes", "cards", "calculo", "feynman", "chefao", "jogo", "livre", "marcar"):
-                erro(f"{rot}: tipo de missão desconhecido: {ms.get('tipo')}")
-            for mid in ms.get("modulos", []) or []:
+            if not str(ms.get("rota") or "").startswith("#/"):
+                erro(f"{rot}: 'rota' deve começar com '#/'")
+            tipo = ms.get("tipo")
+            if tipo not in tipos_missao:
+                erro(f"{rot}: tipo de missão desconhecido: {tipo} (a tela Hoje só mede {', '.join(tipos_missao)})")
+            mods_ms = ms.get("modulos") or []
+            for mid in mods_ms:
                 if mid not in ids_modulo:
                     erro(f"{rot}: módulo '{mid}' não existe")
-            if ms.get("tipo") == "chefao" and ms.get("chefao") not in ids_chefao:
-                erro(f"{rot}: missão de chefão aponta para '{ms.get('chefao')}', que não existe")
-            if ms.get("tipo") == "jogo" and ms.get("jogo") not in ("vf", "numero", "ligar", "caso"):
+                elif mid not in mods_etapa:
+                    erro(f"{rot}: módulo '{mid}' não pertence a esta etapa")
+            if tipo in ("licoes", "questoes", "feynman") and not mods_ms:
+                erro(f"{rot}: missão de {tipo} sem 'modulos'")
+            if tipo in ("questoes", "cards", "jogo") and not (isinstance(ms.get("alvo"), int) and ms["alvo"] > 0):
+                erro(f"{rot}: missão de {tipo} precisa de 'alvo' inteiro positivo")
+            if tipo == "licoes":
+                licoes_cobertas |= set(mods_ms)
+            if tipo == "chefao":
+                if ms.get("chefao") not in ids_chefao:
+                    erro(f"{rot}: missão de chefão aponta para '{ms.get('chefao')}', que não existe")
+                else:
+                    tr_ch = next(x.get("trilha") for x in chefoes if x["id"] == ms["chefao"])
+                    if tr_ch not in (None, d.get("trilha")):
+                        erro(f"{rot}: chefão '{ms['chefao']}' é da trilha '{tr_ch}', não de '{d.get('trilha')}'")
+            if tipo == "jogo" and ms.get("jogo") not in ("vf", "numero", "ligar", "caso"):
                 erro(f"{rot}: missão de mini-jogo aponta para '{ms.get('jogo')}', que não existe")
-            if ms.get("tipo") == "calculo":
-                for cid in ms.get("calculos", []) or []:
-                    if not (RAIZ / "docs" / "js" / "calc" / f"{cid}.js").exists():
+            if tipo == "calculo":
+                if vazio(ms.get("calculos")):
+                    erro(f"{rot}: missão de cálculo sem 'calculos'")
+                for cid in ms.get("calculos") or []:
+                    arq = RAIZ / "docs" / "js" / "calc" / f"{cid}.js"
+                    if not arq.exists():
                         erro(f"{rot}: missão de cálculo aponta para '{cid}', sem arquivo em docs/js/calc/")
+                    elif f'id: "{cid}"' not in arq.read_text(encoding="utf-8"):
+                        erro(f"{rot}: docs/js/calc/{cid}.js não declara o id '{cid}' em meta (a tela de cálculos usa esse id)")
+        # toda lição da etapa tem de estar em alguma missão de lições, senão a etapa nunca "fecha"
+        for mid in mods_etapa:
+            if mid in ids_modulo and mid not in licoes_cobertas:
+                erro(f"{rot0}: o módulo '{mid}' não está em nenhuma missão de lições")
+    if etapas:
+        for mid in sorted(ids_modulo):
+            n = cobertos.get(mid, 0)
+            if n != 1:
+                erro(f"etapas.json: o módulo '{mid}' aparece em {n} etapas (deveria ser em exatamente 1)")
 
     # ── relatório ──
     com_licao = sum(1 for m in modulos if (DADOS / "licoes" / (m["id"] + ".json")).exists())
     disponiveis = sum(1 for m in modulos if m.get("disponivel"))
     print(f"módulos: {len(modulos)} ({disponiveis} disponíveis) · lições escritas: {com_licao}")
     print(f"questões: {len(questoes)} · flashcards: {len(flashcards)} · ambiguidades: {len(ambiguidades)}")
-    print(f"dias no cronograma: {len(cronograma)} · conquistas: {len(badges)} · chefões: {len(chefoes)}")
+    print(f"etapas: {len(etapas)} ({len(ids_missao)} missões) · conquistas: {len(badges)} · chefões: {len(chefoes)}")
     print(
         f"mini-jogos: {len(vf)} afirmações V/F · {len(numeros)} números · "
         f"{len(ligar)} tabelas · {len(casos)} casos clínicos"
