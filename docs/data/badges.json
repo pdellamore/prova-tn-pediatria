@@ -1,0 +1,177 @@
+[
+  {
+    "id": "primeira-licao",
+    "titulo": "Primeira lição",
+    "desc": "Conclua a sua primeira lição."
+  },
+  {
+    "id": "metade-das-licoes",
+    "titulo": "Onze lições",
+    "desc": "Conclua 11 das 25 lições."
+  },
+  {
+    "id": "todas-as-licoes",
+    "titulo": "Todas as lições",
+    "desc": "Conclua as 25 lições, das quatro trilhas."
+  },
+  {
+    "id": "trilha-prematuro",
+    "titulo": "Trilha Prematuro completa",
+    "desc": "Conclua as 7 lições da trilha Prematuro (P1 a P7)."
+  },
+  {
+    "id": "trilha-neuro",
+    "titulo": "Trilha Neuro e PC completa",
+    "desc": "Conclua as 7 lições da trilha Neuro e PC (N1 a N7)."
+  },
+  {
+    "id": "trilha-fc",
+    "titulo": "Trilha Fibrose cística completa",
+    "desc": "Conclua as 6 lições da trilha Fibrose cística (F1 a F6)."
+  },
+  {
+    "id": "trilha-figado",
+    "titulo": "Trilha Fígado completa",
+    "desc": "Conclua as 5 lições da trilha Fígado na infância (H1 a H5)."
+  },
+  {
+    "id": "streak-3",
+    "titulo": "Três dias seguidos",
+    "desc": "Estude em 3 dias seguidos."
+  },
+  {
+    "id": "streak-5",
+    "titulo": "Cinco dias seguidos",
+    "desc": "Estude em 5 dias seguidos."
+  },
+  {
+    "id": "feynman-5",
+    "titulo": "Cinco explicações",
+    "desc": "Guarde a sua explicação com as próprias palavras em 5 lições diferentes."
+  },
+  {
+    "id": "erros-zerados",
+    "titulo": "Caderno limpo",
+    "desc": "Depois de responder a pelo menos 30 questões, deixe o caderno de erros vazio: a última resposta de cada questão certa e sem chute."
+  },
+  {
+    "id": "sem-chute",
+    "titulo": "Sem chute",
+    "desc": "Responda a 25 questões sem nunca marcar Chute. Atenção: uma única marcação de Chute, em qualquer momento, fecha esta conquista."
+  },
+  {
+    "id": "sem-acerto-falso",
+    "titulo": "Certeza que se confirma",
+    "desc": "Responda a 25 questões sem nunca errar uma que você marcou como Certeza. Atenção: um único erro marcado como Certeza, em qualquer momento, fecha esta conquista."
+  },
+  {
+    "id": "cem-cards",
+    "titulo": "Cem cards",
+    "desc": "Veja 100 flashcards diferentes."
+  },
+  {
+    "id": "vinte-cards",
+    "titulo": "Sessão de 20",
+    "desc": "Revise 20 flashcards em uma única sessão."
+  },
+  {
+    "id": "pegadinha-limpa",
+    "titulo": "Pegadinha limpa",
+    "desc": "Acerte todas as afirmações de uma rodada de Verdadeiro ou falso."
+  },
+  {
+    "id": "numeros-na-ponta",
+    "titulo": "Números na ponta",
+    "desc": "Acerte todos os números de uma rodada do jogo dos números."
+  },
+  {
+    "id": "ligou-de-primeira",
+    "titulo": "Ligou de primeira",
+    "desc": "Termine uma tabela de ligar sem nenhum erro."
+  },
+  {
+    "id": "caso-redondo",
+    "titulo": "Caso redondo",
+    "desc": "Acerte todos os passos de um caso clínico em Monte o caso."
+  },
+  {
+    "id": "dez-seguidos-estatura_pc",
+    "titulo": "Dez seguidos: Estatura estimada na PC",
+    "desc": "Acerte 10 casos seguidos na calculadora “Estatura estimada na PC”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-energia_pc",
+    "titulo": "Dez seguidos: Energia na PC",
+    "desc": "Acerte 10 casos seguidos na calculadora “Energia na PC”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-schofield",
+    "titulo": "Dez seguidos: Schofield e TMB × 1,1",
+    "desc": "Acerte 10 casos seguidos na calculadora “Schofield e TMB × 1,1”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-cetogenica",
+    "titulo": "Dez seguidos: Proporção cetogênica",
+    "desc": "Acerte 10 casos seguidos na calculadora “Proporção cetogênica”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-classifica_prematuro",
+    "titulo": "Dez seguidos: Classificação do prematuro",
+    "desc": "Acerte 10 casos seguidos na calculadora “Classificação do prematuro”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-metas_prematuro",
+    "titulo": "Dez seguidos: Metas do prematuro",
+    "desc": "Acerte 10 casos seguidos na calculadora “Metas do prematuro”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-enzimas_fc",
+    "titulo": "Dez seguidos: Enzimas pancreáticas na FC",
+    "desc": "Acerte 10 casos seguidos na calculadora “Enzimas pancreáticas na FC”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-sal_fc",
+    "titulo": "Dez seguidos: Sal na FC",
+    "desc": "Acerte 10 casos seguidos na calculadora “Sal na FC”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-corte_fc",
+    "titulo": "Dez seguidos: Ponto de corte na FC",
+    "desc": "Acerte 10 casos seguidos na calculadora “Ponto de corte na FC”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-sodio_ascite",
+    "titulo": "Dez seguidos: Sódio na ascite",
+    "desc": "Acerte 10 casos seguidos na calculadora “Sódio na ascite”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-tcm_colestase",
+    "titulo": "Dez seguidos: TCM na colestase",
+    "desc": "Acerte 10 casos seguidos na calculadora “TCM na colestase”. Um erro zera a sequência."
+  },
+  {
+    "id": "venceu-prematuro",
+    "titulo": "Chefão do Prematuro vencido",
+    "desc": "Alcance 70% ou mais no Chefão do Prematuro."
+  },
+  {
+    "id": "venceu-neuro",
+    "titulo": "Chefão de Neuro e PC vencido",
+    "desc": "Alcance 70% ou mais no Chefão de Neuro e PC."
+  },
+  {
+    "id": "venceu-fc",
+    "titulo": "Chefão da Fibrose cística vencido",
+    "desc": "Alcance 70% ou mais no Chefão da Fibrose cística."
+  },
+  {
+    "id": "venceu-figado",
+    "titulo": "Chefão do Fígado vencido",
+    "desc": "Alcance 70% ou mais no Chefão do Fígado na infância."
+  },
+  {
+    "id": "venceu-final",
+    "titulo": "Chefão Final vencido",
+    "desc": "Alcance 70% ou mais no Chefão Final, de 40 questões e 90 minutos."
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "chefao-prematuro",
+    "titulo": "Chefão do Prematuro",
+    "trilha": "prematuro",
+    "questoes": 18,
+    "minutos": 35,
+    "aprovacao": 70,
+    "badge": "venceu-prematuro",
+    "desc": "18 questões sorteadas dos módulos P1 a P7, em 35 minutos. Passa com 70% ou mais.",
+    "cor": "prematuro"
+  },
+  {
+    "id": "chefao-neuro",
+    "titulo": "Chefão de Neuro e PC",
+    "trilha": "neuro",
+    "questoes": 18,
+    "minutos": 35,
+    "aprovacao": 70,
+    "badge": "venceu-neuro",
+    "desc": "18 questões sorteadas dos módulos N1 a N7, em 35 minutos. Passa com 70% ou mais.",
+    "cor": "neuro"
+  },
+  {
+    "id": "chefao-fc",
+    "titulo": "Chefão da Fibrose cística",
+    "trilha": "fc",
+    "questoes": 18,
+    "minutos": 35,
+    "aprovacao": 70,
+    "badge": "venceu-fc",
+    "desc": "18 questões sorteadas dos módulos F1 a F6, em 35 minutos. Passa com 70% ou mais.",
+    "cor": "fc"
+  },
+  {
+    "id": "chefao-figado",
+    "titulo": "Chefão do Fígado na infância",
+    "trilha": "figado",
+    "questoes": 18,
+    "minutos": 35,
+    "aprovacao": 70,
+    "badge": "venceu-figado",
+    "desc": "18 questões sorteadas dos módulos H1 a H5, em 35 minutos. Passa com 70% ou mais.",
+    "cor": "figado"
+  },
+  {
+    "id": "chefao-final",
+    "titulo": "Chefão Final",
+    "trilha": null,
+    "questoes": 40,
+    "minutos": 90,
+    "aprovacao": 70,
+    "badge": "venceu-final",
+    "desc": "40 questões sorteadas das quatro trilhas, em 90 minutos. Passa com 70% ou mais.",
+    "cor": "prematuro"
+  }
+]

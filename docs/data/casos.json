@@ -1,0 +1,1633 @@
+[
+  {
+    "id": "caso-prem-classificar",
+    "titulo": "Classificar o recém-nascido: idade gestacional, peso e percentil",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "modulo": "P1",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Um recém-nascido nasceu com **29 semanas + 3 dias** e pesou **1.200 g**. Na curva de crescimento usada pela equipe, o peso ao nascer ficou no **percentil 7**.",
+    "passos": [
+      {
+        "pergunta": "Pela idade gestacional, em que faixa da tabela do slide 9 esse bebê se encontra?",
+        "opcoes": [
+          "Muito prematuro",
+          "Prematuridade extrema",
+          "Tardio",
+          "Moderado"
+        ],
+        "correta": 0,
+        "justificativa": "Na tabela do slide 9: menos de 28 semanas é extrema; **28 a 31 semanas + 6 dias é muito prematuro**; 32 a 33 + 6, moderado; 34 a 36 + 6, tardio."
+      },
+      {
+        "pergunta": "Pelo peso ao nascer, qual é a categoria mais específica do slide 10 que cabe nos 1.200 g?",
+        "opcoes": [
+          "Peso adequado",
+          "Extremo baixo peso (menos de 1.000 g)",
+          "Muito baixo peso (menos de 1.500 g)",
+          "Baixo peso (menos de 2.500 g), apenas"
+        ],
+        "correta": 2,
+        "justificativa": "O slide 10 traz três limites: baixo peso (< 2.500 g), muito baixo peso (< 1.500 g) e extremo baixo peso (< 1.000 g). Os 1.200 g estão abaixo de 1.500 e acima de 1.000: **muito baixo peso**. Todo muito baixo peso também é baixo peso; a categoria mais específica é a mais informativa."
+      },
+      {
+        "pergunta": "Com o peso no percentil 7, como o slide 26 classifica o bebê ao nascer?",
+        "opcoes": [
+          "PIG (pequeno para a idade gestacional)",
+          "A classificação não depende do percentil",
+          "AIG (adequado para a idade gestacional)",
+          "GIG (grande para a idade gestacional)"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 26: **PIG < P10**; AIG de P10 a P90; GIG > P90. O percentil 7 está abaixo do P10. O slide 10 lembra que idade gestacional e peso ao nascer descrevem dimensões diferentes do risco."
+      },
+      {
+        "pergunta": "Se o mesmo bebê tivesse nascido com 33 semanas + 5 dias, que faixa a tabela do slide 9 indica?",
+        "opcoes": [
+          "Tardio",
+          "Muito prematuro",
+          "Extrema",
+          "Moderado"
+        ],
+        "correta": 3,
+        "justificativa": "Pelos limites escritos na tabela, 32 a 33 + 6 é **moderado**. **Atenção:** o rodapé do slide 9 diz que a categorização moderado/tardio é “apresentada separadamente” (WHO, 2023); o slide não explica o que isso muda, então a resposta segue os limites da tabela."
+      }
+    ],
+    "fecho": "Idade gestacional (slide 9), peso ao nascer (slide 10) e percentil (slide 26) são três leituras diferentes do mesmo bebê: o prematuro de 29 semanas + 3 dias com 1.200 g e percentil 7 é muito prematuro, de muito baixo peso e PIG. O slide 9 define prematuridade como nascimento antes de 37 semanas completas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        9,
+        10,
+        26
+      ]
+    },
+    "ambiguidades": [
+      "prematuro-moderado-tardio"
+    ]
+  },
+  {
+    "id": "caso-prem-metas",
+    "titulo": "As metas da fase de crescimento e o que realmente foi administrado",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "modulo": "P4",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Prematuro **estável**, em fase de **crescimento**, com **2 kg**, em nutrição enteral. A equipe vai conferir a oferta do dia.",
+    "passos": [
+      {
+        "pergunta": "Qual é a faixa de energia que o slide 28 traz para a nutrição enteral em crescimento?",
+        "opcoes": [
+          "150–180 kcal/kg/dia",
+          "3,5–4,0 kcal/kg/dia",
+          "115–140 kcal/kg/dia",
+          "130–180 kcal/kg/dia"
+        ],
+        "correta": 2,
+        "justificativa": "O slide 28 dá **115–140 kcal/kg/dia** de energia, 3,5–4,0 g/kg/dia de proteína e 150–180 mL/kg/dia de volume como referência geral. Para 2 kg, a energia fica entre 230 e 280 kcal/dia."
+      },
+      {
+        "pergunta": "Para o bebê de 2 kg, qual é a faixa de proteína por dia, pela meta de 3,5 a 4,0 g/kg/dia?",
+        "opcoes": [
+          "5,25 a 6,0 g por dia",
+          "7,0 a 8,0 g por dia",
+          "3,5 a 4,0 g por dia",
+          "14 a 16 g por dia"
+        ],
+        "correta": 1,
+        "justificativa": "2 kg × 3,5 = 7,0 g e 2 kg × 4,0 = 8,0 g: **7,0 a 8,0 g/dia**. A meta do slide é por quilo; a conta por dia é só multiplicar pelo peso."
+      },
+      {
+        "pergunta": "Essas metas valem também para a fase aguda e para a nutrição parenteral?",
+        "opcoes": [
+          "Sim: valem para qualquer fase, desde que haja leite humano",
+          "Sim, mas só a de volume",
+          "Não: valem só para o prematuro extremo",
+          "Não: o slide diz para não extrapolá-las automaticamente à fase aguda ou à nutrição parenteral"
+        ],
+        "correta": 3,
+        "justificativa": "O rodapé do slide 28 diz: metas de fase de crescimento, **não extrapolar automaticamente à fase aguda/NP**. O slide 29 reforça que não existe uma única prescrição adequada a todos os prematuros."
+      },
+      {
+        "pergunta": "A prescrição era 250 kcal/dia e, nas últimas 24 horas, o bebê recebeu 200 kcal. O que o slide 31 manda perguntar?",
+        "opcoes": [
+          "Apenas qual fórmula foi usada",
+          "Nada: o que foi prescrito é o que conta",
+          "Quanto foi recebido, por que houve interrupção e como o déficit evoluiu ao longo dos dias",
+          "Apenas se o peso subiu"
+        ],
+        "correta": 2,
+        "justificativa": "O slide 31 separa **energia prescrita** de **energia recebida** e pergunta sobre proteína recebida, interrupções (por quê? poderiam ter sido prevenidas?) e déficit cumulativo. O slide 14 resume: prescrever ≠ administrar. O slide não dá um percentual mínimo de adequação."
+      }
+    ],
+    "fecho": "Meta por quilo vezes o peso dá a oferta do dia, mas o que decide é o que o bebê recebeu: o slide 31 compara prescrito e administrado e acompanha o déficit acumulado. A calculadora de metas do prematuro faz as mesmas contas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        28,
+        29,
+        31
+      ]
+    }
+  },
+  {
+    "id": "caso-prem-vias",
+    "titulo": "Da nutrição parenteral ao enteral: início, trófica e progressão",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "modulo": "P3",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Prematuro **extremo**, **instável**, em nutrição parenteral no primeiro dia de vida. A equipe discute quando e como iniciar a via enteral.",
+    "passos": [
+      {
+        "pergunta": "O que a OMS recomenda sobre o início da alimentação, segundo o slide 18?",
+        "opcoes": [
+          "Iniciar sempre no primeiro dia, sem exceção",
+          "Esperar a estabilidade completa e a primeira semana de vida",
+          "Oferecer tão cedo quanto possível a partir do primeiro dia; em bebês instáveis, o início depende de julgamento clínico individualizado",
+          "Iniciar só com fórmula para prematuro"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 18: **tão cedo quanto possível a partir do primeiro dia**; o leite da própria mãe é a primeira escolha; em bebês instáveis o início depende de julgamento clínico individualizado. E: iniciar precoce ≠ progredir sem avaliar."
+      },
+      {
+        "pergunta": "O que o slide 20 diz sobre a alimentação trófica?",
+        "opcoes": [
+          "São pequenos volumes enterais, que não são o objetivo final; mantê-los por muitos dias sem indicação pode perpetuar déficits",
+          "É o objetivo final da terapia nutricional",
+          "Substitui a nutrição parenteral",
+          "Deve durar sempre uma semana"
+        ],
+        "correta": 0,
+        "justificativa": "Trófica = pequenos volumes enterais, **não é objetivo final**. O slide avisa que manter dieta mínima por muitos dias sem indicação pode perpetuar déficits."
+      },
+      {
+        "pergunta": "Em bebês estáveis, que avanço de volume o slide 20 atribui à ESPGHAN?",
+        "opcoes": [
+          "Avanços de 150 a 180 mL/kg/dia",
+          "Avanços de 40 a 100 mL/kg/dia",
+          "Nenhum valor: o slide não cita avanço",
+          "Avanços habituais de 18 a 30 mL/kg/dia"
+        ],
+        "correta": 3,
+        "justificativa": "O slide 20 diz: “em bebês estáveis, a ESPGHAN propõe avanços habituais de **18–30 mL/kg/dia**”. Os 150–180 mL/kg/dia são o volume de referência da meta (slide 28) e 40–100 mL/kg/dia é o ponto de decisão da fortificação (slide 38)."
+      },
+      {
+        "pergunta": "Enquanto a via enteral sobe e a parenteral desce, o que o slide 17 pede?",
+        "opcoes": [
+          "Contar só o que vem pela via enteral",
+          "Somar os nutrientes ofertados pelas duas vias e prestar atenção ao aporte da outra via ao reduzir uma",
+          "Suspender a parenteral no mesmo dia",
+          "Ignorar a parenteral assim que a enteral começar"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 17: na transição **parenteral + enteral, somar os nutrientes das duas vias**; a redução de uma via exige atenção ao aporte fornecido pela outra."
+      }
+    ],
+    "fecho": "O percurso é parenteral, parenteral + enteral e depois enteral/oral. Iniciar cedo não é progredir sem avaliar, e o aporte é sempre a soma das vias. O slide 18 dá a ordem dos leites; a lição P3 detalha.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        17,
+        18,
+        20
+      ]
+    }
+  },
+  {
+    "id": "caso-prem-leite",
+    "titulo": "Leite humano, fortificação e colostroterapia",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "modulo": "P6",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Prematuro de **muito baixo peso**, estável, cuja mãe tem pouco leite no início. A equipe organiza a oferta de leite e discute a fortificação.",
+    "passos": [
+      {
+        "pergunta": "Na ordem de escolha do slide 19, o que vem depois do leite da própria mãe, quando ele está indisponível, insuficiente ou contraindicado?",
+        "opcoes": [
+          "Fórmula para prematuro, sempre",
+          "Esperar até o leite da mãe aumentar, sem oferecer nada",
+          "Leite de doadora pasteurizado",
+          "Leite de vaca diluído"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 19: 1) leite da própria mãe; 2) **leite de doadora pasteurizado**, quando o da mãe está indisponível, insuficiente ou contraindicado; 3) fórmula para prematuro, se o leite humano não é possível ou a família recusa o leite de doadora."
+      },
+      {
+        "pergunta": "Por que fortificar o leite humano em muito baixo peso, segundo o slide 37?",
+        "opcoes": [
+          "Porque a fortificação dispensa o monitoramento do crescimento",
+          "Porque o leite da própria mãe é de má qualidade",
+          "Porque a fortificação substitui o leite da mãe",
+          "Porque o leite humano não fortificado pode não suprir todos os nutrientes; a fortificação eleva proteína, minerais e energia sem desvalorizar o leite da mãe"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 37: razão = em muito baixo peso, o leite humano não fortificado pode não suprir todos os nutrientes; finalidade = elevar proteína, minerais e energia; monitorar crescimento, tolerância e oferta realmente administrada. **Fortificar não significa desvalorizar o leite da própria mãe.**"
+      },
+      {
+        "pergunta": "Com que volume enterais a ESPGHAN sugere considerar o início da fortificação, segundo o slide 38?",
+        "opcoes": [
+          "Aproximadamente 40 a 100 mL/kg/dia",
+          "Só com alimentação enteral plena de 200 mL/kg/dia",
+          "Aproximadamente 150 a 180 mL/kg/dia",
+          "Aproximadamente 18 a 30 mL/kg/dia"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 38: considerar o início da fortificação com volumes enterais **aproximadamente entre 40 e 100 mL/kg/dia**, adaptando à condição clínica e ao protocolo institucional. E o AAP 2026 não vê evidência suficiente para preferência universal de fortificante humano sobre bovino com proteína hidrolisada."
+      },
+      {
+        "pergunta": "A equipe aplica colostro na mucosa orofaríngea do bebê. O que o slide 39 diz?",
+        "opcoes": [
+          "Tem benefício comprovado em todos os desfechos",
+          "Substitui a alimentação enteral",
+          "É cuidado oral com plausibilidade biológica, mas não substitui a alimentação enteral nem supre nutrientes",
+          "Supre as necessidades de nutrientes"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 39: a colostroterapia é cuidado oral; há plausibilidade biológica e metanálises sugerem benefícios em desfechos selecionados, mas **não substitui a alimentação enteral nem supre a necessidade de nutrientes**. Plausibilidade, associação e benefício comprovado são conceitos diferentes."
+      }
+    ],
+    "fecho": "O leite humano é a base, a fortificação busca adequação nutricional e a colostroterapia é um cuidado oral complementar. O leite da própria mãe e o doado são recursos complementares, mas não biologicamente equivalentes (slide 36).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        19,
+        38,
+        39
+      ]
+    }
+  },
+  {
+    "id": "caso-prem-lactacao",
+    "titulo": "Proteger a lactação: da ordenha à prontidão para o peito",
+    "trilha": "prematuro",
+    "prioridade": "C",
+    "modulo": "P7",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. A mãe de um prematuro internado mora longe, tem outros filhos em casa e depende de transporte para visitar o bebê. A equipe quer proteger a produção de leite.",
+    "passos": [
+      {
+        "pergunta": "Em que momento o slide 46 situa o apoio técnico à primeira expressão de leite?",
+        "opcoes": [
+          "Só quando o bebê puder ir ao seio",
+          "Depois do primeiro mês",
+          "Após a alta hospitalar",
+          "Nas primeiras 6 a 8 horas após o parto"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 46: apoio técnico à expressão de leite **nas primeiras 6–8 horas após o parto**, com expressão frequente, tipicamente a cada 3–4 horas (com individualização), e bomba elétrica dupla eficiente e confortável, quando possível."
+      },
+      {
+        "pergunta": "A equipe prescreve ordenhas de 3 em 3 horas, mas a mãe não tem local nem como ficar no hospital. Que leitura o slide 46 faz?",
+        "opcoes": [
+          "A ordenha deve ser suspensa",
+          "Uma prescrição de ordenhas sem condições de realizá-las não é assistência efetiva",
+          "A mãe deve se esforçar mais",
+          "A lactação é só fisiologia"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 46: “uma prescrição de ordenhas sem condições de realizá-las não é assistência efetiva”. O slide 47 diz que a produção depende de **infraestrutura** (local, privacidade, insumos, bomba), **acessibilidade** (transporte, permanência junto ao bebê, cuidados com outros filhos) e **aconselhamento**."
+      },
+      {
+        "pergunta": "Quais são os três eixos de apoio do slide 47, além da fisiologia?",
+        "opcoes": [
+          "Energia, proteína e volume",
+          "Peso, comprimento e perímetro cefálico",
+          "Infraestrutura, acessibilidade e aconselhamento",
+          "Nutricionista, neonatologia e enfermagem"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 47: **infraestrutura**, **acessibilidade** e **aconselhamento**. A frase de fecho: lactação é fisiologia e também é organização da assistência."
+      },
+      {
+        "pergunta": "O que o slide 50 diz sobre a prontidão para passar da sonda ao peito?",
+        "opcoes": [
+          "A idade gestacional informa a maturidade provável; a avaliação mostra a prontidão (estabilidade, sinais de fome, coordenação sucção-deglutição-respiração)",
+          "Só o peso decide",
+          "Basta atingir uma idade gestacional definida",
+          "A sonda impede a amamentação futura"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 50: estabilidade cardiorrespiratória, sinais de fome e alerta, coordenação de sucção, deglutição e respiração, oportunidades de pele a pele, avaliação multidisciplinar. **Idade gestacional informa a maturidade provável; a avaliação mostra a prontidão.** E o slide 21: a sonda é uma estratégia, não uma barreira à futura amamentação."
+      }
+    ],
+    "fecho": "Para ofertar leite, é preciso cuidar também de quem o produz: o slide 42 abre com “não há amamentação se não houver a pessoa que amamenta”. Aconselhamento em lactação, segundo o slide 44, não é só orientar a ir ao banco de leite de 3 em 3 horas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        46,
+        47,
+        50
+      ]
+    }
+  },
+  {
+    "id": "caso-pc-bmdr",
+    "titulo": "O caso da aula: B.M.D.R., 15 anos, PC nível V",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "modulo": "N5",
+    "abertura": "**Caso da aula de Paralisia Cerebral**: B.M.D.R., sexo masculino, 15 anos 7 meses e 25 dias, paralisia cerebral nível V do GMFCS, retardo do desenvolvimento neuropsicomotor e disfagia orofaríngea. Internado por sonolência, recebe dieta por SNE com boa tolerância. Peso atual **49,1 kg** (aferido em 13/05), estatura **1,63 m**, pesos anteriores **49,4 kg** (08/05) e **50,45 kg** (12/05). O slide deixa o IMC como “?”.",
+    "passos": [
+      {
+        "pergunta": "O que o nível V do GMFCS significa, segundo o slide 20?",
+        "opcoes": [
+          "Anda com dispositivo auxiliar de locomoção",
+          "Anda sem limitações",
+          "Automobilidade com limitações",
+          "É transportado por cadeira de rodas, com alimentação VO ou com sonda ou gastrostomia"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 20: o **nível V** é “transportado por cadeiras de rodas”, com alimentação por via oral ou com sonda ou gastrostomia. O nível III é com dispositivo auxiliar e o IV, automobilidade com limitações."
+      },
+      {
+        "pergunta": "O slide 30 registra “%PP 2,67% em 3 dias”. Refazendo a conta com os pesos do próprio slide, o que se encontra?",
+        "opcoes": [
+          "2,67% entre 08/05 e 13/05, exatamente",
+          "A perda é zero, porque o peso é aferido",
+          "2,67% entre quaisquer duas datas do slide",
+          "Cerca de 0,6% entre 08/05 e 13/05, e o 2,67% só se aproxima da queda de 50,45 para 49,1 kg, entre 12/05 e 13/05, que é 1 dia e não 3"
+        ],
+        "correta": 3,
+        "justificativa": "De 49,4 para 49,1 kg a perda é de 0,3 kg, cerca de 0,6%. De 50,45 para 49,1 kg é de 1,35 kg, cerca de 2,7%, mas entre 12/05 e 13/05, isto é, 1 dia. **O slide registra 2,67%, “perda grave de peso (Blackburn)”; a conta não se reconstrói com 3 dias.** Se cair na prova, siga o número que o enunciado trouxer."
+      },
+      {
+        "pergunta": "Qual é o IMC do paciente, com 49,1 kg e 1,63 m?",
+        "opcoes": [
+          "11,3 kg/m²",
+          "18,5 kg/m²",
+          "30,1 kg/m²",
+          "25,2 kg/m²"
+        ],
+        "correta": 1,
+        "justificativa": "IMC = peso ÷ estatura²: 49,1 ÷ (1,63 × 1,63) = 49,1 ÷ 2,6569 ≈ **18,5 kg/m²**. O slide deixa “IMC/I” em branco e o material não traz aqui a classificação por idade; o caso para na conta."
+      },
+      {
+        "pergunta": "Pelo método da altura do slide 41, e sabendo que ele não deambula (nível V), quanto dá a necessidade de energia?",
+        "opcoes": [
+          "Cerca de 1.793 kcal/dia (163 cm × 11 kcal)",
+          "O método da altura não se aplica à PC",
+          "Cerca de 2.282 kcal/dia (altura × 14)",
+          "Cerca de 2.445 kcal/dia (altura × 15)"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 41: **altura (cm) × 11 kcal para quem não deambula**: 163 × 11 = **1.793 kcal/dia**. **Atenção:** o slide 64 registra NET de 2.232 kcal/dia escrita como “RDA × PA”, que não é nenhum dos métodos listados nas pp. 39 a 42, e os quatro métodos da aula não coincidem entre si. Os dois números ficam lado a lado, sem escolha."
+      }
+    ],
+    "fecho": "O slide 65 fecha com “Plano terapêutico?” e nenhuma resposta: o material não traz o plano, então o caso termina aqui. **Atenção sobre o PDF:** nos slides 63 e 64 renderizados, os campos de diagnóstico nutricional, NET e dieta atual aparecem em branco; os números do slide 64 (NET 2.232 kcal/dia, VCT 2.180 kcal/dia, “97% da NET”) vêm da camada de texto do arquivo, e o VCT também não bate com a densidade e o volume escritos ali.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": [
+        30,
+        41,
+        64
+      ]
+    },
+    "ambiguidades": [
+      "pc-caso-clinico-conta",
+      "pc-energia-metodos",
+      "pc-caso-vct-densidade"
+    ]
+  },
+  {
+    "id": "caso-pc-energia-altura",
+    "titulo": "Energia na PC pela altura: o que o slide traz e o que não escolhe",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "modulo": "N5",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Menino com paralisia cerebral, **estatura de 120 cm**, que **não deambula** e usa cadeira de rodas. A equipe vai estimar a energia.",
+    "passos": [
+      {
+        "pergunta": "Pelo método da altura (slide 41), quantas kcal por cm para quem não deambula?",
+        "opcoes": [
+          "14 kcal por cm",
+          "11 kcal por cm",
+          "15 kcal por cm",
+          "Depende do peso, não da altura"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 41: **15 kcal/cm** se deambula sem disfunção motora; **14 kcal/cm** se deambula com disfunção motora; **11 kcal/cm** se não deambula."
+      },
+      {
+        "pergunta": "Qual é a energia dele por esse método?",
+        "opcoes": [
+          "1.800 kcal/dia",
+          "1.680 kcal/dia",
+          "132 kcal/dia",
+          "1.320 kcal/dia"
+        ],
+        "correta": 3,
+        "justificativa": "120 cm × 11 kcal = **1.320 kcal/dia**. Se andasse com disfunção motora seriam 120 × 14 = 1.680; sem disfunção, 120 × 15 = 1.800."
+      },
+      {
+        "pergunta": "Para criança e adolescente com PC grave, em cadeira de rodas e/ou gastrostomia, que outro método o slide 42 oferece?",
+        "opcoes": [
+          "50 a 70% das necessidades de crianças saudáveis da mesma idade (DRIs)",
+          "DRIs sem nenhum ajuste",
+          "130 a 180 kcal/kg",
+          "110 a 150% do VET"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 42: para PC grave que precisa de cadeira de rodas e/ou gastrostomia, **50 a 70% das necessidades energéticas de crianças saudáveis da mesma idade (DRIs)**. O slide 39 lista ainda a fórmula das DRIs × 1,1."
+      },
+      {
+        "pergunta": "Quando mais de um desses métodos se aplica, qual deles o material manda usar?",
+        "opcoes": [
+          "Nenhum slide diz qual prevalece",
+          "O da altura, sempre",
+          "O de 50 a 70%, sempre",
+          "O que der o maior valor"
+        ],
+        "correta": 0,
+        "justificativa": "**O material não escolhe.** A aula (pp. 39 a 42) e o artigo (tabela II) dão métodos diferentes e nenhum diz qual prevalece. Se a prova trouxer um método no enunciado, siga o que ele pedir."
+      }
+    ],
+    "fecho": "A altura × 11 dá 1.320 kcal/dia para esse menino, mas o slide 42 oferece outro caminho para a PC grave em cadeira de rodas, e o material não decide entre eles. A calculadora de energia na PC mostra os métodos lado a lado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": [
+        39,
+        41,
+        42
+      ]
+    },
+    "ambiguidades": [
+      "pc-energia-metodos",
+      "pc-autoria-15-14-11"
+    ]
+  },
+  {
+    "id": "caso-neuro-via",
+    "titulo": "Via oral ou enteral na criança com doença neurológica",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "modulo": "N6",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Criança de 6 anos com doença neurológica, alimentação com **refeições excessivamente prolongadas**, tosse durante as refeições, ingestão insuficiente apesar de ajustes da dieta e **ganho de peso inadequado**.",
+    "passos": [
+      {
+        "pergunta": "Pelo slide 16, quando a via oral deve ser mantida?",
+        "opcoes": [
+          "Só se não houver disfagia",
+          "Só enquanto o peso estiver no percentil 50",
+          "Sempre, enquanto a família quiser",
+          "Quando a alimentação é segura, suficiente, eficiente e confortável"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 16: a via oral é mantida quando a alimentação é **segura** (sem risco inaceitável de aspiração), **nutricionalmente suficiente**, **eficiente** (sem tempo excessivo de refeição) e **confortável**. Se os critérios não são atingidos, considerar suporte enteral."
+      },
+      {
+        "pergunta": "A criança não tosse nem engasga durante a refeição. Isso exclui aspiração?",
+        "opcoes": [
+          "Sim, se a ausculta for normal",
+          "Não: pode haver aspiração silenciosa, e a avaliação pode exigir videofluoroscopia ou FEES",
+          "Sim, exclui",
+          "Só se a refeição for rápida"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 7: **a ausência de tosse ou engasgos não exclui aspiração**; há risco de aspiração, inclusive silenciosa, e a avaliação da deglutição pode exigir exames instrumentais, como videofluoroscopia ou avaliação endoscópica da deglutição (FEES)."
+      },
+      {
+        "pergunta": "Qual destas situações NÃO está entre as principais indicações de terapia nutricional enteral do slide 17?",
+        "opcoes": [
+          "Alimentação oral insegura ou ineficiente",
+          "Ingestão insuficiente, apesar das intervenções nutricionais",
+          "A criança aceita bem todos os alimentos e ganha peso adequadamente",
+          "Ganho ponderal inadequado ou comprometimento do crescimento"
+        ],
+        "correta": 2,
+        "justificativa": "O slide 17 lista: alimentação oral insegura ou ineficiente; ingestão insuficiente apesar das intervenções; ganho ponderal inadequado ou comprometimento do crescimento; refeições excessivamente prolongadas ou estressantes; disfagia grave, aspiração recorrente ou complicações respiratórias. Aceitar bem a comida e ganhar peso não é indicação."
+      },
+      {
+        "pergunta": "Qual é o objetivo da terapia nutricional enteral, segundo o slide 17, e o que monitorar?",
+        "opcoes": [
+          "Substituir definitivamente a via oral",
+          "Garantir aporte nutricional e hídrico adequado, preferencialmente antes da instalação da desnutrição; monitorar tolerância, evolução e a possibilidade de retomar parcialmente a via oral",
+          "Apenas ganhar peso rapidamente",
+          "Reduzir o aporte hídrico"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 17: garantir aporte nutricional e hídrico adequado, **preferencialmente antes da instalação da desnutrição**; monitorar adequação do aporte energético, proteico e hídrico, tolerância gastrointestinal, evolução ponderal e crescimento, complicações da sonda ou estomia e a possibilidade de manutenção ou retomada parcial da via oral."
+      }
+    ],
+    "fecho": "A decisão pela via combina segurança, suficiência, eficiência e conforto. O slide 7 lembra que a avaliação clínica sozinha pode não bastar. O material da neuropediatria não fixa um prazo para decidir pela via enteral.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": [
+        7,
+        16,
+        17
+      ]
+    }
+  },
+  {
+    "id": "caso-ceto-glut1",
+    "titulo": "Exercício de cetogênica, caso 1: deficiência de GLUT1, 4:1",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "modulo": "N7",
+    "abertura": "**Caso 1 do exercício de cálculo da dieta cetogênica**: menino de 2 anos e 6 meses, peso 12,0 kg e comprimento/estatura 88,0 cm, com diagnóstico confirmado de deficiência do transportador de glicose tipo 1 (GLUT1), crises convulsivas e atraso do desenvolvimento neuropsicomotor. A dieta cetogênica foi indicada como tratamento de primeira linha; alimenta-se por via oral. O plano é de 4 refeições isocalóricas ao dia, em proporção 4:1.",
+    "passos": [
+      {
+        "pergunta": "Segundo o slide 18 da Neuropediatria, como a deficiência de GLUT1 se encaixa nas indicações da dieta cetogênica?",
+        "opcoes": [
+          "Pode ser considerada precocemente, como o Dravet",
+          "Só após falha de 2 esquemas de anticrises",
+          "Não é indicação",
+          "Indicação de primeira escolha, junto com a deficiência do complexo PDH"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 18: **primeira escolha: deficiência de GLUT1 e deficiência do complexo piruvato desidrogenase (PDH)**. A farmacorresistente é considerada após falha de 2 esquemas adequados; Dravet, espasmos epilépticos, epilepsia mioclônico-atônica e esclerose tuberosa podem ser consideradas precocemente. A dieta não deve ser iniciada sem equipe especializada."
+      },
+      {
+        "pergunta": "O que significa a proporção 4:1, pelo slide 19?",
+        "opcoes": [
+          "4 g de proteína para 1 g de gordura",
+          "4% de gordura no VET",
+          "4 refeições para 1 lanche",
+          "4 g de gordura para cada 1 g de proteína + carboidratos combinados"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 19: **4 g de gordura para cada 1 g de proteína + carboidratos combinados**. É a proporção clássica; há esquemas menos restritivos. A proporção é em gramas, não em percentual de energia."
+      },
+      {
+        "pergunta": "O plano é de 4 refeições isocalóricas. Que fração do VET fica em cada refeição?",
+        "opcoes": [
+          "50% do VET",
+          "33% do VET",
+          "25% do VET",
+          "10% do VET"
+        ],
+        "correta": 2,
+        "justificativa": "Isocalóricas = mesma energia em cada uma: 100% ÷ 4 = **25% do VET por refeição**. É aritmética sobre o enunciado; o valor do VET em si é a lacuna do próximo passo."
+      },
+      {
+        "pergunta": "O exercício pede o VET por Freeman (1994), a meta proteica por faixa etária e as unidades calóricas. O que o material permite neste ponto?",
+        "opcoes": [
+          "Parar aqui: nem a equação de Freeman nem o método das unidades calóricas nem a meta proteica por faixa etária estão no material, então o VET e os gramas não são calculados",
+          "Calcular com a equação de Schofield e chamar o resultado de Freeman",
+          "Usar o VET que o exercício traz pronto no enunciado",
+          "Usar altura × 11 kcal como se fosse o VET da dieta cetogênica"
+        ],
+        "correta": 0,
+        "justificativa": "O próprio exercício pede o VET pelas DRIs e por Freeman (1994), a meta proteica por faixa etária e as unidades calóricas, e o material não traz nenhum desses métodos (ambiguidade cetogenica-lacuna-freeman). A resposta correta é **parar na lacuna**, e não substituir por outra equação nem por um número."
+      }
+    ],
+    "fecho": "**Lacuna do material, e o caso para aqui.** O exercício pede: calcular o VET pela equação das DRIs e de Freeman, 1994, para comparar e escolher uma estimativa; definir a meta proteica conforme a faixa etária; calcular as unidades calóricas totais e as quantidades de macronutrientes com base na modalidade. Nenhum dos sete arquivos traz a equação das DRIs, a de Freeman, o método das unidades calóricas nem uma meta proteica por faixa etária para a dieta cetogênica. O site não inventa esses números. O que o material permite é a definição da proporção (slide 19 da Neuropediatria) e a divisão percentual pelas refeições; a calculadora de proporção cetogênica faz a parte dos gramas. Se você conseguir o material que falta, o passo destrava.",
+    "fonte": {
+      "tipo": "exercicio",
+      "arquivo": "TNP_Exercicio_Cetogenica",
+      "pagina": 1
+    },
+    "ambiguidades": [
+      "cetogenica-lacuna-freeman"
+    ]
+  },
+  {
+    "id": "caso-ceto-7anos",
+    "titulo": "Exercício de cetogênica, caso 2: 7 anos, 3:1 em 5 refeições",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "modulo": "N7",
+    "abertura": "**Caso 2 do exercício de cálculo da dieta cetogênica**: menino de 7 anos, peso 22,0 kg e estatura 120,0 cm, com crises tônicas diárias apesar do uso de três fármacos anticrises, ganho de peso adequado nos últimos 12 meses e nível de atividade física sedentário (AF = 1). Alimenta-se por via oral, a família é bem engajada. O plano é de 5 refeições ao dia, 3 principais com 25-30-30% do VET e 2 lanches com 5-10%, respectivamente. Optou-se por proporção 3:1 para maior tolerabilidade.",
+    "passos": [
+      {
+        "pergunta": "Em que situação o slide 18 coloca a epilepsia farmacorresistente como indicação da dieta cetogênica?",
+        "opcoes": [
+          "Somente após cirurgia",
+          "Como primeira escolha, antes de qualquer fármaco",
+          "Para considerar após a falha de 2 esquemas adequados de medicamentos anticrises",
+          "Nunca: só para GLUT1"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 18: **epilepsia farmacorresistente: considerar após falha de 2 esquemas adequados** de medicamentos anticrises. O enunciado fala em três fármacos anticrises sem dizer “esquemas adequados”; o exercício parte da indicação já decidida."
+      },
+      {
+        "pergunta": "O que significa 3:1?",
+        "opcoes": [
+          "3 refeições principais e 1 lanche",
+          "3 g de gordura para cada 1 g de proteína + carboidratos combinados",
+          "3 g de proteína para 1 g de gordura",
+          "3 refeições com 1 g de gordura cada"
+        ],
+        "correta": 1,
+        "justificativa": "O slide 19 define a proporção pelo exemplo 4:1; por analogia, **3:1 = 3 g de gordura para cada 1 g de proteína + carboidratos combinados**. O slide diz que 4:1 é a proporção clássica e que há esquemas menos restritivos."
+      },
+      {
+        "pergunta": "Se as 3 refeições principais levam 25%, 30% e 30% do VET e os lanches levam 5% e 10%, quanto os dois lanches somam?",
+        "opcoes": [
+          "15% do VET",
+          "20% do VET",
+          "5% do VET",
+          "10% do VET"
+        ],
+        "correta": 0,
+        "justificativa": "25 + 30 + 30 = 85% nas refeições principais. Como 5% + 10% = **15%** nos lanches, a soma é 100%. É aritmética sobre o enunciado."
+      },
+      {
+        "pergunta": "O exercício pede o VET por Freeman (1994), a meta proteica por faixa etária e as unidades calóricas. O que o material permite neste ponto?",
+        "opcoes": [
+          "Usar o VET que o exercício traz pronto no enunciado",
+          "Calcular com a equação de Schofield e chamar o resultado de Freeman",
+          "Usar altura × 11 kcal como se fosse o VET da dieta cetogênica",
+          "Parar aqui: nem a equação de Freeman nem o método das unidades calóricas nem a meta proteica por faixa etária estão no material, então o VET e os gramas não são calculados"
+        ],
+        "correta": 3,
+        "justificativa": "Como no caso 1, o método do exercício (VET por DRIs e Freeman, meta proteica por faixa etária, unidades calóricas) não está no material. Peso, estatura e AF = 1 entrariam nesses cálculos, e o site **para na lacuna**."
+      }
+    ],
+    "fecho": "**Lacuna do material, e o caso para aqui.** O exercício pede: calcular o VET pela equação das DRIs e de Freeman, 1994, para comparar e escolher uma estimativa; definir a meta proteica conforme a faixa etária; calcular as unidades calóricas totais e as quantidades de macronutrientes com base na modalidade. Nenhum dos sete arquivos traz a equação das DRIs, a de Freeman, o método das unidades calóricas nem uma meta proteica por faixa etária para a dieta cetogênica. O site não inventa esses números. O que o material permite é a definição da proporção (slide 19 da Neuropediatria) e a divisão percentual pelas refeições; a calculadora de proporção cetogênica faz a parte dos gramas. Se você conseguir o material que falta, o passo destrava.",
+    "fonte": {
+      "tipo": "exercicio",
+      "arquivo": "TNP_Exercicio_Cetogenica",
+      "pagina": 1
+    },
+    "ambiguidades": [
+      "cetogenica-lacuna-freeman"
+    ]
+  },
+  {
+    "id": "caso-ceto-adolescente",
+    "titulo": "Exercício de cetogênica, caso 3: adolescente, modificada 2:1",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "modulo": "N7",
+    "abertura": "**Caso 3 do exercício de cálculo da dieta cetogênica**: adolescente do sexo feminino, 14 anos, peso 45,0 kg e estatura 158,0 cm, atividade física sedentária (AF = 1,0), com epilepsia focal estrutural refratária, não candidata à cirurgia. A família relata que a paciente recusa dietas muito restritivas. Alimenta-se por via oral. O plano é de 3 refeições isocalóricas ao dia, com dieta cetogênica modificada em proporção 2:1 para otimizar adesão.",
+    "passos": [
+      {
+        "pergunta": "Quais são as quatro modalidades de dieta cetogênica listadas no slide 19 da Neuropediatria?",
+        "opcoes": [
+          "Clássica, 3:1, 2:1 e modificada",
+          "Líquida, pastosa, sólida e enteral",
+          "Clássica, triglicerídeos de cadeia média (TCM), Atkins modificada e baixo índice glicêmico",
+          "Baixa em gordura, rica em proteína, rica em fibra e hipossódica"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 19: **clássica; TCM; Atkins modificada; baixo índice glicêmico**. **Atenção:** o exercício diz “cetogênica modificada em proporção 2:1”, e o slide não nomeia uma modalidade com esse nome nem diz que 2:1 corresponda a alguma das quatro. O site não decide."
+      },
+      {
+        "pergunta": "O que significa 2:1, e por que o slide admite proporções menores que 4:1?",
+        "opcoes": [
+          "2 refeições para cada lanche",
+          "2 g de gordura para cada 1 g de proteína + carboidratos combinados; o 4:1 é a proporção clássica e há esquemas menos restritivos",
+          "2 g de proteína para 1 g de gordura",
+          "O slide não admite proporção menor que 4:1"
+        ],
+        "correta": 1,
+        "justificativa": "Pela definição do slide 19: **2 g de gordura para 1 g de proteína + carboidratos**. O slide diz que 4:1 é a proporção clássica e há esquemas menos restritivos; o enunciado cita a recusa da paciente a dietas muito restritivas como o motivo da escolha."
+      },
+      {
+        "pergunta": "Com 3 refeições isocalóricas, que fração do VET fica em cada uma?",
+        "opcoes": [
+          "40% do VET",
+          "50% do VET",
+          "25% do VET",
+          "Cerca de 33% do VET, isto é, um terço"
+        ],
+        "correta": 3,
+        "justificativa": "100% ÷ 3 ≈ **33%** (um terço) por refeição. É aritmética sobre o enunciado; o VET em si é a lacuna do próximo passo."
+      },
+      {
+        "pergunta": "O exercício pede o VET por Freeman (1994), a meta proteica por faixa etária e as unidades calóricas. O que o material permite neste ponto?",
+        "opcoes": [
+          "Parar aqui: nem a equação de Freeman nem o método das unidades calóricas nem a meta proteica por faixa etária estão no material, então o VET e os gramas não são calculados",
+          "Calcular com a equação de Schofield e chamar o resultado de Freeman",
+          "Usar o VET que o exercício traz pronto no enunciado",
+          "Usar altura × 11 kcal como se fosse o VET da dieta cetogênica"
+        ],
+        "correta": 0,
+        "justificativa": "Idem aos casos 1 e 2: a equação de Freeman, o método das unidades calóricas e a meta proteica por faixa etária não estão no material. A resposta é **parar na lacuna**."
+      }
+    ],
+    "fecho": "**Lacuna do material, e o caso para aqui.** O exercício pede: calcular o VET pela equação das DRIs e de Freeman, 1994, para comparar e escolher uma estimativa; definir a meta proteica conforme a faixa etária; calcular as unidades calóricas totais e as quantidades de macronutrientes com base na modalidade. Nenhum dos sete arquivos traz a equação das DRIs, a de Freeman, o método das unidades calóricas nem uma meta proteica por faixa etária para a dieta cetogênica. O site não inventa esses números. O que o material permite é a definição da proporção (slide 19 da Neuropediatria) e a divisão percentual pelas refeições; a calculadora de proporção cetogênica faz a parte dos gramas. Se você conseguir o material que falta, o passo destrava.",
+    "fonte": {
+      "tipo": "exercicio",
+      "arquivo": "TNP_Exercicio_Cetogenica",
+      "pagina": 1
+    },
+    "ambiguidades": [
+      "cetogenica-lacuna-freeman"
+    ]
+  },
+  {
+    "id": "caso-fc-triagem",
+    "titulo": "Da triagem neonatal ao diagnóstico",
+    "trilha": "fc",
+    "prioridade": "I",
+    "modulo": "F3",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Um recém-nascido tem o **tripsinogênio imunorreativo (TIR)** positivo nas duas dosagens da triagem neonatal. A equipe agora quer confirmar o diagnóstico de fibrose cística.",
+    "passos": [
+      {
+        "pergunta": "Qual é o ponto de corte do TIR e o que acontece com o segundo teste positivo, no slide 23?",
+        "opcoes": [
+          "Positivo se > 70 ng/mL; segundo teste positivo leva à confirmação diagnóstica",
+          "Positivo se > 700 ng/mL; basta uma dosagem",
+          "Positivo se < 70 ng/mL; dispensa confirmação",
+          "Positivo se > 7 ng/mL; basta uma dosagem"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 23: TIR em duas dosagens, obrigatoriamente, até os 30 dias de vida; **positivo se > 70 ng/mL**; segundo teste positivo, confirmação diagnóstica. O TIR é um indicador indireto da doença; 88% são assintomáticos na triagem."
+      },
+      {
+        "pergunta": "O bebê tem 10 dias de vida e pesa 3,2 kg. Já pode fazer o teste do suor?",
+        "opcoes": [
+          "Ainda não: o slide 24 pede mais de duas semanas de vida e peso superior a 3 kg",
+          "Sim, em qualquer idade",
+          "Sim, desde que tenha mais de duas semanas",
+          "Sim, desde que tenha mais de 3 kg"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 24: os indivíduos devem ter **mais de duas semanas de vida e peso superior a 3 kg**. Aos 10 dias, ainda não preenche o critério de idade, mesmo com 3,2 kg."
+      },
+      {
+        "pergunta": "Semanas depois, o teste do suor dá 45 mmol/L. Como o slide 24 classifica esse resultado?",
+        "opcoes": [
+          "Intermediário ou suspeito, de 40 a 59 mmol/L",
+          "Falso-positivo",
+          "Anormal",
+          "Normal"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 24: normal ≤ 39 mmol/L; **intermediário ou suspeito de 40 a 59 mmol/L**; anormal ≥ 60 mmol/L. Falso-positivos do teste do suor são incomuns."
+      },
+      {
+        "pergunta": "Com teste do suor intermediário, qual é o passo seguinte no slide 25, e o método recomendado?",
+        "opcoes": [
+          "Repetir o TIR",
+          "Teste genético: análise molecular completa do gene CFTR",
+          "Esperar a idade escolar",
+          "Espirometria"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 25: teste do suor inconclusivo (intermediário) leva à **confirmação por teste genético**; o método recomendado é a **análise molecular completa do gene CFTR**. O teste genético também identifica a mutação nos positivos e serve para o suor negativo na presença de múltiplas manifestações."
+      }
+    ],
+    "fecho": "O caminho é TIR > 70 ng/mL em duas dosagens, teste do suor (mais de duas semanas de vida, mais de 3 kg) e, se intermediário, teste genético do gene CFTR.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        23,
+        24,
+        25
+      ]
+    }
+  },
+  {
+    "id": "caso-fc-corte",
+    "titulo": "Risco nutricional e desnutrição: dois pontos de corte",
+    "trilha": "fc",
+    "prioridade": "E",
+    "modulo": "F4",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Criança de 6 anos com fibrose cística, com **IMC/I e P/I no percentil 8**. Veja como a classificação muda conforme a condição clínica.",
+    "passos": [
+      {
+        "pergunta": "A criança está em exacerbação e tem insuficiência pancreática. Pela diretriz brasileira (slide 40), como se classifica o percentil 8?",
+        "opcoes": [
+          "Eutrofia",
+          "Desnutrição (percentil < 10)",
+          "Risco nutricional apenas",
+          "Excesso de peso"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 40, perfil de exacerbação, insuficiência pancreática, pré-transplante ou sem moduladores: **desnutrição = percentil < 10** para P/E ou IMC e P/I. O percentil 8 está abaixo de 10."
+      },
+      {
+        "pergunta": "A mesma criança, agora estável, com suficiência pancreática e em uso de moduladores. Como se classifica o percentil 8?",
+        "opcoes": [
+          "Não se classifica",
+          "Risco nutricional, pois a faixa de risco é de percentil 3 a 15 e a desnutrição, < 3",
+          "Eutrofia",
+          "Desnutrição"
+        ],
+        "correta": 1,
+        "justificativa": "Perfil estável (suficiência pancreática, moduladores, pós-transplante): **risco nutricional = percentil 3 a 15** e desnutrição = percentil < 3. O percentil 8 cai no risco, não na desnutrição."
+      },
+      {
+        "pergunta": "No perfil de exacerbação, em que faixa está o risco nutricional (slide 38)?",
+        "opcoes": [
+          "Percentil 50",
+          "Percentil < 10",
+          "Percentil 3 a 15",
+          "Percentil 10 a 25"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 38: no perfil de exacerbação, insuficiência pancreática, pré-transplante e sem moduladores, o **risco nutricional é o percentil 10 a 25**; no perfil estável, o percentil 3 a 15. Uma criança no percentil 12 está em risco no primeiro perfil."
+      },
+      {
+        "pergunta": "E a ESPEN/ESPGHAN, citada no slide 40, definiria desnutrição como?",
+        "opcoes": [
+          "Percentil < 3 em qualquer idade",
+          "Percentil < 10 em qualquer idade",
+          "IMC acima do percentil 50",
+          "P/E (< 2 anos) ou IMC/I (> 2 anos) abaixo do percentil 5 ou do escore Z -2"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 40: a ESPEN/ESPGHAN define desnutrição conforme a idade, como **P/E (< 2 anos) ou IMC/I (> 2 anos) abaixo do percentil 5 ou do escore Z -2**. Pelo percentil 5, esta criança de percentil 8 não seria desnutrida. **Atenção:** o slide avisa que há divergências entre as diretrizes sobre os pontos de corte e não diz qual prevalece."
+      }
+    ],
+    "fecho": "O mesmo percentil 8 vira desnutrição, risco ou nenhum dos dois conforme o perfil clínico e a diretriz. O slide 38 diz que a diretriz brasileira adota as curvas da OMS (0 a 19 anos) e dois pontos de corte; a calculadora do corte da FC faz esse jogo.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        38,
+        40
+      ]
+    },
+    "ambiguidades": [
+      "fc-pontos-de-corte"
+    ]
+  },
+  {
+    "id": "caso-fc-energia",
+    "titulo": "Metas de estado nutricional, energia e lipídios na FC",
+    "trilha": "fc",
+    "prioridade": "E",
+    "modulo": "F5",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Criança de 8 anos com fibrose cística, **IMC/I no percentil 40**, em acompanhamento nutricional. A equipe define as metas.",
+    "passos": [
+      {
+        "pergunta": "Qual é a meta de manutenção do estado nutricional acima de 2 anos, segundo o slide 45?",
+        "opcoes": [
+          "IMC/I abaixo do percentil 25",
+          "IMC/I entre os percentis 3 e 15",
+          "Peso estável, sem meta de percentil",
+          "IMC/I acima do percentil 50"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 45: consenso entre as diretrizes: até 2 anos, P/C > percentil 50; **acima de 2 anos, IMC/I > percentil 50**. O percentil 40 ainda está abaixo da meta. O slide 47 mostra que IMC > p50 não evita, mas minimiza a queda da função pulmonar."
+      },
+      {
+        "pergunta": "Qual é a necessidade calórica do slide 48?",
+        "opcoes": [
+          "50 a 70% do VET",
+          "100% do VET, sempre",
+          "20 a 35% do VET",
+          "110 a 150% do VET, podendo chegar a 200% em exacerbações graves"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 48: **110 a 150% do VET**, podendo chegar a 200% em períodos de exacerbações graves; varia com má absorção, função pulmonar, inflamação crônica e exacerbações. **Atenção:** o mesmo slide traz a repleção nutricional em 120 a 150 kcal/kg/dia e não diz como escolher entre as duas unidades."
+      },
+      {
+        "pergunta": "Qual é a faixa de lipídios do slide 49?",
+        "opcoes": [
+          "Menos de 10% do VET",
+          "10 a 15% do VET",
+          "Sempre 50% do VET",
+          "20 a 35% do VET, podendo atingir 40 a 50% se doença pulmonar avançada ou desnutrição"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 49: carboidratos 40 a 65% do VET; proteínas 10 a 35% (até 1,5 a 2 vezes a RDA em desnutrição ou infecção); **lipídios 20 a 35%, podendo atingir 40 a 50%** se doença pulmonar avançada ou desnutrição. Em princípio, a mesma distribuição da população em geral."
+      },
+      {
+        "pergunta": "O que o slide 50 diz do padrão hipercalórico e hiperlipídico, rico em ultraprocessados?",
+        "opcoes": [
+          "É o padrão a ser mudado: a meta é um padrão saudável e nutricionalmente denso, em 3 refeições principais e lanches",
+          "É o padrão a ser mantido",
+          "É indicado só para crianças de 8 anos",
+          "O slide não comenta"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 50, “mudança de paradigmas”: do padrão hipercalórico e hiperlipídico, frequentemente rico em ultraprocessados, açúcares e gorduras saturadas, para um **padrão saudável, nutricionalmente denso, em 3 refeições principais e lanches intermediários**. **Atenção:** convive com o slide 49, que admite 40 a 50% de lipídios; o material não concilia os dois."
+      }
+    ],
+    "fecho": "Meta de IMC/I acima do percentil 50, energia entre 110 e 150% do VET e lipídios nas faixas populacionais, com exceção para doença pulmonar avançada ou desnutrição: três números que aparecem juntos em uma prova e que o material expressa em unidades diferentes.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        45,
+        48,
+        49
+      ]
+    },
+    "ambiguidades": [
+      "fc-energia-unidades",
+      "fc-lipidios"
+    ]
+  },
+  {
+    "id": "caso-fc-enzimas",
+    "titulo": "Reposição enzimática: diagnóstico, teto de dose e como administrar",
+    "trilha": "fc",
+    "prioridade": "E",
+    "modulo": "F6",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Criança de **20 kg** com fibrose cística e suspeita de insuficiência pancreática, que vai iniciar a reposição de pancreatina.",
+    "passos": [
+      {
+        "pergunta": "Qual exame e qual nível o slide 51 usa para diagnosticar a insuficiência pancreática exócrina?",
+        "opcoes": [
+          "Elastase fecal-1 com níveis < 200 μg/g em amostra de fezes",
+          "Elastase fecal-1 acima de 200 μg/g",
+          "Teste do suor ≥ 60 mmol/L",
+          "TIR > 70 ng/mL"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 51: a insuficiência pancreática exócrina afeta **85% dos pacientes**; diagnóstico por **elastase fecal-1 (EF-1) < 200 μg/g** em amostra de fezes. A reposição de pancreatina é indispensável para corrigir a má digestão."
+      },
+      {
+        "pergunta": "Qual é o teto de dose para essa criança de 20 kg?",
+        "opcoes": [
+          "20.000 U de lipase por dia",
+          "200.000 U de lipase por dia (10.000 U/kg/dia × 20 kg)",
+          "Não há teto",
+          "10.000 U de lipase por dia"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 51: **doses superiores a 10.000 U lipase/kg/dia são contraindicadas**. 10.000 × 20 = 200.000 U/dia como teto. O slide não traz a dose inicial por refeição."
+      },
+      {
+        "pergunta": "Quando administrar a enzima, segundo o slide 52?",
+        "opcoes": [
+          "Antes de iniciar todas as refeições que contêm gordura e proteínas",
+          "Só no café da manhã",
+          "Depois das refeições",
+          "Só em refeições com carboidrato"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 52: consumida **antes de iniciar todas as refeições que contêm gorduras e proteínas**. Em TNE, conforme o conteúdo de gordura da dieta; em TNE noturna, ingerir as enzimas por via oral antes da infusão e após."
+      },
+      {
+        "pergunta": "Em um lactente, como o slide 52 manda dar as microesferas?",
+        "opcoes": [
+          "Antes das mamadas, com colher contendo veículo ácido ou leite materno/fórmula, e limpando a boca depois",
+          "Misturadas e aquecidas na mamadeira",
+          "Misturadas em alimentos alcalinos",
+          "Dissolvidas em água morna"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 52: antes das mamadas com colher contendo veículo ácido ou leite materno/fórmula; **nunca misturar ou aquecer as enzimas na mamadeira ou misturar em alimentos alcalinos**; limpar a boca do lactente após a administração para prevenir lesões nas gengivas."
+      }
+    ],
+    "fecho": "Diagnóstico por elastase fecal-1 < 200 μg/g, teto de 10.000 U lipase/kg/dia e administração antes das refeições com gordura e proteína. A calculadora de enzimas da FC faz as contas do teto.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        51,
+        52
+      ]
+    }
+  },
+  {
+    "id": "caso-fc-sal",
+    "titulo": "Suplementação de sal no lactente em dia quente",
+    "trilha": "fc",
+    "prioridade": "I",
+    "modulo": "F6",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Lactente de **5 kg** com fibrose cística, em um dia quente. A equipe calcula a reposição de sódio.",
+    "passos": [
+      {
+        "pergunta": "Por que o slide 55 trata a suplementação de sal como necessária?",
+        "opcoes": [
+          "Porque o suor da FC é pobre em sódio",
+          "Porque o sal melhora a função pulmonar",
+          "Porque a perda de cloreto de sódio no suor expõe ao risco de desidratação hiponatrêmica, sobretudo com exercício e dias quentes",
+          "Porque as enzimas retêm sódio"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 55: a perda de cloreto de sódio no suor expõe ao **risco de desidratação hiponatrêmica**, especialmente em situações de exercício físico e dias quentes. Para monitorar, o slide cita excreção fracionada de sódio entre 0,5 e 1,5% e razão sódio/creatininúria entre 17 e 52 mmol/L."
+      },
+      {
+        "pergunta": "Qual é a dose habitual de sódio do lactente (0 a 12 meses) no slide 56, e quanto dá para 5 kg?",
+        "opcoes": [
+          "1 a 2,5 mEq/kg/dia, ou seja, 5 a 12,5 mEq/dia",
+          "Não há dose",
+          "1 a 2 mmol/kg/dia, ou seja, 5 a 10 mmol/dia",
+          "10 a 20 mmol/dia sempre"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 56: lactentes (0 a 12 meses): **1 a 2 mmol/kg/dia**. Para 5 kg: 5 a 10 mmol/dia. **Atenção:** o slide dá a dose da criança (0 a 10 anos) em mEq/kg/dia (1 a 2,5) e as faixas se sobrepõem, então um lactente cabe nas duas; o material não diz qual usar."
+      },
+      {
+        "pergunta": "Em dia quente, febre, diarreia ou ostomia, até quanto o slide 56 admite no lactente?",
+        "opcoes": [
+          "Até 2 mmol/kg/dia",
+          "Até 1 mmol/kg/dia",
+          "Até 4 mmol/kg/dia, o que daria 20 mmol/dia para 5 kg",
+          "Até 10 mmol/kg/dia"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 56: podendo atingir **até 4 mmol/kg/dia** em clima quente, febre, diarreia ou ostomias. 4 × 5 kg = 20 mmol/dia."
+      },
+      {
+        "pergunta": "Com a nota do slide 56 (1 g de sal de cozinha contém ~17 mEq ou 25 mmol de sódio), 20 mmol de sódio correspondem a quanto de sal?",
+        "opcoes": [
+          "Cerca de 20 g de sal",
+          "Cerca de 5 g de sal",
+          "Cerca de 0,8 g de sal (20 ÷ 25)",
+          "Cerca de 0,2 g de sal"
+        ],
+        "correta": 2,
+        "justificativa": "Usando a conversão em mmol: 20 mmol ÷ 25 mmol/g = **0,8 g de sal**. **Atenção:** o slide dá dois números para 1 g de sal (~17 mEq ou 25 mmol) sem relacioná-los; a conta aqui usa só o de mmol, a unidade da dose do lactente."
+      }
+    ],
+    "fecho": "Lactente: 1 a 2 mmol/kg/dia, até 4 em calor, febre, diarreia ou ostomia. A mistura de mEq e mmol no mesmo slide é uma ambiguidade do material (ver Pontos de atenção); a calculadora de sal da FC mostra a conta.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        55,
+        56
+      ]
+    },
+    "ambiguidades": [
+      "fc-sal-unidades"
+    ]
+  },
+  {
+    "id": "caso-fc-sno-tne",
+    "titulo": "Quando SNO, quando TNE",
+    "trilha": "fc",
+    "prioridade": "E",
+    "modulo": "F5",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Criança de 5 anos com fibrose cística, **IMC/I no percentil 30**, com perda de peso nos últimos 3 meses. A equipe avalia o suporte nutricional.",
+    "passos": [
+      {
+        "pergunta": "Que critério do slide 58 aponta para suplemento nutricional oral (SNO) em criança de 2 a 18 anos?",
+        "opcoes": [
+          "IMC acima do percentil 75",
+          "Somente peso abaixo do percentil 3",
+          "IMC entre P10 e P50, perda de peso nos últimos 2 a 4 meses ou ausência de ganho ponderal por mais de 2 meses",
+          "Qualquer criança com FC"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 58, SNO para 2 a 18 anos: **IMC entre P10 e P50**; perda de peso nos últimos 2 a 4 meses; ausência de ganho ponderal por mais de 2 meses. O percentil 30 e a perda de 3 meses se encaixam. **Atenção:** as faixas de SNO e TNE do slide se sobrepõem e ele não diz como escolher só por elas (ambiguidade fc-sno-tne-faixas)."
+      },
+      {
+        "pergunta": "Como o slide 59 descreve o SNO?",
+        "opcoes": [
+          "Fornece ~25% do valor energético diário, com fórmulas hipercalóricas/hiperproteicas entre as refeições e ao deitar, para não substituir as principais",
+          "Só é dado por sonda",
+          "Substitui as refeições principais",
+          "Fornece 40 a 60% das necessidades"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 59: suprimento de **~25% do valor energético diário**, fórmulas orais hipercalóricas/hiperproteicas, administradas entre as refeições e ao deitar, **para não substituir as refeições principais**. TCM pode aumentar o aporte calórico sem aumentar a dose de enzimas (10 a 20% do VET)."
+      },
+      {
+        "pergunta": "Antes de decidir pela terapia nutricional enteral, o que o slide 57 manda revisar na criança com falha de ganho de peso e crescimento?",
+        "opcoes": [
+          "Adesão às enzimas, diabetes relacionado à FC, outras causas de má absorção, dano hepático e recusa/comportamentos alimentares",
+          "Apenas a idade",
+          "Só o peso dos pais",
+          "Somente a dose do SNO"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 57: revisar **adesão às enzimas pancreáticas, presença de diabetes relacionado à FC, outras causas de má absorção, dano hepático, recusa e comportamentos relacionados à alimentação**."
+      },
+      {
+        "pergunta": "Quando a criança continua perdendo peso por 3 a 6 meses, apesar de SNO, reposição enzimática otimizada e aconselhamento, o slide 58 indica?",
+        "opcoes": [
+          "Terapia nutricional enteral, que supre 40 a 60% das necessidades, como complemento noturno, mantendo a via oral diurna (slide 60)",
+          "Mais SNO, sempre",
+          "Interromper as enzimas",
+          "Apenas observar"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 58: TNE para perda de peso por 3 a 6 meses apesar de SNO, reposição enzimática otimizada e aconselhamento. Slide 60: **40 a 60% das necessidades**, complemento noturno (contínuo ou intermitente), manutenção da via oral diurna, fórmulas poliméricas de 1,0 a 1,5 kcal/mL."
+      }
+    ],
+    "fecho": "O suporte sobe em degraus: SNO, com ~25% do valor energético, e TNE, com 40 a 60% das necessidades, depois de revisar enzimas, diabetes, má absorção, fígado e comportamento alimentar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        57,
+        58,
+        60
+      ]
+    },
+    "ambiguidades": [
+      "fc-sno-tne-faixas"
+    ]
+  },
+  {
+    "id": "caso-fc-diabetes",
+    "titulo": "Diabetes relacionado à FC",
+    "trilha": "fc",
+    "prioridade": "I",
+    "modulo": "F6",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Adolescente de 12 anos com fibrose cística, em acompanhamento. A equipe revisa o rastreamento e a conduta nutricional para o diabetes relacionado à fibrose cística.",
+    "passos": [
+      {
+        "pergunta": "Quando o slide 21 recomenda o teste de tolerância oral à glicose?",
+        "opcoes": [
+          "Anualmente a partir dos 10 anos em todos os pacientes com FC, ou antes a critério médico",
+          "Somente em quem tem sintomas",
+          "A cada 5 anos",
+          "Somente após os 18 anos"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 21: o teste de tolerância oral à glicose é recomendado pela ADA **anualmente a partir dos 10 anos de idade em TODOS os pacientes com FC**, ou antes a critério médico. O slide traz também 20% dos adolescentes e 40 a 50% dos adultos com diabetes relacionado à FC."
+      },
+      {
+        "pergunta": "Qual é o manejo do diabetes relacionado à FC no slide 63?",
+        "opcoes": [
+          "Hipoglicemiantes orais isolados",
+          "Manejo exclusivo por insulinoterapia",
+          "Apenas dieta, sem medicamento",
+          "Apenas restrição de carboidratos"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 63: **manejo exclusivo por insulinoterapia**, monitoramento glicêmico (se possível, contínuo) e evitar hiperglicemias e, principalmente, hipoglicemias."
+      },
+      {
+        "pergunta": "E a dieta, segundo o slide 63?",
+        "opcoes": [
+          "Normocalórica, com restrição de gorduras",
+          "Hipercalórica (120 a 150% do VET) e sem restringir carboidratos",
+          "Livre, sem metas",
+          "Hipocalórica, com restrição de carboidratos"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 63: manter dieta **hipercalórica (120 - 150% VET)** e **NÃO restringir carboidratos**. **Atenção:** o slide 48 dá a necessidade calórica geral em 110 a 150% do VET; o material não diz se o diabetes tem uma faixa própria (ambiguidade fc-energia-diabetes)."
+      },
+      {
+        "pergunta": "Qual a prevalência de diabetes nos adultos com FC, segundo o slide 21?",
+        "opcoes": [
+          "100% dos adultos",
+          "5% dos adultos",
+          "40 a 50% dos adultos, embora outro slide traga outro número",
+          "Não é citada"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 21: **40-50% dos adultos**. **Atenção:** a ambiguidade fc-diabetes-prevalencia registra que outro slide dá a frequência em 40% e nenhum comenta a diferença; o caso fica com o que o slide 21 escreve."
+      }
+    ],
+    "fecho": "Rastrear a partir dos 10 anos, tratar só com insulina, manter dieta hipercalórica sem restringir carboidratos e evitar hipoglicemias. Há duas faixas de energia no material e duas frequências de diabetes; as caixas dos itens mostram os dois lados.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        21,
+        63
+      ]
+    },
+    "ambiguidades": [
+      "fc-energia-diabetes",
+      "fc-diabetes-prevalencia"
+    ]
+  },
+  {
+    "id": "caso-figado-atresia",
+    "titulo": "Lactente com icterícia: atresia de vias biliares",
+    "trilha": "figado",
+    "prioridade": "E",
+    "modulo": "H1",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Lactente de poucas semanas de vida com **icterícia**, **fezes pálidas** e **urina escura**, ganho de peso insuficiente. Suspeita de atresia de vias biliares.",
+    "passos": [
+      {
+        "pergunta": "Esses três sinais compõem qual quadro, segundo o slide 6?",
+        "opcoes": [
+          "Colestase: icterícia, colúria e acolia, além de prurido",
+          "Esteatose hepática",
+          "Hepatite medicamentosa",
+          "Insuficiência pancreática"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 6: colestase = **prurido, icterícia, colúria e acolia**. O slide 5 define colestase como diminuição ou interrupção do fluxo biliar para o duodeno, por defeito primário (obstrução da árvore biliar) ou por doença que afeta a função dos hepatócitos."
+      },
+      {
+        "pergunta": "O que o slide 9 diz da atresia de vias biliares?",
+        "opcoes": [
+          "Doença sempre genética, com início na adolescência",
+          "Doença idiopática com manifestação nas primeiras semanas de vida (1 em cada 10.000)",
+          "Doença do adulto",
+          "Doença infecciosa por vírus"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 9: **doença idiopática com manifestação nas primeiras semanas de vida (1 em 10.000)**; icterícia (colestase), failure to thrive e deficiência de vitaminas lipossolúveis. O slide 8 também marca a atresia de vias biliares como “mais comum”."
+      },
+      {
+        "pergunta": "Em que janela de vida o slide 9 situa a portoenterostomia de Kasai?",
+        "opcoes": [
+          "Aos 60 a 90 dias de vida",
+          "Após 1 ano de vida",
+          "Antes de 7 dias de vida",
+          "Só depois do transplante"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 9: portoenterostomia de Kasai aos **60-90 dias de vida**: anastomose entre o fígado e uma porção do intestino delgado, permitindo a drenagem direta da bile."
+      },
+      {
+        "pergunta": "Mesmo após o procedimento, qual é a evolução citada no slide 9?",
+        "opcoes": [
+          "Nenhum caso progride",
+          "Cura em todos os casos",
+          "Todos evoluem para óbito em dias",
+          "50 a 70% progridem para fibrose, cirrose e complicações da hipertensão portal"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 9: **mesmo assim, 50-70% progridem para fibrose, cirrose e complicações da hipertensão portal**. No slide 50, 56,2% dos transplantes da casuística da Santa Casa foram por atresia de via biliar."
+      }
+    ],
+    "fecho": "Icterícia, colúria e acolia sinalizam colestase; na atresia, o Kasai tenta restabelecer a drenagem aos 60 a 90 dias de vida, mas a maioria ainda progride. A lição H1 e o diagrama atresia-kasai-transplante resumem.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        6,
+        9,
+        50
+      ]
+    }
+  },
+  {
+    "id": "caso-figado-masld",
+    "titulo": "Criança com obesidade: MASLD",
+    "trilha": "figado",
+    "prioridade": "I",
+    "modulo": "H2",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Criança de 10 anos com **obesidade**, sem sintomas, com alteração de glicemia e do perfil lipídico. A equipe considera esteatose hepática associada à disfunção metabólica (MASLD).",
+    "passos": [
+      {
+        "pergunta": "Como a MASLD costuma ser identificada na infância, e quando o slide 16 recomenda o rastreamento?",
+        "opcoes": [
+          "Só por biópsia",
+          "Por busca ativa em crianças com obesidade e alterações metabólicas; ultrassonografia e transaminases a partir dos 9 anos",
+          "Por sintomas intensos, a partir dos 2 anos",
+          "Só em adultos"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 16: em geral **assintomática**, identificada por busca ativa em crianças com obesidade e alterações de glicemia, perfil lipídico e pressão arterial; **screening por ultrassonografia e transaminases recomendado a partir dos 9 anos**."
+      },
+      {
+        "pergunta": "Qual é a estimativa do slide 15 para a ocorrência de MASLD em crianças com obesidade?",
+        "opcoes": [
+          "1 em cada 100",
+          "1 em cada 3",
+          "Praticamente nenhuma",
+          "1 em cada 2"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 15: **estima-se que 1 em cada 3 crianças com obesidade tenha MASLD**."
+      },
+      {
+        "pergunta": "Qual destes é um sinal citado no slide 16?",
+        "opcoes": [
+          "Queda de cabelo",
+          "Febre alta persistente",
+          "Dor torácica",
+          "Acanthosis nigricans, ciclo menstrual irregular ou sonolência diurna por apneia obstrutiva do sono"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 16: sinais como **acanthosis nigricans, ciclo menstrual irregular ou sonolência diurna devida à apneia obstrutiva do sono**."
+      },
+      {
+        "pergunta": "Qual é o manejo do slide 21?",
+        "opcoes": [
+          "Medicamento específico aprovado para todas as crianças",
+          "Jejum prolongado",
+          "Repouso",
+          "Dieta mediterrânea, redução de açúcares simples e ultraprocessados, pelo menos 60 minutos de atividade física estruturada; sem medicamento específico aprovado para MASLD"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 21: **dieta mediterrânea** (menos açúcares simples e ultraprocessados; mais grãos integrais, proteínas vegetais e peixes); atividade física de intensidade moderada a vigorosa, **pelo menos 60 minutos** estruturados; agonistas de GLP-1 em maiores de 12 anos; **sem medicamentos específicos aprovados para MASLD**. O slide 18: é condição reversível e a intervenção precoce é fundamental."
+      }
+    ],
+    "fecho": "MASLD na infância: busca ativa, rastreamento por ultrassonografia e transaminases a partir dos 9 anos, manejo por dieta e atividade física. A progressão para cirrose na infância não é comum, mas pode ocorrer em adultos jovens (slide 18).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        15,
+        16,
+        21
+      ]
+    }
+  },
+  {
+    "id": "caso-figado-avaliacao",
+    "titulo": "Avaliar o paciente com ascite: qual peso, quais medidas",
+    "trilha": "figado",
+    "prioridade": "E",
+    "modulo": "H3",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Adolescente com **cirrose** e **ascite**. O peso na balança subiu, mas a equipe suspeita de desnutrição.",
+    "passos": [
+      {
+        "pergunta": "Por que o peso isolado engana, segundo o slide 27?",
+        "opcoes": [
+          "Porque o peso só reflete alterações crônicas",
+          "Porque é mais suscetível ao edema, à ascite e à organomegalia, embora reflita alterações agudas",
+          "Porque o peso não muda na doença hepática",
+          "Porque a balança erra sempre"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 27: a medida do peso é mais suscetível ao impacto do edema, da ascite e da organomegalia, **porém reflete alterações mais agudas**; a estatura tende a refletir alterações crônicas. A classificação se baseia nas curvas da OMS."
+      },
+      {
+        "pergunta": "Qual destas opções de peso o slide 36 admite quando há ascite?",
+        "opcoes": [
+          "Dois quilos a menos do peso atual",
+          "Peso atual, mesmo com ascite",
+          "O peso mais recente anterior ao acúmulo de fluidos, informado pelos pais",
+          "Peso máximo já registrado"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 36: **peso atual se ausência de edema ou ascite**; peso mais recente anterior ao acúmulo de fluidos (informado pelos pais); peso ideal (percentil 50 para idade); peso usual (para adolescentes após a puberdade)."
+      },
+      {
+        "pergunta": "Por que CB e PCT são úteis aqui, e qual é o critério de desnutrição do slide 28?",
+        "opcoes": [
+          "Porque dispensam seriação",
+          "Porque só valem para menores de 1 ano",
+          "Porque os membros superiores têm menor propensão a acúmulo de fluidos; desnutrição = percentil < 5 de Frisancho ou escore Z -2",
+          "Porque são medidas imutáveis"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 28: **membros superiores com menor propensão a acúmulo de fluidos**; desnutrição = percentil < 5 na classificação por Frisancho ou escore Z -2; medidas sensíveis a modificações agudas, seriadas a cada 2 semanas ou a cada 3 meses em pacientes estáveis."
+      },
+      {
+        "pergunta": "Qual medida o slide 27 aponta como fundamental e reflexo de alterações crônicas?",
+        "opcoes": [
+          "A estatura",
+          "O volume da ascite",
+          "A glicemia",
+          "O perímetro cefálico"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 27: **o acompanhamento da estatura é fundamental e tende a refletir alterações crônicas**; o acompanhamento da circunferência da cintura pode ajudar a discriminar."
+      }
+    ],
+    "fecho": "Com ascite, o peso da balança engana: use o peso anterior ao acúmulo de fluidos, as medidas de membros superiores e a estatura. O slide 29 traz que a ASG identificou mais crianças desnutridas do que as curvas de crescimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        27,
+        28,
+        36
+      ]
+    }
+  },
+  {
+    "id": "caso-figado-energia",
+    "titulo": "Energia e proteína na doença hepática crônica, e as unidades que não coincidem",
+    "trilha": "figado",
+    "prioridade": "E",
+    "modulo": "H4",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Criança de **10 kg** com doença hepática crônica, **sem edema nem ascite**. A equipe define a meta de energia e de proteína.",
+    "passos": [
+      {
+        "pergunta": "Que peso usar nesta criança, pelo slide 36?",
+        "opcoes": [
+          "Peso atual, porque não há edema nem ascite",
+          "O peso de 1 ano atrás",
+          "Não se usa peso",
+          "Peso ideal, sempre"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 36: **peso atual se ausência de edema ou ascite**. Se houvesse, o slide admite o peso mais recente anterior ao acúmulo de fluidos, o peso ideal ou o peso usual."
+      },
+      {
+        "pergunta": "Qual é a faixa de necessidade calórica do slide 35, e quanto dá para 10 kg?",
+        "opcoes": [
+          "130 a 180 kcal/kg, ou seja, 1.300 a 1.800 kcal/dia",
+          "O slide não traz faixa",
+          "250 a 300 kcal/kg",
+          "13 a 18 kcal/kg, ou seja, 130 a 180 kcal/dia"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 35: **130 a 180 kcal/kg ou 120-150% do REE**. 10 kg × 130 = 1.300 e 10 × 180 = 1.800 kcal/dia. O ideal é calorimetria indireta; a alternativa, equações da FAO/OMS, monitorando a evolução. **Atenção:** são duas unidades no mesmo slide e o material não diz como escolher (ambiguidade figado-energia-unidades)."
+      },
+      {
+        "pergunta": "De quantas formas o slide 37 expressa a meta de proteína?",
+        "opcoes": [
+          "De duas: g/kg e g/dia",
+          "De uma só: 2,0 a 4,0 g/kg",
+          "O slide não cita proteína",
+          "De três: 130 a 150% da RDA, 10 a 15% do VET ou 2,0 a 4,0 g/kg de peso atual"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 37: **proteínas 130-150% RDA ou 10-15% VET ou 2,0-4,0 g/kg PA**. Em g/kg, para 10 kg seriam 20 a 40 g/dia; o slide não diz como converter uma unidade na outra (ambiguidade figado-proteina-unidades)."
+      },
+      {
+        "pergunta": "Qual é a faixa de lipídios do slide 37?",
+        "opcoes": [
+          "5% do VET",
+          "Sem faixa",
+          "25-30% do VET, podendo atingir até 50%",
+          "70% do VET"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 37: **lipídios 25-30, podendo atingir até 50% VET**; carboidratos 40-60% VET; vitaminas e minerais 100% da RDA. (O slide escreve “25-30, podendo atingir até 50% VET”, com o % só no fim.) Na colestase, o slide 40 traz a fórmula com 30% de TCM."
+      }
+    ],
+    "fecho": "Energia em kcal/kg e em % do REE, proteína em três unidades: o slide dá todas e não diz como escolher. Na prova, siga a unidade que o enunciado trouxer. A calculadora está no site.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        35,
+        36,
+        37
+      ]
+    },
+    "ambiguidades": [
+      "figado-energia-unidades",
+      "figado-proteina-unidades"
+    ]
+  },
+  {
+    "id": "caso-figado-colestase",
+    "titulo": "Colestase: TCM, ácidos graxos essenciais e vitaminas",
+    "trilha": "figado",
+    "prioridade": "E",
+    "modulo": "H4",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Lactente de **8 kg** com colestase. A equipe ajusta a gordura da dieta e as vitaminas lipossolúveis.",
+    "passos": [
+      {
+        "pergunta": "Por que o TCM é útil na colestase, segundo o slide 39?",
+        "opcoes": [
+          "Porque não tem calorias",
+          "Porque depende muito da bile",
+          "Porque sofre ação das lipases lingual e gástrica, não depende da bile e é absorvido direto nos enterócitos e levado ao fígado pela circulação portal",
+          "Porque é fonte de vitamina K"
+        ],
+        "correta": 2,
+        "justificativa": "Slide 39: o TCM é formado por ácidos graxos de cadeia média (cáprico, caprílico, capróico); **não depende da bile para digestão**, sendo absorvido diretamente nos enterócitos e direcionado ao fígado pela circulação portal."
+      },
+      {
+        "pergunta": "Que proporção de TCM o slide 40 traz para a fórmula?",
+        "opcoes": [
+          "100% TCM",
+          "0% TCM",
+          "5% TCM e 95% TCL",
+          "30% TCM e 70% TCL, com aumento da proporção se houver quedas nas curvas de crescimento"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 40: fórmula com **30% TCM e 70% TCL**; aumento da proporção se quedas nas curvas de crescimento. **Atenção:** a tabela em imagem do slide 49 traz calorias e proporção de TCM diferentes (ambiguidade figado-tabela-p49); este caso segue o slide 40."
+      },
+      {
+        "pergunta": "Em criança mais velha ou como alternativa, qual é a suplementação de TCM do slide 40, e qual a ressalva?",
+        "opcoes": [
+          "1 a 2 mL/kg/dia (8 a 16 mL/dia para 8 kg); o TCM tem 8,3 kcal/g contra 9 do TCL e não deve ser a fonte primária de gordura",
+          "Nenhuma; é proibido",
+          "10 a 20 mL/kg/dia; é a fonte primária de gordura",
+          "1 a 2 g/kg/dia, e é a fonte primária"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 40: suplementação de **TCM de 1 a 2 mL/kg/dia**; **TCM contém menos calorias (8,3 kcal/g) que TCL (9 kcal/g)**; não deve ser a fonte de gordura primária da dieta. Para 8 kg: 8 a 16 mL/dia."
+      },
+      {
+        "pergunta": "Qual é a dose de vitamina A do slide 42 para um lactente de 8 kg, e quanto de ácidos graxos essenciais o slide 41 pede?",
+        "opcoes": [
+          "10.000 UI de vitamina A; AGE em 1% do VET",
+          "2,5 a 5 mg de vitamina A",
+          "15 a 25 UI/kg/dia de vitamina A",
+          "5.000 UI de vitamina A; ácidos graxos essenciais em pelo menos 10% do VET"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 42: **vitamina A 5.000 UI (peso < 10 kg)** ou 10.000 UI (> 10 kg); vitamina D (colecalciferol) 2 a 5.000 UI/dia; vitamina E 15-25 UI/kg/dia; vitamina K 2,5 a 5 mg/dia. Slide 41: **AGE em pelo menos 10% do VET** (óleos de soja, canola, milho, nozes ou peixe, gemas de ovo)."
+      }
+    ],
+    "fecho": "Na colestase, a má absorção de gordura e de vitaminas lipossolúveis pede TCM (que não depende da bile), AGE e doses de vitaminas A, D, E e K. A calculadora de TCM faz a conta de mL e de kcal.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        39,
+        40,
+        42
+      ]
+    },
+    "ambiguidades": [
+      "figado-tabela-p49"
+    ]
+  },
+  {
+    "id": "caso-figado-ascite-eh",
+    "titulo": "Cirrose descompensada: sódio, líquidos e encefalopatia",
+    "trilha": "figado",
+    "prioridade": "E",
+    "modulo": "H4",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Criança de **20 kg** com cirrose descompensada e **ascite**. Em outro paciente, um adolescente, há **encefalopatia hepática**.",
+    "passos": [
+      {
+        "pergunta": "Pelo slide 43, qual é a restrição de sódio para a criança mais velha, e quanto dá para 20 kg?",
+        "opcoes": [
+          "1 a 2 mEq/kg/dia, ou seja, 20 a 40 mEq/dia, cerca de 460 a 920 mg de Na",
+          "10 a 20 mEq/kg/dia",
+          "100 mg por dia",
+          "Sem restrição"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 43: restrição de sódio em crianças mais velhas, **1-2 mEq/kg/dia**; **1 mEq = 23 mg de sódio**. 20 kg: 20 a 40 mEq/dia; 20 × 23 = 460 mg e 40 × 23 = 920 mg de Na."
+      },
+      {
+        "pergunta": "Para o adolescente, qual é a meta de sódio do slide 43?",
+        "opcoes": [
+          "2.000 mg de Na por dia, o equivalente a 5 g de sal",
+          "5.000 mg de Na por dia",
+          "Sem restrição",
+          "200 mg de Na por dia"
+        ],
+        "correta": 0,
+        "justificativa": "Slide 43: adolescentes: **2.000 mg Na/dia = 5 g de sal**. Os diuréticos promovem o aumento da natriurese."
+      },
+      {
+        "pergunta": "Quando o slide 43 admite restrição de líquidos?",
+        "opcoes": [
+          "Nunca",
+          "Em casos graves de ascite refratária e não responsiva às demais intervenções, ou na hiponatremia dilucional",
+          "Em todo paciente com cirrose",
+          "Somente em lactentes"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 43: **restrição de líquidos nos casos graves de ascite refratária e não responsiva a demais intervenções ou na hiponatremia dilucional**."
+      },
+      {
+        "pergunta": "Na encefalopatia hepática, o que o slide 44 diz da restrição proteica?",
+        "opcoes": [
+          "Deve ser total por semanas",
+          "O slide não comenta",
+          "Está indicada como padrão",
+          "Restrição (< 2 g/kg/dia) não é recomendada como padrão, só em casos graves e por no máximo 2 a 3 dias; o mesmo slide mantém 2 a 4 g/kg/dia"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 44: restrição proteica (< 2 g/kg/dia) **não é recomendada como tratamento padrão, apenas em casos graves, e não deve exceder 2-3 dias**; o BCAA é mais controverso na pediatria. **Atenção:** a caixa lateral do mesmo slide “mantém recomendação de 2 a 4 g/kg/dia”, o que deixa sem valor os casos graves que ele admite (ambiguidade figado-encefalopatia-proteina)."
+      }
+    ],
+    "fecho": "Sódio em mEq/kg/dia ou em mg (1 mEq = 23 mg), líquidos só em ascite grave ou hiponatremia dilucional, e proteína sem restrição como regra na encefalopatia. A calculadora de sódio na ascite faz a conversão.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        43,
+        44
+      ]
+    },
+    "ambiguidades": [
+      "figado-encefalopatia-proteina"
+    ]
+  },
+  {
+    "id": "caso-figado-transplante",
+    "titulo": "Transplante hepático: PELD, pré e pós-transplante",
+    "trilha": "figado",
+    "prioridade": "I",
+    "modulo": "H5",
+    "abertura": "**Caso hipotético**: os números foram escolhidos por nós, dentro das faixas do material. Criança de 10 meses com atresia de vias biliares e cirrose, **em lista de espera** para transplante hepático, com déficit de peso e de comprimento.",
+    "passos": [
+      {
+        "pergunta": "O que o PELD estima, segundo o slide 48?",
+        "opcoes": [
+          "A idade ideal de transplante",
+          "A dose da imunossupressão",
+          "O risco de obesidade",
+          "O risco de mortalidade em três meses das crianças (< 12 anos) com hepatopatia crônica em lista de espera para o transplante hepático"
+        ],
+        "correta": 3,
+        "justificativa": "Slide 48: o PELD **estima o risco de mortalidade em três meses das crianças (< 12 anos) com hepatopatia crônica incluídas em lista de espera**."
+      },
+      {
+        "pergunta": "Qual destes é componente do PELD, e por que importa à nutrição?",
+        "opcoes": [
+          "A glicemia",
+          "O déficit de crescimento (peso/altura): reforça a importância da avaliação nutricional na fila",
+          "A cor dos olhos",
+          "O tipo de leite"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 48: bilirrubina total, INR, albumina, **presença de retardo de crescimento (déficit de peso/altura)** e idade (< 1 ano). O déficit de crescimento é um componente direto do escore."
+      },
+      {
+        "pergunta": "Qual é a meta nutricional da intervenção pré-transplante (slide 49)?",
+        "opcoes": [
+          "Perda de peso",
+          "Oferta calórica e proteica adequada para atingir CB e PCT acima do percentil 10",
+          "Jejum",
+          "CB e PCT abaixo do percentil 5"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 49: **oferta calórica e proteica adequada para atingir CB e PCT > percentil 10**, correção de deficiências de micronutrientes, rastreamento de sobrepeso/obesidade e HAS e complicações da síndrome metabólica. A tabela do slide 49 é imagem."
+      },
+      {
+        "pergunta": "No pós-transplante imediato (slide 52), quando iniciar a TNE e quando considerar a nutrição parenteral?",
+        "opcoes": [
+          "Nenhuma terapia nutricional",
+          "TNE o mais breve possível, em menos de 24 h após a presença de ruídos hidroaéreos; TNP se não for possível iniciar a TNE em 5 a 7 dias",
+          "TNP sempre",
+          "TNE só após 30 dias"
+        ],
+        "correta": 1,
+        "justificativa": "Slide 52: iniciar a TNE o mais breve possível (**< 24 h após a presença de ruídos hidroaéreos**); **TNP pode ser necessária se não for possível iniciar a TNE em 5 a 7 dias**. Risco de síndrome de realimentação: monitorar e corrigir potássio, fósforo e magnésio, com progressão lenta em 4 a 7 dias."
+      }
+    ],
+    "fecho": "PELD, meta de CB e PCT acima do percentil 10 antes do transplante e TNE precoce depois, com cuidado com a realimentação. O slide 52 anota que posicionamentos mais antigos traziam a indicação direta de TNP inicialmente.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        48,
+        49,
+        52
+      ]
+    }
+  }
+]
