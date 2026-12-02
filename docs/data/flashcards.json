@@ -1,0 +1,5213 @@
+[
+  {
+    "id": "F-P1-01",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Estimativa mundial de nascimentos prematuros em 2020",
+    "verso": "**13,4 milhões** (slide 5).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-02",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Proporção mundial de nascimentos antes de 37 semanas, e o ritmo",
+    "verso": "**~1 em 10**; 1 bebê a cada **2 segundos** (slide 5).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-03",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Brasil: proporção de partos precoces",
+    "verso": "**Aproximadamente 12%** (slide 5).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-04",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "O que o slide 7 diz sobre a mortalidade pela prematuridade?",
+    "verso": "Consequências da prematuridade = **principal causa de mortalidade infantil em menores de 5 anos**; **mais de 1 em cada 3** mortes neonatais; em 2020, **quase 1 milhão** de recém-nascidos, **um a cada 40 segundos** (slide 7).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 7
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-05",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "A frase sobre sobreviver e crescer (slide 6)",
+    "verso": "“Sobreviver é o primeiro desafio. **Crescer e desenvolver-se com qualidade** é o compromisso seguinte.” A nutrição é intervenção central, mas **integrada a outros cuidados neonatais**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 6
+    },
+    "tags": [
+      "conceito"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-06",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Definição de prematuridade",
+    "verso": "**Nascimento antes de 37 semanas completas** (slide 9).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "tags": [
+      "definição"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-07",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As quatro faixas de idade gestacional (slide 9)",
+    "verso": "Menos de 28 semanas: **extrema**. 28 a 31+6: **muito prematuro**. 32 a 33+6: **moderado**. 34 a 36+6: **tardio**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "tags": [
+      "idade gestacional"
+    ],
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "F-P1-08",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "tipo": "cuidado",
+    "prioridade": "C",
+    "frente": "O que o rodapé do slide 9 diz de moderado e tardio?",
+    "verso": "A categorização é “**apresentada separadamente**”. O slide não explica o que isso significa: use os limites escritos na tabela.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "tags": [
+      "idade gestacional"
+    ],
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "F-P1-09",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Cortes de peso ao nascer (slide 10)",
+    "verso": "**Baixo peso** < 2.500 g; **muito baixo peso** < 1.500 g; **extremo baixo peso** < 1.000 g.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "tags": [
+      "peso ao nascer"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-10",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Idade gestacional × peso ao nascer",
+    "verso": "Descrevem **dimensões diferentes do risco** (slide 10): cada um tem a sua classificação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "tags": [
+      "peso ao nascer",
+      "idade gestacional"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P1-11",
+    "modulo": "P1",
+    "bloco": "P1-b4",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Por que o prematuro é vulnerável? (slide 11)",
+    "verso": "**Reservas** energéticas e minerais reduzidas; **imaturidade** gastrointestinal, renal e metabólica; **necessidades** elevadas em relação ao peso; **doenças** associadas e instabilidade que limitam a oferta; **separação** mãe–bebê e desafios para o leite humano.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 11
+    },
+    "tags": [
+      "vulnerabilidade"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-01",
+    "modulo": "P2",
+    "bloco": "P2-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "O ciclo do cuidado nutricional contínuo (slide 14)",
+    "verso": "**1 Avaliar** (crescimento, riscos, condições clínicas, ingestão) → **2 Planejar** (metas e vias individualizadas) → **3 Monitorar** (comparar prescrito e administrado; ajustar).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 14
+    },
+    "tags": [
+      "ciclo do cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-02",
+    "modulo": "P2",
+    "bloco": "P2-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "As três frases com “≠” do slide 14",
+    "verso": "**Prescrever ≠ administrar**; **iniciar ≠ progredir**; **crescer ≠ somente ganhar peso**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 14
+    },
+    "tags": [
+      "ciclo do cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-03",
+    "modulo": "P2",
+    "bloco": "P2-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "O que cada dia de oferta insuficiente exige? (slide 13)",
+    "verso": "**Reavaliação clínica.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 13
+    },
+    "tags": [
+      "ciclo do cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-04",
+    "modulo": "P2",
+    "bloco": "P2-b2",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os seis atores do trabalho multiprofissional (slide 15)",
+    "verso": "**Nutricionista**, **neonatologia**, **enfermagem**, **fonoaudiologia**, **equipe de lactação** e **família**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 15
+    },
+    "tags": [
+      "equipe"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-05",
+    "modulo": "P2",
+    "bloco": "P2-b2",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Nutricionista × neonatologia × enfermagem (slide 15)",
+    "verso": "**Nutricionista**: avaliação, prescrição dietética, metas e monitoramento. **Neonatologia**: condução clínica e planejamento conjunto da terapia nutricional. **Enfermagem**: administração, observação da tolerância e registros.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 15
+    },
+    "tags": [
+      "equipe"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-06",
+    "modulo": "P2",
+    "bloco": "P2-b2",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Fonoaudiologia × equipe de lactação × família (slide 15)",
+    "verso": "**Fono**: competências orais e transição para alimentação segura. **Lactação**: apoio à produção e à oferta de leite humano. **Família**: participação nas decisões e objetivos de alimentação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 15
+    },
+    "tags": [
+      "equipe"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-07",
+    "modulo": "P2",
+    "bloco": "P2-b3",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os cinco itens da tabela prescrito × administrado (slide 31)",
+    "verso": "**Energia prescrita**, **energia recebida**, **proteína recebida**, **interrupções de dieta**, **déficit cumulativo**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 31
+    },
+    "tags": [
+      "prescrito x administrado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P2-08",
+    "modulo": "P2",
+    "bloco": "P2-b3",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Qualidade, segundo o slide 31",
+    "verso": "**Transformar informação nutricional em decisão assistencial.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 31
+    },
+    "tags": [
+      "prescrito x administrado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-01",
+    "modulo": "P3",
+    "bloco": "P3-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As três etapas da transição das vias (slide 17)",
+    "verso": "**1 Parenteral** (suporte quando a enteral é insuficiente) → **2 parenteral + enteral** (somar os aportes) → **3 enteral/oral** (progredir até a oferta plena e o preparo para mamar).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 17
+    },
+    "tags": [
+      "vias"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-02",
+    "modulo": "P3",
+    "bloco": "P3-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Regra da transição de vias (slide 17)",
+    "verso": "**A redução de uma via exige atenção ao aporte fornecido pela outra.** O slide não dá critério numérico para reduzir a parenteral.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 17
+    },
+    "tags": [
+      "vias"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-03",
+    "modulo": "P3",
+    "bloco": "P3-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Quando a OMS recomenda começar a alimentar? (slide 18)",
+    "verso": "**Tão cedo quanto possível a partir do primeiro dia de vida.** Em bebês instáveis, o início depende de julgamento clínico individualizado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 18
+    },
+    "tags": [
+      "enteral precoce"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-04",
+    "modulo": "P3",
+    "bloco": "P3-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Iniciar precoce ≠ ?",
+    "verso": "**Progredir sem avaliar** (slide 18).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 18
+    },
+    "tags": [
+      "enteral precoce"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-05",
+    "modulo": "P3",
+    "bloco": "P3-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Ordem de escolha do leite (slide 19)",
+    "verso": "**1 Leite da própria mãe** → **2 leite de doadora pasteurizado** (LPM indisponível, insuficiente ou contraindicado) → **3 fórmula para prematuro** (leite humano não possível/disponível ou família recusa o de doadora).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 19
+    },
+    "tags": [
+      "leite"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-06",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Alimentação trófica (slide 20)",
+    "verso": "**Pequenos volumes enterais; não é o objetivo final** da terapia nutricional. Manter dieta mínima por muitos dias sem indicação pode perpetuar déficits.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "tags": [
+      "trófica"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-07",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Avanço habitual do volume enteral em bebês estáveis (ESPGHAN)",
+    "verso": "**18–30 mL/kg/dia** (slide 20).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "tags": [
+      "progressão"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-08",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Três faixas de mL/kg/dia que se confundem",
+    "verso": "**18–30**: avanço do volume (slide 20). **40–100**: considerar iniciar a fortificação (slide 38). **150–180**: volume de referência da meta (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        20,
+        28,
+        38
+      ]
+    },
+    "tags": [
+      "progressão",
+      "fortificação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-09",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Quantos mL/kg/dia definem a dieta trófica, e por quantos dias?",
+    "verso": "**O slide não diz.** Só que não é o objetivo final (slide 20).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "tags": [
+      "trófica"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-10",
+    "modulo": "P3",
+    "bloco": "P3-b5",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Via gástrica por sonda × via oral (slide 21)",
+    "verso": "**Sonda**: frequentemente usada antes da maturação para a via oral. **Via oral**: quando há prontidão clínica e habilidades alimentares.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 21
+    },
+    "tags": [
+      "vias"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-11",
+    "modulo": "P3",
+    "bloco": "P3-b5",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "A sonda e a amamentação (slide 21)",
+    "verso": "A sonda é uma estratégia de alimentação, **não uma barreira à futura amamentação**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 21
+    },
+    "tags": [
+      "vias"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P3-12",
+    "modulo": "P3",
+    "bloco": "P3-b5",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "O que registrar ao oferecer a dieta (slide 21)",
+    "verso": "**Volume prescrito**, **volume recebido** e **justificativas para interrupções**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 21
+    },
+    "tags": [
+      "monitoramento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-01",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Meta de energia da nutrição enteral em crescimento (ESPGHAN 2023)",
+    "verso": "**115–140 kcal/kg/dia** (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-02",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Meta de proteína da nutrição enteral em crescimento",
+    "verso": "**3,5–4,0 g/kg/dia** (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-03",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Volume de referência da nutrição enteral em crescimento",
+    "verso": "**150–180 mL/kg/dia**, referência geral, com individualização (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-04",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Aviso do slide 28 sobre as metas",
+    "verso": "São metas de **fase de crescimento**: **não extrapolar automaticamente à fase aguda/NP**. O slide não traz valores para essas fases.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-05",
+    "modulo": "P4",
+    "bloco": "P4-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Cinco fatores que mudam a meta (slide 29)",
+    "verso": "**Idade gestacional e peso atual**; **estabilidade clínica** e necessidades particulares; **crescimento** linear, ponderal e craniano; **doenças associadas** (ex.: displasia broncopulmonar); **oferta total efetiva**, enteral e parenteral.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 29
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-06",
+    "modulo": "P4",
+    "bloco": "P4-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Conclusão do slide 29",
+    "verso": "**Não existe uma única prescrição adequada a todos os prematuros.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 29
+    },
+    "tags": [
+      "metas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P4-07",
+    "modulo": "P4",
+    "bloco": "P4-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Caso: o que monitorar? (slide 30)",
+    "verso": "**Tolerância** e fatores de risco; **volume enteral administrado** nas últimas 24 h; **aporte combinado** da nutrição parenteral + enteral; **ajuste do plano**; **disponibilidade do LPM** e plano de fortificação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 30
+    },
+    "tags": [
+      "monitoramento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-01",
+    "modulo": "P5",
+    "bloco": "P5-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As três medidas essenciais da avaliação (slide 24)",
+    "verso": "**Peso**, **comprimento** e **perímetro cefálico**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 24
+    },
+    "tags": [
+      "medidas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-02",
+    "modulo": "P5",
+    "bloco": "P5-b1",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Como medir: peso, comprimento e perímetro cefálico (slide 24)",
+    "verso": "**Peso**: aferição padronizada; considerar balanço hídrico e perda fisiológica inicial. **Comprimento**: antropômetro e examinadores treinados. **Perímetro cefálico**: medida reprodutível para avaliação longitudinal.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 24
+    },
+    "tags": [
+      "medidas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-03",
+    "modulo": "P5",
+    "bloco": "P5-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que antecede a interpretação da curva? (slide 24)",
+    "verso": "**A confiabilidade do dado.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 24
+    },
+    "tags": [
+      "medidas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-04",
+    "modulo": "P5",
+    "bloco": "P5-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Fenton 2025: o que mudou (slide 25)",
+    "verso": "**3ª geração** (revisão sistemática de prematuros sem crescimento fetal anormal); **três medidas** com curvas por sexo (peso, comprimento, perímetro cefálico); **dinâmica**: velocidade de crescimento decrescente com a idade pós-menstrual.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 25
+    },
+    "tags": [
+      "Fenton"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-05",
+    "modulo": "P5",
+    "bloco": "P5-b2",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Gráfico de referência × meta clínica (slide 25)",
+    "verso": "**Não confundir** gráfico de referência com meta clínica individual de crescimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 25
+    },
+    "tags": [
+      "Fenton"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-06",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Classificação ao nascer (slide 26)",
+    "verso": "**PIG** < P10; **AIG** P10–P90; **GIG** > P90.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "tags": [
+      "curvas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-07",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Como interpretar a mudança de escore-Z? (slide 26)",
+    "verso": "**Junto das condições clínicas e do estado hídrico.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "tags": [
+      "curvas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-08",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Mudança de curva e percentis (slide 26)",
+    "verso": "Mudanças de curvas **podem modificar os percentis**: registrar a referência utilizada. A evolução longitudinal exige idade pós-menstrual/corrigida calculada corretamente.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "tags": [
+      "curvas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-09",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Fotografia × trajetória (slide 26)",
+    "verso": "Uma **fotografia antropométrica não substitui a trajetória** de crescimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "tags": [
+      "curvas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P5-10",
+    "modulo": "P5",
+    "bloco": "P5-b4",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "O que acompanhar em cada medida (slide 27)",
+    "verso": "**Peso**: velocidade e evolução do escore-Z. **Comprimento**: crescimento linear e proporcionalidade. **Perímetro cefálico**: crescimento craniano. Interpretar **em conjunto e ao longo do tempo**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 27
+    },
+    "tags": [
+      "curvas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-01",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As três faces da matriz do leite humano (slide 34)",
+    "verso": "**Nutrientes** (proteínas, lipídeos, carboidratos, vitaminas, minerais); **bioativos** (imunoglobulinas, lactoferrina, enzimas, mediadores); **dinamismo** (varia com a lactação, a prematuridade e o indivíduo).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 34
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-02",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Produtos formulados × matriz do leite humano",
+    "verso": "**Nenhum produto formulado reproduz integralmente** a matriz biológica do leite humano (slide 34).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 34
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-03",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que o LPM oferece? (slide 35)",
+    "verso": "Associação com **menor risco de enterocolite necrosante**; com menor risco de sepse tardia e outros desfechos **em estudos observacionais**; evidência de **dose–resposta**; neurodesenvolvimento exige leitura crítica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 35
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-04",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "O aviso do slide 35",
+    "verso": "**Não transformar associação observacional em causalidade comprovada.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 35
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-05",
+    "modulo": "P6",
+    "bloco": "P6-b2",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Processamento e bioatividade: LPM × doadora (slide 36)",
+    "verso": "**LPM**: pode ser usado cru conforme critérios locais; bioatividade maior no leite fresco. **Doadora**: triagem e pasteurização; alguns componentes reduzidos pelo processamento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 36
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-06",
+    "modulo": "P6",
+    "bloco": "P6-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "LPM × leite doado, em uma frase (slide 36)",
+    "verso": "**Recursos complementares, mas não biologicamente equivalentes.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 36
+    },
+    "tags": [
+      "leite humano"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-07",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Por que e para que fortificar? (slide 37)",
+    "verso": "**Razão**: em muito baixo peso, o leite humano não fortificado pode não suprir todos os nutrientes. **Finalidade**: elevar proteína, minerais e energia. **Monitorar**: crescimento, tolerância e oferta realmente administrada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 37
+    },
+    "tags": [
+      "fortificação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-08",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Quando considerar o início da fortificação? (ESPGHAN, slide 38)",
+    "verso": "Com volumes enterais de **aproximadamente 40 a 100 mL/kg/dia**, adaptando à condição clínica e ao protocolo institucional.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 38
+    },
+    "tags": [
+      "fortificação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-09",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "AAP 2026 e os fortificantes (slide 38)",
+    "verso": "**Não há evidência suficiente** para preferência universal de fortificante humano sobre bovino com proteína hidrolisada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 38
+    },
+    "tags": [
+      "fortificação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-10",
+    "modulo": "P6",
+    "bloco": "P6-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que é colostroterapia? (slide 39)",
+    "verso": "Aplicação de **pequenas quantidades de colostro na mucosa orofaríngea**, conforme protocolo.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 39
+    },
+    "tags": [
+      "colostroterapia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-11",
+    "modulo": "P6",
+    "bloco": "P6-b4",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Limite da colostroterapia (slide 39)",
+    "verso": "**Não substitui a alimentação enteral nem supre a necessidade de nutrientes.** Plausibilidade, associação e benefício comprovado são conceitos diferentes.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 39
+    },
+    "tags": [
+      "colostroterapia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P6-12",
+    "modulo": "P6",
+    "bloco": "P6-b5",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Como a evidência da colostroterapia evolui (slide 40)",
+    "verso": "**Cochrane 2018**: estudos pequenos, incerteza. **Revisões recentes**: metanálises maiores favoráveis, com heterogeneidade. **AAP 2026**: potencial benefício e necessidade de seguimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        39,
+        40
+      ]
+    },
+    "tags": [
+      "colostroterapia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-01",
+    "modulo": "P7",
+    "bloco": "P7-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "A “regra número 1” da lactação (slide 42)",
+    "verso": "**Não há amamentação, se não houver a pessoa que amamenta.** Para manejar, é preciso primeiro **proteger** (slide 43).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        42,
+        43
+      ]
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-02",
+    "modulo": "P7",
+    "bloco": "P7-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "O que ameaça a lactação? (slide 43)",
+    "verso": "**Separação mãe–bebê**; **não saber quanto tempo** o bebê vai demorar para ir ao seio; **fragilidade psíquica** que reflete na produção láctea.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 43
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-03",
+    "modulo": "P7",
+    "bloco": "P7-b4",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Aconselhamento em lactação (slide 44)",
+    "verso": "**Não é somente orientar a frequentar o BLH de 3/3 h**; não se reduz a orientações rasas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 44
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-04",
+    "modulo": "P7",
+    "bloco": "P7-b1",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Ordenha precoce e frequente (slide 46)",
+    "verso": "Apoio à expressão **nas primeiras 6–8 horas** após o parto; frequência **tipicamente a cada 3–4 horas**, com individualização.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 46
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-05",
+    "modulo": "P7",
+    "bloco": "P7-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Uma prescrição de ordenhas sem condições de realizá-las (slide 46)",
+    "verso": "**Não é assistência efetiva.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 46
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-06",
+    "modulo": "P7",
+    "bloco": "P7-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os três apoios à produção de leite (slide 47)",
+    "verso": "**Infraestrutura** (local, privacidade, insumos, bomba); **acessibilidade** (transporte, permanência junto ao bebê, outros filhos); **aconselhamento** (escuta, objetivos maternos, orientações consistentes, reavaliação).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 47
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-07",
+    "modulo": "P7",
+    "bloco": "P7-b2",
+    "tipo": "lista",
+    "prioridade": "C",
+    "frente": "Os cinco indicadores do suporte à lactação (slide 49)",
+    "verso": "**Tempo até a 1ª ordenha**; **frequência diária de ordenhas**; **volume produzido por dia**; **% de LPM na dieta** (D7/D14/D28); **situação alimentar na alta**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 49
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-08",
+    "modulo": "P7",
+    "bloco": "P7-b2",
+    "tipo": "cuidado",
+    "prioridade": "C",
+    "frente": "D7, D14 e D28 (slide 49)",
+    "verso": "**Marcos úteis de avaliação, não obrigação definida pela AAP.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 49
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-09",
+    "modulo": "P7",
+    "bloco": "P7-b3",
+    "tipo": "conceito",
+    "prioridade": "C",
+    "frente": "Idade gestacional × prontidão para o peito (slide 50)",
+    "verso": "A idade gestacional **informa a maturidade provável**; **a avaliação mostra a prontidão**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 50
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-10",
+    "modulo": "P7",
+    "bloco": "P7-b3",
+    "tipo": "lista",
+    "prioridade": "C",
+    "frente": "Prontidão para o peito (slide 50)",
+    "verso": "Estabilidade cardiorrespiratória; sinais de fome e alerta; **coordenação de sucção, deglutição e respiração**; pele a pele e amamentação; avaliação multidisciplinar e objetivos da família.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 50
+    },
+    "tags": [
+      "lactação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-11",
+    "modulo": "P7",
+    "bloco": "P7-b5",
+    "tipo": "cuidado",
+    "prioridade": "C",
+    "frente": "FICare: de onde vêm os “estudos mostram”? (slide 53)",
+    "verso": "O slide afirma melhora do ganho ponderal, menos estresse parental e mais aleitamento na alta, mas **não cita a fonte** desses estudos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 53
+    },
+    "tags": [
+      "FICare"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-P7-12",
+    "modulo": "P7",
+    "bloco": "P7-b5",
+    "tipo": "lista",
+    "prioridade": "C",
+    "frente": "O cuidado depois da alta (slide 55)",
+    "verso": "**Nutrição** (plano individualizado; fortificação e micronutrientes), **crescimento** (seguimento antropométrico; reavaliar metas), **lactação** (apoio; rede e atenção primária). A alta é transição, não término.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 55
+    },
+    "tags": [
+      "alta"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N1-01",
+    "modulo": "N1",
+    "bloco": "N1-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "A condição neurológica determina, sozinha, o estado nutricional? (Neuropediatria p. 4)",
+    "verso": "**Não.** Fenótipo, funcionalidade, evolução e tratamento importam.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 4
+    },
+    "tags": [
+      "espectro"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N1-02",
+    "modulo": "N1",
+    "bloco": "N1-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os três grupos de condições do slide do espectro (p. 4)",
+    "verso": "**Epilepsias** (farmacorresistente; Lennox–Gastaut), **doenças neuromusculares** (AME; Duchenne) e **doenças genéticas/neurodegenerativas** (Rett; mitocondriais; leucodistrofias). São exemplos selecionados, não uma lista completa.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 4
+    },
+    "tags": [
+      "espectro"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N1-03",
+    "modulo": "N1",
+    "bloco": "N1-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Os quatro eixos do risco nutricional (p. 5)",
+    "verso": "**Ingestão**, **necessidades**, **trato GI** e **composição corporal**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 5
+    },
+    "tags": [
+      "risco"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N1-04",
+    "modulo": "N1",
+    "bloco": "N1-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Composição corporal como eixo de risco: o que o slide alerta? (p. 5)",
+    "verso": "Baixa massa muscular, adiposidade elevada ou distribuição corporal atípica: **o peso isolado pode enganar**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 5
+    },
+    "tags": [
+      "risco",
+      "composição corporal"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N1-05",
+    "modulo": "N1",
+    "bloco": "N1-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As quatro tarefas do nutricionista (p. 5)",
+    "verso": "**Avaliar** crescimento e composição corporal; **investigar** ingestão, segurança da deglutição e sintomas GI; **definir** metas e via de terapia com a equipe; **monitorar** tolerância, adequação, funcionalidade e qualidade de vida.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 5
+    },
+    "tags": [
+      "nutricionista"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N1-06",
+    "modulo": "N1",
+    "bloco": "N1-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Mensagem-chave sobre o cuidado nutricional (p. 5)",
+    "verso": "**Longitudinal, individualizado e centrado na criança e na família.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 5
+    },
+    "tags": [
+      "nutricionista"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N1-07",
+    "modulo": "N1",
+    "bloco": "N1-b3",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Papel de cada profissional da equipe (p. 21)",
+    "verso": "**Nutricionista**: avaliação, plano alimentar e monitoramento. **Fonoaudiologia**: deglutição, consistências e segurança. **Medicina**: diagnóstico, tratamento e comorbidades. **Enfermagem**: administração da dieta e cuidados com acessos. **Terapia ocupacional**: postura, utensílios e funcionalidade.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 21
+    },
+    "tags": [
+      "equipe"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N1-08",
+    "modulo": "N1",
+    "bloco": "N1-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "As cinco mensagens-chave da aula (p. 21)",
+    "verso": "**01** avalie além do peso e do IMC; **02** identifique precocemente o risco nutricional; **03** priorize segurança e adequação da alimentação; **04** individualize a terapia e reavalie as metas; **05** integre equipe e família nas decisões de cuidado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 21
+    },
+    "tags": [
+      "mensagens-chave"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N2-01",
+    "modulo": "N2",
+    "bloco": "N2-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Definição de paralisia cerebral (aula de PC, p. 13)",
+    "verso": "Grupo **não progressivo, mas geralmente mutável**, de síndromes motoras, secundárias a lesão ou anormalidades do cérebro nos estágios precoces do desenvolvimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 13
+    },
+    "tags": [
+      "definição"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N2-02",
+    "modulo": "N2",
+    "bloco": "N2-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Incidência da PC na aula de PC (p. 14)",
+    "verso": "**2 para cada 1.000 nascidos vivos.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 14
+    },
+    "tags": [
+      "incidência"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N2-03",
+    "modulo": "N2",
+    "bloco": "N2-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Causas listadas no slide da incidência (p. 14)",
+    "verso": "Problemas gestacionais, asfixia neonatal, meningite bacteriana, malformações fetais, prematuridade, más condições de nutrição materna e infantil e atendimento médico/hospitalar inadequado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 14
+    },
+    "tags": [
+      "etiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N2-04",
+    "modulo": "N2",
+    "bloco": "N2-b2",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Frações da etiologia da PC por momento (p. 15)",
+    "verso": "**Pré-natal 40 a 45%**; **perinatal 45%**; **pós-natal 10 a 15%** (a menor).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 15
+    },
+    "tags": [
+      "etiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N2-05",
+    "modulo": "N2",
+    "bloco": "N2-b2",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Prematuridade, icterícia e asfixia: em que coluna do quadro por momento? (p. 15)",
+    "verso": "Prematuridade e icterícia: **perinatal**. Asfixia: **pós-natal** (a anoxia está no perinatal). Na lista da p. 14, “asfixia neonatal” e “prematuridade” aparecem sem separar por momento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 15
+    },
+    "tags": [
+      "etiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N2-06",
+    "modulo": "N2",
+    "bloco": "N2-b3",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Diagnóstico da PC (aula de PC, p. 16)",
+    "verso": "Atraso do desenvolvimento neuropsicomotor, com ou sem outros sinais e sintomas; reflexos indevidos para a idade; distúrbio funcional estruturado com o tempo; investigação criteriosa da história clínica e avaliação física/neurológica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 16
+    },
+    "tags": [
+      "diagnóstico"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N2-07",
+    "modulo": "N2",
+    "bloco": "N2-b3",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "As cinco caixas da classificação da PC (p. 17)",
+    "verso": "**Momento e local da lesão → etiologia → sintomas → disfunção topográfica → síndromes motoras ou função motora.** O slide só nomeia a disfunção topográfica, sem os tipos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 17
+    },
+    "tags": [
+      "classificação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N2-08",
+    "modulo": "N2",
+    "bloco": "N2-b4",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As quatro síndromes motoras da PC (p. 18)",
+    "verso": "**Espástica** (hipertonia elástica, hiper-reflexia e clonos); **coreoatetósica** (distonia, alteração de movimentação e/ou postura); **atáxica** (incoordenação, tremores, marcha irregular); **mista** (combinação entre as formas).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 18
+    },
+    "tags": [
+      "síndromes motoras"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N2-09",
+    "modulo": "N2",
+    "bloco": "N2-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Qual síndrome motora se associa a disfunção da fala e do controle oral? (p. 18)",
+    "verso": "A **coreoatetósica**: alterações do tônus (distonia) com alteração na movimentação e/ou postura.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 18
+    },
+    "tags": [
+      "síndromes motoras"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N2-10",
+    "modulo": "N2",
+    "bloco": "N2-b5",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Níveis do GMFCS (p. 20)",
+    "verso": "**I** e **II**: anda s/ limitações. **III**: anda com dispositivo auxiliar. **IV**: automobilidade com limitações (cadeira de rodas). **V**: transportado por cadeira de rodas, com alimentação por via oral **ou** com sonda ou gastrostomia.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 20
+    },
+    "tags": [
+      "GMFCS"
+    ],
+    "ambiguidade": "pc-gmfcs-niveis"
+  },
+  {
+    "id": "F-N2-11",
+    "modulo": "N2",
+    "bloco": "N2-b5",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "O que diferencia o GMFCS II do I? (p. 20)",
+    "verso": "**O material não diz.** O slide escreve a mesma frase nos dois níveis. Também não liga nenhum nível a uma repercussão nutricional, e o artigo não usa o GMFCS.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 20
+    },
+    "tags": [
+      "GMFCS"
+    ],
+    "ambiguidade": "pc-gmfcs-niveis"
+  },
+  {
+    "id": "F-N2-13",
+    "modulo": "N2",
+    "bloco": "N2-b6",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "2 por 1.000 (aula de PC) × 1,5 a 2,5 por 1.000 (artigo)",
+    "verso": "São recortes diferentes: a aula dá **2:1.000 nascidos vivos** (p. 14) e o artigo, **1,5 a 2,5 por 1.000** em países desenvolvidos (p. 2). Se a questão citar a fonte, siga-a.",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 2
+    },
+    "tags": [
+      "incidência",
+      "artigo"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-01",
+    "modulo": "N3",
+    "bloco": "N3-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Cadeia do controle neuromotor alterado até o risco nutricional (p. 6)",
+    "verso": "**Refeições prolongadas → maior esforço e fadiga → menor eficiência alimentar → risco nutricional.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 6
+    },
+    "tags": [
+      "deglutição"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-02",
+    "modulo": "N3",
+    "bloco": "N3-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Os quatro sintomas que comprometem a alimentação (p. 7)",
+    "verso": "**Disfagia**, **sialorreia**, **fadiga alimentar** e **refluxo gastroesofágico**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 7
+    },
+    "tags": [
+      "sintomas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-03",
+    "modulo": "N3",
+    "bloco": "N3-b2",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Sem tosse nem engasgos: dá para descartar aspiração? (p. 7)",
+    "verso": "**Não.** A ausência de tosse ou engasgos não exclui aspiração (inclusive silenciosa). A avaliação pode exigir videofluoroscopia ou avaliação endoscópica da deglutição (FEES).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 7
+    },
+    "tags": [
+      "deglutição",
+      "aspiração"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-04",
+    "modulo": "N3",
+    "bloco": "N3-b3",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Constipação × retardo do esvaziamento gástrico (p. 8)",
+    "verso": "**Constipação**: baixa mobilidade, pouca água, poucas fibras, alterações de motilidade e medicamentos. **Retardo do esvaziamento**: plenitude, saciedade precoce, náuseas, vômitos e intolerância a volumes maiores.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 8
+    },
+    "tags": [
+      "trato GI"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-05",
+    "modulo": "N3",
+    "bloco": "N3-b3",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Cadeia da disfunção gastrointestinal (p. 8)",
+    "verso": "**Menor tolerância alimentar → redução da ingestão → risco de desidratação → comprometimento do crescimento.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 8
+    },
+    "tags": [
+      "trato GI"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-06",
+    "modulo": "N3",
+    "bloco": "N3-b4",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Dificuldades para se alimentar na PC (aula de PC, p. 37)",
+    "verso": "**19% a 99%** das pessoas com PC, em diversos graus, intimamente ligados ao grau de comprometimento motor (Erasmus, 2012).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 37
+    },
+    "tags": [
+      "alimentação na PC"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-07",
+    "modulo": "N3",
+    "bloco": "N3-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Transtornos de deglutição na PC podem causar... (p. 38)",
+    "verso": "**Desnutrição, desidratação ou aspiração traqueal**; o slide os chama de disfagias orofaríngeas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 38
+    },
+    "tags": [
+      "disfagia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-08",
+    "modulo": "N3",
+    "bloco": "N3-b4",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Lesões corticais e subcorticais explicam as fases oral e faríngea? (p. 38)",
+    "verso": "O slide diz que **poderiam explicar**, respectivamente, os transtornos da fase oral e da faríngea: é hipótese, não afirmação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 38
+    },
+    "tags": [
+      "disfagia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-09",
+    "modulo": "N3",
+    "bloco": "N3-b5",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "O que observar na avaliação fonoaudiológica (p. 27)",
+    "verso": "Apreensão de bicos ou chupetas; perda involuntária da saliva; extrusão da língua; posicionamento da cabeça; escape do alimento; tempo e modo da oferta; consistência; utensílios; tempo gasto com a alimentação; sinais sugestivos de aspiração.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 27
+    },
+    "tags": [
+      "fono"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-10",
+    "modulo": "N3",
+    "bloco": "N3-b5",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "A avaliação clínica descarta disfagia ou aspiração? (p. 28)",
+    "verso": "**Não, por si só.** Complementa-se com exames subsidiários: **nasofibroscopia** e **videofluoroscopia**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 28
+    },
+    "tags": [
+      "disfagia",
+      "aspiração"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N3-11",
+    "modulo": "N3",
+    "bloco": "N3-b5",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Terapia nutricional, Figura I: os três grupos de recomendação para alimentar a criança com disfagia (p. 44)",
+    "verso": "**Postura** (não pegar pela nuca; pescoço e tronco alongados; pelve estável e simétrica; verificar suporte respiratório); **estimulação oral** (não nutritiva e nutritiva; desensibilização “de fora para dentro”; sucção não nutritiva em bebês); **alimentação** (tamanho e quantidade, ritmo, utensílios, textura e consistência).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 44,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "disfagia"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-N4-01",
+    "modulo": "N4",
+    "bloco": "N4-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Por que a antropometria pode subestimar o estado nutricional? (p. 9)",
+    "verso": "Pode esconder **desnutrição**, **excesso de adiposidade** e **deficiência de micronutrientes**. Limitações: dificuldade de aferir peso e estatura; escoliose, contraturas e deformidades; o **IMC não diferencia massa magra de gorda**; curvas com cautela.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 9
+    },
+    "tags": [
+      "antropometria"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N4-02",
+    "modulo": "N4",
+    "bloco": "N4-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Anamnese nutricional: os quatro eixos (p. 10)",
+    "verso": "**Histórico clínico**; **histórico alimentar**; **sintomas associados**; **histórico nutricional**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 10
+    },
+    "tags": [
+      "anamnese"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N4-03",
+    "modulo": "N4",
+    "bloco": "N4-b2",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Medidas principais × complementares (p. 11)",
+    "verso": "**Principais**: peso, comprimento/estatura, IMC para idade, perímetro cefálico (quando indicado). **Complementares**: circunferência braquial, circunferência da panturrilha, pregas cutâneas e medidas segmentares.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 11
+    },
+    "tags": [
+      "antropometria"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N4-04",
+    "modulo": "N4",
+    "bloco": "N4-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Como interpretar as medidas na criança neurológica? (p. 11 e 12)",
+    "verso": "**Não isoladamente**: priorizar a **evolução longitudinal** e o contexto clínico. Peso não é sinônimo de composição corporal; BIA e DEXA (quando disponível) são métodos complementares.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": [
+        11,
+        12
+      ]
+    },
+    "tags": [
+      "antropometria",
+      "composição corporal"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N4-05",
+    "modulo": "N4",
+    "bloco": "N4-b3",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "As quatro frentes da avaliação nutricional na PC (p. 29)",
+    "verso": "**Dietética** (inquéritos alimentares), **clínica** (exame físico, sinais e sintomas), **bioquímica** (conforme anamnese e doença de base), **antropométrica** (peso, estatura, composição corporal, curvas especiais).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 29
+    },
+    "tags": [
+      "avaliação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N4-06",
+    "modulo": "N4",
+    "bloco": "N4-b4",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "As três fórmulas de estimativa da altura na PC (p. 40)",
+    "verso": "**Altura do joelho**: 2,69 × AJ + 24,2 + 1,1. **Comprimento da tíbia**: 3,26 × CT + 30,8 + 1,4. **Comprimento do braço**: 4,35 × CB + 21,8 + 1,7.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 40
+    },
+    "tags": [
+      "estatura estimada"
+    ],
+    "ambiguidade": "pc-stevenson-termo-final"
+  },
+  {
+    "id": "F-N4-07",
+    "modulo": "N4",
+    "bloco": "N4-b4",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "O termo final das fórmulas (+ 1,1; + 1,4; + 1,7) entra na conta? (p. 40)",
+    "verso": "**O slide não explica** o que é o termo, nem se entra na conta, nem a unidade da medida. Se cair na prova, siga a fórmula que o enunciado trouxer.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 40
+    },
+    "tags": [
+      "estatura estimada"
+    ],
+    "ambiguidade": "pc-stevenson-termo-final"
+  },
+  {
+    "id": "F-N4-08",
+    "modulo": "N4",
+    "bloco": "N4-b5",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Os cinco grupos de Day (p. 34)",
+    "verso": "**1** anda bem sozinha (6 m) e se equilibra; **2** anda com apoio ou oscilando (3 m), sem equilíbrio sem apoio; **3** engatinha, mas não anda; **4** não anda nem engatinha, não se alimenta sozinha, sem gastrostomia; **5** igual ao 4, mas alimentada por gastrostomia.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 34
+    },
+    "tags": [
+      "curvas de Day"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N4-09",
+    "modulo": "N4",
+    "bloco": "N4-b5",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Cortes de classificação nas curvas de Day (p. 35)",
+    "verso": "**Peso/idade e IMC/idade**: < p10 magreza; p10 a p90 eutrofia; > p90 obesidade. **Estatura/idade**: < p10 baixa estatura; ≥ p10 estatura adequada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 35,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "curvas de Day"
+    ],
+    "ambiguidade": "pc-referencial-crescimento",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-N4-10",
+    "modulo": "N4",
+    "bloco": "N4-b5",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Curvas de crescimento para PC: o que Araújo e Silva concluíram sobre as referências habituais de pediatria? (p. 36)",
+    "verso": "Tendem a **superestimar a desnutrição**; a concordância com as referências específicas de PC é baixa.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 36,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "curvas de Day"
+    ],
+    "ambiguidade": "pc-referencial-crescimento",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-N4-11",
+    "modulo": "N4",
+    "bloco": "N4-b5",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Day × OMS: quais curvas o material usa? (p. 35 e 64)",
+    "verso": "Os slides de curvas e o artigo classificam por **Day** (< p10, p10 a p90, > p90); o caso clínico da aula diagnostica pela **OMS 2007**. O rótulo muda: slide diz magreza/eutrofia/obesidade; artigo, desnutrição/eutrófico/excesso de peso. Siga a curva que a questão citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 64
+    },
+    "tags": [
+      "curvas de Day"
+    ],
+    "ambiguidade": "pc-referencial-crescimento"
+  },
+  {
+    "id": "F-N4-12",
+    "modulo": "N4",
+    "bloco": "N4-b6",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Fórmula de Stevenson mais recomendada no artigo (p. 2)",
+    "verso": "A do **joelho ao calcanhar**, por ter dado o menor erro; vale para quem tem mais de 2 anos e não fica em pé. A **régua Luft** é outro método validado (deitar com pernas esticadas e pé a 90º).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 2
+    },
+    "tags": [
+      "estatura estimada",
+      "artigo"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N4-13",
+    "modulo": "N4",
+    "bloco": "N4-b7",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Classificação pelas curvas específicas de PC no artigo (p. 3)",
+    "verso": "Parâmetros: peso/idade, altura/idade e IMC. **< p10 desnutrição; p10 a p90 eutrófico; > p90 excesso de peso.**",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "tags": [
+      "curvas de Day",
+      "artigo"
+    ],
+    "ambiguidade": "pc-referencial-crescimento"
+  },
+  {
+    "id": "F-N4-15",
+    "modulo": "N4",
+    "bloco": "N4-b9",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Caso clínico da aula: quem é o paciente? (p. 12 e 22)",
+    "verso": "Masculino, 15 anos, 7 meses e 25 dias; **PC em nível V do GMFCS**; RDNPM; história familiar paterna de alterações neurológicas; **disfagia orofaríngea**. Internado por sonolência, com dieta por SNE.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": [
+        12,
+        22
+      ]
+    },
+    "tags": [
+      "caso clínico"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N4-16",
+    "modulo": "N4",
+    "bloco": "N4-b9",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Caso clínico: o %PP de 2,67% em 3 dias (p. 30)",
+    "verso": "O slide registra **2,67% em 3 dias, perda grave de peso (Blackburn)**, com pesos de 49,1 kg (13.05), 49,4 kg (08/05) e 50,45 kg (12/05). “Em 3 dias” não bate com nenhum par de datas do slide. Siga o número que o enunciado trouxer.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 30
+    },
+    "tags": [
+      "caso clínico"
+    ],
+    "ambiguidade": "pc-caso-clinico-conta"
+  },
+  {
+    "id": "F-N5-01",
+    "modulo": "N5",
+    "bloco": "N5-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Fatores que influenciam o gasto energético (p. 13)",
+    "verso": "**Mobilidade** (deambulador, cadeirante, restrito ao leito); **tônus muscular** (hipo, normo ou hipertonia); **composição corporal** (massa livre de gordura); **condição clínica** (crescimento, intercorrências, metabolismo).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 13
+    },
+    "tags": [
+      "energia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N5-02",
+    "modulo": "N5",
+    "bloco": "N5-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "DRIs de crianças típicas na neuro: ponto de partida e alerta (p. 13)",
+    "verso": "A ESPGHAN recomenda usá-las **como ponto de partida**, mas alerta que **podem superestimar** as necessidades, principalmente na baixa mobilidade e no crescimento comprometido. O slide também pede monitorar a evolução.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 13
+    },
+    "tags": [
+      "energia"
+    ],
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "F-N5-03",
+    "modulo": "N5",
+    "bloco": "N5-b2",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Equação de Schofield do slide (p. 14)",
+    "verso": "**Meninos 10–18 anos**: (0,074 × peso [kg] + 2,754) × 1.000. **Meninas 10–18 anos**: (0,056 × peso [kg] + 2,898) × 1.000. Estima o gasto energético basal a partir do peso.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 14
+    },
+    "tags": [
+      "energia",
+      "Schofield"
+    ],
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "F-N5-04",
+    "modulo": "N5",
+    "bloco": "N5-b2",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Limites da Schofield no slide (p. 14)",
+    "verso": "Só traz a faixa de **10 a 18 anos**; para menores manda usar as equações da idade, que **não estão no material**. Também **não informa a unidade** do resultado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 14
+    },
+    "tags": [
+      "energia",
+      "Schofield"
+    ],
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "F-N5-05",
+    "modulo": "N5",
+    "bloco": "N5-b2",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Equação de Romano et al. (2017) com a TMB (p. 15)",
+    "verso": "**Energia (kcal/dia) = TMB × 1,1.** TMB meninos: 66,5 + (13,75 × P) + (5,003 × A) − (6,775 × I). TMB meninas: 65,1 + (9,56 × P) + (1,850 × A) − (4,676 × I). P = peso (kg), A = altura (cm), I = idade (anos).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 15
+    },
+    "tags": [
+      "energia",
+      "TMB"
+    ],
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "F-N5-06",
+    "modulo": "N5",
+    "bloco": "N5-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Os três caminhos de energia na aula de PC (p. 39)",
+    "verso": "**DRIs para crianças saudáveis × 1,1 (FD)**; **calorimetria indireta**; **estimada pela altura**. O slide não diz qual prevalece.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 39
+    },
+    "tags": [
+      "energia"
+    ],
+    "ambiguidade": "pc-energia-metodos"
+  },
+  {
+    "id": "F-N5-07",
+    "modulo": "N5",
+    "bloco": "N5-b3",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Energia na PC grave com cadeira de rodas e/ou gastrostomia (p. 42)",
+    "verso": "**50 a 70% das NET** de crianças saudáveis da mesma idade (DRIs).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 42
+    },
+    "tags": [
+      "energia"
+    ],
+    "ambiguidade": "pc-energia-metodos"
+  },
+  {
+    "id": "F-N5-08",
+    "modulo": "N5",
+    "bloco": "N5-b4",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Energia pela altura na PC (p. 41)",
+    "verso": "**Deambula sem disfunção motora**: altura (cm) × 15 kcal. **Deambula com disfunção**: × 14 kcal. **Não deambula**: × 11 kcal.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 41
+    },
+    "tags": [
+      "energia",
+      "altura"
+    ],
+    "ambiguidade": "pc-autoria-15-14-11"
+  },
+  {
+    "id": "F-N5-09",
+    "modulo": "N5",
+    "bloco": "N5-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Dieta descrita no slide de energia pela altura (p. 41)",
+    "verso": "**Normocalórica, normoproteica e normolipídica**, **rica em fibras**, com os demais nutrientes conforme as DRIs.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 41
+    },
+    "tags": [
+      "energia",
+      "altura"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N5-10",
+    "modulo": "N5",
+    "bloco": "N5-b4",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Quem assina o 15/14/11 kcal por cm? (p. 41)",
+    "verso": "Os números são os mesmos nas duas fontes; o slide cita **Barbosa et al., 2013**, e o artigo atribui a linha da altura a **Culley e Middleton, 1969**, na coluna de referência da tabela II. Siga o material que a questão citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 41
+    },
+    "tags": [
+      "energia",
+      "altura"
+    ],
+    "ambiguidade": "pc-autoria-15-14-11"
+  },
+  {
+    "id": "F-N5-11",
+    "modulo": "N5",
+    "bloco": "N5-b5",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Equação com tônus e atividade na tabela II do artigo (p. 7)",
+    "verso": "**[BRM × tônus × fator atividade] + crescimento.** Tônus: 0,9 diminuído, 1,0 normal, 1,1 aumentado. Atividade: 1,1 acamado; 1,2 cadeira de rodas ou rasteja; 1,3 deambula. Crescimento: 5 kcal por g de ganho de peso desejado.",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 7
+    },
+    "tags": [
+      "energia",
+      "artigo"
+    ],
+    "ambiguidade": "pc-artigo-tabela2-rotulo"
+  },
+  {
+    "id": "F-N5-12",
+    "modulo": "N5",
+    "bloco": "N5-b5",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "O rótulo “calorimetria indireta” na tabela II do artigo (p. 7)",
+    "verso": "A linha com esse rótulo traz uma **equação preditiva**, não uma medida. A aula (p. 39) também lista a calorimetria indireta, sem fórmula. Se a questão citar o artigo, vale o que está na tabela.",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 7
+    },
+    "tags": [
+      "energia",
+      "artigo"
+    ],
+    "ambiguidade": "pc-artigo-tabela2-rotulo"
+  },
+  {
+    "id": "F-N5-13",
+    "modulo": "N5",
+    "bloco": "N5-b6",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Caso clínico: a NET e a dieta enteral atual (p. 64)",
+    "verso": "**NET 2.232 kcal/dia** (“RDA × PA”). Nutren Jr 26%, 300 mL, 6×/dia; VT 1.800 mL; **VCT 2.180 kcal/dia (97% da NET)**; proteína 65,52 g/dia (1,33 g/kg); densidade calórica 1,03 kcal/mL; mais 100 mL de água, 6×/dia.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 64
+    },
+    "tags": [
+      "caso clínico",
+      "energia"
+    ],
+    "ambiguidade": "pc-caso-vct-densidade"
+  },
+  {
+    "id": "F-N6-01",
+    "modulo": "N6",
+    "bloco": "N6-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Critérios para manter a via oral (p. 16)",
+    "verso": "Alimentação **segura** (sem risco inaceitável de aspiração), **nutricionalmente suficiente**, **eficiente** (sem tempo excessivo de refeição) e **confortável** (sem estresse significativo). Se não forem atingidos, considerar suporte enteral.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 16
+    },
+    "tags": [
+      "via oral"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N6-02",
+    "modulo": "N6",
+    "bloco": "N6-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Estratégias para adequar a via oral (p. 16)",
+    "verso": "Adequar consistência e viscosidade; ajustar postura, utensílios e ritmo; aumentar a densidade energética **sem elevar excessivamente o volume**; fracionar as refeições; monitorar ingestão hídrica, energética e proteica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 16
+    },
+    "tags": [
+      "via oral"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N6-03",
+    "modulo": "N6",
+    "bloco": "N6-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Principais indicações da terapia nutricional enteral (p. 17)",
+    "verso": "Alimentação oral insegura ou ineficiente; ingestão insuficiente apesar das intervenções; ganho ponderal inadequado ou crescimento comprometido; refeições excessivamente prolongadas ou estressantes; disfagia grave, aspiração recorrente ou complicações respiratórias.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 17
+    },
+    "tags": [
+      "via enteral"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N6-04",
+    "modulo": "N6",
+    "bloco": "N6-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Objetivo da terapia nutricional enteral e o que monitorar (p. 17)",
+    "verso": "Garantir aporte nutricional e hídrico adequado, **preferencialmente antes da instalação da desnutrição**. Monitorar aporte, tolerância GI, evolução ponderal, complicações da sonda ou estomia e possibilidade de retomada parcial da via oral.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 17
+    },
+    "tags": [
+      "via enteral"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N6-05",
+    "modulo": "N6",
+    "bloco": "N6-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "1ª e 2ª opção de via na aula de PC (p. 43 e 47)",
+    "verso": "**1ª opção, via oral** (fracionamento, modificação da consistência; aumento da densidade energética (?) e suplementação de micronutrientes (?), com os “(?)” do próprio slide). **2ª opção, via enteral.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": [
+        43,
+        47
+      ]
+    },
+    "tags": [
+      "via de acesso"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N6-06",
+    "modulo": "N6",
+    "bloco": "N6-b3",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Sondas × estomias na tabela “Posicionamento” (p. 47)",
+    "verso": "**Sondas**: oro/nasogástrica (pré-pilórica) e nasojejunal (pós-pilórica), tempo estimado ≤ 8 semanas. **Estomias**: gastrostomia (pré-pilórica) e jejunostomia (pós-pilórica), > 8 semanas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 47,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "via de acesso"
+    ],
+    "ambiguidade": "pc-via-limiar-semanas",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-N6-07",
+    "modulo": "N6",
+    "bloco": "N6-b3",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "≤ 8 semanas (tabela) × “NE > 6 semanas” (algoritmo)",
+    "verso": "A tabela da p. 47 usa **8 semanas** para separar sonda de estomia; o algoritmo da p. 48 pergunta **“NE > 6 semanas”**. Os slides não conciliam; siga o corte que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": [
+        47,
+        48
+      ],
+      "confirmado_em_imagem": [
+        47
+      ]
+    },
+    "tags": [
+      "via de acesso"
+    ],
+    "ambiguidade": "pc-via-limiar-semanas",
+    "confirmado_em_imagem": [
+      47
+    ]
+  },
+  {
+    "id": "F-N6-08",
+    "modulo": "N6",
+    "bloco": "N6-b3",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "O algoritmo “Seleção via acesso TNE” (p. 48)",
+    "verso": "Pergunta, em ordem: o TGI funciona? A nutrição enteral passa de 6 semanas? Há risco de aspiração? As respostas levam a NPT, SNG, sonda nasoduodenal ou nasojejunal, gastrostomia ou jejunostomia. As siglas não são desdobradas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 48
+    },
+    "tags": [
+      "via de acesso"
+    ],
+    "ambiguidade": "pc-via-limiar-semanas"
+  },
+  {
+    "id": "F-N6-09",
+    "modulo": "N6",
+    "bloco": "N6-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "As quatro vias de acesso do slide (p. 49)",
+    "verso": "**Nasogástrica** (pelo nariz, até o estômago); **nasoentérica** (pelo nariz, até o intestino delgado); **gastrostomia** (orifício direto no estômago); **jejunostomia** (orifício direto no jejuno).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 49,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "via de acesso"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-N6-10",
+    "modulo": "N6",
+    "bloco": "N6-b5",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Os três ramos da Figura 2 (fluxograma de planejamento) (p. 61)",
+    "verso": "**Doença neurológica**, **condição nutricional** e **deglutição**. Na eutrofia: 15, 14 ou 11 kcal/cm; na desnutrição: acréscimo de 20% às necessidades energéticas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 61,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "fluxograma"
+    ],
+    "ambiguidade": "pc-fluxograma-20pct",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-N6-11",
+    "modulo": "N6",
+    "bloco": "N6-b5",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "De onde vem o acréscimo de 20% na desnutrição? (p. 61)",
+    "verso": "**O material não diz.** O 20% aparece só no fluxograma (imagem); nenhum slide de texto o cita, e não há base de cálculo. Siga o que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 61,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "fluxograma"
+    ],
+    "ambiguidade": "pc-fluxograma-20pct",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-N6-12",
+    "modulo": "N6",
+    "bloco": "N6-b6",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Via oral no artigo: o que oferecer? (p. 4)",
+    "verso": "Ajustar consistência, textura e tipo de alimento; oferecer alimentos de **maior densidade calórica e proteica**, porque a ingestão é demorada e muitas vezes incompleta. **Nutrição enteral**: aspiração, dificuldade motora grave ou incapacidade de atingir as necessidades.",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "tags": [
+      "via oral",
+      "artigo"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N6-13",
+    "modulo": "N6",
+    "bloco": "N6-b7",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Posição ao alimentar, segundo o artigo (p. 4)",
+    "verso": "Apoiada em ângulo mínimo de **30º** e assim por **30 minutos** após a alimentação, para diminuir o risco de aspiração.",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "tags": [
+      "posição",
+      "artigo"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N6-14",
+    "modulo": "N6",
+    "bloco": "N6-b7",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Micronutrientes na PC, segundo o artigo (p. 4)",
+    "verso": "**15% a 50%** das crianças com PC têm deficiência de cálcio, ferro, selênio, zinco e vitaminas C, D e E, inclusive as alimentadas por sonda. Investigar periodicamente anemia, ferro e vitamina D.",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "tags": [
+      "micronutrientes",
+      "artigo"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N7-01",
+    "modulo": "N7",
+    "bloco": "N7-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Indicações da dieta cetogênica (p. 18)",
+    "verso": "**Farmacorresistente**: após falha de 2 esquemas adequados. **Primeira escolha**: GLUT1 e PDH. **Pode ser considerada precocemente**: Dravet, espasmos epilépticos, epilepsia mioclônico-atônica e esclerose tuberosa.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 18
+    },
+    "tags": [
+      "cetogênica"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N7-03",
+    "modulo": "N7",
+    "bloco": "N7-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Objetivos terapêuticos da dieta cetogênica (p. 18)",
+    "verso": "Reduzir a frequência e/ou a gravidade das crises; alcançar liberdade de crises em parte dos pacientes; melhorar qualidade de vida, participação e funcionalidade; possibilitar redução da carga medicamentosa em alguns casos, sempre sob decisão médica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 18
+    },
+    "tags": [
+      "cetogênica"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N7-04",
+    "modulo": "N7",
+    "bloco": "N7-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "A dieta cetogênica substitui os medicamentos? (p. 18)",
+    "verso": "**Não automaticamente**, e **não deve ser iniciada sem equipe especializada**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 18
+    },
+    "tags": [
+      "cetogênica"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N7-05",
+    "modulo": "N7",
+    "bloco": "N7-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que é a proporção 4:1? (p. 19)",
+    "verso": "**4 g de gordura para cada 1 g de proteína + carboidratos combinados.** É a proporção clássica; há esquemas menos restritivos. O slide a dá em gramas, não em percentual de energia.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 19
+    },
+    "tags": [
+      "cetogênica",
+      "proporção"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N7-06",
+    "modulo": "N7",
+    "bloco": "N7-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As quatro modalidades da terapia cetogênica (p. 19)",
+    "verso": "**Clássica**; **triglicerídeos de cadeia média (TCM)**; **Atkins modificada**; **baixo índice glicêmico**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 19
+    },
+    "tags": [
+      "cetogênica"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N7-08",
+    "modulo": "N7",
+    "bloco": "N7-b3",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Acompanhamento da dieta cetogênica (p. 19)",
+    "verso": "**Crescimento, ingestão, tolerância gastrointestinal, perfil lipídico e saúde óssea/renal.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 19
+    },
+    "tags": [
+      "cetogênica",
+      "monitoramento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N7-10",
+    "modulo": "N7",
+    "bloco": "N7-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Anticonvulsivantes e dieta: o que a tabela III do artigo diz (p. 8)",
+    "verso": "**Carbamazepina**: com dieta enteral a absorção diminui; dar separado da dieta. **Ácido valproico**: preferencialmente em jejum; sem leite nem gaseificadas. **Fenobarbital** e **fenitoína**: não dar junto com a dieta por sonda; podem exigir vitamina D. **Primidona**: junto com alimentos.",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 8
+    },
+    "tags": [
+      "anticonvulsivantes",
+      "artigo"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N7-11",
+    "modulo": "N7",
+    "bloco": "N7-b5",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Os três casos do exercício de cetogênica (p. 1)",
+    "verso": "**1** GLUT1, menino de 2 anos e 6 meses, 12,0 kg, 88,0 cm, 4:1. **2** crises tônicas apesar de três fármacos, menino de 7 anos, 22,0 kg, 120,0 cm, 3:1. **3** epilepsia focal estrutural refratária, menina de 14 anos, 45,0 kg, 158,0 cm, cetogênica modificada, 2:1.",
+    "fonte": {
+      "tipo": "exercicio",
+      "arquivo": "TNP_Exercicio_Cetogenica",
+      "pagina": 1
+    },
+    "tags": [
+      "exercício",
+      "cetogênica"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-N7-12",
+    "modulo": "N7",
+    "bloco": "N7-b6",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "O que o exercício pede e o material não traz?",
+    "verso": "**Lacuna do material.** A equação das DRIs para o VET, a **equação de Freeman (1994)**, o **método das unidades calóricas** e a **meta proteica por faixa etária** não estão em nenhum arquivo. O material dá só a definição da proporção (p. 19).",
+    "fonte": {
+      "tipo": "exercicio",
+      "arquivo": "TNP_Exercicio_Cetogenica",
+      "pagina": 1
+    },
+    "tags": [
+      "exercício",
+      "cetogênica"
+    ],
+    "ambiguidade": "cetogenica-lacuna-freeman"
+  },
+  {
+    "id": "F-F1-01",
+    "modulo": "F1",
+    "bloco": "F1-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que é a fibrose cística, segundo a definição do slide? (p. 4)",
+    "verso": "Doença genética **autossômica recessiva** (**cromossomo 7**). Mutações no gene que codifica a proteína **CFTR** (*cystic fibrosis transmembrane regulator*) modificam a síntese, o processamento e a função da proteína. **Mais de 2.000 variantes** descritas. Consequência: **secreções espessas e viscosas**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 4
+    },
+    "tags": [
+      "definição",
+      "genética"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F1-02",
+    "modulo": "F1",
+    "bloco": "F1-b1",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Mucoviscinose × fibrose cística: quem, quando e o achado (p. 3)",
+    "verso": "**1943, mucoviscinose**: pediatra **Sidney Farber**, que concluiu que o dano ao tecido pulmonar dependia da obstrução por muco viscoso/pegajoso. **1938, fibrose cística**: patologista **Dorothy Hansine Andersen**, pelos cistos no pâncreas por bloqueio dos ductos com secreções espessas e tecido fibroso. O slide registra ainda “doença do beijo ou do suor salgado”.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 3
+    },
+    "tags": [
+      "nomenclatura"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F1-03",
+    "modulo": "F1",
+    "bloco": "F1-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Herança autossômica recessiva na FC: o que os slides dizem? (p. 5)",
+    "verso": "Os **pais são carreadores** do gene alterado e **não têm sintomas**. Desenho do slide: **25%** criança não afetada, **50%** criança portadora do gene, **25%** criança com fibrose cística. Fatores de risco: **casamento consanguíneo** e **etnia europeia**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 5,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "herança",
+      "genética"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F1-04",
+    "modulo": "F1",
+    "bloco": "F1-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "O que a CFTR faz? (p. 6)",
+    "verso": "Funciona como canal (“porteiro”) na **membrana apical das células epiteliais** e controla a entrada e a saída de íons **cloreto e bicarbonato**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 6
+    },
+    "tags": [
+      "CFTR"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F1-05",
+    "modulo": "F1",
+    "bloco": "F1-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As seis classes de mutação do gene CFTR (p. 6)",
+    "verso": "**I**: influenciam a produção de proteínas. **II**: relacionadas ao processamento das proteínas (**mais comum**). **III**: afetam a regulação (“abertura”) do canal. **IV**: redução do transporte de íons (condutância). **V**: prejudicam a atividade celular da CFTR, há função residual. **VI**: influencia a estabilidade da CFTR na membrana plasmática.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 6
+    },
+    "tags": [
+      "CFTR",
+      "classes de mutação"
+    ],
+    "ambiguidade": "fc-classe-v"
+  },
+  {
+    "id": "F-F1-06",
+    "modulo": "F1",
+    "bloco": "F1-b3",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Classe V: o texto da p. 6 e a figura da p. 7 dizem a mesma coisa?",
+    "verso": "O texto da p. 6 diz que a classe V prejudica a atividade celular da CFTR, com função residual; a figura da p. 7 rotula o defeito como **síntese reduzida da CFTR**. O slide não diz se são o mesmo mecanismo: guarde as duas leituras. Na classe II, o exemplo da figura é a Phe508del.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        6,
+        7
+      ],
+      "confirmado_em_imagem": [
+        7
+      ]
+    },
+    "tags": [
+      "classes de mutação",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-classe-v",
+    "confirmado_em_imagem": [
+      7
+    ]
+  },
+  {
+    "id": "F-F1-07",
+    "modulo": "F1",
+    "bloco": "F1-b4",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Incidência da FC no Brasil e na região Sul (p. 8)",
+    "verso": "Brasil: **1 caso para 7.500 a 10.000**. Estados da **região Sul**: **1:1.000**. A incidência varia conforme a região e a miscigenação da população.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 8
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F1-08",
+    "modulo": "F1",
+    "bloco": "F1-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Como mudou a doença: de que se morria antes e o que se vê hoje? (p. 9)",
+    "verso": "Antes, a doença causava a morte **nos primeiros meses de vida**, por desnutrição, insuficiência pancreática e respiratória. Ao longo dos anos há **aumento significativo no número de adultos**. No gráfico francês, as crianças passam de 82,2% (1992) para 41,4% (2019) e os adultos de 17,8% para 58,6%.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 9
+    },
+    "tags": [
+      "epidemiologia"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      9
+    ]
+  },
+  {
+    "id": "F-F1-09",
+    "modulo": "F1",
+    "bloco": "F1-b5",
+    "tipo": "conceito",
+    "prioridade": "C",
+    "frente": "Diagnóstico precoce e sobrevida no Registro Brasileiro (pp. 10 e 11)",
+    "verso": "No gráfico da idade no diagnóstico, a barra mais longa é a de **menos de 1 ano** (“Diagnóstico precoce!”). Sobre a sobrevida, o slide anota “sobrevida de **> 60 anos**, varia conforme região”.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        10,
+        11
+      ],
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "epidemiologia",
+      "registro"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "F-F2-01",
+    "modulo": "F2",
+    "bloco": "F2-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os seis sistemas acometidos pela FC e a manifestação de cada um (p. 12)",
+    "verso": "**Respiratório**: manifestações nasossinusais e pulmonares. **Gastrointestinal**: íleo meconial, constipação, DRGE, obstrução distal. **Pâncreas**: insuficiência endócrina e exócrina. **Fígado**: cirrose biliar. **Reprodutivo**: infertilidade. **Ósseo**: osteopenia e osteoporose.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 12
+    },
+    "tags": [
+      "manifestações"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F2-02",
+    "modulo": "F2",
+    "bloco": "F2-b1",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Três números da tabela de manifestações do Ministério da Saúde (p. 13)",
+    "verso": "**Íleo meconial**: 1ª manifestação em 15% a 20% dos casos. **Insuficiência pancreática**: 85% dos pacientes. **Diabetes mellitus**: 40% dos adultos. O grupo **pulmonares** é rotulado como a principal causa de morbidade e mortalidade.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 13,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "manifestações",
+      "epidemiologia"
+    ],
+    "ambiguidade": "fc-diabetes-prevalencia",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F2-03",
+    "modulo": "F2",
+    "bloco": "F2-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Por que a FC é uma “pneumopatia”? (p. 14)",
+    "verso": "É multissistêmica, mas as manifestações respiratórias **crônicas e recorrentes** são a **principal causa de morbimortalidade** (bronquiolites e pneumonias de repetição, insuficiência respiratória com uso de O₂, múltiplas internações). A taxa de declínio da função pulmonar é **inversamente proporcional à sobrevida**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 14
+    },
+    "tags": [
+      "pulmão"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F2-04",
+    "modulo": "F2",
+    "bloco": "F2-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "A cadeia do pulmão: do muco à lesão pulmonar (pp. 15 e 16)",
+    "verso": "CFTR com falha, hiperabsorção de Na e H₂O → muco espesso → acúmulo de microrganismos → infecção broncopulmonar crônica e obstrução das vias aéreas → *S. aureus*, *P. aeruginosa*, *B. cepacia* e *S. maltophilia* → bronquiectasias (dilatação e destruição dos brônquios) → lesão pulmonar crônica e **irreversível**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        15,
+        16
+      ]
+    },
+    "tags": [
+      "pulmão",
+      "fisiopatologia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F2-05",
+    "modulo": "F2",
+    "bloco": "F2-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Íleo meconial: o que é, frequência e quadro (p. 19)",
+    "verso": "Obstrução intestinal no recém-nascido por **mecônio excessivamente espesso e viscoso no íleo terminal**. Em **15% a 20%** dos casos é a primeira manifestação da doença. Quadro: distensão abdominal, vômitos, dificuldade para eliminar o mecônio, sinais de peritonite e choque.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 19
+    },
+    "tags": [
+      "íleo meconial"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F2-06",
+    "modulo": "F2",
+    "bloco": "F2-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Pâncreas exócrino na FC: qual é a cadeia? (p. 20)",
+    "verso": "Mesmo processo do trato respiratório: a secreção pancreática espessa **obstrui os ductos pancreáticos** e causa **insuficiência pancreática**, com pancreatites recorrentes, **necessidade de reposição enzimática** e alteração da absorção de nutrientes e do desenvolvimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 20
+    },
+    "tags": [
+      "pâncreas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F2-07",
+    "modulo": "F2",
+    "bloco": "F2-b5",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Diabetes relacionado à FC: mecanismo, frequência e rastreio (p. 21)",
+    "verso": "Disfunção das **células beta** pancreáticas. **20% dos adolescentes e 40-50% dos adultos**; **mais de 75% dos adultos** têm algum grau de intolerância à glicose. Rastreio: teste de tolerância oral à glicose (ADA) **anualmente a partir dos 10 anos**, em **TODOS** os pacientes, ou antes a critério médico. Importante em gestantes com FC.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 21
+    },
+    "tags": [
+      "diabetes"
+    ],
+    "ambiguidade": "fc-diabetes-prevalencia"
+  },
+  {
+    "id": "F-F2-08",
+    "modulo": "F2",
+    "bloco": "F2-b5",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Diabetes nos adultos com FC: 40% ou 40-50%?",
+    "verso": "A tabela de manifestações (p. 13) diz **40% dos adultos**; o slide do diabetes relacionado à FC (p. 21) diz **40-50% dos adultos**. Os slides não explicam a diferença. Guarde cada número com a sua página e, na prova, siga o número da página ou o que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        13,
+        21
+      ],
+      "confirmado_em_imagem": [
+        13
+      ]
+    },
+    "tags": [
+      "diabetes",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-diabetes-prevalencia",
+    "confirmado_em_imagem": [
+      13
+    ]
+  },
+  {
+    "id": "F-F2-09",
+    "modulo": "F2",
+    "bloco": "F2-b6",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "O CFTR nas vias respiratórias e no pâncreas × na glândula sudorípara (pp. 15, 20 e 22)",
+    "verso": "**Vias respiratórias**: permite a saída de íons cloro para a luz do bronquíolo; na falha, muco espesso. **Pâncreas**: mesmo processo; a secreção espessa obstrui os ductos. **Glândula sudorípara**: papel **inverso**, **reabsorve** cloro do suor para dentro das células; na falha, suor salgado (hiperosmolar).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        15,
+        20,
+        22
+      ]
+    },
+    "tags": [
+      "CFTR",
+      "suor"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-01",
+    "modulo": "F3",
+    "bloco": "F3-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Triagem neonatal na FC: o TIR (p. 23)",
+    "verso": "Dosagem de **tripsinogênio imunorreativo (TIR)**, em **duas dosagens, obrigatoriamente, até os 30 dias de vida**. Proteína precursora de enzimas digestivas (pâncreas), **indicador indireto**; **88%** assintomáticos na triagem. **Positivo se > 70 ng/mL**; segundo teste positivo leva à confirmação diagnóstica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 23
+    },
+    "tags": [
+      "triagem",
+      "TIR"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-02",
+    "modulo": "F3",
+    "bloco": "F3-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Teste do suor: condições e faixas de resultado (p. 24)",
+    "verso": "Mede o cloreto no suor após estímulo elétrico ou térmico. Indivíduo com **mais de duas semanas de vida e peso superior a 3 kg**; falso-positivos são incomuns. **Normal ≤ 39**; **intermediário ou suspeito 40 a 59**; **anormal ≥ 60** mmol/L.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 24
+    },
+    "tags": [
+      "teste do suor",
+      "diagnóstico"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-03",
+    "modulo": "F3",
+    "bloco": "F3-b2",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Quando está indicado o teste genético? (p. 25)",
+    "verso": "(1) Teste do suor **inconclusivo (intermediário)**: confirmação. (2) Teste do suor **positivo**: identificar a mutação e tratar. (3) Teste do suor **negativo** na presença de **múltiplas manifestações clínicas**. Método recomendado: análise molecular completa do gene CFTR.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 25
+    },
+    "tags": [
+      "teste genético",
+      "diagnóstico"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-04",
+    "modulo": "F3",
+    "bloco": "F3-b3",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Função pulmonar: espirometria e radiografia (p. 26)",
+    "verso": "**Espirometria** a partir dos **5 anos**, **pelo menos 2x/ano**, com e sem broncodilatadores; mede CVF, VEF1 e razão VEF1/CVF. **Radiografia de tórax anualmente**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 26
+    },
+    "tags": [
+      "função pulmonar"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-05",
+    "modulo": "F3",
+    "bloco": "F3-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "As cinco frentes da equipe multidisciplinar e os objetivos do tratamento (pp. 28 e 29)",
+    "verso": "**Frentes**: fisioterapia respiratória, reposição enzimática, suporte nutricional, moduladores da CFTR, higiene e controle de infecção. **Objetivos**: prevenir infecções respiratórias e exacerbações; retardar ou minimizar as complicações sistêmicas; melhorar a qualidade de vida; aumentar a expectativa de vida.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        28,
+        29
+      ]
+    },
+    "tags": [
+      "equipe",
+      "tratamento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-06",
+    "modulo": "F3",
+    "bloco": "F3-b5",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Potencializador × corretor (p. 31)",
+    "verso": "**Potencializadores**: aumentam a abertura do canal na membrana celular (ex. da figura: ivacaftor). **Corretores**: melhoram o processamento e o tráfego da proteína CFTR até a superfície celular (ex. da figura: elexacaftor e tezacaftor, junto com o potencializador).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 31
+    },
+    "tags": [
+      "moduladores"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-07",
+    "modulo": "F3",
+    "bloco": "F3-b5",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Moduladores da CFTR: números do slide (p. 32)",
+    "verso": "**4** medicações aprovadas pela ANVISA; **2** incorporadas e disponibilizadas pelo SUS; uso restrito **a partir de 6 anos**; **menos de 50%** dos pacientes do registro brasileiro em uso em 2024. Efeitos: melhoram a função pulmonar, reduzem exacerbações, aumentam o IMC e diminuem o cloreto no suor.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 32
+    },
+    "tags": [
+      "moduladores"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-08",
+    "modulo": "F3",
+    "bloco": "F3-b5",
+    "tipo": "cuidado",
+    "prioridade": "C",
+    "frente": "Moduladores: menores de 2 anos e restrição a partir de 6 anos (p. 32)",
+    "verso": "No mesmo slide, os dados em menores de 2 anos são limitados mas sugerem que o início precoce pode modificar o curso da doença e preservar a função pulmonar; e o uso é restrito a partir de 6 anos. O slide não concilia as duas frases: guarde as duas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 32
+    },
+    "tags": [
+      "moduladores",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-09",
+    "modulo": "F3",
+    "bloco": "F3-b6",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Como se identifica uma exacerbação? (p. 33)",
+    "verso": "Aumento da tosse; alteração no aspecto das secreções; febre; alterações na ausculta pulmonar; **queda do VEF1 e da saturação**; alterações radiológicas; **perda ponderal**; hipoxemia e esforço ventilatório.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 33
+    },
+    "tags": [
+      "exacerbação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F3-10",
+    "modulo": "F3",
+    "bloco": "F3-b6",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Manejo da exacerbação leve × grave (p. 33)",
+    "verso": "**Leve**: antimicrobianos por via oral, de acordo com a cultura de secreção respiratória. **Grave ou intolerância a medicamentos por via oral**: tratamento intravenoso e necessidade de hospitalização.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 33
+    },
+    "tags": [
+      "exacerbação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F4-01",
+    "modulo": "F4",
+    "bloco": "F4-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As três causas do desequilíbrio nutricional na FC (p. 35)",
+    "verso": "**Maior necessidade energética**: esforço ventilatório, exacerbações, inflamação. **Maiores perdas nutricionais (menor absorção)**: insuficiência pancreática, alterações do TGI. **Menor ingestão alimentar**: sintomas GI, fatores psicológicos, dispneia. Convergem para deficiências de micronutrientes, perda de peso e crescimento inadequado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 35
+    },
+    "tags": [
+      "estado nutricional"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F4-02",
+    "modulo": "F4",
+    "bloco": "F4-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Quando realizar triagem e avaliação nutricional? (p. 37)",
+    "verso": "No **momento do diagnóstico**; **mensalmente** (6 meses); **a cada 2 meses** (6-12 meses); **trimestral** (12-24 meses); **anualmente** (> 2 anos); e diante de modificações do tratamento ou do quadro. A avaliação deve ser **imediata** se houver risco nutricional.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 37,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "triagem nutricional"
+    ],
+    "ambiguidade": "fc-triagem-limites",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F4-03",
+    "modulo": "F4",
+    "bloco": "F4-b2",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Frequência da triagem: de que lado cai o mês 6 e o mês 12? (p. 37)",
+    "verso": "O slide escreve só “(6 meses)” ao lado de mensalmente e usa 6 e 12 meses em duas faixas vizinhas, sem “até”. Ele não diz de que lado cai o mês exato do limite. Se cair na prova, siga o que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 37,
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "triagem nutricional",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-triagem-limites",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-F4-04",
+    "modulo": "F4",
+    "bloco": "F4-b3",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Risco nutricional: os dois pontos de corte da diretriz brasileira (p. 38)",
+    "verso": "A diretriz brasileira adota as curvas da **OMS (0 a 19 anos)**. **Exacerbação, insuficiência pancreática, pré-transplante, sem moduladores**: risco em **percentil 10 a 25** para P/E ou IMC e P/I. **Estável, suficiência pancreática, uso de moduladores, pós-transplante**: risco em **percentil 3 a 15**. O slide avisa que há divergências entre as diretrizes.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 38
+    },
+    "tags": [
+      "triagem nutricional",
+      "pontos de corte"
+    ],
+    "ambiguidade": "fc-pontos-de-corte"
+  },
+  {
+    "id": "F-F4-05",
+    "modulo": "F4",
+    "bloco": "F4-b4",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Desnutrição: os dois perfis da diretriz brasileira e o critério da ESPEN/ESPGHAN (p. 40)",
+    "verso": "**Perfil em exacerbação, insuficiência pancreática, pré-transplante, sem moduladores**: percentil < 10 para P/E ou IMC e P/I. **Perfil estável, suficiência pancreática, moduladores, pós-transplante**: percentil < 3. **ESPEN/ESPGHAN**: P/E (< 2 anos) ou IMC/I (> 2 anos) abaixo do **percentil 5 ou do escore Z -2**. O slide não elege um critério.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 40
+    },
+    "tags": [
+      "desnutrição",
+      "pontos de corte"
+    ],
+    "ambiguidade": "fc-pontos-de-corte"
+  },
+  {
+    "id": "F-F4-06",
+    "modulo": "F4",
+    "bloco": "F4-b5",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Curvas da OMS por faixa etária e medidas complementares (p. 39)",
+    "verso": "Curvas da OMS em **todas as consultas**. **< 2 anos**: P/I, E/I, P/C, perímetro cefálico/I. **> 2 anos**: P/I, E/I, IMC/I. Lactentes: ganho de peso (g/dia) e estatura. Medidas complementares: CB, AMB, PCT.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 39
+    },
+    "tags": [
+      "antropometria"
+    ],
+    "ambiguidade": "fc-pe-pc"
+  },
+  {
+    "id": "F-F4-07",
+    "modulo": "F4",
+    "bloco": "F4-b5",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "P/E ou P/C para menores de 2 anos? (pp. 38, 39 e 45)",
+    "verso": "Os slides de risco e de desnutrição escrevem **P/E** (p. 38); os de curvas e de objetivos, para menores de 2 anos, escrevem **P/C** (p. 39 e p. 45). O slide não diz se é o mesmo índice nem define a sigla P/E. Se cair na prova, siga a sigla que o enunciado usar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        38,
+        39,
+        45
+      ]
+    },
+    "tags": [
+      "antropometria",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-pe-pc"
+  },
+  {
+    "id": "F-F4-08",
+    "modulo": "F4",
+    "bloco": "F4-b5",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Composição corporal e o limite do IMC (p. 41)",
+    "verso": "Massa gorda e massa livre de gordura; a **MLG está correlacionada com a função pulmonar**. **DEXA (mais recomendado)** ou bioimpedância (medidas brutas de resistência e reactância). CB e PCT servem em medidas seriadas; densidade mineral óssea em maiores de 10 anos. **O IMC não é suficiente e pode não detectar crianças com perda de massa muscular.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 41
+    },
+    "tags": [
+      "composição corporal"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F4-09",
+    "modulo": "F4",
+    "bloco": "F4-b6",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "O que entra na anamnese nutricional? (p. 42)",
+    "verso": "Medicamentos em uso (moduladores e corticoides); uso de enzimas pancreáticas; adesão à SNO e vias alternativas de alimentação; suplementação multivitamínica; dificuldades com a alimentação; recorrência de exacerbações, infecções, sintomas GI; fatores psicossociais.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 42
+    },
+    "tags": [
+      "anamnese"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F4-10",
+    "modulo": "F4",
+    "bloco": "F4-b6",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Exames bioquímicos do monitoramento (p. 43)",
+    "verso": "Hemograma completo; parâmetros glicêmicos; albumina, pré-albumina e transferrina; marcadores de status de ferro; perfil lipídico; eletrólitos e função renal; função e lesão hepática; **vitaminas A, D, E e K (1x/ano)**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 43
+    },
+    "tags": [
+      "exames"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F4-11",
+    "modulo": "F4",
+    "bloco": "F4-b7",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Objetivos da terapia nutricional (p. 45)",
+    "verso": "Consenso entre as diretrizes: manter o estado nutricional adequado; **até 2 anos: P/C > percentil 50**; **> 2 anos: IMC/I > percentil 50**. Também: padrão alimentar saudável e adequado às necessidades; manejo de sintomas gastrointestinais; prevenção e correção de deficiências de micronutrientes.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 45
+    },
+    "tags": [
+      "objetivos"
+    ],
+    "ambiguidade": "fc-pe-pc"
+  },
+  {
+    "id": "F-F4-12",
+    "modulo": "F4",
+    "bloco": "F4-b7",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "IMC > p50 e a legenda “WFL” do gráfico (pp. 46 e 47)",
+    "verso": "O slide 47 diz: “IMC > p50 **não evita, mas minimiza** queda na função pulmonar e aumenta a sobrevida” (5.333 pacientes, nascidos entre 1990 e 1994). A legenda do gráfico de sobrevida livre de transplante diz “Stratified by WFL Category”, sigla que o slide não define. Use a frase do slide e não vá além dela.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        46,
+        47
+      ],
+      "confirmado_em_imagem": true
+    },
+    "tags": [
+      "objetivos",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-imc-wfl",
+    "confirmado_em_imagem": [
+      46,
+      47
+    ]
+  },
+  {
+    "id": "F-F5-01",
+    "modulo": "F5",
+    "bloco": "F5-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Necessidade calórica na FC em % do VET (p. 48)",
+    "verso": "**110 a 150% do VET**, podendo chegar a **200%** em exacerbações graves. Varia com o grau de má absorção, a função pulmonar, a inflamação crônica e as exacerbações pulmonares agudas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 48
+    },
+    "tags": [
+      "energia"
+    ],
+    "ambiguidade": "fc-energia-unidades"
+  },
+  {
+    "id": "F-F5-02",
+    "modulo": "F5",
+    "bloco": "F5-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Energia: % do VET ou kcal/kg/dia? (p. 48)",
+    "verso": "O mesmo slide traz **necessidade calórica 110 a 150% do VET** e **repleção nutricional 120 a 150 kcal/kg/dia**. O slide não diz como escolher entre as duas unidades: siga o que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 48
+    },
+    "tags": [
+      "energia",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-energia-unidades"
+  },
+  {
+    "id": "F-F5-03",
+    "modulo": "F5",
+    "bloco": "F5-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Macronutrientes na FC (p. 49)",
+    "verso": "Em princípio, a mesma distribuição da população em geral. **Carboidratos** 40% a 65% do VET, priorizando fontes de qualidade; **proteínas** 10% a 35% (até 1,5 a 2x a RDA em desnutrição ou infecção); **lipídios** 20 a 35% (pode atingir 40-50% se doença pulmonar avançada ou desnutrição); **fibras**: recomendações populacionais para a idade.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 49
+    },
+    "tags": [
+      "macronutrientes"
+    ],
+    "ambiguidade": "fc-lipidios"
+  },
+  {
+    "id": "F-F5-04",
+    "modulo": "F5",
+    "bloco": "F5-b2",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Lipídios de 40-50% × padrão hiperlipídico a mudar (pp. 49 e 50)",
+    "verso": "A p. 49 admite lipídios de 40-50% do VET em doença pulmonar avançada ou desnutrição; a p. 50 apresenta o padrão hipercalórico e hiperlipídico, frequentemente rico em ultraprocessados, açúcares e gorduras saturadas, como paradigma a mudar, para um padrão saudável, nutricionalmente denso, em 3 refeições principais e lanches. Os slides não conciliam as duas ideias.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        49,
+        50
+      ]
+    },
+    "tags": [
+      "macronutrientes",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-lipidios"
+  },
+  {
+    "id": "F-F5-05",
+    "modulo": "F5",
+    "bloco": "F5-b3",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Aleitamento materno na FC (p. 53)",
+    "verso": "**Amamentação exclusiva** até a introdução da alimentação complementar; **fortificação** com leite materno ordenhado ou fórmula infantil; aleitamento + alimentos complementares **até os dois anos**. SNO podem ser considerados; **nutrição enteral** se não atinge as necessidades nutricionais ou o ganho de peso esperado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 53
+    },
+    "tags": [
+      "aleitamento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-06",
+    "modulo": "F5",
+    "bloco": "F5-b4",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Micronutrientes: a conduta para cada um (p. 54)",
+    "verso": "**Cálcio**: monitorar 1x/ano, otimizar o consumo e, se baixo, suplementar. **Ferro**: monitorar 1x/ano; suspeita de deficiência, avaliar e suplementar se anemia (longe das refeições). **Zinco**: monitorar 1x/ano; suspeita, avaliar e suplementar. **Vitaminas lipossolúveis**: reposição em **todos** os pacientes com insuficiência pancreática e monitoramento 1x/ano.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 54
+    },
+    "tags": [
+      "micronutrientes"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-07",
+    "modulo": "F5",
+    "bloco": "F5-b5",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Falha de crescimento: o que revisar sempre? (p. 57)",
+    "verso": "**Adesão às enzimas pancreáticas**; presença de **diabetes relacionado à FC**; outras causas de má absorção; **dano hepático**; recusa e comportamentos relacionados à alimentação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 57
+    },
+    "tags": [
+      "falha de crescimento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-08",
+    "modulo": "F5",
+    "bloco": "F5-b5",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Indicações de SNO e de TNE (p. 58)",
+    "verso": "**SNO, ≤ 2 anos**: peso e comprimento entre P10-P50; perda de peso ou desaceleração do ganho ponderal ou do crescimento linear. **SNO, 2-18 anos**: IMC entre P10-P50; perda de peso nos últimos 2-4 meses; ausência de ganho por > 2 meses. **TNE**: ganho ponderal inadequado; perda de peso por 3-6 meses apesar de SNO, enzimas otimizadas e aconselhamento; dificuldade em atingir IMC/I entre P10-P25 ou P/I e E/I > P10; crescimento inadequado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 58
+    },
+    "tags": [
+      "SNO",
+      "TNE"
+    ],
+    "ambiguidade": "fc-sno-tne-faixas"
+  },
+  {
+    "id": "F-F5-09",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Suplementação oral × dieta enteral suplementar (pp. 59 e 60)",
+    "verso": "**SNO**: ~**25%** do valor energético diário; fórmulas hipercalóricas/hiperproteicas **entre as refeições e ao deitar**, sem substituir as refeições principais. **Dieta enteral suplementar**: **40-60%** das necessidades; **complemento noturno** (contínuo ou intermitente) com via oral diurna mantida; fórmulas poliméricas de 1,0-1,5 kcal/mL.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        59,
+        60
+      ]
+    },
+    "tags": [
+      "SNO",
+      "TNE"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-10",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "TCM na suplementação oral (p. 59)",
+    "verso": "O TCM pode aumentar o aporte calórico **sem aumentar a dose de enzimas pancreáticas**. O slide escreve “(10-20% do VET)” no fim da frase e não diz a que o parêntese se refere.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 59
+    },
+    "tags": [
+      "SNO",
+      "TCM"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-11",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Qual via para a dieta enteral na FC? (p. 60)",
+    "verso": "**SNE ou gastrostomia**, conforme a previsão de tempo de uso (o slide escreve “12 semanas”, sem dizer qual via vale para mais ou menos que isso). **Pós-pilórica ou jejunostomia** somente se gastroparesia, refluxo gastroesofágico grave ou intolerância à posição gástrica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 60
+    },
+    "tags": [
+      "TNE",
+      "vias"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-01",
+    "modulo": "F6",
+    "bloco": "F6-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Insuficiência pancreática exócrina: frequência e diagnóstico (p. 51)",
+    "verso": "Afeta **85%** dos pacientes. Diagnóstico: **elastase fecal-1 (EF-1)** em amostra de fezes, com níveis **< 200 µg/g**. A reposição de pancreatina é indispensável. **Doses superiores a 10.000 U de lipase/kg/dia são contraindicadas.**",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 51
+    },
+    "tags": [
+      "enzimas",
+      "insuficiência pancreática"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-02",
+    "modulo": "F6",
+    "bloco": "F6-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Como administrar as enzimas pancreáticas (p. 52)",
+    "verso": "**Antes de iniciar todas as refeições** com gordura e proteínas. Lactente: microesferas **antes das mamadas**, em colher com veículo ácido ou leite materno/fórmula. **TNE**: conforme o conteúdo de gordura da dieta; **TNE noturna**: por via oral antes da infusão e após. **Limpar a boca do lactente** depois, para prevenir lesões nas gengivas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 52
+    },
+    "tags": [
+      "enzimas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-03",
+    "modulo": "F6",
+    "bloco": "F6-b2",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "O que nunca fazer com as enzimas? (p. 52)",
+    "verso": "**Nunca misturar ou aquecer as enzimas na mamadeira**, nem misturá-las a **alimentos alcalinos**. O slide fala em “veículo ácido” sem listar exemplos, e não dá a dose por mamada ou por refeição.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 52
+    },
+    "tags": [
+      "enzimas",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-04",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Por que repor sal na FC? (p. 55)",
+    "verso": "A perda de **cloreto de sódio no suor** expõe ao risco de **desidratação hiponatrêmica**, especialmente com **exercício físico e dias quentes**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 55
+    },
+    "tags": [
+      "sal",
+      "sódio"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-05",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Como avaliar a reposição de sódio? (p. 55)",
+    "verso": "**Excreção fracionada de sódio**: manter entre **0,5% e 1,5%**. Na prática clínica, **razão sódio/creatinúria**: manter entre **17 e 52 mmol/L**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 55
+    },
+    "tags": [
+      "sal",
+      "sódio"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-06",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Doses de sódio por faixa etária (p. 56)",
+    "verso": "**Lactentes (0 a 12 meses)**: 1 a 2 mmol/kg/dia, podendo chegar a 4 mmol/kg/dia em clima quente, febre, diarreia ou ostomias. **Crianças de 0 a 10 anos**: 1 a 2,5 mEq/kg/dia. **Crianças maiores**: mais sal nas refeições, cápsulas de sal ou repositores de eletrólitos em estresse térmico, atividade física ou febre. As faixas de 0-12 meses e 0-10 anos se sobrepõem.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 56
+    },
+    "tags": [
+      "sal",
+      "sódio"
+    ],
+    "ambiguidade": "fc-sal-unidades"
+  },
+  {
+    "id": "F-F6-07",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "1 g de sal: 17 mEq ou 25 mmol? (p. 56)",
+    "verso": "O slide diz que **1 g de sal de cozinha contém ~17 mEq ou 25 mmol de sódio**, sem explicar a diferença; e dá a dose do lactente em mmol e a da criança em mEq. Se cair na prova, siga a unidade que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 56
+    },
+    "tags": [
+      "sal",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-sal-unidades"
+  },
+  {
+    "id": "F-F6-08",
+    "modulo": "F6",
+    "bloco": "F6-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Íleo meconial: conduta e nutrição (p. 62)",
+    "verso": "Cerca de **70% necessitam de cirurgia** e **30% resolvem com enema**. Suporte inicial com **nutrição parenteral** até a recuperação pós-operatória; resolvida a oclusão, inicia-se a **NE**, conforme a idade (leite materno, fórmula infantil ou fórmulas especializadas). Reposição enzimática provavelmente necessária.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 62
+    },
+    "tags": [
+      "íleo meconial"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-09",
+    "modulo": "F6",
+    "bloco": "F6-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Diabetes relacionado à FC: o que fazer na dieta? (p. 63)",
+    "verso": "Manejo **exclusivo por insulinoterapia**; dieta hipercalórica (o slide escreve 120-150% do VET, enquanto a p. 48 traz 110 a 150%); **NÃO restringir carboidratos**; monitoramento glicêmico (se possível, contínuo); evitar hiperglicemias e, **principalmente, hipoglicemias**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        63,
+        48
+      ]
+    },
+    "tags": [
+      "diabetes"
+    ],
+    "ambiguidade": "fc-energia-diabetes"
+  },
+  {
+    "id": "F-F6-10",
+    "modulo": "F6",
+    "bloco": "F6-b5",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Moduladores da CFTR e a terapia nutricional (pp. 64 e 65)",
+    "verso": "**Pouca evidência** sobre mudar a dieta; a **demanda metabólica reduzida** pede ajuste da oferta calórica e proteica. Acompanhar crescimento e consistência das fezes. **Interromper as enzimas somente com orientação da equipe.** Estudos: z-escores de IMC/I e P/I sobem ou se mantêm, **sem melhora da estatura/idade**; os ganhos podem não se manter se a terapia for descontinuada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        64,
+        65
+      ]
+    },
+    "tags": [
+      "moduladores"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-11",
+    "modulo": "F6",
+    "bloco": "F6-b6",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Transplante pulmonar: indicação, cuidados e prognóstico (pp. 66 e 67)",
+    "verso": "**Indicação**: VEF1 < 40-50% (considerar) e < 30% (indicação), exacerbações frequentes. **Pré-transplante**: otimizar o estado nutricional, especialmente em desnutrição grave; atenção à **saúde óssea**. **Sobrevida média pós-transplante**: 8 a 10 anos, podendo passar de 15. Causa de óbito tardio: **bronquiolite obliterante crônica**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        66,
+        67
+      ]
+    },
+    "tags": [
+      "transplante"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F6-12",
+    "modulo": "F6",
+    "bloco": "F6-b7",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os sete aspectos mais importantes, segundo o slide final (p. 68)",
+    "verso": "(1) Impacto da falha da CFTR nos sistemas; (2) como a doença afeta o estado nutricional; (3) por que existem duas formas de classificar risco nutricional; (4) objetivos da terapia nutricional; (5) características da alimentação (energia, macro e micronutrientes); (6) quando indicar SNO ou TNE; (7) o que os moduladores propiciam e como impactam o estado e a terapia nutricional.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 68
+    },
+    "tags": [
+      "revisão"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-F5-12",
+    "modulo": "F5",
+    "bloco": "F5-b5",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "SNO ou TNE? As faixas se sobrepõem (p. 58)",
+    "verso": "IMC/I entre **P10-P50** (SNO, 2 a 18 anos) e entre **P10-P25** (TNE) se sobrepõem, e “ganho ponderal inadequado” (TNE) não se separa de “ausência de ganho por > 2 meses” (SNO). O slide não diz como escolher só por esses critérios; só a **perda de peso por 3-6 meses apesar de SNO** cita a falha da SNO. Siga o que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 58
+    },
+    "tags": [
+      "SNO",
+      "TNE",
+      "cuidado"
+    ],
+    "ambiguidade": "fc-sno-tne-faixas"
+  },
+  {
+    "id": "F-H1-01",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Por que as hepatopatias crônicas pediátricas importam (p. 3)?",
+    "verso": "Três razões no slide: são **precursoras de cirrose e de carcinoma hepatocelular no adulto**; o **tratamento e a prevenção no contexto pediátrico são altamente custo-efetivos**; têm **impacto significativo na qualidade de vida**. A **prevalência exata é desconhecida** (dados de centros de transplante ou serviços hospitalares).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 3
+    },
+    "tags": [
+      "relevância",
+      "prevalência"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-02",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Causa mais comum de transplante hepático no gráfico da p. 8",
+    "verso": "**Atresia biliar, 44%**. Depois: colestase intra-hepática familiar, 8%; falência aguda, síndrome de Alagille e deficiência de alfa-1-antitripsina, 7% cada. No mesmo slide: **~50%** têm causa genética e **20%** dos transplantes são por doenças monogênicas.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 8
+    },
+    "tags": [
+      "transplante",
+      "atresia"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H1-03",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Atresia: 44% ou 56,2%?",
+    "verso": "**44%** é a atresia no gráfico das causas de transplante hepático (p. 8). **56,2%** é a atresia na coorte de 73 transplantes da Santa Casa de Porto Alegre (p. 50). São amostras diferentes: cada número fica com a sua página.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        8,
+        50
+      ]
+    },
+    "tags": [
+      "atresia",
+      "transplante",
+      "cuidado"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      8
+    ]
+  },
+  {
+    "id": "F-H1-04",
+    "modulo": "H1",
+    "bloco": "H1-b2",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Doenças colestáticas × hepatocelulares (p. 4)",
+    "verso": "**Colestáticas**: atresia biliar, fibrose cística, colangite esclerosante, colestase intra-hepática familiar, síndrome de Alagille e deficiência de alfa-1 antitripsina. **Hepatocelulares**: hepatites virais, esteatose associada à disfunção metabólica, doença de Wilson e hepatites autoimunes. Entre os dois grupos o slide põe uma seta de **sobreposição**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 4
+    },
+    "tags": [
+      "colestáticas",
+      "hepatocelulares"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-05",
+    "modulo": "H1",
+    "bloco": "H1-b2",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "As duas origens da colestase (p. 5)",
+    "verso": "**1) Defeito primário** (doenças colestáticas): diminuição ou interrupção do fluxo biliar para o duodeno, por **obstrução da árvore biliar intra ou extra-hepática**. **2) Consequência de doenças que afetam a função dos hepatócitos**, que impedem a **captação e/ou a conjugação** da bile. O slide não nomeia as doenças da segunda origem.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 5
+    },
+    "tags": [
+      "colestase"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-06",
+    "modulo": "H1",
+    "bloco": "H1-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Os três sinais da colestase (p. 6)",
+    "verso": "**Prurido**, **icterícia** e **colúria e acolia** (ilustrados por fotos).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 6
+    },
+    "tags": [
+      "colestase",
+      "sinais"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-07",
+    "modulo": "H1",
+    "bloco": "H1-b3",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Fibrose cística e o fígado (p. 12)",
+    "verso": "**40%** dos pacientes desenvolvem doença hepática, por inflamação e obstrução de ductos e vias biliares, e ela é responsável pela morte de **5 a 10%** dos pacientes. A fibrose cística é o exemplo de doença colestática: defeitos genéticos que afetam a síntese, o processamento ou a secreção da bile.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 12
+    },
+    "tags": [
+      "fibrose cística",
+      "colestáticas"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-08",
+    "modulo": "H1",
+    "bloco": "H1-b3",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Lista hepatocelular: p. 4 × p. 13",
+    "verso": "A p. 13 traz hepatites virais, **hepatites medicamentosas**, doença de Wilson, **esteatose hepática** e hepatites autoimunes. A p. 4 não tem as medicamentosas e escreve **esteatose associada à disfunção metabólica**. O slide não explica a diferença: guarde cada lista com a sua página.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        4,
+        13
+      ]
+    },
+    "tags": [
+      "hepatocelulares",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-09",
+    "modulo": "H1",
+    "bloco": "H1-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Atresia de vias biliares: o que é e como se apresenta (p. 9)",
+    "verso": "**Inflamação dos ductos biliares** que causa obstrução progressiva e retenção da bile no fígado, com dano que pode evoluir rapidamente para cirrose e óbito. **Doença idiopática**, com manifestação nas primeiras semanas de vida (1 em cada 10.000). Achados: icterícia (colestase), *failure to thrive* e deficiência de vitaminas lipossolúveis.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 9
+    },
+    "tags": [
+      "atresia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-10",
+    "modulo": "H1",
+    "bloco": "H1-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Portoenterostomia de Kasai (p. 9)",
+    "verso": "Feita aos **60-90 dias de vida**: **anastomose entre o fígado e uma porção do intestino delgado**, que permite a **drenagem direta da bile**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 9
+    },
+    "tags": [
+      "atresia",
+      "Kasai"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H1-11",
+    "modulo": "H1",
+    "bloco": "H1-b4",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Atresia: o 'mesmo assim' dos 50-70% (p. 9)",
+    "verso": "O slide diz que, **mesmo assim, 50-70% progride para fibrose, cirrose e complicações da hipertensão portal**. Ele escreve 'mesmo assim' logo depois do Kasai, mas não diz se os 50-70% são dos operados nem em que idade a cirurgia foi feita. Guarde a frase como está.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 9
+    },
+    "tags": [
+      "atresia",
+      "Kasai",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-01",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "MASLD: como aparece e quando rastrear (p. 16)",
+    "verso": "**Assintomática**, em geral identificada por **busca ativa** em crianças com **obesidade** e alterações de glicemia, perfil lipídico e pressão arterial. **Rastreio por ultrassonografia e transaminases a partir dos 9 anos**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 16
+    },
+    "tags": [
+      "MASLD",
+      "rastreio"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-02",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Sinais da MASLD na p. 16",
+    "verso": "**Acanthosis nigricans**, **ciclo menstrual irregular** e **sonolência diurna** devida à apneia obstrutiva do sono.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 16
+    },
+    "tags": [
+      "MASLD",
+      "sinais"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-03",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "tipo": "cuidado",
+    "prioridade": "C",
+    "frente": "86 países e 1 em cada 3: o que cada número diz (pp. 14 e 15)",
+    "verso": "**86 países** registraram aumento na prevalência de **sobrepeso** desde 2010 entre **crianças menores de 5 anos** (p. 14, Atlas Mundial da Obesidade 2026). **1 em cada 3 crianças com obesidade** tem MASLD (p. 15). O mapa trata de sobrepeso, e a estimativa vale para crianças com obesidade; o slide não liga os países a dados de MASLD.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        14,
+        15
+      ]
+    },
+    "tags": [
+      "MASLD",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-04",
+    "modulo": "H2",
+    "bloco": "H2-b2",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Os cinco componentes da tabela da p. 17",
+    "verso": "**IMC ou CC**; **glicemia de jejum**; **pressão arterial**; **triglicerídeos**; **HDL-colesterol**. O slide não dá título à tabela, não diz de que critério se trata e não diz quantos componentes precisam estar presentes.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 17
+    },
+    "tags": [
+      "MASLD",
+      "tabela"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-05",
+    "modulo": "H2",
+    "bloco": "H2-b2",
+    "tipo": "comparacao",
+    "prioridade": "I",
+    "frente": "Limites que mudam com a idade na p. 17",
+    "verso": "**Pressão arterial**: < 13 anos, PA ≥ percentil 95 ou ≥ 130/80 mmHg (o que for menor); ≥ 13 anos, 130/85 mmHg ou tratamento anti-hipertensivo específico. **Triglicerídeos**: < 10 anos, ≥ 100 mg/dL; ≥ 10 anos, ≥ 150 mg/dL ou tratamento hipolipemiante.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 17
+    },
+    "tags": [
+      "MASLD",
+      "tabela"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-06",
+    "modulo": "H2",
+    "bloco": "H2-b3",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Ensaio da dieta baixa em açúcar: desenho (p. 19)",
+    "verso": "Ensaio clínico randomizado (JAMA 2019) com **40 meninos adolescentes de 11 a 16 anos** (idade média 13), com DHGNA diagnosticada histologicamente e doença ativa, em **2 centros** (Geórgia e Califórnia). **20** na dieta baixa em açúcar (açúcar livre **< 3%**) e **20** na dieta habitual. Desfecho primário: mudança na esteatose às **8 semanas**, por ressonância magnética.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 19
+    },
+    "tags": [
+      "MASLD",
+      "ensaio",
+      "açúcar"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H2-07",
+    "modulo": "H2",
+    "bloco": "H2-b3",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "Resultado do ensaio: esteatose nos dois grupos (p. 19)",
+    "verso": "**Dieta baixa em açúcar**: 24,9% → 17,3% (redução média não ajustada de 7,6%). **Dieta habitual**: 20,8% → 20,0% (0,8%). **Diferença ajustada: −6,2%** (IC 95%, −9,5% a −3,0%).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 19
+    },
+    "tags": [
+      "MASLD",
+      "ensaio",
+      "açúcar"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H2-08",
+    "modulo": "H2",
+    "bloco": "H2-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "MASLD: reversível, mas... (p. 18)",
+    "verso": "É uma **condição reversível**, porém a **prevenção e a intervenção precoce são fundamentais**. A **progressão para cirrose na infância não é comum**, mas pode ocorrer já em adultos jovens.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 18
+    },
+    "tags": [
+      "MASLD",
+      "prognóstico"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H2-09",
+    "modulo": "H2",
+    "bloco": "H2-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Manejo da MASLD: as três caixas (p. 21)",
+    "verso": "**Dieta**: Dieta Mediterrânea; redução de açúcares simples; aumento de grãos integrais, proteínas vegetais e peixes; redução de refinados e ultraprocessados. **Atividade física**: intensidade moderada a vigorosa; esportes e/ou atividades escolares; pelo menos 60 minutos de atividade física estruturada (o slide não diz por dia ou por semana); pode envolver exercício de força. **Medicamentos**: agonistas de GLP-1 'nos com idade > 12 anos' (frase incompleta no slide); **sem medicamentos específicos aprovados para MASLD**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 21
+    },
+    "tags": [
+      "MASLD",
+      "manejo"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-01",
+    "modulo": "H3",
+    "bloco": "H3-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As quatro causas da desnutrição na doença hepática crônica (p. 22)",
+    "verso": "**Má digestão e metabolismo de nutrientes**; **baixa ingestão alimentar**; **hipermetabolismo e catabolismo proteico acelerado**; **impacto negativo de tratamentos**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 22
+    },
+    "tags": [
+      "desnutrição"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-02",
+    "modulo": "H3",
+    "bloco": "H3-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As três caixas das consequências da disfunção hepática (p. 24)",
+    "verso": "**Baixa ingestão alimentar**: anorexia, esvaziamento gástrico retardado, náusea/vômito, distensão abdominal; disgeusia; iatrogênicos (interrupção da alimentação para procedimentos, falta de reinício precoce da nutrição, restrições inadequadas, efeitos colaterais de medicamentos). **Má digestão e metabolismo de nutrientes**: redução de ácidos biliares intraluminais, insuficiência pancreática, trânsito intestinal acelerado, enteropatias, perdas aumentadas. **Gasto energético e catabolismo**: contexto inflamatório e infecções recorrentes; resistência à insulina e limitação da síntese proteica; limitação de estoques de glicogênio e aceleração do jejum.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 24
+    },
+    "tags": [
+      "desnutrição"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-03",
+    "modulo": "H3",
+    "bloco": "H3-b1",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Quatro causas (p. 22) × três caixas (p. 24)",
+    "verso": "A p. 22 tem **quatro causas** da desnutrição; a p. 24 reorganiza as consequências em **três caixas**. Os tratamentos da p. 22 reaparecem na p. 24 como 'iatrogênicos', dentro de baixa ingestão, mas o slide não faz essa correspondência por escrito. Guarde cada página com o seu esquema.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        22,
+        24
+      ]
+    },
+    "tags": [
+      "desnutrição",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-04",
+    "modulo": "H3",
+    "bloco": "H3-b2",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Desnutrição grave nas hepatopatias crônicas (p. 25)",
+    "verso": "Afeta **60%** das crianças com hepatopatias crônicas e **até 80% no estágio terminal** (JPGN 2019). A p. 29 traz outra distribuição (ASG C, 20,6%), de outro estudo: cada número fica com a sua página.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 25
+    },
+    "tags": [
+      "desnutrição"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-05",
+    "modulo": "H3",
+    "bloco": "H3-b2",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Por que a criança sofre mais (p. 25)?",
+    "verso": "As alterações nutricionais são **agravadas pelas maiores exigências nutricionais para crescimento e desenvolvimento**. Há **impacto negativo** nos desfechos clínicos e no período pós-transplante.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 25
+    },
+    "tags": [
+      "desnutrição",
+      "crescimento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-06",
+    "modulo": "H3",
+    "bloco": "H3-b3",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "As cinco frentes da avaliação nutricional (p. 26)",
+    "verso": "**História clínica** (doença de base, consumo alimentar, medicações, condição socioeconômica); **antropometria** (peso, estatura, CB e PCT em medidas seriadas); **exame físico** (deficiências nutricionais, acúmulo de fluidos, manifestações da doença hepática); **funcionalidade** (força do aperto de mão, teste de sentar e levantar da cadeira); **composição corporal** (DEXA e tomografia computadorizada).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 26
+    },
+    "tags": [
+      "avaliação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-07",
+    "modulo": "H3",
+    "bloco": "H3-b3",
+    "tipo": "comparacao",
+    "prioridade": "E",
+    "frente": "Peso × estatura (p. 27)",
+    "verso": "**Peso**: mais suscetível a edema, ascite e organomegalia, mas reflete alterações **mais agudas**. **Estatura**: fundamental, tende a refletir alterações **crônicas**. O acompanhamento da **circunferência da cintura** pode ajudar a discriminar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 27
+    },
+    "tags": [
+      "avaliação",
+      "antropometria"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-08",
+    "modulo": "H3",
+    "bloco": "H3-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Classificação pelas curvas da OMS (p. 27)",
+    "verso": "**Emagrecimento** (baixo peso-para-estatura): moderado, escore Z de −2 a −3; grave, < −3; implica **desnutrição aguda**. **Retardo de crescimento** (baixa estatura-para-idade): moderado, escore Z de −2 a −3; grave, < −3; implica **desnutrição crônica**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 27
+    },
+    "tags": [
+      "avaliação",
+      "escore Z"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H3-09",
+    "modulo": "H3",
+    "bloco": "H3-b4",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "CB e PCT na avaliação (p. 28)",
+    "verso": "Medidas dos **membros superiores**, com menor propensão a acúmulo de fluidos; **preditoras de desnutrição** e **sensíveis a modificações agudas**. Desnutrição: **percentil < 5** na classificação por Frisancho e **escore Z −2** (sem conectivo entre os dois no slide). Realizar de forma **seriada**, 'a cada 2 semanas ou a cada 3 meses em pacientes estáveis' (o slide não diz qual intervalo vale para quem).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 28
+    },
+    "tags": [
+      "avaliação",
+      "CB",
+      "PCT"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-10",
+    "modulo": "H3",
+    "bloco": "H3-b4",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "ASG × curvas de crescimento (pp. 29 e 30)",
+    "verso": "Estudo prospectivo com crianças de 3 meses a 18 anos: a **ASG identificou maior número de crianças com desnutrição do que as curvas de crescimento**. Distribuição: **ASG A 51,1%**, **ASG B 28,3%**, **ASG C 20,6%**. Pacientes com desnutrição apresentam maior frequência de complicações da doença hepática crônica.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        29,
+        30
+      ]
+    },
+    "tags": [
+      "avaliação",
+      "ASG"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H3-11",
+    "modulo": "H3",
+    "bloco": "H3-b5",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Exame físico: achado → deficiência (p. 31, seleção)",
+    "verso": "Edema: proteína. Queilite angular: ferro. Glossite: complexo B. Olhos secos: vitamina A. Hiperplasia gengival: vitamina C. Punhos alargados e rosário raquítico: vitamina D. Alopecia e erupções periorificiais: zinco. Pele seca/áspera: deficiência de ácidos graxos essenciais. O slide traz a tabela em inglês; a tradução é nossa. Na dor óssea, o slide escreve 'vitamin A (excess)'.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 31
+    },
+    "tags": [
+      "exame físico",
+      "deficiências"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H3-12",
+    "modulo": "H3",
+    "bloco": "H3-b6",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Sobrevida livre de transplante aos 12 meses, por grau de ascite (p. 33)",
+    "verso": "Sem ascite **97,1%**; com ascite **56,9%**; grau 1 **80,8%**; grau 2 **52,0%**; grau 3 **13,6%**. Quanto maior o grau de ascite, menor a sobrevida. O slide não define os graus nem o tamanho da amostra.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 33
+    },
+    "tags": [
+      "ascite",
+      "sobrevida"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H4-01",
+    "modulo": "H4",
+    "bloco": "H4-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Objetivos da terapia nutricional (p. 34)",
+    "verso": "**Prevenir ou tratar a desnutrição**; **favorecer a aceitação da dieta e melhorar o aproveitamento dos nutrientes**; **promover crescimento e desenvolvimento puberal adequado**; **melhorar a qualidade de vida**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 34
+    },
+    "tags": [
+      "terapia nutricional"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-02",
+    "modulo": "H4",
+    "bloco": "H4-b1",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Como definir a necessidade energética (p. 35)",
+    "verso": "Depende do **gasto em repouso** (demanda metabólica), do **nível de atividade física** e do **grau de má digestão e absorção**, que o slide agrupa sob a severidade da colestase e da cirrose. **Ideal**: calorimetria indireta. **Alternativa**: equações da FAO/OMS, **monitorando a evolução** do paciente.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 35
+    },
+    "tags": [
+      "energia"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-03",
+    "modulo": "H4",
+    "bloco": "H4-b1",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Energia: kcal/kg ou % do REE? (p. 35)",
+    "verso": "O slide dá **130 a 180 kcal/kg ou 120-150% do REE** (repetido na p. 37): duas unidades, sem dizer como escolher. A p. 46 parte de '130% da necessidade calórica para a idade'. Se cair na prova, siga a unidade que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 35
+    },
+    "tags": [
+      "energia",
+      "cuidado"
+    ],
+    "ambiguidade": "figado-energia-unidades"
+  },
+  {
+    "id": "F-H4-04",
+    "modulo": "H4",
+    "bloco": "H4-b1",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Qual peso usar (p. 36)",
+    "verso": "**Peso atual** se ausência de edema ou ascite; **peso mais recente anterior ao acúmulo de fluidos** (informado pelos pais); **peso ideal** (percentil 50 para a idade); **peso usual** (para adolescentes após a puberdade).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 36
+    },
+    "tags": [
+      "peso",
+      "ascite"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-05",
+    "modulo": "H4",
+    "bloco": "H4-b2",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Distribuição de nutrientes (p. 37)",
+    "verso": "**Lipídios**: 25-30, podendo atingir até 50% do VET. **Proteínas**: 130-150% da RDA ou 10-15% do VET ou 2,0-4,0 g/kg (três unidades, sem conversão no slide). **Carboidratos**: 40-60% do VET. **Vitaminas e minerais**: 100% da RDA.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 37
+    },
+    "tags": [
+      "macronutrientes"
+    ],
+    "ambiguidade": "figado-proteina-unidades"
+  },
+  {
+    "id": "F-H4-06",
+    "modulo": "H4",
+    "bloco": "H4-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Colestase e má absorção (p. 38)",
+    "verso": "O **distúrbio de excreção da bile** leva à má absorção: **perda de calorias (gorduras) pelas fezes**; **redução da absorção de vitaminas lipossolúveis**; **impacto no crescimento ósseo e na estatura**; **deficiência de ácidos graxos essenciais**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 38
+    },
+    "tags": [
+      "colestase"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-07",
+    "modulo": "H4",
+    "bloco": "H4-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "TCM: o que é e por que ajuda (p. 39)",
+    "verso": "Triglicerídeo de cadeia média, formado por ácidos graxos **cáprico, caprílico e capróico**. Sofre ação das **lipases lingual e gástrica**, **não depende da bile** para a digestão e é **absorvido diretamente nos enterócitos**, indo ao fígado pela **circulação portal**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 39
+    },
+    "tags": [
+      "TCM",
+      "colestase"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-08",
+    "modulo": "H4",
+    "bloco": "H4-b3",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Como usar o TCM (p. 40)",
+    "verso": "Fórmula com **30% de TCM e 70% de TCL**, com **aumento da proporção** se houver quedas nas curvas de crescimento. **Alternativa ou em crianças mais velhas**: suplementação de TCM de **1 a 2 mL/kg/dia**. O TCM tem **menos calorias (8,3 kcal/g)** que o TCL (9 kcal/g) e **não deve ser a fonte de gordura primária** da dieta. A tabela em imagem da p. 49 traz outra proporção (ponto de atenção).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 40
+    },
+    "tags": [
+      "TCM",
+      "colestase"
+    ],
+    "ambiguidade": "figado-tabela-p49"
+  },
+  {
+    "id": "F-H4-09",
+    "modulo": "H4",
+    "bloco": "H4-b4",
+    "tipo": "numero",
+    "prioridade": "E",
+    "frente": "Ácidos graxos essenciais: quanto e de onde (p. 41)",
+    "verso": "**Pelo menos 10% do VET** em ácidos graxos essenciais (AGE). Fontes: óleos de **soja, canola, milho**, nozes ou peixe, e gemas de ovo.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 41
+    },
+    "tags": [
+      "AGE",
+      "colestase"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-10",
+    "modulo": "H4",
+    "bloco": "H4-b4",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "Vitaminas lipossolúveis e minerais: doses (p. 42)",
+    "verso": "**A**: 5.000 UI (peso < 10 kg) ou 10.000 UI (peso > 10 kg). **D**: colecalciferol (vit D3), dose 2 a 5.000 UI/dia. **E**: 15-25 UI/kg/dia. **K**: 2,5 a 5 mg/dia. **Minerais**: ferro, zinco, cálcio, selênio e magnésio, avaliados individualmente (RDA/idade). A dose da D está escrita '2 a 5.000 UI/dia' e a da A não diz 'por dia'.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 42
+    },
+    "tags": [
+      "vitaminas",
+      "colestase"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-11",
+    "modulo": "H4",
+    "bloco": "H4-b5",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Ascite: sódio e líquidos (p. 43)",
+    "verso": "Na **cirrose descompensada com ascite**: **restrição de sódio** nas crianças mais velhas, **1-2 mEq/kg/dia**; adolescentes, **2.000 mg de Na/dia = 5 g de sal**; **1 mEq = 23 mg de sódio**. **Restrição de líquidos** só em **casos graves de ascite refratária e não responsiva às demais intervenções** ou na **hiponatremia dilucional**. Rodapé: promover o aumento da natriurese com o uso de diuréticos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 43
+    },
+    "tags": [
+      "ascite",
+      "sódio"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-12",
+    "modulo": "H4",
+    "bloco": "H4-b6",
+    "tipo": "cuidado",
+    "prioridade": "E",
+    "frente": "Encefalopatia: restrição proteica e 2 a 4 g/kg (p. 44)",
+    "verso": "A restrição proteica (**< 2 g/kg/dia**) **não é recomendada como tratamento padrão**: só em **casos graves**, sem exceder **2-3 dias**. Na caixa da encefalopatia o slide **mantém a recomendação de 2 a 4 g/kg/dia**. Ele não diz o que é caso grave nem qual oferta usar nesses dias. BCAA é mais controverso na pediatria.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 44
+    },
+    "tags": [
+      "encefalopatia",
+      "proteína",
+      "cuidado"
+    ],
+    "ambiguidade": "figado-encefalopatia-proteina"
+  },
+  {
+    "id": "F-H4-13",
+    "modulo": "H4",
+    "bloco": "H4-b7",
+    "tipo": "conceito",
+    "prioridade": "E",
+    "frente": "Hiper e hipoglicemia na cirrose descompensada (p. 45)",
+    "verso": "**Ajustar a oferta e o perfil de carboidratos**; **aumentar a frequência das refeições**; **evitar jejum noturno prolongado** (SNO ou TNE complementar noturna podem ser usados); se os episódios de hipoglicemia forem **muito recorrentes**, pode-se **iniciar TNE contínua**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 45
+    },
+    "tags": [
+      "glicemia",
+      "cirrose"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-14",
+    "modulo": "H4",
+    "bloco": "H4-b7",
+    "tipo": "lista",
+    "prioridade": "E",
+    "frente": "A escada de vias de alimentação (p. 46)",
+    "verso": "**1) Alimentação regular** conforme a faixa etária, com 130% da necessidade calórica para a idade (lactentes: aleitamento materno ordenhado, fórmula com TCM, menores volumes e maior frequência; crianças: aumentar a frequência das refeições, lanche noturno ou SNO HCHP; monitoramento antropométrico). **2) TNE complementar** em posição gástrica ou pós-pilórica se risco de aspiração (contínua ou noturna). **3) Considerar hospitalização para nutrição parenteral**, com monitoramento antropométrico a cada 2 a 4 semanas. Gatilho de cada passagem: **não tolerada por 2 a 4 semanas ou tendências de crescimento insuficientes**.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 46
+    },
+    "tags": [
+      "vias de alimentação"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H4-15",
+    "modulo": "H4",
+    "bloco": "H4-b7",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "'Fórmula com TCM (-30% lipídios)' (p. 46)",
+    "verso": "O slide escreve '(-30% lipídios)' para a fórmula do lactente sem dizer se é um corte de 30% na gordura; compare com os 30% de TCM da p. 40. A sigla 'SNO HCHP' também não é expandida. Não complete: guarde como está.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 46
+    },
+    "tags": [
+      "TCM",
+      "cuidado"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-01",
+    "modulo": "H5",
+    "bloco": "H5-b1",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Quando indicar o transplante hepático (p. 47)",
+    "verso": "Indicado **após o reconhecimento da progressão da doença** para a qual **não se dispõe de outros meios eficazes de tratamento**; a **qualidade de vida** deve estar **comprometida de forma suficiente para compensar o risco de mortalidade** associado ao transplante.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 47
+    },
+    "tags": [
+      "transplante"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-02",
+    "modulo": "H5",
+    "bloco": "H5-b1",
+    "tipo": "numero",
+    "prioridade": "C",
+    "frente": "A coorte da Santa Casa de Porto Alegre (p. 50)",
+    "verso": "Transplantes entre dez/2013 e dez/2023, **N = 73** (maior parte pelo SUS). **53,4%** meninos; peso **12,13 kg**; estatura/idade **−1,17**; peso/idade **−1,65**; **56,2% por atresia de via biliar**. O slide não diz se os 12,13 kg são média ou mediana.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 50
+    },
+    "tags": [
+      "transplante",
+      "coorte"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      50
+    ]
+  },
+  {
+    "id": "F-H5-03",
+    "modulo": "H5",
+    "bloco": "H5-b1",
+    "tipo": "numero",
+    "prioridade": "C",
+    "frente": "Transplantes por ano e perfil dos doadores (p. 51)",
+    "verso": "Doadores vivos por ano: 2013, 1; 2014, 3; 2015, 5; 2016, 6; 2017, 6; 2018, 4; 2019, 6; 2020, 7; 2021, 9; **2022, 14** (o maior); 2023, 12. Doadores: **pai 34**, **mãe 20**, tio/tia 8, não aparentado 6, avós 3, primos 2.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 51
+    },
+    "tags": [
+      "transplante",
+      "coorte"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H5-04",
+    "modulo": "H5",
+    "bloco": "H5-b2",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "O que é o PELD (p. 48)",
+    "verso": "*Pediatric Liver Disease Severity Score*: estima o **risco de mortalidade em três meses** das crianças (**< 12 anos**) com hepatopatia crônica **incluídas em lista de espera** para o transplante hepático.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 48
+    },
+    "tags": [
+      "PELD"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-05",
+    "modulo": "H5",
+    "bloco": "H5-b2",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Componentes do PELD e o papel do crescimento (p. 48)",
+    "verso": "**Bilirrubina total**, **INR**, **albumina**, **presença de retardo de crescimento** (déficit de peso/altura) e **idade (< 1 ano)**. O déficit de crescimento é um **componente direto do escore**, o que reforça a importância da avaliação nutricional em crianças em fila de transplante. O slide não dá a fórmula nem pontos de corte.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 48
+    },
+    "tags": [
+      "PELD",
+      "crescimento"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-06",
+    "modulo": "H5",
+    "bloco": "H5-b3",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Intervenção pré-transplante (p. 49)",
+    "verso": "**Oferta calórica e proteica adequada** para atingir **CB e PCT > percentil 10**; **correção de deficiências de micronutrientes**; **rastreamento para sobrepeso/obesidade e HAS**. O slide lista ainda 'complicações relacionadas à síndrome metabólica', sem verbo.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 49
+    },
+    "tags": [
+      "pré-transplante"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-07",
+    "modulo": "H5",
+    "bloco": "H5-b3",
+    "tipo": "cuidado",
+    "prioridade": "I",
+    "frente": "Tabela da p. 49 × pp. 37 e 40",
+    "verso": "A tabela em imagem da p. 49 traz **calorias 130-200% da RDA**, **proteínas 2-4 g/kg/dia** e **gorduras 30% das calorias, com TCM até 50% / TCL 50%**. Divergem: calorias, com **130 a 180 kcal/kg ou 120-150% do REE** (p. 37), e TCM, com **30% de TCM e 70% de TCL** (p. 40). Não divergem: proteínas (2 a 4 g/kg) e gorduras de 30%, dentro da faixa de 25-30% da p. 37. O slide não diz se a tabela vale só para a fase terminal.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        37,
+        40,
+        49
+      ]
+    },
+    "tags": [
+      "pré-transplante",
+      "cuidado"
+    ],
+    "ambiguidade": "figado-tabela-p49",
+    "confirmado_em_imagem": [
+      49
+    ]
+  },
+  {
+    "id": "F-H5-08",
+    "modulo": "H5",
+    "bloco": "H5-b4",
+    "tipo": "lista",
+    "prioridade": "I",
+    "frente": "Pós-transplante imediato (p. 52)",
+    "verso": "Paciente ainda em intubação orotraqueal: **extubado assim que chega à UTIP ou em até 48 horas**. **Requerimento energético e proteico elevado**. **TNE o mais breve possível**: **< 24 h** após a presença de ruídos hidroaéreos. **TNP** pode ser necessária se não for possível iniciar TNE em **5 a 7 dias**; posicionamentos mais antigos traziam a indicação direta de TNP. **Risco de síndrome de realimentação**: monitorar e corrigir **potássio, fósforo e magnésio**, com **progressão lenta em 4 a 7 dias** (não confunda as duas janelas).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 52
+    },
+    "tags": [
+      "pós-transplante",
+      "TNE",
+      "TNP"
+    ],
+    "ambiguidade": null
+  },
+  {
+    "id": "F-H5-09",
+    "modulo": "H5",
+    "bloco": "H5-b5",
+    "tipo": "numero",
+    "prioridade": "I",
+    "frente": "A inversão do risco pós-transplante (p. 54)",
+    "verso": "**26%** das crianças têm sobrepeso ou obesidade cerca de 6 anos pós-Tx, impulsionado pela imunossupressão; **5× risco maior de síndrome metabólica**; **hipertensão 44%**, **hipertrigliceridemia 39%**, **resistência à insulina 27%**. **Doença óssea silenciosa**: **53%** com deficiência de vitamina D seis anos pós-Tx, com monitoramento laboratorial a cada **3-6 meses nos 2 primeiros anos**. O slide não diz com o que compara o '5×'.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 54
+    },
+    "tags": [
+      "pós-transplante",
+      "metabólico"
+    ],
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "F-H5-10",
+    "modulo": "H5",
+    "bloco": "H5-b5",
+    "tipo": "conceito",
+    "prioridade": "I",
+    "frente": "Imunossupressão (p. 53)",
+    "verso": "**Balanço adequado** entre evitar a rejeição e os efeitos adversos dos fármacos imunossupressores; **adesão rigorosa** às medicações e às consultas de acompanhamento; **prevenção de exposição a infecções** e medo de rejeição do enxerto.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 53
+    },
+    "tags": [
+      "pós-transplante",
+      "imunossupressão"
+    ],
+    "ambiguidade": null
+  }
+]

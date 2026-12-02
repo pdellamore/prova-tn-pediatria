@@ -1,0 +1,202 @@
+[
+  {
+    "id": "P1",
+    "trilha": "prematuro",
+    "titulo": "Quem é o prematuro: idade gestacional e peso ao nascer",
+    "prioridade": "E",
+    "duracao_min": 18,
+    "disponivel": true
+  },
+  {
+    "id": "P2",
+    "trilha": "prematuro",
+    "titulo": "Nutrição é urgência: avaliar, planejar, monitorar",
+    "prioridade": "I",
+    "duracao_min": 14,
+    "disponivel": true
+  },
+  {
+    "id": "P3",
+    "trilha": "prematuro",
+    "titulo": "Transição das vias e progressão enteral",
+    "prioridade": "E",
+    "duracao_min": 18,
+    "disponivel": true
+  },
+  {
+    "id": "P4",
+    "trilha": "prematuro",
+    "titulo": "As metas: energia, proteína e volume",
+    "prioridade": "E",
+    "duracao_min": 18,
+    "disponivel": true
+  },
+  {
+    "id": "P5",
+    "trilha": "prematuro",
+    "titulo": "Avaliação e leitura das curvas (Fenton 2025)",
+    "prioridade": "E",
+    "duracao_min": 18,
+    "disponivel": true
+  },
+  {
+    "id": "P6",
+    "trilha": "prematuro",
+    "titulo": "Leite humano, fortificação e colostroterapia",
+    "prioridade": "E",
+    "duracao_min": 18,
+    "disponivel": true
+  },
+  {
+    "id": "P7",
+    "trilha": "prematuro",
+    "titulo": "Proteger a lactação, da sonda ao peito e à alta",
+    "prioridade": "C",
+    "duracao_min": 10,
+    "disponivel": true
+  },
+  {
+    "id": "N1",
+    "trilha": "neuro",
+    "titulo": "O espectro neurológico e os quatro eixos de risco",
+    "prioridade": "I",
+    "duracao_min": 14,
+    "disponivel": true
+  },
+  {
+    "id": "N2",
+    "trilha": "neuro",
+    "titulo": "Paralisia cerebral: etiologia e as duas classificações",
+    "prioridade": "E",
+    "duracao_min": 22,
+    "disponivel": true
+  },
+  {
+    "id": "N3",
+    "trilha": "neuro",
+    "titulo": "Deglutição e trato gastrointestinal",
+    "prioridade": "E",
+    "duracao_min": 25,
+    "disponivel": true
+  },
+  {
+    "id": "N4",
+    "trilha": "neuro",
+    "titulo": "Avaliar: antropometria, estatura estimada e curvas de Day",
+    "prioridade": "E",
+    "duracao_min": 32,
+    "disponivel": true
+  },
+  {
+    "id": "N5",
+    "trilha": "neuro",
+    "titulo": "Estimar energia: os quatro métodos que não coincidem",
+    "prioridade": "E",
+    "duracao_min": 22,
+    "disponivel": true
+  },
+  {
+    "id": "N6",
+    "trilha": "neuro",
+    "titulo": "Escolha da via e condutas",
+    "prioridade": "E",
+    "duracao_min": 26,
+    "disponivel": true
+  },
+  {
+    "id": "N7",
+    "trilha": "neuro",
+    "titulo": "Dieta cetogênica",
+    "prioridade": "E",
+    "duracao_min": 20,
+    "disponivel": true
+  },
+  {
+    "id": "F1",
+    "trilha": "fc",
+    "titulo": "CFTR, genética e as seis classes de mutação",
+    "prioridade": "E",
+    "duracao_min": 18,
+    "disponivel": true
+  },
+  {
+    "id": "F2",
+    "trilha": "fc",
+    "titulo": "Manifestações: pulmão, pâncreas, intestino e suor",
+    "prioridade": "E",
+    "duracao_min": 22,
+    "disponivel": true
+  },
+  {
+    "id": "F3",
+    "trilha": "fc",
+    "titulo": "Rastreio, diagnóstico e tratamento clínico",
+    "prioridade": "I",
+    "duracao_min": 21,
+    "disponivel": true
+  },
+  {
+    "id": "F4",
+    "trilha": "fc",
+    "titulo": "Avaliação nutricional e os dois pontos de corte",
+    "prioridade": "E",
+    "duracao_min": 25,
+    "disponivel": true
+  },
+  {
+    "id": "F5",
+    "trilha": "fc",
+    "titulo": "Terapia nutricional: necessidades, micronutrientes e suporte oral e enteral",
+    "prioridade": "E",
+    "duracao_min": 23,
+    "disponivel": true
+  },
+  {
+    "id": "F6",
+    "trilha": "fc",
+    "titulo": "Enzimas, sal e situações especiais",
+    "prioridade": "E",
+    "duracao_min": 25,
+    "disponivel": true
+  },
+  {
+    "id": "H1",
+    "trilha": "figado",
+    "titulo": "Colestáticas e hepatocelulares; atresia de vias biliares",
+    "prioridade": "E",
+    "duracao_min": 15,
+    "disponivel": true
+  },
+  {
+    "id": "H2",
+    "trilha": "figado",
+    "titulo": "MASLD na infância",
+    "prioridade": "I",
+    "duracao_min": 14,
+    "disponivel": true
+  },
+  {
+    "id": "H3",
+    "trilha": "figado",
+    "titulo": "Impacto nutricional e avaliação",
+    "prioridade": "E",
+    "duracao_min": 22,
+    "disponivel": true
+  },
+  {
+    "id": "H4",
+    "trilha": "figado",
+    "titulo": "Terapia nutricional e as complicações",
+    "prioridade": "E",
+    "duracao_min": 25,
+    "disponivel": true
+  },
+  {
+    "id": "H5",
+    "trilha": "figado",
+    "titulo": "Transplante hepático e o PELD",
+    "prioridade": "I",
+    "duracao_min": 18,
+    "disponivel": true
+  }
+]

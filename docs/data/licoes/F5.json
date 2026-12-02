@@ -1,0 +1,335 @@
+{
+  "id": "F5",
+  "titulo": "Terapia nutricional: necessidades, micronutrientes e suporte oral e enteral",
+  "preteste": [
+    "Q-F5-03",
+    "Q-F5-04"
+  ],
+  "blocos": [
+    {
+      "id": "F5-b1",
+      "titulo": "Necessidade de energia",
+      "prioridade": "E",
+      "pontos": [
+        "**Necessidade calórica: 110 a 150% do VET**, podendo chegar a **200%** em períodos de exacerbações graves (FC p. 48).",
+        "Ela pode variar ainda conforme o grau de má absorção, a função pulmonar, a inflamação crônica e as exacerbações pulmonares agudas (p. 48).",
+        "**Repleção nutricional: 120 a 150 kcal/kg/dia** (p. 48)."
+      ],
+      "cuidado": [
+        "O slide traz duas unidades (% do VET e kcal/kg/dia) sem dizer quando usar cada uma. Se cair na prova, siga o que o enunciado citar.",
+        "No diabetes relacionado à FC (p. 63) a dieta hipercalórica aparece como 120 a 150% do VET, com limite inferior diferente do de 110% desta página."
+      ],
+      "apoio": null,
+      "ambiguidade": "fc-energia-unidades",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 48
+      },
+      "checagem": {
+        "pergunta": "Até quanto do VET a necessidade calórica pode chegar, segundo o slide, em exacerbações graves?",
+        "alternativas": [
+          "150%",
+          "120%",
+          "200%",
+          "250%"
+        ],
+        "correta": 2,
+        "justificativa": "O slide dá 110 a 150% do VET, podendo chegar a 200% em exacerbações graves. Os 150% são o limite superior da faixa habitual, e 120 a 150 é a repleção em kcal/kg/dia.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 48
+        }
+      }
+    },
+    {
+      "id": "F5-b2",
+      "titulo": "Macronutrientes e a mudança de paradigma",
+      "prioridade": "E",
+      "pontos": [
+        "Em princípio, os macronutrientes seguem **a mesma distribuição da população em geral**, na tabela abaixo (FC p. 49).",
+        "Os lipídios chegam a 40-50% do VET se houver doença pulmonar avançada ou desnutrição (p. 49).",
+        "**Mudança de paradigma** (p. 50): do padrão **hipercalórico e hiperlipídico**, frequentemente rico em ultraprocessados, açúcares e gorduras saturadas, para um padrão **saudável e nutricionalmente denso**, distribuído em **3 refeições principais e lanches intermediários**."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Macronutriente (p. 49)",
+          "Faixa do slide"
+        ],
+        "linhas": [
+          [
+            "Carboidratos",
+            "40% a 65% do VET, priorizando fontes de qualidade"
+          ],
+          [
+            "Proteínas",
+            "10% a 35% do VET (até 1,5 a 2 vezes a RDA em desnutrição ou infecção)"
+          ],
+          [
+            "Lipídios",
+            "20 a 35% (pode atingir 40-50% se doença pulmonar avançada ou desnutrição)"
+          ],
+          [
+            "Fibras",
+            "Recomendações populacionais adequadas para a idade"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide 49 admite lipídios de 40 a 50% em certas situações, e o slide 50 apresenta o padrão hiperlipídico como o paradigma a mudar. O slide não concilia os dois."
+      ],
+      "apoio": null,
+      "ambiguidade": "fc-lipidios",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          49,
+          50
+        ]
+      },
+      "checagem": {
+        "pergunta": "Qual é a faixa de carboidratos que o slide dá em % do VET?",
+        "alternativas": [
+          "10 a 35%",
+          "20 a 35%",
+          "40 a 50%",
+          "40 a 65%"
+        ],
+        "correta": 3,
+        "justificativa": "Carboidratos: 40 a 65% do VET, priorizando fontes de qualidade. Proteínas são 10 a 35%, lipídios 20 a 35% e os 40 a 50% são o teto dos lipídios em doença pulmonar avançada ou desnutrição.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 49
+        }
+      }
+    },
+    {
+      "id": "F5-b3",
+      "titulo": "Aleitamento materno",
+      "prioridade": "I",
+      "pontos": [
+        "**Amamentação exclusiva até a introdução da alimentação complementar** (FC p. 53).",
+        "**Fortificação** com leite materno ordenhado ou fórmula infantil (p. 53).",
+        "Aleitamento materno **mais alimentos complementares até os dois anos de idade** (p. 53).",
+        "Suplementos nutricionais orais podem ser considerados; a **nutrição enteral** é recomendada se o paciente não atinge as necessidades nutricionais ou o ganho de peso esperado para a idade (p. 53)."
+      ],
+      "cuidado": [
+        "O slide não diz em que idade se introduz a alimentação complementar; ele só marca o fim da amamentação exclusiva por esse evento."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 53
+      },
+      "checagem": {
+        "pergunta": "Até que idade o slide indica manter o aleitamento materno junto com os alimentos complementares?",
+        "alternativas": [
+          "6 meses.",
+          "12 meses.",
+          "18 meses.",
+          "2 anos."
+        ],
+        "correta": 3,
+        "justificativa": "O slide indica aleitamento materno mais alimentos complementares até os dois anos de idade.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 53
+        }
+      }
+    },
+    {
+      "id": "F5-b4",
+      "titulo": "Micronutrientes: o que monitorar e o que repor",
+      "prioridade": "E",
+      "pontos": [
+        "O slide dá uma conduta para cada micronutriente, na tabela abaixo (FC p. 54).",
+        "Para **cálcio, ferro e zinco**, o slide manda **monitorar 1 vez por ano** e suplementar se houver condição (consumo baixo, suspeita de deficiência ou anemia).",
+        "Só as **vitaminas lipossolúveis** têm **reposição em todos os pacientes com insuficiência pancreática**, além do monitoramento 1 vez por ano (p. 54)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Micronutriente (p. 54)",
+          "Conduta do slide"
+        ],
+        "linhas": [
+          [
+            "Cálcio",
+            "Monitorar 1x/ano, otimizar o consumo alimentar e, se o consumo permanecer baixo, iniciar suplementação"
+          ],
+          [
+            "Ferro",
+            "Monitorar 1x/ano. Se suspeita de deficiência, avaliar e iniciar suplementação se constatada anemia (longe das refeições)"
+          ],
+          [
+            "Zinco",
+            "Monitorar 1x/ano. Se suspeita de deficiência, avaliar e iniciar suplementação"
+          ],
+          [
+            "Vitaminas lipossolúveis",
+            "Reposição em todos os pacientes com insuficiência pancreática e monitoramento 1x/ano"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 54
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Para qual micronutriente o slide indica reposição em todos os pacientes com insuficiência pancreática?",
+        "alternativas": [
+          "Cálcio.",
+          "Ferro.",
+          "Zinco.",
+          "Vitaminas lipossolúveis."
+        ],
+        "correta": 3,
+        "justificativa": "A reposição em todos os pacientes com insuficiência pancreática é a das vitaminas lipossolúveis. Para cálcio, ferro e zinco o slide manda monitorar 1 vez por ano e suplementar sob condição.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 54
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F5-b5",
+      "titulo": "Falha de crescimento: o que revisar e quando indicar SNO e TNE",
+      "prioridade": "E",
+      "pontos": [
+        "Em crianças com falha no ganho de peso e no crescimento, **sempre revisar** (FC p. 57): adesão às enzimas pancreáticas; presença de diabetes relacionado à FC; outras causas de má absorção; dano hepático; recusa e comportamentos relacionados à alimentação.",
+        "O slide seguinte traz a **indicação formal de SNO e TNE** (p. 58), na tabela abaixo.",
+        "Na TNE, a perda de peso por 3 a 6 meses vem **apesar de SNO, de reposição enzimática otimizada e de aconselhamento dietético** (p. 58)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Indicação (p. 58)",
+          "Critérios do slide"
+        ],
+        "linhas": [
+          [
+            "SNO, crianças ≤ 2 anos",
+            "Peso e comprimento entre P10-P50; perda de peso ou desaceleração do ganho ponderal ou do crescimento linear"
+          ],
+          [
+            "SNO, 2 a 18 anos",
+            "IMC entre P10-P50; perda de peso nos últimos 2-4 meses; ausência de ganho ponderal por > 2 meses"
+          ],
+          [
+            "TNE",
+            "Ganho ponderal inadequado; perda de peso por 3-6 meses, apesar de SNO, reposição enzimática otimizada e aconselhamento dietético; dificuldade em atingir IMC/I entre P10-P25 ou P/I e E/I > P10; crescimento inadequado"
+          ]
+        ]
+      },
+      "cuidado": [
+        "As faixas de percentil da SNO (P10-P50) e da TNE (IMC/I entre P10-P25) se sobrepõem. O slide não diz como escolher entre elas só pelo percentil: apenas o critério de perda de peso de 3 a 6 meses cita a falha da SNO."
+      ],
+      "apoio": null,
+      "ambiguidade": "fc-sno-tne-faixas",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          57,
+          58
+        ]
+      },
+      "checagem": {
+        "pergunta": "Em crianças e adolescentes de 2 a 18 anos, qual faixa de IMC o slide associa à indicação de suplemento nutricional oral?",
+        "alternativas": [
+          "IMC entre P3 e P15.",
+          "IMC entre P10 e P50.",
+          "IMC abaixo de P3.",
+          "IMC acima de P50."
+        ],
+        "correta": 1,
+        "justificativa": "Para 2 a 18 anos o slide dá IMC entre P10 e P50, perda de peso nos últimos 2 a 4 meses ou ausência de ganho ponderal por mais de 2 meses. P3 a P15 é a faixa de risco do perfil estável, e acima de P50 é a meta.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 58
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F5-b6",
+      "titulo": "Suplemento oral e dieta enteral suplementar",
+      "prioridade": "E",
+      "pontos": [
+        "**Suplementação oral**: supre cerca de **25% do valor energético diário**, com fórmulas orais hipercalóricas e hiperproteicas, dadas **entre as refeições e ao deitar**, para não substituir as refeições principais (FC p. 59).",
+        "O **TCM** pode ser usado para aumentar o aporte calórico **sem aumentar a dose de enzimas pancreáticas** (10-20% do VET) (p. 59).",
+        "**Dieta enteral suplementar**: supre **40-60% das necessidades**, como complemento noturno (contínuo ou intermitente), mantendo a via oral de dia (p. 60).",
+        "Exige boa adesão do paciente e dos familiares; usar fórmulas poliméricas com densidade energética de **1,0 a 1,5 kcal/mL** (p. 60).",
+        "**SNE ou gastrostomia**, a depender da previsão de tempo de uso (12 semanas); via **pós-pilórica ou jejunostomia** somente se gastroparesia, refluxo gastroesofágico grave ou intolerância à posição gástrica (p. 60)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Suporte",
+          "Quanto supre",
+          "Como (slide)"
+        ],
+        "linhas": [
+          [
+            "Suplementação oral (p. 59)",
+            "~25% do valor energético diário",
+            "Fórmulas hipercalóricas e hiperproteicas, entre as refeições e ao deitar"
+          ],
+          [
+            "Dieta enteral suplementar (p. 60)",
+            "40-60% das necessidades",
+            "Complemento noturno, contínuo ou intermitente, com via oral diurna mantida; fórmulas poliméricas de 1,0 a 1,5 kcal/mL"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide escreve “(12 semanas)” depois de “SNE ou gastrostomia, a depender da previsão de tempo de uso”, sem dizer qual via vale para mais ou para menos de 12 semanas.",
+        "O parêntese “(10-20% do VET)” vem no fim da frase do TCM e das enzimas; o slide não diz a que ele se refere."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          59,
+          60
+        ]
+      },
+      "checagem": {
+        "pergunta": "Que fração do valor energético diário a suplementação oral deve suprir, segundo o slide?",
+        "alternativas": [
+          "Cerca de 10 a 20%.",
+          "Cerca de 25%.",
+          "40 a 60%.",
+          "Cerca de 100%."
+        ],
+        "correta": 1,
+        "justificativa": "A suplementação oral supre cerca de 25% do valor energético diário. A dieta enteral suplementar supre 40 a 60% das necessidades, e os 10 a 20% do VET são o número entre parênteses ao lado do TCM.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 59
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "As duas formas de falar de energia (110 a 150% do VET, até 200%, e 120 a 150 kcal/kg/dia) e por que o slide não diz quando usar cada uma.",
+    "As faixas de carboidratos, proteínas e lipídios e a tensão entre 40 a 50% de lipídios e a mudança de paradigma.",
+    "O aleitamento até os dois anos e a fortificação.",
+    "A conduta para cálcio, ferro, zinco e vitaminas lipossolúveis, e qual dos quatro tem reposição para todos com insuficiência pancreática.",
+    "O que revisar na falha de crescimento e as indicações de SNO e TNE.",
+    "Quanto cada suporte oferece (25% na SNO, 40-60% na dieta enteral suplementar) e as duas dúvidas do slide (12 semanas e o parêntese do TCM)."
+  ]
+}

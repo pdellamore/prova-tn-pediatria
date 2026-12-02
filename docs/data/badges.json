@@ -1,0 +1,302 @@
+[
+  {
+    "id": "primeira-licao",
+    "titulo": "Primeira lição",
+    "desc": "Conclua a sua primeira lição."
+  },
+  {
+    "id": "metade-das-licoes",
+    "titulo": "Metade das lições",
+    "desc": "Conclua metade das lições (arredondada para cima)."
+  },
+  {
+    "id": "todas-as-licoes",
+    "titulo": "Todas as lições",
+    "desc": "Conclua todas as lições, das quatro trilhas."
+  },
+  {
+    "id": "trilha-prematuro",
+    "titulo": "Trilha Prematuro completa",
+    "desc": "Conclua todas as lições da trilha Prematuro."
+  },
+  {
+    "id": "trilha-neuro",
+    "titulo": "Trilha Neuro e PC completa",
+    "desc": "Conclua todas as lições da trilha Neuro e PC."
+  },
+  {
+    "id": "trilha-fc",
+    "titulo": "Trilha Fibrose cística completa",
+    "desc": "Conclua todas as lições da trilha Fibrose cística."
+  },
+  {
+    "id": "trilha-figado",
+    "titulo": "Trilha Fígado completa",
+    "desc": "Conclua todas as lições da trilha Fígado na infância."
+  },
+  {
+    "id": "streak-3",
+    "titulo": "Três dias seguidos",
+    "desc": "Estude em 3 dias seguidos."
+  },
+  {
+    "id": "streak-5",
+    "titulo": "Cinco dias seguidos",
+    "desc": "Estude em 5 dias seguidos."
+  },
+  {
+    "id": "feynman-5",
+    "titulo": "Cinco explicações",
+    "desc": "Guarde a sua explicação com as próprias palavras em 5 lições diferentes."
+  },
+  {
+    "id": "erros-zerados",
+    "titulo": "Caderno limpo",
+    "desc": "Depois de responder a pelo menos 30 questões, deixe o caderno de erros vazio: a última resposta de cada questão certa e sem chute."
+  },
+  {
+    "id": "sem-chute",
+    "titulo": "Sem chute",
+    "desc": "Responda a 25 questões seguidas sem marcar Chute. Vale para as 25 respostas mais recentes: um chute antigo não fecha a conquista."
+  },
+  {
+    "id": "sem-acerto-falso",
+    "titulo": "Certeza que se confirma",
+    "desc": "Nas 25 respostas mais recentes, nenhum erro marcado como Certeza. Um deslize antigo não fecha a conquista; ele só some da janela com o tempo."
+  },
+  {
+    "id": "cem-cards",
+    "titulo": "Cem cards",
+    "desc": "Veja 100 flashcards diferentes."
+  },
+  {
+    "id": "vinte-cards",
+    "titulo": "Sessão de 20",
+    "desc": "Revise 20 flashcards em uma única sessão."
+  },
+  {
+    "id": "pegadinha-limpa",
+    "titulo": "Pegadinha limpa",
+    "desc": "Acerte todas as afirmações de uma rodada de Verdadeiro ou falso."
+  },
+  {
+    "id": "numeros-na-ponta",
+    "titulo": "Números na ponta",
+    "desc": "Acerte todos os números de uma rodada do jogo dos números."
+  },
+  {
+    "id": "ligou-de-primeira",
+    "titulo": "Ligou de primeira",
+    "desc": "Termine uma tabela de ligar sem nenhum erro."
+  },
+  {
+    "id": "caso-redondo",
+    "titulo": "Caso redondo",
+    "desc": "Acerte todos os passos de um caso clínico em Monte o caso."
+  },
+  {
+    "id": "dez-seguidos-estatura_pc",
+    "titulo": "Dez seguidos: Estatura estimada na PC",
+    "desc": "Acerte 10 casos seguidos na calculadora “Estatura estimada na PC”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-energia_pc",
+    "titulo": "Dez seguidos: Energia na PC",
+    "desc": "Acerte 10 casos seguidos na calculadora “Energia na PC”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-schofield",
+    "titulo": "Dez seguidos: Schofield e TMB × 1,1",
+    "desc": "Acerte 10 casos seguidos na calculadora “Schofield e TMB × 1,1”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-cetogenica",
+    "titulo": "Dez seguidos: Proporção cetogênica",
+    "desc": "Acerte 10 casos seguidos na calculadora “Proporção cetogênica”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-classifica_prematuro",
+    "titulo": "Dez seguidos: Classificação do prematuro",
+    "desc": "Acerte 10 casos seguidos na calculadora “Classificação do prematuro”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-metas_prematuro",
+    "titulo": "Dez seguidos: Metas do prematuro",
+    "desc": "Acerte 10 casos seguidos na calculadora “Metas do prematuro”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-enzimas_fc",
+    "titulo": "Dez seguidos: Enzimas pancreáticas na FC",
+    "desc": "Acerte 10 casos seguidos na calculadora “Enzimas pancreáticas na FC”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-sal_fc",
+    "titulo": "Dez seguidos: Sal na FC",
+    "desc": "Acerte 10 casos seguidos na calculadora “Sal na FC”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-corte_fc",
+    "titulo": "Dez seguidos: Ponto de corte na FC",
+    "desc": "Acerte 10 casos seguidos na calculadora “Ponto de corte na FC”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-sodio_ascite",
+    "titulo": "Dez seguidos: Sódio na ascite",
+    "desc": "Acerte 10 casos seguidos na calculadora “Sódio na ascite”. Um erro zera a sequência."
+  },
+  {
+    "id": "dez-seguidos-tcm_colestase",
+    "titulo": "Dez seguidos: TCM na colestase",
+    "desc": "Acerte 10 casos seguidos na calculadora “TCM na colestase”. Um erro zera a sequência."
+  },
+  {
+    "id": "venceu-prematuro",
+    "titulo": "Chefão do Prematuro vencido",
+    "desc": "Seja aprovada no Chefão do Prematuro."
+  },
+  {
+    "id": "venceu-neuro",
+    "titulo": "Chefão de Neuro e PC vencido",
+    "desc": "Seja aprovada no Chefão de Neuro e PC."
+  },
+  {
+    "id": "venceu-fc",
+    "titulo": "Chefão da Fibrose cística vencido",
+    "desc": "Seja aprovada no Chefão da Fibrose cística."
+  },
+  {
+    "id": "venceu-figado",
+    "titulo": "Chefão do Fígado vencido",
+    "desc": "Seja aprovada no Chefão do Fígado na infância."
+  },
+  {
+    "id": "venceu-final",
+    "titulo": "Chefão Final vencido",
+    "desc": "Seja aprovada no Chefão Final, que mistura as quatro trilhas."
+  },
+  {
+    "id": "explicou-P1",
+    "titulo": "Explicou P1",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P1."
+  },
+  {
+    "id": "explicou-P2",
+    "titulo": "Explicou P2",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P2."
+  },
+  {
+    "id": "explicou-P3",
+    "titulo": "Explicou P3",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P3."
+  },
+  {
+    "id": "explicou-P4",
+    "titulo": "Explicou P4",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P4."
+  },
+  {
+    "id": "explicou-P5",
+    "titulo": "Explicou P5",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P5."
+  },
+  {
+    "id": "explicou-P6",
+    "titulo": "Explicou P6",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P6."
+  },
+  {
+    "id": "explicou-P7",
+    "titulo": "Explicou P7",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P7."
+  },
+  {
+    "id": "explicou-N1",
+    "titulo": "Explicou N1",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N1."
+  },
+  {
+    "id": "explicou-N2",
+    "titulo": "Explicou N2",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N2."
+  },
+  {
+    "id": "explicou-N3",
+    "titulo": "Explicou N3",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N3."
+  },
+  {
+    "id": "explicou-N4",
+    "titulo": "Explicou N4",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N4."
+  },
+  {
+    "id": "explicou-N5",
+    "titulo": "Explicou N5",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N5."
+  },
+  {
+    "id": "explicou-N6",
+    "titulo": "Explicou N6",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N6."
+  },
+  {
+    "id": "explicou-N7",
+    "titulo": "Explicou N7",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N7."
+  },
+  {
+    "id": "explicou-F1",
+    "titulo": "Explicou F1",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F1."
+  },
+  {
+    "id": "explicou-F2",
+    "titulo": "Explicou F2",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F2."
+  },
+  {
+    "id": "explicou-F3",
+    "titulo": "Explicou F3",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F3."
+  },
+  {
+    "id": "explicou-F4",
+    "titulo": "Explicou F4",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F4."
+  },
+  {
+    "id": "explicou-F5",
+    "titulo": "Explicou F5",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F5."
+  },
+  {
+    "id": "explicou-F6",
+    "titulo": "Explicou F6",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F6."
+  },
+  {
+    "id": "explicou-H1",
+    "titulo": "Explicou H1",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H1."
+  },
+  {
+    "id": "explicou-H2",
+    "titulo": "Explicou H2",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H2."
+  },
+  {
+    "id": "explicou-H3",
+    "titulo": "Explicou H3",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H3."
+  },
+  {
+    "id": "explicou-H4",
+    "titulo": "Explicou H4",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H4."
+  },
+  {
+    "id": "explicou-H5",
+    "titulo": "Explicou H5",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H5."
+  }
+]

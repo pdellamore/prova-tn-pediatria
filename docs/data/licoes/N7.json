@@ -1,0 +1,308 @@
+{
+  "id": "N7",
+  "titulo": "Dieta cetogênica",
+  "preteste": [
+    "Q-N7-01",
+    "Q-N7-04"
+  ],
+  "blocos": [
+    {
+      "id": "N7-b1",
+      "titulo": "Quando considerar a dieta cetogênica",
+      "prioridade": "E",
+      "pontos": [
+        "É uma terapia nutricional não farmacológica para situações clínicas selecionadas (Neuropediatria p. 18).",
+        "**Epilepsia farmacorresistente**: considerar após a falha de **2 esquemas adequados** de medicamentos anticrises (p. 18).",
+        "**Indicação de primeira escolha**: deficiência de **GLUT1** e deficiência do complexo piruvato desidrogenase (**PDH**) (p. 18).",
+        "**Pode ser considerada precocemente**: síndrome de Dravet, espasmos epilépticos, epilepsia mioclônico-atônica e esclerose tuberosa (p. 18).",
+        "**Objetivos**: reduzir a frequência e/ou a gravidade das crises; alcançar liberdade de crises em parte dos pacientes; melhorar qualidade de vida, participação e funcionalidade; possibilitar redução da carga medicamentosa em alguns casos, sempre sob decisão médica (p. 18).",
+        "**Ela não substitui automaticamente os medicamentos e não deve ser iniciada sem equipe especializada** (p. 18)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Situação",
+          "O que o slide diz"
+        ],
+        "linhas": [
+          [
+            "Deficiência de GLUT1; deficiência de PDH",
+            "Indicação de primeira escolha"
+          ],
+          [
+            "Epilepsia farmacorresistente",
+            "Considerar após falha de 2 esquemas adequados de medicamentos anticrises"
+          ],
+          [
+            "Síndrome de Dravet; espasmos epilépticos; epilepsia mioclônico-atônica; esclerose tuberosa",
+            "Pode ser considerada precocemente"
+          ]
+        ]
+      },
+      "cuidado": [
+        "A farmacorresistente é “após a falha de **2 esquemas adequados**”, e não de qualquer esquema. As condições “precoces” não são de primeira escolha."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 18
+      },
+      "checagem": {
+        "pergunta": "Quais condições o slide lista como indicação de primeira escolha para a dieta cetogênica?",
+        "alternativas": [
+          "Síndrome de Dravet e esclerose tuberosa.",
+          "Deficiência de GLUT1 e deficiência do complexo piruvato desidrogenase (PDH).",
+          "Epilepsia farmacorresistente após falha de qualquer esquema.",
+          "Espasmos epilépticos e epilepsia mioclônico-atônica."
+        ],
+        "correta": 1,
+        "justificativa": "A primeira escolha é a deficiência de GLUT1 e a do complexo PDH. Dravet, espasmos epilépticos, epilepsia mioclônico-atônica e esclerose tuberosa são condições para considerar precocemente; a farmacorresistente, após falha de 2 esquemas adequados.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 18
+        }
+      }
+    },
+    {
+      "id": "N7-b2",
+      "titulo": "O que é a terapia cetogênica, a proporção 4:1 e as quatro modalidades",
+      "prioridade": "E",
+      "pontos": [
+        "**Características**: rica em gorduras; muito baixa em carboidratos; proteína em quantidade adequada ao crescimento; proporção calculada entre gordura e (proteína + carboidratos) (Neuropediatria p. 19).",
+        "**Exemplo 4:1**: **4 g de gordura para cada 1 g de proteína + carboidratos combinados**. É a proporção clássica; há esquemas menos restritivos (p. 19).",
+        "**Modalidades**: clássica; triglicerídeos de cadeia média (TCM); Atkins modificada; baixo índice glicêmico (p. 19).",
+        "Exige prescrição individualizada, suplementação de micronutrientes e monitoramento multiprofissional (p. 19)."
+      ],
+      "cuidado": [
+        "A proporção é entre **gordura e (proteína + carboidratos juntos)**, em **gramas**, segundo o slide. Não a leia como percentual de energia."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "No 4:1, o primeiro número é a **gordura** e o segundo é **proteína + carboidratos** somados. Apoio de memória; a aula só dá o exemplo em gramas."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 19
+      },
+      "checagem": {
+        "pergunta": "Na proporção 4:1 do slide, o que significa o “4”?",
+        "alternativas": [
+          "4 g de gordura para cada 1 g de proteína + carboidratos combinados.",
+          "4% do valor energético total em proteína.",
+          "4 g de proteína para cada 1 g de gordura.",
+          "4 refeições ao dia, com 1 lanche."
+        ],
+        "correta": 0,
+        "justificativa": "O slide define o exemplo 4:1 como 4 g de gordura para cada 1 g de proteína + carboidratos combinados. A proporção está em gramas, não em percentual do valor energético.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 19
+        }
+      }
+    },
+    {
+      "id": "N7-b3",
+      "titulo": "Acompanhar e reavaliar",
+      "prioridade": "I",
+      "pontos": [
+        "**Acompanhamento** da dieta cetogênica: crescimento, ingestão, tolerância gastrointestinal, perfil lipídico e saúde óssea/renal (Neuropediatria p. 19).",
+        "O slide seguinte (p. 20) é o **monitoramento geral** da aula, do módulo 6, e não é específico da dieta cetogênica; vale para o acompanhamento de qualquer terapia nutricional do neuro. Ele pede acompanhar **tendências** e ajustar a intervenção conforme a evolução clínica e nutricional (p. 20).",
+        "Quatro frentes: **crescimento** (peso, estatura, trajetória nas curvas, velocidade); **composição corporal**; **ingestão e tolerância** (aporte energético, proteico e hídrico, aceitação e sintomas GI, segurança); **resposta clínica** (evolução, complicações, necessidade de ajustes) (p. 20).",
+        "**Reavaliar periodicamente: uma medida isolada não define a resposta nutricional** (p. 20)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Frente do monitoramento",
+          "O que o slide lista"
+        ],
+        "linhas": [
+          [
+            "Crescimento",
+            "Peso e estatura/comprimento; trajetória nas curvas; velocidade de crescimento"
+          ],
+          [
+            "Composição corporal",
+            "Reservas musculares e adiposas; medidas complementares; interpretar além do IMC"
+          ],
+          [
+            "Ingestão e tolerância",
+            "Aporte energético, proteico e hídrico; aceitação e sintomas GI; segurança da alimentação"
+          ],
+          [
+            "Resposta clínica",
+            "Evolução funcional e clínica; complicações e intercorrências; necessidade de ajustes"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": [
+          19,
+          20
+        ]
+      },
+      "checagem": {
+        "pergunta": "Qual destes itens o slide da dieta cetogênica lista no acompanhamento?",
+        "alternativas": [
+          "Perfil lipídico.",
+          "Bioimpedância.",
+          "Videofluoroscopia.",
+          "Perímetro cefálico."
+        ],
+        "correta": 0,
+        "justificativa": "O acompanhamento da dieta cetogênica no slide é crescimento, ingestão, tolerância GI, perfil lipídico e saúde óssea/renal. Bioimpedância, videofluoroscopia e perímetro cefálico aparecem em outros slides da aula, não nesse quadro.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 19
+        }
+      }
+    },
+    {
+      "id": "N7-b4",
+      "titulo": "Interação droga-nutriente: os anticonvulsivantes",
+      "prioridade": "I",
+      "pontos": [
+        "A tabela III do artigo traz cinco medicamentos anticonvulsivantes e a interação de cada um com alimentos e nutrientes (artigo p. 8); a p. 62 da aula de PC é a mesma tabela, em imagem.",
+        "**Carbamazepina**, **ácido valproico**: com dieta enteral a absorção diminui; administrar, preferencialmente, separado da dieta (o ácido valproico, em jejum) (p. 8).",
+        "**Fenobarbital** e **fenitoína**: não devem ser administrados junto com a dieta por sonda; podem exigir suplementação de vitamina D (o fenobarbital em uso prolongado, também de B12 e folato) (p. 8).",
+        "**Primidona**: administrar junto com alimentos, para reduzir o desconforto gastrointestinal (p. 8)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Medicamento",
+          "Interação, segundo a tabela III"
+        ],
+        "linhas": [
+          [
+            "Carbamazepina",
+            "Pode ser administrado junto com alimento por VO. Com dieta enteral, a absorção diminui; administrar, preferencialmente, separado da dieta"
+          ],
+          [
+            "Ácido valproico",
+            "Administrar, preferencialmente, em jejum. Não administrar nem misturar com bebidas gaseificadas ou leite (irrita a mucosa gástrica). Com dieta enteral, a absorção diminui"
+          ],
+          [
+            "Fenobarbital",
+            "Uso prolongado pode exigir suplementação de vitaminas D e B12 e folato. Pode ser administrado com leite ou suco. Não administrar junto com a dieta por sonda"
+          ],
+          [
+            "Fenitoína",
+            "Pode exigir suplementação de vitamina D. Deve ser administrada com alimento, porque diminui o desconforto abdominal. Não administrar junto com a dieta por sonda"
+          ],
+          [
+            "Primidona",
+            "Deve ser administrada junto com alimentos, para reduzir o desconforto gastrointestinal"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": 8
+      },
+      "checagem": {
+        "pergunta": "Segundo a tabela III, qual medicamento deve ser administrado, preferencialmente, em jejum?",
+        "alternativas": [
+          "Carbamazepina.",
+          "Primidona.",
+          "Fenitoína.",
+          "Ácido valproico."
+        ],
+        "correta": 3,
+        "justificativa": "A tabela diz que o ácido valproico deve ser administrado, preferencialmente, em jejum, sem misturar com bebidas gaseificadas ou leite. A primidona vai junto com alimentos.",
+        "fonte": {
+          "tipo": "artigo",
+          "arquivo": "TNP_Artigo_PC",
+          "pagina": 8
+        }
+      }
+    },
+    {
+      "id": "N7-b5",
+      "titulo": "O que o exercício pede: três casos e cinco passos",
+      "prioridade": "E",
+      "pontos": [
+        "O exercício traz três casos: **GLUT1** (menino, 2 anos e 6 meses, 12,0 kg, 88,0 cm; 4 refeições isocalóricas; proporção 4:1); **crises tônicas** apesar de três fármacos (menino, 7 anos, 22,0 kg, 120,0 cm; 5 refeições, 3 principais com 25-30-30% do VET e 2 lanches com 5-10%; proporção 3:1); **epilepsia focal estrutural refratária** (menina, 14 anos, 45,0 kg, 158,0 cm; 3 refeições isocalóricas; dieta cetogênica modificada, proporção 2:1) (exercício p. 1).",
+        "Os passos pedidos: classificar pelas curvas da OMS; calcular o **VET pela equação das DRIs e de Freeman, 1994**; escolher uma das estimativas; **definir a meta proteica conforme a faixa etária**; calcular as **unidades calóricas totais** e os macronutrientes conforme a modalidade; distribuir pelas refeições (exercício p. 1)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "exercicio",
+        "arquivo": "TNP_Exercicio_Cetogenica",
+        "pagina": 1
+      },
+      "checagem": {
+        "pergunta": "Quantas refeições o exercício prevê para o caso 2, o das crises tônicas apesar de três fármacos?",
+        "alternativas": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correta": 3,
+        "justificativa": "O caso 2 prevê 5 refeições ao dia: 3 principais com 25-30-30% do VET e 2 lanches com 5-10%. O caso 1 prevê 4 refeições isocalóricas e o caso 3, 3.",
+        "fonte": {
+          "tipo": "exercicio",
+          "arquivo": "TNP_Exercicio_Cetogenica",
+          "pagina": 1
+        }
+      }
+    },
+    {
+      "id": "N7-b6",
+      "titulo": "O que o material não traz: a lacuna do exercício",
+      "prioridade": "E",
+      "pontos": [
+        "O exercício pede **quatro** coisas que o material não dá: a **equação das DRIs** para o VET (a aula de PC, p. 39, só escreve “estimada pela fórmula da DRIs para crianças saudáveis × 1,1 (FD)”, sem a fórmula); a **equação de Freeman, 1994**; o **método das unidades calóricas**; e a **meta proteica por faixa etária**.",
+        "**O que o material dá para a conta**: só a definição da proporção (4 g de gordura para cada 1 g de proteína + carboidratos combinados) (Neuropediatria p. 19).",
+        "Nenhum dos sete arquivos traz essas quatro (a Neuropediatria p. 13 e o artigo p. 7 também falam das DRIs, sem dar a equação)."
+      ],
+      "cuidado": [
+        "**Lacuna do material.** O site não inventa a equação das DRIs, a de Freeman nem o método das unidades calóricas. A calculadora “Proporção cetogênica” vai só até onde a definição permite: dada a proporção e os gramas de proteína + carboidratos, os gramas de gordura e a divisão pelas refeições.",
+        "O exercício chama a dieta do caso 3 de “cetogênica modificada” em 2:1; a aula lista “Atkins modificada” entre as modalidades, e o material não diz se são a mesma coisa."
+      ],
+      "apoio": null,
+      "ambiguidade": "cetogenica-lacuna-freeman",
+      "fonte": {
+        "tipo": "exercicio",
+        "arquivo": "TNP_Exercicio_Cetogenica",
+        "pagina": 1
+      },
+      "checagem": {
+        "pergunta": "O que o material traz para calcular a dieta cetogênica pedida no exercício?",
+        "alternativas": [
+          "Só a definição da proporção, por exemplo 4:1, em gramas de gordura para cada grama de proteína + carboidratos.",
+          "A equação de Freeman (1994) e o método das unidades calóricas.",
+          "Uma meta proteica por faixa etária para a dieta cetogênica.",
+          "Uma tabela com o VET de cada um dos três casos."
+        ],
+        "correta": 0,
+        "justificativa": "O slide de neuropediatria só define a proporção (4 g de gordura para cada 1 g de proteína + carboidratos combinados). A equação das DRIs, Freeman, as unidades calóricas e a meta proteica por faixa etária não estão em nenhum dos sete arquivos.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 19
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "As indicações em três níveis: primeira escolha (GLUT1 e PDH), farmacorresistente após 2 esquemas e consideração precoce (quatro condições).",
+    "O significado do 4:1 em gramas, as quatro modalidades e que a dieta não substitui os medicamentos nem se inicia sem equipe.",
+    "O que se acompanha: crescimento, ingestão, tolerância GI, perfil lipídico e saúde óssea/renal.",
+    "Duas interações da tabela III (valproico em jejum; fenobarbital e fenitoína fora da dieta por sonda).",
+    "O que o exercício pede, o que o material dá (só a proporção) e as quatro lacunas: equação das DRIs, Freeman, unidades calóricas e meta proteica."
+  ]
+}

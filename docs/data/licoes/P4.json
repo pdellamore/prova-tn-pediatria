@@ -1,0 +1,137 @@
+{
+  "id": "P4",
+  "titulo": "As metas: energia, proteína e volume",
+  "preteste": [
+    "Q-P4-01",
+    "Q-P4-04"
+  ],
+  "blocos": [
+    {
+      "id": "P4-b1",
+      "titulo": "As três metas da nutrição enteral em crescimento",
+      "prioridade": "E",
+      "pontos": [
+        "Metas da ESPGHAN 2023 para a **fase de crescimento**, na tabela abaixo (slide 28).",
+        "O volume é “referência geral, com individualização” (slide 28).",
+        "**Aviso do slide: as metas são de fase de crescimento; não extrapolar automaticamente à fase aguda/NP** (slide 28)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Meta",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Energia",
+            "115–140 kcal/kg/dia"
+          ],
+          [
+            "Proteína",
+            "3,5–4,0 g/kg/dia"
+          ],
+          [
+            "Volume",
+            "150–180 mL/kg/dia (referência geral, com individualização)"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Cada valor tem a sua unidade: energia em kcal/kg/dia, proteína em g/kg/dia, volume em mL/kg/dia.",
+        "O slide só traz metas para a fase de crescimento. Para a fase aguda e a nutrição parenteral ele diz apenas para não extrapolar; não há valores nele."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 28
+      },
+      "checagem": {
+        "pergunta": "Qual é a meta de proteína da nutrição enteral em crescimento, segundo a aula?",
+        "alternativas": [
+          "115 a 140 g/kg/dia",
+          "150 a 180 g/kg/dia",
+          "3,5 a 4,0 g/kg/dia",
+          "18 a 30 g/kg/dia"
+        ],
+        "correta": 2,
+        "justificativa": "A meta de proteína é 3,5 a 4,0 g/kg/dia. 115–140 é a faixa de energia (kcal/kg/dia) e 150–180 é a de volume (mL/kg/dia); 18–30 mL/kg/dia é o avanço habitual do volume (slide 20).",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 28
+        }
+      }
+    },
+    {
+      "id": "P4-b2",
+      "titulo": "As metas dependem de contexto",
+      "prioridade": "E",
+      "pontos": [
+        "Cinco fatores que mudam a meta (slide 29): **idade gestacional e peso atual**; **estabilidade clínica** e necessidades particulares; **crescimento** linear, ponderal e craniano; **doenças associadas**, por exemplo displasia broncopulmonar; **oferta total efetiva**, pelas vias enteral e parenteral.",
+        "Conclusão do slide: **não existe uma única prescrição adequada a todos os prematuros** (slide 29)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 29
+      },
+      "checagem": {
+        "pergunta": "Que conclusão a aula tira do slide “As metas dependem de contexto”?",
+        "alternativas": [
+          "Não existe uma única prescrição adequada a todos os prematuros.",
+          "A faixa de energia vale igual para todos os prematuros.",
+          "A meta só muda com o peso atual.",
+          "A oferta parenteral não entra no cálculo da meta."
+        ],
+        "correta": 0,
+        "justificativa": "O slide termina com a frase de que não existe uma única prescrição adequada a todos. Além do peso, entram idade gestacional, estabilidade, crescimento, doenças associadas e a oferta total efetiva, enteral e parenteral.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 29
+        }
+      }
+    },
+    {
+      "id": "P4-b3",
+      "titulo": "Caso: o que monitorar",
+      "prioridade": "E",
+      "pontos": [
+        "O slide do caso lista cinco pontos (slide 30): **tolerância clínica** e fatores de risco para intolerância; **volume enteral realmente administrado nas últimas 24 horas**; **aporte combinado** da nutrição parenteral + enteral; necessidade de **ajuste do plano** conforme a evolução; **disponibilidade do leite da própria mãe** e plano para fortificação.",
+        "Frase do slide: a decisão seguinte depende de mais do que uma conta matemática (slide 30)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 30
+      },
+      "checagem": {
+        "pergunta": "No caso do slide, qual volume enteral deve ser considerado na avaliação?",
+        "alternativas": [
+          "O volume prescrito no dia anterior.",
+          "O volume ordenhado pela mãe no dia.",
+          "O volume-alvo de referência da meta.",
+          "O volume realmente administrado nas últimas 24 horas."
+        ],
+        "correta": 3,
+        "justificativa": "O slide pede o volume enteral realmente administrado nas últimas 24 horas, somado ao aporte da nutrição parenteral. É a mesma ideia de “prescrever ≠ administrar”.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 30
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "As três metas de crescimento e as unidades: 115–140 kcal/kg/dia, 3,5–4,0 g/kg/dia de proteína, 150–180 mL/kg/dia de volume.",
+    "Que essas metas são de fase de crescimento e não se extrapolam automaticamente à fase aguda ou à nutrição parenteral.",
+    "Os cinco fatores que fazem a meta depender de contexto.",
+    "O que monitorar no caso: volume administrado nas últimas 24 horas, aporte combinado parenteral + enteral e plano de fortificação."
+  ]
+}

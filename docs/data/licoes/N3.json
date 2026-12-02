@@ -1,0 +1,334 @@
+{
+  "id": "N3",
+  "titulo": "Deglutição e trato gastrointestinal",
+  "preteste": [
+    "Q-N3-01",
+    "Q-N3-02"
+  ],
+  "blocos": [
+    {
+      "id": "N3-b1",
+      "titulo": "Quando o controle neuromotor muda, a alimentação muda",
+      "prioridade": "E",
+      "pontos": [
+        "O slide reúne três grupos de funções que o controle neuromotor afeta, na tabela abaixo (Neuropediatria p. 6).",
+        "A cadeia do slide: **refeições prolongadas → maior esforço e fadiga → menor eficiência alimentar → risco nutricional** (p. 6).",
+        "A fonte citada no slide é Romano et al., ESPGHAN, 2017 (p. 6)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Grupo",
+          "O que o slide lista"
+        ],
+        "linhas": [
+          [
+            "Controle motor oral",
+            "Vedamento labial; mobilidade da língua; mastigação; formação e propulsão do bolo alimentar"
+          ],
+          [
+            "Tônus e coordenação",
+            "Hipotonia; hipertonia; movimentos involuntários; coordenação respiração–deglutição"
+          ],
+          [
+            "Tônus e estabilidade",
+            "Controle cervical; estabilidade de tronco; alinhamento corporal; posicionamento para alimentação"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 6
+      },
+      "checagem": {
+        "pergunta": "Qual é a sequência que o slide descreve a partir de refeições prolongadas?",
+        "alternativas": [
+          "Maior esforço e fadiga, menor eficiência alimentar e risco nutricional.",
+          "Menor esforço, maior eficiência alimentar e menor risco nutricional.",
+          "Maior eficiência alimentar, maior ingestão e menor fadiga.",
+          "Menor fadiga, menor volume ingerido e risco de desidratação."
+        ],
+        "correta": 0,
+        "justificativa": "O slide encadeia refeições prolongadas, maior esforço e fadiga, menor eficiência alimentar e risco nutricional.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 6
+        }
+      }
+    },
+    {
+      "id": "N3-b2",
+      "titulo": "Quatro sintomas que comprometem a alimentação",
+      "prioridade": "E",
+      "pontos": [
+        "O slide lista quatro sintomas: disfagia, sialorreia, fadiga alimentar e refluxo gastroesofágico, na tabela abaixo (Neuropediatria p. 7).",
+        "**Atenção clínica do slide**: a ausência de tosse ou engasgos **não exclui** aspiração (p. 7).",
+        "A avaliação da deglutição pode exigir exames instrumentais, como **videofluoroscopia** ou **avaliação endoscópica da deglutição (FEES)** (p. 7)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Sintoma",
+          "O que o slide lista"
+        ],
+        "linhas": [
+          [
+            "Disfagia",
+            "Alteração em uma ou mais fases da deglutição; tosse, engasgos e escape oral; resíduos alimentares e refeições prolongadas; risco de aspiração, inclusive silenciosa"
+          ],
+          [
+            "Sialorreia",
+            "Dificuldade de controle e deglutição da saliva; perda involuntária de saliva; irritação da pele e desconforto; dificuldade no manejo de secreções"
+          ],
+          [
+            "Fadiga alimentar",
+            "Esforço elevado durante a alimentação; redução progressiva do ritmo alimentar; refeições prolongadas; menor volume ingerido"
+          ],
+          [
+            "Refluxo gastroesofágico",
+            "Regurgitação e vômitos; desconforto durante ou após refeições; recusa alimentar; possível comprometimento da ingestão"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Não conclua “sem tosse, sem aspiração”: o slide diz o contrário."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 7
+      },
+      "checagem": {
+        "pergunta": "Segundo o slide, o que a ausência de tosse e de engasgos significa?",
+        "alternativas": [
+          "Que a aspiração está excluída.",
+          "Que a deglutição é segura em todas as fases.",
+          "Que a aspiração só ocorre com líquidos.",
+          "Que ela não exclui aspiração, inclusive silenciosa."
+        ],
+        "correta": 3,
+        "justificativa": "O slide avisa que a ausência de tosse ou engasgos não exclui aspiração, e que o risco de aspiração inclui a silenciosa.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 7
+        }
+      }
+    },
+    {
+      "id": "N3-b3",
+      "titulo": "Disfunção gastrointestinal: mais do que refluxo",
+      "prioridade": "E",
+      "pontos": [
+        "**Constipação intestinal**: baixa mobilidade, baixa ingestão hídrica, ingestão insuficiente de fibras, alterações de motilidade e medicamentos (Neuropediatria p. 8).",
+        "**Retardo do esvaziamento gástrico**: plenitude gástrica, saciedade precoce, náuseas, vômitos e intolerância a volumes maiores (p. 8).",
+        "A cadeia do slide: **menor tolerância alimentar → redução da ingestão → risco de desidratação → comprometimento do crescimento** (p. 8)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 8
+      },
+      "checagem": {
+        "pergunta": "Qual achado o slide associa ao retardo do esvaziamento gástrico?",
+        "alternativas": [
+          "Intolerância a volumes maiores.",
+          "Baixa ingestão hídrica.",
+          "Ingestão insuficiente de fibras.",
+          "Uso de medicamentos."
+        ],
+        "correta": 0,
+        "justificativa": "Plenitude gástrica, saciedade precoce, náuseas, vômitos e intolerância a volumes maiores são o retardo do esvaziamento gástrico. As outras três alternativas são causas listadas para a constipação.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 8
+        }
+      }
+    },
+    {
+      "id": "N3-b4",
+      "titulo": "As dificuldades de alimentação na PC e as disfagias orofaríngeas",
+      "prioridade": "E",
+      "pontos": [
+        "Estima-se que **19% a 99%** das pessoas com PC tenham dificuldades para se alimentar, em graus diversos, ligados ao grau de comprometimento motor (aula de PC p. 37, citando Erasmus, 2012).",
+        "Dificuldades comuns: comprometimento da fase motora oral, engasgo, tosse, náusea, dificuldade de transporte do bolo alimentar, refeições prolongadas ou interrompidas e refluxo gastroesofágico (p. 38).",
+        "Os transtornos de deglutição podem causar **desnutrição, desidratação ou aspiração traqueal**, e o slide os chama de **disfagias orofaríngeas** (p. 38).",
+        "**Lesões corticais** e **subcorticais** poderiam explicar, respectivamente, os transtornos das fases **oral** e **faríngea** da deglutição (p. 38)."
+      ],
+      "cuidado": [
+        "O slide fala em “poderiam explicar”: é hipótese, não afirmação. E a faixa de 19% a 99% é larga; o slide só diz que depende do grau de comprometimento motor."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": [
+          37,
+          38
+        ]
+      },
+      "checagem": {
+        "pergunta": "Na aula de PC, que fase da deglutição as lesões subcorticais poderiam explicar?",
+        "alternativas": [
+          "A fase oral.",
+          "A fase esofágica.",
+          "A fase faríngea.",
+          "Todas as fases, igualmente."
+        ],
+        "correta": 2,
+        "justificativa": "O slide liga as lesões corticais aos transtornos da fase oral e as subcorticais aos da fase faríngea, com o verbo “poderiam”.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 38
+        }
+      }
+    },
+    {
+      "id": "N3-b5",
+      "titulo": "Avaliar a deglutição e alimentar a criança com disfagia",
+      "prioridade": "E",
+      "pontos": [
+        "O slide “FONO” lista o que observar: dificuldade na apreensão de bicos ou chupetas, perda involuntária da saliva, extrusão da língua, posicionamento da cabeça, escape do alimento, tempo e modo da oferta, consistência, utensílios, tempo gasto com a alimentação e sinais sugestivos de aspiração (aula de PC p. 27).",
+        "**A avaliação clínica, por si só, não pode descartar totalmente a presença de disfagia ou de aspirações pulmonares** (p. 28).",
+        "Por isso se complementa com exames subsidiários: **nasofibroscopia** e **videofluoroscopia** (p. 28).",
+        "A Figura I do slide dá recomendações para alimentar a criança com disfagia, em três grupos, na tabela abaixo (p. 44)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Recomendações quanto a",
+          "O que a Figura I lista"
+        ],
+        "linhas": [
+          [
+            "Postura",
+            "Posição adequada na hora da alimentação (não pegar a criança pela nuca); pescoço e tronco alongados; pelve estável e simétrica, em posição neutra; verificar o suporte respiratório"
+          ],
+          [
+            "Estimulação oral",
+            "Estimulação oral não nutritiva (dedo, colher ou brinquedos); estimulação nutritiva com utensílios adequados (bico, colheres); desensibilização “de fora para dentro”; sucção não nutritiva (em bebês); explorar áreas da face e da boca"
+          ],
+          [
+            "Alimentação",
+            "Tamanho e quantidade de alimento adequados; verificar o ritmo; tipo e tamanho dos utensílios; adequação da textura e da consistência"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": [
+          27,
+          28,
+          44
+        ],
+        "confirmado_em_imagem": true
+      },
+      "confirmado_em_imagem": [
+        44
+      ],
+      "checagem": {
+        "pergunta": "O que a aula de PC diz sobre a avaliação clínica da deglutição?",
+        "alternativas": [
+          "Basta para descartar a disfagia.",
+          "Não descarta totalmente disfagia ou aspirações; complementa-se com nasofibroscopia e videofluoroscopia.",
+          "Só vale quando feita por videofluoroscopia.",
+          "Dispensa o exame subsidiário em crianças com PC."
+        ],
+        "correta": 1,
+        "justificativa": "O slide diz que a avaliação clínica por si só não pode descartar totalmente disfagia ou aspirações pulmonares e manda complementar com nasofibroscopia e videofluoroscopia.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 28
+        }
+      }
+    },
+    {
+      "id": "N3-b6",
+      "titulo": "O artigo: distúrbios de deglutição na PC",
+      "prioridade": "I",
+      "pontos": [
+        "Distúrbios de deglutição são encontrados na maioria das crianças com PC com maior comprometimento neurológico; sinais: ruídos e tosse durante a alimentação, engasgos, escape alimentar, alteração vocal, cansaço e cianose durante a alimentação e vômitos (artigo p. 3).",
+        "No estudo de Reilly, **60%** tinham alguma dificuldade alimentar: **57%** com distúrbio de sucção e **38%** com distúrbio de deglutição nos primeiros 12 meses; mais de 90% tinham disfunção motora oral, 36% de forma mais grave (artigo p. 3)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": 3
+      },
+      "checagem": {
+        "pergunta": "No estudo de Reilly citado pelo artigo, que fração das crianças tinha alguma dificuldade alimentar?",
+        "alternativas": [
+          "38%",
+          "57%",
+          "60%",
+          "90%"
+        ],
+        "correta": 2,
+        "justificativa": "O artigo descreve 60% com alguma dificuldade alimentar; 57% com distúrbio de sucção e 38% com distúrbio de deglutição são subgrupos, e mais de 90% é a fração com disfunção motora oral.",
+        "fonte": {
+          "tipo": "artigo",
+          "arquivo": "TNP_Artigo_PC",
+          "pagina": 3
+        }
+      }
+    },
+    {
+      "id": "N3-b7",
+      "titulo": "O artigo: refluxo, constipação e desnutrição",
+      "prioridade": "I",
+      "pontos": [
+        "Em um estudo com 21 crianças com PC, **67%** tinham DRGE e **60%**, constipação crônica; o artigo diz que essas condições podem contribuir para o baixo peso (artigo p. 3).",
+        "Fatores da constipação: imotilidade prolongada, anormalidades esqueléticas, pouca ingestão alimentar, excesso de ingestão de leite e uso de anticonvulsivantes. Complicações: infecção urinária, DRGE mais expressiva, vômitos, náusea, dor abdominal e saciedade precoce (artigo p. 4).",
+        "Sullivan encontrou **59%** de desnutrição, com dificuldades como necessidade de ajuda para alimentar-se, engasgos e momentos de estresse na alimentação (artigo p. 4)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": [
+          3,
+          4
+        ]
+      },
+      "checagem": {
+        "pergunta": "No estudo com 21 crianças com PC citado pelo artigo, que fração tinha constipação crônica?",
+        "alternativas": [
+          "38%",
+          "59%",
+          "60%",
+          "67%"
+        ],
+        "correta": 2,
+        "justificativa": "O artigo descreve 67% com DRGE e 60% com constipação crônica nesse estudo. Os 59% são a prevalência de desnutrição de Sullivan e os 38%, o distúrbio de deglutição de Reilly.",
+        "fonte": {
+          "tipo": "artigo",
+          "arquivo": "TNP_Artigo_PC",
+          "pagina": 3
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "Os três grupos de funções afetadas pelo controle neuromotor e a cadeia que vai de refeições prolongadas ao risco nutricional.",
+    "Os quatro sintomas que atrapalham a alimentação e por que a ausência de tosse não exclui aspiração.",
+    "O que o slide põe na constipação e o que põe no retardo do esvaziamento gástrico, e a cadeia que termina no crescimento.",
+    "A faixa de 19% a 99% de dificuldade alimentar na PC, as disfagias orofaríngeas e a hipótese cortical e subcortical.",
+    "Que a avaliação clínica não descarta a disfagia, e os três grupos de recomendações da Figura I.",
+    "O que o artigo acrescenta: 60% com dificuldade alimentar no estudo de Reilly, e 67% com DRGE e 60% com constipação em outro estudo."
+  ]
+}

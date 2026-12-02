@@ -1,0 +1,296 @@
+{
+  "id": "F1",
+  "titulo": "CFTR, genética e as seis classes de mutação",
+  "preteste": [
+    "Q-F1-01",
+    "Q-F1-03"
+  ],
+  "blocos": [
+    {
+      "id": "F1-b1",
+      "titulo": "De onde vêm os dois nomes e o que a doença é",
+      "prioridade": "E",
+      "pontos": [
+        "O slide de abertura guarda uma frase alemã do século XVIII: “Pobre criança cuja testa ao beijo é salgada. Está enfeitiçada e logo morrerá” (FC p. 2).",
+        "Os dois nomes históricos estão na tabela abaixo; o slide registra ainda a expressão “doença do beijo ou do suor salgado” (p. 3).",
+        "**Definição**: doença genética **autossômica recessiva**, no **cromossomo 7**. Mutações no gene que codifica a proteína **CFTR** (*cystic fibrosis transmembrane regulator*) modificam a síntese, o processamento e a função da proteína (p. 4).",
+        "Já foram descritas **mais de 2.000 variantes** (p. 4).",
+        "**Consequência**: produção de **secreções espessas e viscosas**, que afetam o funcionamento dos órgãos envolvidos (p. 4)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Ano",
+          "Nome",
+          "Quem",
+          "O achado, segundo o slide"
+        ],
+        "linhas": [
+          [
+            "1938",
+            "Fibrose cística",
+            "Patologista Dorothy Hansine Andersen",
+            "Cistos no pâncreas, formados pelo bloqueio dos ductos por secreções espessas, com desenvolvimento de tecido fibroso no órgão"
+          ],
+          [
+            "1943",
+            "Mucoviscinose",
+            "Pediatra Sidney Farber",
+            "O dano ao tecido pulmonar dependia da obstrução provocada por um muco viscoso/pegajoso"
+          ]
+        ]
+      },
+      "cuidado": [
+        "No slide a ordem vem invertida: o ano de 1943 aparece antes do de 1938. Guarde cada ano junto do seu nome e do seu achado."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          2,
+          3,
+          4
+        ]
+      },
+      "checagem": {
+        "pergunta": "Quem deu à doença o nome de mucoviscinose, e a partir de que conclusão?",
+        "alternativas": [
+          "A patologista Dorothy Hansine Andersen, ao observar cistos no pâncreas.",
+          "A patologista Dorothy Hansine Andersen, ao concluir que o dano pulmonar dependia do muco viscoso.",
+          "O pediatra Sidney Farber, ao concluir que o dano ao tecido pulmonar dependia da obstrução por muco viscoso e pegajoso.",
+          "O pediatra Sidney Farber, ao observar tecido fibroso e cistos no pâncreas."
+        ],
+        "correta": 2,
+        "justificativa": "O slide atribui a mucoviscinose (1943) ao pediatra Sidney Farber, que concluiu que o dano ao pulmão dependia da obstrução por muco viscoso. Os cistos no pâncreas, com tecido fibroso, são o achado da patologista Dorothy Hansine Andersen, que deu o nome fibrose cística (1938).",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 3
+        }
+      }
+    },
+    {
+      "id": "F1-b2",
+      "titulo": "Herança autossômica recessiva",
+      "prioridade": "E",
+      "pontos": [
+        "Padrão **autossômico recessivo**: os pais são **carreadores** do gene alterado, mas não apresentam qualquer sintoma ou manifestação da doença (FC p. 5).",
+        "O desenho do slide, com pai e mãe portadores do gene, dá: **25% criança não afetada, 50% criança portadora do gene, 25% criança com fibrose cística** (p. 5).",
+        "Fatores de risco, segundo o slide: **casamento consanguíneo** e **etnia europeia** (p. 5).",
+        "O gene está no **cromossomo 7** (p. 4)."
+      ],
+      "cuidado": [
+        "As porcentagens 25, 50 e 25 estão só no desenho do slide, não no texto; a proporção de portadores (50%) é a que mais se confunde com a de doentes (25%)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          4,
+          5
+        ]
+      },
+      "confirmado_em_imagem": [
+        5
+      ],
+      "checagem": {
+        "pergunta": "No desenho do slide, com pai e mãe portadores do gene, que proporção dos filhos é portadora, sem ter a doença?",
+        "alternativas": [
+          "25%",
+          "50%",
+          "75%",
+          "100%"
+        ],
+        "correta": 1,
+        "justificativa": "O desenho dá 25% de crianças não afetadas, 50% de crianças portadoras do gene e 25% de crianças com fibrose cística.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 5
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F1-b3",
+      "titulo": "O porteiro CFTR e as seis classes de mutação",
+      "prioridade": "E",
+      "pontos": [
+        "A proteína CFTR funciona como um canal (“porteiro”) na membrana apical das células epiteliais e controla a entrada e a saída de íons **cloreto** e **bicarbonato** (FC p. 6).",
+        "As mutações foram divididas em **seis classes**, conforme a maneira como afetam a função ou o processamento da proteína (p. 6).",
+        "O slide marca a **classe II** (processamento da proteína) como a **mais comum** (p. 6).",
+        "A figura traduzida (Lancet Respir Med 2019) traz, para cada classe, o defeito e o tipo de mutação; na classe II, o exemplo dado é a Phe508del (p. 7).",
+        "A tabela abaixo junta o texto da p. 6 e o defeito rotulado na figura da p. 7."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Classe",
+          "O que o slide diz (p. 6)",
+          "Defeito na figura (p. 7)"
+        ],
+        "linhas": [
+          [
+            "I",
+            "Influenciam a produção de proteínas",
+            "Nenhuma proteína CFTR funcional"
+          ],
+          [
+            "II",
+            "Relacionadas ao processamento das proteínas (mais comum)",
+            "Defeito de tráfego da CFTR"
+          ],
+          [
+            "III",
+            "Afetam a regulação (“abertura”) do canal",
+            "Regulação defeituosa do canal"
+          ],
+          [
+            "IV",
+            "Redução do transporte de íons (condutância)",
+            "Condutância do canal diminuída"
+          ],
+          [
+            "V",
+            "Prejudicam a atividade celular da CFTR; há função residual",
+            "Síntese reduzida da CFTR"
+          ],
+          [
+            "VI",
+            "Influencia a estabilidade da CFTR na membrana plasmática",
+            "Estabilidade da CFTR diminuída"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Na classe V o texto da p. 6 fala em atividade celular com função residual, e a figura da p. 7 fala em síntese reduzida. O slide não diz se são o mesmo mecanismo; guarde as duas leituras."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Uma frase por classe, a partir da tabela: I não produz; II produz, mas não chega à membrana; III chega, mas não abre; IV abre, mas conduz pouco; V tem função residual (p. 6) ou síntese reduzida (p. 7), e o slide não diz se é o mesmo mecanismo; VI não se mantém na membrana. Apoio de memória; os slides não usam essas frases."
+      },
+      "ambiguidade": "fc-classe-v",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          6,
+          7
+        ]
+      },
+      "confirmado_em_imagem": [
+        7
+      ],
+      "checagem": {
+        "pergunta": "Segundo o slide, qual classe de mutação é a mais comum?",
+        "alternativas": [
+          "Classe I, que influencia a produção das proteínas.",
+          "Classe II, relacionada ao processamento das proteínas.",
+          "Classe III, que afeta a abertura do canal.",
+          "Classe VI, que influencia a estabilidade da CFTR na membrana."
+        ],
+        "correta": 1,
+        "justificativa": "O slide escreve “mais comum” ao lado da classe II, a do processamento da proteína. As outras três classes não trazem essa marca.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 6
+        }
+      }
+    },
+    {
+      "id": "F1-b4",
+      "titulo": "Epidemiologia: Brasil e o aumento dos adultos",
+      "prioridade": "I",
+      "pontos": [
+        "No Brasil, a incidência é de **1 caso para 7.500 a 10.000**; nos estados da **região Sul**, **1:1.000**. A incidência varia conforme a região e a miscigenação da população (FC p. 8, citando o Protocolo do Ministério da Saúde de 2024).",
+        "Antes, a doença causava a morte **nos primeiros meses de vida**, por desnutrição, insuficiência pancreática e insuficiência respiratória (p. 9).",
+        "Ao longo dos anos, observa-se um **aumento significativo no número de adultos** (p. 9, registro francês, *CHEST* 2023).",
+        "No gráfico do registro francês, as crianças passam de 82,2% dos pacientes em 1992 para 41,4% em 2019, e os adultos de 17,8% para 58,6% (p. 9)."
+      ],
+      "cuidado": [
+        "O slide dá as razões 1:7.500 a 10.000 e 1:1.000 sem dizer o que o denominador conta. Guarde só o que está escrito."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          8,
+          9
+        ]
+      },
+      "confirmado_em_imagem": [
+        8,
+        9
+      ],
+      "checagem": {
+        "pergunta": "Que proporção o slide dá para os estados da região Sul?",
+        "alternativas": [
+          "1:1.000",
+          "1:7.500",
+          "1:10.000",
+          "1:100.000"
+        ],
+        "correta": 0,
+        "justificativa": "O slide traz 1:1.000 para os estados da região Sul. A faixa de 1:7.500 a 10.000 é a do país inteiro.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 8
+        }
+      }
+    },
+    {
+      "id": "F1-b5",
+      "titulo": "Diagnóstico precoce e sobrevida",
+      "prioridade": "C",
+      "pontos": [
+        "O Registro Brasileiro de Fibrose Cística traz dois gráficos: a distribuição da idade dos indivíduos no ano de seguimento de **2024** e a distribuição da idade **no momento do diagnóstico** (FC p. 10).",
+        "No gráfico do diagnóstico, a barra mais longa é a de **menos de 1 ano**, e o slide anota “**Diagnóstico precoce!**” (p. 10).",
+        "O gráfico da p. 11, de *Nutr Clin Pract* 2025, mostra a **idade mediana de sobrevivência predita, de 1989 a 2023**, em incrementos de cinco anos.",
+        "A anotação do slide: “**sobrevida de > 60 anos, varia conforme região**” (p. 11)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          10,
+          11
+        ]
+      },
+      "confirmado_em_imagem": [
+        10,
+        11
+      ],
+      "checagem": {
+        "pergunta": "Que anotação o slide faz sobre a sobrevida no gráfico de 1989 a 2023?",
+        "alternativas": [
+          "Sobrevida de > 40 anos, igual em todas as regiões.",
+          "Sobrevida de > 60 anos, varia conforme região.",
+          "Sobrevida de > 50 anos, só em centros especializados.",
+          "Sobrevida de > 30 anos, sem variação com o tempo."
+        ],
+        "correta": 1,
+        "justificativa": "O slide anota “Sobrevida de > 60 anos, varia conforme região” sobre a curva da idade mediana de sobrevivência predita.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 11
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "Os dois nomes da doença, quem deu cada um, o ano de cada um e o achado que o motivou.",
+    "A definição: autossômica recessiva, cromossomo 7, gene da CFTR, mais de 2.000 variantes e a consequência das secreções espessas.",
+    "O que significa os pais serem carreadores e a proporção 25%, 50% e 25% do desenho.",
+    "O que a CFTR faz (o “porteiro” de cloreto e bicarbonato) e a ideia de cada uma das seis classes, com a II como a mais comum.",
+    "Como a doença mudou: de morte nos primeiros meses para o aumento de adultos, o diagnóstico precoce e a sobrevida de mais de 60 anos."
+  ]
+}

@@ -1,0 +1,1595 @@
+[
+  {
+    "id": "V-P-001",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "afirmacao": "O slide 5 traz aproximadamente 12% de partos precoces para o mundo e 1 em 10 para o Brasil.",
+    "verdadeiro": false,
+    "explicacao": "Falso: é o contrário. **~1 em 10** é o mundo; **aproximadamente 12%** é o Brasil (slide 5).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-002",
+    "modulo": "P1",
+    "bloco": "P1-b4",
+    "prioridade": "E",
+    "afirmacao": "O prematuro tem reservas energéticas e minerais aumentadas.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide 11 diz **reservas reduzidas**, com elevadas necessidades de nutrientes em relação ao peso.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 11
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-003",
+    "modulo": "P2",
+    "bloco": "P2-b1",
+    "prioridade": "I",
+    "afirmacao": "Os três passos do cuidado nutricional contínuo são avaliar, prescrever e administrar.",
+    "verdadeiro": false,
+    "explicacao": "Falso. São **avaliar, planejar e monitorar** (slide 14). “Prescrever” e “administrar” aparecem na frase “prescrever ≠ administrar”.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 14
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-004",
+    "modulo": "P3",
+    "bloco": "P3-b1",
+    "prioridade": "E",
+    "afirmacao": "Durante a transição das vias, soma-se o que cada via oferece de nutrientes.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 17): na etapa parenteral + enteral, somam-se os nutrientes ofertados por ambas as vias.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 17
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-005",
+    "modulo": "P3",
+    "bloco": "P3-b1",
+    "prioridade": "E",
+    "afirmacao": "O slide 17 traz o critério numérico para suspender a nutrição parenteral.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide não dá critério numérico; dá a regra: a redução de uma via exige atenção ao aporte da outra (**lacuna do material**).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 17
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-006",
+    "modulo": "P3",
+    "bloco": "P3-b2",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide 18, a OMS recomenda oferecer alimentação tão cedo quanto possível a partir do primeiro dia de vida.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 18). Em bebês instáveis, o início depende de julgamento clínico individualizado.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 18
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-007",
+    "modulo": "P3",
+    "bloco": "P3-b3",
+    "prioridade": "E",
+    "afirmacao": "Na ordem de escolha do slide 19, a fórmula para prematuro vem antes do leite de doadora.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A ordem é: **leite da própria mãe, leite de doadora pasteurizado, fórmula para prematuro** (slide 19).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 19
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-008",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "prioridade": "E",
+    "afirmacao": "Alimentação trófica é feita com pequenos volumes enterais e não é o objetivo final da terapia nutricional.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 20).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-009",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "prioridade": "E",
+    "afirmacao": "O slide 20 diz quantos mL/kg/dia definem a dieta trófica e por quantos dias ela deve durar.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide não dá volume nem duração (**lacuna do material**); só avisa que manter dieta mínima por muitos dias sem indicação pode perpetuar déficits.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-010",
+    "modulo": "P3",
+    "bloco": "P3-b5",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide 21, a sonda é uma barreira à futura amamentação.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que a sonda é uma estratégia de alimentação, **não uma barreira** à futura amamentação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 21
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-011",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "prioridade": "E",
+    "afirmacao": "A meta de proteína da nutrição enteral em crescimento é de 3,5 a 4,0 g/kg/dia.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 28).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-012",
+    "modulo": "P4",
+    "bloco": "P4-b3",
+    "prioridade": "E",
+    "afirmacao": "No caso do slide 30, o volume enteral a monitorar é o realmente administrado nas últimas 24 horas.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 30).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 30
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-013",
+    "modulo": "P5",
+    "bloco": "P5-b2",
+    "prioridade": "E",
+    "afirmacao": "As curvas de Fenton 2025 são a 3ª geração e têm curvas específicas por sexo para peso, comprimento e perímetro cefálico.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 25).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 25
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-014",
+    "modulo": "P5",
+    "bloco": "P5-b2",
+    "prioridade": "E",
+    "afirmacao": "O gráfico de Fenton 2025 serve como meta clínica individual de crescimento.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide 25 manda **não confundir** gráfico de referência com meta clínica individual.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 25
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-015",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "prioridade": "E",
+    "afirmacao": "Na classificação ao nascer do slide 26, PIG é abaixo do P10.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 26): PIG < P10; AIG P10–P90; GIG > P90.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-016",
+    "modulo": "P5",
+    "bloco": "P5-b1",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide 24, a confiabilidade do dado antecede a interpretação da curva.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 24).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 24
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-017",
+    "modulo": "P5",
+    "bloco": "P5-b3",
+    "prioridade": "E",
+    "afirmacao": "A mudança de escore-Z deve ser interpretada junto das condições clínicas e do estado hídrico.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 26).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 26
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-018",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "prioridade": "E",
+    "afirmacao": "Nenhum produto formulado reproduz integralmente a matriz biológica do leite humano.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 34).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 34
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-019",
+    "modulo": "P6",
+    "bloco": "P6-b1",
+    "prioridade": "E",
+    "afirmacao": "O slide 35 estabelece que o leite da própria mãe causa menor risco de enterocolite necrosante.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide fala em **associação**, e manda não transformar associação observacional em causalidade comprovada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 35
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-020",
+    "modulo": "P6",
+    "bloco": "P6-b2",
+    "prioridade": "E",
+    "afirmacao": "O leite de doadora passa por triagem e pasteurização, e alguns componentes são reduzidos pelo processamento.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 36).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 36
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-021",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "prioridade": "E",
+    "afirmacao": "Em bebês de muito baixo peso, o leite humano não fortificado pode não suprir todos os nutrientes.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 37).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 37
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-022",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "prioridade": "E",
+    "afirmacao": "Fortificar o leite humano significa desvalorizar o leite da própria mãe.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que fortificar **não significa** desvalorizar o leite da própria mãe (slide 37).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 37
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-023",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide 38, a AAP 2026 não vê evidência suficiente para preferência universal de fortificante humano sobre bovino com proteína hidrolisada.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 38).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 38
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-024",
+    "modulo": "P6",
+    "bloco": "P6-b4",
+    "prioridade": "E",
+    "afirmacao": "A colostroterapia supre a necessidade de nutrientes do prematuro.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Ela **não substitui** a alimentação enteral **nem supre** a necessidade de nutrientes (slide 39).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 39
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-025",
+    "modulo": "P6",
+    "bloco": "P6-b5",
+    "prioridade": "I",
+    "afirmacao": "Segundo o slide 40, a Cochrane 2018 traz estudos grandes com resultados claramente favoráveis.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A Cochrane 2018 traz **estudos pequenos e incerteza** nos principais desfechos; as metanálises maiores e favoráveis são das revisões recentes (slide 40).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 40
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-026",
+    "modulo": "P6",
+    "bloco": "P6-b5",
+    "prioridade": "I",
+    "afirmacao": "Segundo o slide 40, a AAP 2026 reconhece potencial benefício da colostroterapia e a necessidade de seguimento da evidência.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 40).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        39,
+        40
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-027",
+    "modulo": "P7",
+    "bloco": "P7-b4",
+    "prioridade": "I",
+    "afirmacao": "A “regra número 1” do slide 42 é que não há amamentação se não houver a pessoa que amamenta.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 42).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 42
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-028",
+    "modulo": "P7",
+    "bloco": "P7-b2",
+    "prioridade": "C",
+    "afirmacao": "D7, D14 e D28 são prazos obrigatórios definidos pela AAP.",
+    "verdadeiro": false,
+    "explicacao": "Falso. São marcos úteis de avaliação, **não obrigação definida pela AAP** (slide 49).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 49
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-029",
+    "modulo": "P7",
+    "bloco": "P7-b3",
+    "prioridade": "C",
+    "afirmacao": "Segundo o slide 50, a idade gestacional define a prontidão para o peito.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A idade gestacional **informa a maturidade provável**; a avaliação é que mostra a prontidão.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 50
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-030",
+    "modulo": "P7",
+    "bloco": "P7-b5",
+    "prioridade": "C",
+    "afirmacao": "O slide 53 afirma benefícios do FICare com a expressão “estudos mostram”, sem citar a fonte desses estudos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro: os benefícios afirmados são melhora do ganho ponderal, redução de estresse parental e maiores taxas de aleitamento na alta, sem referência (slide 53).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 53
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-P-031",
+    "modulo": "P7",
+    "bloco": "P7-b5",
+    "prioridade": "C",
+    "afirmacao": "Segundo o slide 55, a alta hospitalar é transição, não término do cuidado nutricional.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro (slide 55).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 55
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-001",
+    "modulo": "N1",
+    "bloco": "N1-b1",
+    "prioridade": "I",
+    "afirmacao": "A epilepsia farmacorresistente é listada, no slide do espectro, entre as doenças neuromusculares.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Ela está no grupo das **epilepsias**; as neuromusculares são AME, Duchenne, miopatias congênitas e neuropatias hereditárias (Neuropediatria, p. 4).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-002",
+    "modulo": "N1",
+    "bloco": "N1-b3",
+    "prioridade": "E",
+    "afirmacao": "Segundo o slide, o nutricionista define sozinho as metas e a via de terapia nutricional.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Ele define metas e via **com a equipe** (Neuropediatria, p. 5); a terapia é construída com a criança, a família e a equipe multiprofissional (p. 21).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": [
+        5,
+        21
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-003",
+    "modulo": "N2",
+    "bloco": "N2-b2",
+    "prioridade": "I",
+    "afirmacao": "Na aula de PC, a fração do pós-natal (10 a 15%) é a menor das três.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O pré-natal é 40 a 45% e o perinatal, 45% (aula de PC, p. 15).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 15
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-004",
+    "modulo": "N2",
+    "bloco": "N2-b5",
+    "prioridade": "E",
+    "afirmacao": "No GMFCS, o nível V corresponde apenas ao paciente alimentado por sonda ou gastrostomia.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O nível V é transportado por cadeira de rodas, com alimentação por via oral **ou** com sonda ou gastrostomia (aula de PC, p. 20).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 20
+    },
+    "ambiguidade": "pc-gmfcs-niveis"
+  },
+  {
+    "id": "V-N-006",
+    "modulo": "N3",
+    "bloco": "N3-b4",
+    "prioridade": "I",
+    "afirmacao": "Segundo o slide de PC, lesões corticais explicariam, com certeza, os transtornos da fase oral da deglutição.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que lesões corticais e subcorticais **poderiam explicar**, respectivamente, os transtornos das fases oral e faríngea: é hipótese (aula de PC, p. 38).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 38
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-007",
+    "modulo": "N3",
+    "bloco": "N3-b5",
+    "prioridade": "I",
+    "afirmacao": "Segundo a Figura I, do slide de terapia nutricional, na posição adequada na hora da alimentação não se deve pegar a criança pela nuca.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A recomendação de postura diz: **não pegar a criança pela nuca**, manter pescoço e tronco alongados e pelve estável e simétrica (aula de PC, p. 44).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 44,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "V-N-008",
+    "modulo": "N3",
+    "bloco": "N3-b7",
+    "prioridade": "C",
+    "afirmacao": "O artigo diz que a doença do refluxo gastroesofágico e a constipação crônica podem contribuir para o baixo peso na PC.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O artigo diz que essas enfermidades podem contribuir para o baixo peso; em um estudo com 21 crianças com PC, 67% tinham DRGE e 60%, constipação crônica (artigo, p. 3).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-009",
+    "modulo": "N4",
+    "bloco": "N4-b1",
+    "prioridade": "E",
+    "afirmacao": "Entre as limitações da antropometria, o slide lista que o IMC não diferencia massa magra de massa gorda.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Também são limitações a dificuldade de aferir peso e estatura e as escolioses, contraturas e deformidades (Neuropediatria, p. 9).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 9
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-010",
+    "modulo": "N4",
+    "bloco": "N4-b2",
+    "prioridade": "I",
+    "afirmacao": "O perímetro cefálico é medida principal, quando indicado pela faixa etária.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Está entre as medidas principais, junto com peso, comprimento ou estatura e IMC para idade (Neuropediatria, p. 11).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 11
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-011",
+    "modulo": "N4",
+    "bloco": "N4-b8",
+    "prioridade": "C",
+    "afirmacao": "Segundo o artigo, a albumina sérica avalia o estado mineral ósseo.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A albumina avalia a **reserva de proteína visceral**; o estado mineral ósseo é avaliado por cálcio, fósforo e fosfatase alcalina (artigo, p. 3).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-012",
+    "modulo": "N4",
+    "bloco": "N4-b9",
+    "prioridade": "I",
+    "afirmacao": "O caso clínico da aula diagnostica o estado nutricional pelas curvas de Day.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O diagnóstico do caso é “eutrofia e adequada estatura para a idade” pela **OMS, 2007** (aula de PC, p. 64). O material não diz por que o caso usa outra referência.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 64
+    },
+    "ambiguidade": "pc-referencial-crescimento"
+  },
+  {
+    "id": "V-N-013",
+    "modulo": "N4",
+    "bloco": "N4-b9",
+    "prioridade": "I",
+    "afirmacao": "O slide do caso clínico registra %PP de 2,67% em 3 dias, perda grave de peso (Blackburn).",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro: é o que o slide registra (aula de PC, p. 30). Mas “em 3 dias” não bate com nenhum par de datas do slide. Siga o número que o enunciado trouxer.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 30
+    },
+    "ambiguidade": "pc-caso-clinico-conta"
+  },
+  {
+    "id": "V-N-014",
+    "modulo": "N5",
+    "bloco": "N5-b2",
+    "prioridade": "E",
+    "afirmacao": "O slide traz a equação de Schofield só para 10 a 18 anos e manda usar, para menores, as equações da idade, que não estão no material.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A faixa é de **10 a 18 anos**; as equações para menores não estão no material (Neuropediatria, p. 14). Lacuna do material.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 14
+    },
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "V-N-015",
+    "modulo": "N5",
+    "bloco": "N5-b3",
+    "prioridade": "E",
+    "afirmacao": "Os slides da aula de PC dizem qual método de energia prevalece: DRIs × 1,1, altura × 15/14/11 ou 50 a 70% das NET.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Os slides listam os caminhos e as faixas, mas **não dizem qual prevalece**; é a divergência que dá nome ao módulo (aula de PC, pp. 39 a 42).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": [
+        39,
+        41,
+        42
+      ]
+    },
+    "ambiguidade": "pc-energia-metodos"
+  },
+  {
+    "id": "V-N-016",
+    "modulo": "N5",
+    "bloco": "N5-b4",
+    "prioridade": "I",
+    "afirmacao": "Os valores de 15, 14 e 11 kcal por centímetro são os mesmos na aula de PC e na tabela II do artigo.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Só a referência citada difere: Barbosa et al., 2013, no slide; o artigo atribui a linha da altura a Culley e Middleton, 1969, na coluna de referência da tabela II (aula de PC, p. 41; artigo, p. 7).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 41
+    },
+    "ambiguidade": "pc-autoria-15-14-11"
+  },
+  {
+    "id": "V-N-017",
+    "modulo": "N5",
+    "bloco": "N5-b5",
+    "prioridade": "I",
+    "afirmacao": "Na tabela II do artigo, o fator de tônus muscular é 0,9 se diminuído, 1,0 se normal e 1,1 se aumentado.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. São os fatores da equação [gasto basal × tônus muscular × fator atividade] + crescimento da tabela II (artigo, p. 7).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 7
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-018",
+    "modulo": "N5",
+    "bloco": "N5-b5",
+    "prioridade": "I",
+    "afirmacao": "O artigo afirma que a hipótese de maior gasto energético por movimentos involuntários foi comprovada em estudos clínicos bem delineados.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O artigo diz que a hipótese **ainda não foi comprovada**, e por isso há dúvida sobre o melhor método (artigo, p. 4).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-019",
+    "modulo": "N6",
+    "bloco": "N6-b2",
+    "prioridade": "I",
+    "afirmacao": "Refeições excessivamente prolongadas ou estressantes estão entre as indicações de terapia nutricional enteral.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Está entre as indicações, junto com a alimentação oral insegura ou ineficiente e a ingestão insuficiente apesar das intervenções (Neuropediatria, p. 17).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 17
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-020",
+    "modulo": "N6",
+    "bloco": "N6-b1",
+    "prioridade": "E",
+    "afirmacao": "Para adequar a via oral, o slide manda aumentar a densidade energética sem elevar excessivamente o volume.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Também manda fracionar as refeições, conforme a tolerância, e ajustar postura, utensílios e ritmo (Neuropediatria, p. 16).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 16
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-021",
+    "modulo": "N6",
+    "bloco": "N6-b5",
+    "prioridade": "I",
+    "afirmacao": "No fluxograma da Figura 2, a desnutrição leva a uma redução de 20% nas necessidades energéticas.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O fluxograma traz **acréscimo** de 20% às necessidades na desnutrição (aula de PC, p. 61, só em imagem). O material não diz de onde vem esse 20%.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 61,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": "pc-fluxograma-20pct",
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "V-N-022",
+    "modulo": "N6",
+    "bloco": "N6-b7",
+    "prioridade": "I",
+    "afirmacao": "Segundo o artigo, a criança deve ser alimentada apoiada em ângulo mínimo de 30º e permanecer assim até 30 minutos após a alimentação.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Esse cuidado diminui o risco de aspiração (artigo, p. 4).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-023",
+    "modulo": "N6",
+    "bloco": "N6-b7",
+    "prioridade": "I",
+    "afirmacao": "Segundo o artigo, as crianças alimentadas por sonda não têm deficiência de micronutrientes.",
+    "verdadeiro": false,
+    "explicacao": "Falso. As que se alimentam por sonda **também tendem** a ter essas deficiências, porque a maioria precisa de menos calorias que o recomendado, mas não de menos micronutrientes (artigo, p. 4).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-024",
+    "modulo": "N7",
+    "bloco": "N7-b1",
+    "prioridade": "E",
+    "afirmacao": "A dieta cetogênica é considerada na epilepsia farmacorresistente após a falha de 3 esquemas adequados de medicamentos anticrises.",
+    "verdadeiro": false,
+    "explicacao": "Falso. É após a falha de **2 esquemas adequados** (Neuropediatria, p. 18).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 18
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-026",
+    "modulo": "N7",
+    "bloco": "N7-b4",
+    "prioridade": "I",
+    "afirmacao": "Segundo a tabela III do artigo, a carbamazepina administrada com dieta enteral tem a absorção aumentada.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Com dieta enteral a absorção **diminui**; o preferível é administrar separado da dieta (artigo, p. 8).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 8
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-027",
+    "modulo": "N7",
+    "bloco": "N7-b4",
+    "prioridade": "I",
+    "afirmacao": "Segundo a tabela III do artigo, o fenobarbital e a fenitoína não devem ser administrados junto com a dieta por sonda.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Para os dois a tabela diz que não devem ser administrados concomitantes com a dieta por sonda; ambos podem exigir suplementação de vitamina D (artigo, p. 8).",
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 8
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-N-028",
+    "modulo": "N7",
+    "bloco": "N7-b5",
+    "prioridade": "I",
+    "afirmacao": "O exercício de cetogênica pede que os pacientes sejam classificados pelas curvas da OMS adequadas à idade.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O exercício pede, como primeiro passo, a avaliação nutricional classificando os pacientes pelas curvas da OMS adequadas à idade (exercício, p. 1).",
+    "fonte": {
+      "tipo": "exercicio",
+      "arquivo": "TNP_Exercicio_Cetogenica",
+      "pagina": 1
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-001",
+    "modulo": "F1",
+    "bloco": "F1-b1",
+    "prioridade": "C",
+    "afirmacao": "Foram descritas mais de 2.000 variantes do gene que codifica a proteína CFTR.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide de definição diz que as mutações no gene da CFTR somam mais de 2.000 variantes já descritas (FC p. 4).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 4
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-002",
+    "modulo": "F2",
+    "bloco": "F2-b2",
+    "prioridade": "E",
+    "afirmacao": "A taxa de declínio da função pulmonar é diretamente proporcional à sobrevida.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz **inversamente** proporcional: quanto mais rápido o declínio da função pulmonar, menor a sobrevida (FC p. 14).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 14
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-003",
+    "modulo": "F2",
+    "bloco": "F2-b5",
+    "prioridade": "I",
+    "afirmacao": "No diabetes relacionado à FC, o mecanismo é a disfunção das células beta pancreáticas, que produzem insulina.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. É o mecanismo dado no slide do pâncreas endócrino (FC p. 21).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 21
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-004",
+    "modulo": "F2",
+    "bloco": "F2-b5",
+    "prioridade": "I",
+    "afirmacao": "Os slides explicam por que o diabetes aparece em 40% dos adultos numa página e em 40-50% em outra.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 13 diz 40% dos adultos e a p. 21 diz 40-50% dos adultos, e nenhum slide comenta a diferença (FC p. 13 e p. 21). Guarde cada número com a sua página.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        13,
+        21
+      ],
+      "confirmado_em_imagem": [
+        13
+      ]
+    },
+    "ambiguidade": "fc-diabetes-prevalencia",
+    "confirmado_em_imagem": [
+      13
+    ]
+  },
+  {
+    "id": "V-F-005",
+    "modulo": "F3",
+    "bloco": "F3-b2",
+    "prioridade": "I",
+    "afirmacao": "O teste do suor exige que o paciente tenha mais de duas semanas de vida e peso superior a 3 kg.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. São as condições do slide para realizar o teste do suor (FC p. 24).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 24
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-006",
+    "modulo": "F3",
+    "bloco": "F3-b2",
+    "prioridade": "I",
+    "afirmacao": "No teste do suor, os resultados falso-positivos são frequentes.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que os falso-positivos do teste do suor são **incomuns**, o que sustenta o seu uso na confirmação diagnóstica (FC p. 24).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 24
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-007",
+    "modulo": "F3",
+    "bloco": "F3-b3",
+    "prioridade": "I",
+    "afirmacao": "A radiografia de tórax é recomendada duas vezes ao ano, como a espirometria.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A espirometria é feita pelo menos 2 vezes por ano, a partir dos 5 anos; a radiografia de tórax é recomendada **anualmente** (FC p. 26).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 26
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-008",
+    "modulo": "F3",
+    "bloco": "F3-b6",
+    "prioridade": "I",
+    "afirmacao": "Na exacerbação grave, ou com intolerância a medicamentos por via oral, o slide indica tratamento intravenoso e hospitalização.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Quando a exacerbação é grave ou o paciente não tolera medicamentos por via oral, o antimicrobiano oral da forma leve não basta: o slide indica tratamento intravenoso e hospitalização (FC p. 33).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 33
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-009",
+    "modulo": "F4",
+    "bloco": "F4-b2",
+    "prioridade": "I",
+    "afirmacao": "O slide manda realizar a avaliação nutricional imediatamente se for identificado risco nutricional.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A avaliação é feita nas frequências da linha do tempo, mas, se a triagem identifica risco nutricional, deve ser realizada imediatamente (FC p. 37).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 37,
+      "confirmado_em_imagem": true
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "V-F-010",
+    "modulo": "F4",
+    "bloco": "F4-b5",
+    "prioridade": "E",
+    "afirmacao": "Para a composição corporal, o slide recomenda mais a bioimpedância que o DEXA.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide dá o **DEXA como o mais recomendado**, ou a bioimpedância; esta, com medidas brutas de resistência e reactância (FC p. 41).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 41
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-011",
+    "modulo": "F4",
+    "bloco": "F4-b6",
+    "prioridade": "I",
+    "afirmacao": "As vitaminas A, D, E e K são dosadas a cada 6 meses no monitoramento bioquímico.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide dos exames bioquímicos dá as vitaminas A, D, E e K **1 vez por ano** (FC p. 43).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 43
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-012",
+    "modulo": "F4",
+    "bloco": "F4-b5",
+    "prioridade": "I",
+    "afirmacao": "O slide manda usar as curvas de crescimento da OMS em todas as consultas.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide manda acompanhar o crescimento pelas curvas da OMS em todas as consultas, com índices que mudam conforme a idade (< 2 anos e > 2 anos) (FC p. 39).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 39
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-013",
+    "modulo": "F5",
+    "bloco": "F5-b2",
+    "prioridade": "I",
+    "afirmacao": "Em princípio, os macronutrientes seguem a mesma distribuição da população em geral.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide dá as faixas da população em geral (carboidratos 40% a 65%, proteínas 10% a 35%, lipídios 20 a 35%), com as exceções das situações que cita, como desnutrição ou infecção (FC p. 49).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 49
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-014",
+    "modulo": "F5",
+    "bloco": "F5-b3",
+    "prioridade": "I",
+    "afirmacao": "Para o slide, a amamentação exclusiva vai até a introdução da alimentação complementar, sem idade definida.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O marco é a introdução da alimentação complementar; o slide não dá a idade em que ela ocorre, lacuna do material (FC p. 53).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 53
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-015",
+    "modulo": "F5",
+    "bloco": "F5-b4",
+    "prioridade": "I",
+    "afirmacao": "Para cálcio, ferro e zinco, o slide manda monitorar 1 vez por ano.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Os três têm monitoramento 1x/ano; a suplementação depende da condição de cada um (FC p. 54).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 54
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-016",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "prioridade": "E",
+    "afirmacao": "A suplementação oral deve substituir as refeições principais.",
+    "verdadeiro": false,
+    "explicacao": "Falso. As fórmulas orais são dadas entre as refeições e ao deitar, **para não substituir** as refeições principais (FC p. 59).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 59
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-017",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "prioridade": "I",
+    "afirmacao": "A via pós-pilórica ou a jejunostomia só se justificam em gastroparesia, refluxo gastroesofágico grave ou intolerância à posição gástrica.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. Para a dieta enteral, o slide dá SNE ou gastrostomia, conforme a previsão de tempo de uso, e reserva a via pós-pilórica ou a jejunostomia a essas três situações (FC p. 60).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 60
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-018",
+    "modulo": "F6",
+    "bloco": "F6-b1",
+    "prioridade": "E",
+    "afirmacao": "Doses superiores a 10.000 U de lipase/kg/dia são contraindicadas.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. É o teto da reposição de pancreatina no slide (FC p. 51). O slide não dá a dose inicial nem a por refeição.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 51
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-019",
+    "modulo": "F6",
+    "bloco": "F6-b2",
+    "prioridade": "I",
+    "afirmacao": "Na TNE noturna, as enzimas são ingeridas por via oral antes da infusão e após.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide dá a conduta da TNE noturna: enzimas pela via oral antes da infusão e após; nos pacientes em TNE, a dose segue o conteúdo de gordura da dieta (FC p. 52).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 52
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-020",
+    "modulo": "F6",
+    "bloco": "F6-b2",
+    "prioridade": "I",
+    "afirmacao": "A boca do lactente deve ser limpa antes da administração das enzimas.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A boca é limpa **após** a administração, para prevenir lesões nas gengivas (FC p. 52).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 52
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-021",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "prioridade": "I",
+    "afirmacao": "O slide explica por que 1 g de sal de cozinha aparece como ~17 mEq e como 25 mmol de sódio.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide traz os dois números para 1 g de sal sem relacioná-los (FC p. 56). É uma lacuna; siga a unidade que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 56
+    },
+    "ambiguidade": "fc-sal-unidades"
+  },
+  {
+    "id": "V-F-022",
+    "modulo": "F6",
+    "bloco": "F6-b3",
+    "prioridade": "I",
+    "afirmacao": "Para avaliar a reposição de sódio, o slide manda manter a excreção fracionada de sódio entre 0,5% e 1,5%.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A excreção fracionada de sódio entre 0,5% e 1,5% é o parâmetro que o slide dá para avaliar se a reposição de sódio está adequada; na prática clínica, usa-se a razão sódio/creatinúria entre 17 e 52 mmol/L (FC p. 55).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 55
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-F-023",
+    "modulo": "F6",
+    "bloco": "F6-b6",
+    "prioridade": "I",
+    "afirmacao": "No pré-transplante, a otimização do estado nutricional vale para todos os pacientes, especialmente os com desnutrição grave.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide também pede atenção especial à saúde óssea, que piora após o transplante (FC p. 66).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 66
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-001",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "prioridade": "E",
+    "afirmacao": "A atresia biliar corresponde a 56,2% das causas de transplante hepático no gráfico da p. 8.",
+    "verdadeiro": false,
+    "explicacao": "Falso. No gráfico da p. 8 a atresia biliar tem 44%. Os 56,2% são da coorte de 73 transplantes da Santa Casa de Porto Alegre (p. 50): amostras diferentes, cada número com a sua página.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": [
+        8,
+        50
+      ]
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      8
+    ]
+  },
+  {
+    "id": "V-H-002",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "prioridade": "I",
+    "afirmacao": "A prevalência exata da doença hepática crônica pediátrica é desconhecida, porque os dados vêm de centros de transplante ou de serviços hospitalares.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. É o que a p. 3 diz: a prevalência exata é desconhecida, e os dados vêm de centros de transplante ou serviços hospitalares (Hepatopatias p. 3).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-003",
+    "modulo": "H1",
+    "bloco": "H1-b2",
+    "prioridade": "E",
+    "afirmacao": "Segundo a p. 5, a colestase só pode decorrer de obstrução da árvore biliar intra ou extra-hepática.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 5 dá duas origens: o defeito primário, com obstrução da árvore biliar, e a consequência de doenças que afetam a função dos hepatócitos, que impedem a captação e/ou a conjugação da bile.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-004",
+    "modulo": "H1",
+    "bloco": "H1-b3",
+    "prioridade": "I",
+    "afirmacao": "As doenças colestáticas são defeitos genéticos que afetam o processo de síntese, processamento ou secreção da bile.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. É a definição da p. 12, que usa a fibrose cística como exemplo (Hepatopatias p. 12).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 12
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-005",
+    "modulo": "H1",
+    "bloco": "H1-b4",
+    "prioridade": "E",
+    "afirmacao": "O slide da atresia de vias biliares afirma que 50-70% progridem para fibrose, cirrose e complicações da hipertensão portal.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A p. 9 escreve 'mesmo assim, 50-70% progride', logo depois do Kasai; o slide não diz se esses 50-70% são dos operados.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 9
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-006",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "prioridade": "I",
+    "afirmacao": "A MASLD costuma causar sintomas evidentes, como icterícia, que levam ao diagnóstico.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 16 diz que a MASLD é assintomática e, em geral, identificada por busca ativa em crianças com obesidade e alterações de glicemia, perfil lipídico e pressão arterial.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 16
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-007",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "prioridade": "I",
+    "afirmacao": "O rastreio da MASLD por ultrassonografia e transaminases é recomendado a partir dos 9 anos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A p. 16 recomenda o rastreio por ultrassonografia e transaminases a partir dos 9 anos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 16
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-008",
+    "modulo": "H2",
+    "bloco": "H2-b2",
+    "prioridade": "I",
+    "afirmacao": "Na tabela da p. 17, o limite de triglicerídeos é o mesmo (≥ 150 mg/dL) em todas as idades.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Em menores de 10 anos o limite é ≥ 100 mg/dL; a partir dos 10 anos, ≥ 150 mg/dL ou tratamento hipolipemiante.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 17
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-009",
+    "modulo": "H2",
+    "bloco": "H2-b3",
+    "prioridade": "I",
+    "afirmacao": "No ensaio da p. 19, a dieta habitual reduziu a esteatose tanto quanto a dieta baixa em açúcar.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Na dieta baixa em açúcar a esteatose caiu de 24,9% para 17,3%; na dieta habitual, de 20,8% para 20,0%. A diferença ajustada foi de −6,2%.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 19
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "V-H-010",
+    "modulo": "H2",
+    "bloco": "H2-b4",
+    "prioridade": "I",
+    "afirmacao": "Segundo a p. 18, a MASLD é uma condição reversível, mas a progressão para cirrose na infância não é comum e pode ocorrer já em adultos jovens.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide diz que é reversível, que prevenção e intervenção precoce são fundamentais e que a cirrose na infância não é comum, mas pode ocorrer em adultos jovens.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 18
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-011",
+    "modulo": "H2",
+    "bloco": "H2-b4",
+    "prioridade": "I",
+    "afirmacao": "Para o manejo da MASLD, a p. 21 recomenda atividade física de intensidade leve, só em esportes de competição.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide traz atividade física de intensidade moderada a vigorosa, em esportes e/ou atividades escolares, com pelo menos 60 minutos de atividade física estruturada.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 21
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-012",
+    "modulo": "H3",
+    "bloco": "H3-b1",
+    "prioridade": "I",
+    "afirmacao": "Na p. 24, os efeitos colaterais de medicamentos aparecem na caixa de má digestão e metabolismo de nutrientes.",
+    "verdadeiro": false,
+    "explicacao": "Falso. Estão na caixa de baixa ingestão alimentar, entre os iatrogênicos (junto com a interrupção da alimentação para procedimentos e as restrições alimentares inadequadas).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 24
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-013",
+    "modulo": "H3",
+    "bloco": "H3-b2",
+    "prioridade": "I",
+    "afirmacao": "Segundo a p. 25, as alterações nutricionais são mais leves nas crianças, porque o crescimento e o desenvolvimento exigem menos nutrientes.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 25 diz que, em pacientes pediátricos, as alterações nutricionais são agravadas pelas maiores exigências nutricionais para crescimento e desenvolvimento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 25
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-014",
+    "modulo": "H3",
+    "bloco": "H3-b4",
+    "prioridade": "E",
+    "afirmacao": "O slide manda medir a CB e a PCT uma única vez, na avaliação inicial.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 28 manda realizar as medidas de forma seriada ('a cada 2 semanas ou a cada 3 meses em pacientes estáveis'; o slide não diz qual intervalo vale para quem).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-015",
+    "modulo": "H3",
+    "bloco": "H3-b4",
+    "prioridade": "I",
+    "afirmacao": "A p. 30 afirma que pacientes com desnutrição apresentam maior frequência de complicações da doença hepática crônica.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. É a frase do slide, que vale em geral e não complicação a complicação.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 30
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-016",
+    "modulo": "H4",
+    "bloco": "H4-b1",
+    "prioridade": "E",
+    "afirmacao": "A p. 35 dá a necessidade calórica em kcal/kg e em percentual do REE, sem dizer como escolher entre as duas unidades.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide traz 130 a 180 kcal/kg ou 120-150% do REE e não explica a escolha. Se cair na prova, siga a unidade que o enunciado citar.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 35
+    },
+    "ambiguidade": "figado-energia-unidades"
+  },
+  {
+    "id": "V-H-017",
+    "modulo": "H4",
+    "bloco": "H4-b5",
+    "prioridade": "I",
+    "afirmacao": "Para a ascite, a p. 43 traz no rodapé a promoção do aumento da natriurese com o uso de diuréticos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. A frase está no rodapé do slide, sem ligação visível ao item de sódio nem ao de líquidos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 43
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-018",
+    "modulo": "H4",
+    "bloco": "H4-b6",
+    "prioridade": "I",
+    "afirmacao": "Na p. 44, o BCAA é apresentado como o tratamento padrão da encefalopatia hepática na pediatria.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O slide diz que o uso de BCAA é mais controverso na pediatria, embora possa ser usado em crianças com encefalopatia hepática concomitante ao tratamento farmacológico, quando disponível.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 44
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-019",
+    "modulo": "H4",
+    "bloco": "H4-b7",
+    "prioridade": "I",
+    "afirmacao": "Para evitar o jejum noturno prolongado, a p. 45 admite o uso de SNO ou de TNE complementar noturna.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide manda evitar jejum noturno prolongado e diz que SNO ou TNE complementar noturna podem ser utilizados.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 45
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-020",
+    "modulo": "H5",
+    "bloco": "H5-b1",
+    "prioridade": "I",
+    "afirmacao": "Para o slide, o transplante hepático só se justifica quando a qualidade de vida está preservada.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 47 pede qualidade de vida comprometida de forma suficiente para compensar o risco de mortalidade associado ao transplante, depois de reconhecida a progressão da doença sem outros meios eficazes de tratamento.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 47
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-021",
+    "modulo": "H5",
+    "bloco": "H5-b2",
+    "prioridade": "I",
+    "afirmacao": "O PELD estima o risco de mortalidade em três meses de crianças de qualquer idade que estão na lista de espera.",
+    "verdadeiro": false,
+    "explicacao": "Falso. O PELD vale para crianças com menos de 12 anos com hepatopatia crônica incluídas em lista de espera (p. 48).",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 48
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-022",
+    "modulo": "H5",
+    "bloco": "H5-b1",
+    "prioridade": "C",
+    "afirmacao": "Na coorte da Santa Casa de Porto Alegre, a maioria dos 73 transplantes foi de meninas.",
+    "verdadeiro": false,
+    "explicacao": "Falso. A p. 50 traz 53,4% de meninos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 50
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-023",
+    "modulo": "H5",
+    "bloco": "H5-b4",
+    "prioridade": "I",
+    "afirmacao": "Após o transplante, o slide manda iniciar a TNE o mais breve possível, em menos de 24 h após a presença de ruídos hidroaéreos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide diz TNE o mais breve possível, < 24 h após a presença de ruídos hidroaéreos; a TNP só entra se a TNE não puder começar em 5 a 7 dias.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 52
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "V-H-024",
+    "modulo": "H5",
+    "bloco": "H5-b5",
+    "prioridade": "I",
+    "afirmacao": "Segundo a p. 54, a doença óssea silenciosa exige monitoramento laboratorial a cada 3-6 meses nos 2 primeiros anos.",
+    "verdadeiro": true,
+    "explicacao": "Verdadeiro. O slide dá 53% de deficiência de vitamina D seis anos pós-Tx e pede monitoramento laboratorial a cada 3-6 meses nos 2 primeiros anos.",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 54
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  }
+]

@@ -1,0 +1,214 @@
+{
+  "id": "H1",
+  "titulo": "Colestáticas e hepatocelulares; atresia de vias biliares",
+  "preteste": [
+    "Q-H1-01",
+    "Q-H1-03"
+  ],
+  "blocos": [
+    {
+      "id": "H1-b1",
+      "titulo": "O quadro geral da doença hepática crônica pediátrica",
+      "prioridade": "E",
+      "pontos": [
+        "A **prevalência exata é desconhecida**: os dados vêm de centros de transplante ou de serviços hospitalares (Hepatopatias p. 3).",
+        "O slide dá três razões de relevância: são **precursoras de cirrose e de carcinoma hepatocelular no adulto**; o **tratamento e a prevenção no contexto pediátrico são altamente custo-efetivos**; e as condições têm **impacto significativo na qualidade de vida** (p. 3).",
+        "**Mais de 100 doenças hepáticas** podem afetar crianças e jovens, com sinais e sintomas muito variáveis: algumas são leves, outras causam lesão hepática, cirrose e insuficiência hepática. A doença hepática na infância **pode oferecer risco à vida se não for tratada** (p. 7).",
+        "Cerca de **50% têm causa genética**, e **20% dos transplantes** são por doenças monogênicas (p. 8).",
+        "No gráfico das causas de transplante hepático, a **atresia biliar é a mais comum, com 44%**; vêm depois a colestase intra-hepática familiar (8%) e, com 7% cada, a falência aguda, a síndrome de Alagille e a deficiência de alfa-1-antitripsina (p. 8)."
+      ],
+      "cuidado": [
+        "O slide não diz de que total são os “~50%” de causa genética; a frase aparece sob o título da doença hepática crônica pediátrica.",
+        "Os 44% de atresia são do gráfico da p. 8 (causas de transplante hepático); os 56,2% da p. 50 são de uma coorte de 73 transplantes da Santa Casa de Porto Alegre. São amostras diferentes: cada número fica com a sua página."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          3,
+          7,
+          8
+        ]
+      },
+      "confirmado_em_imagem": [
+        8
+      ],
+      "checagem": {
+        "pergunta": "No gráfico das causas de transplante hepático (p. 8), qual é a causa mais comum?",
+        "alternativas": [
+          "Colestase intra-hepática familiar.",
+          "Síndrome de Alagille.",
+          "Atresia biliar.",
+          "Falência aguda."
+        ],
+        "correta": 2,
+        "justificativa": "A atresia biliar tem 44% no gráfico, e o próprio slide a destaca como a mais comum. A colestase intra-hepática familiar tem 8%; Alagille e falência aguda, 7% cada.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 8
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H1-b2",
+      "titulo": "Colestáticas, hepatocelulares e o que é colestase",
+      "prioridade": "E",
+      "pontos": [
+        "O slide divide a doença hepática crônica pediátrica em **dois grupos**, na tabela abaixo (Hepatopatias p. 4), e põe entre eles uma seta de **sobreposição**.",
+        "A **colestase** tem duas origens (p. 5): um **defeito primário** (as doenças colestáticas), que **diminui ou interrompe o fluxo biliar para o duodeno** por **obstrução da árvore biliar intra ou extra-hepática**; ou a **consequência de doenças que afetam a função dos hepatócitos**, que impedem a **captação e/ou a conjugação** da bile."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Grupo (p. 4)",
+          "O que o slide lista"
+        ],
+        "linhas": [
+          [
+            "Doenças colestáticas",
+            "Atresia biliar; fibrose cística; colangite esclerosante; colestase intra-hepática familiar; síndrome de Alagille; deficiência de alfa-1 antitripsina"
+          ],
+          [
+            "Doenças hepatocelulares",
+            "Hepatites virais; esteatose associada à disfunção metabólica; doença de Wilson; hepatites autoimunes"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide não nomeia as doenças do segundo caminho da colestase nem diz se são as da lista hepatocelular da p. 4. Não complete: guarde as duas origens como o slide as descreve."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Primeiro caminho: a bile não escoa (via biliar obstruída). Segundo: a função do hepatócito está afetada e impede a captação e/ou a conjugação da bile. Apoio de memória; o slide não usa essa frase."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          4,
+          5
+        ]
+      },
+      "checagem": {
+        "pergunta": "Segundo a p. 4, qual destas doenças está entre as colestáticas?",
+        "alternativas": [
+          "Doença de Wilson.",
+          "Fibrose cística.",
+          "Hepatites autoimunes.",
+          "Hepatites virais."
+        ],
+        "correta": 1,
+        "justificativa": "A p. 4 lista a fibrose cística entre as doenças colestáticas. Doença de Wilson, hepatites autoimunes e hepatites virais estão no grupo das hepatocelulares.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 4
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H1-b3",
+      "titulo": "Sinais da colestase e o que o slide diz de cada grupo",
+      "prioridade": "E",
+      "pontos": [
+        "Os três sinais da colestase, ilustrados por fotos, são **prurido**, **icterícia** e **colúria e acolia** (Hepatopatias p. 6).",
+        "As **doenças colestáticas** são **defeitos genéticos** que afetam o processo de **síntese, processamento ou secreção da bile** (p. 12).",
+        "Na **fibrose cística**, **40% dos pacientes** desenvolvem doença hepática, por **inflamação e obstrução de ductos e vias biliares**, e ela é responsável pela **morte de 5 a 10% dos pacientes** (p. 12).",
+        "A figura da p. 12 (traduzida com uso de IA, diz o slide) situa no fígado e nas vias biliares a colangite esclerosante primária, a síndrome de Alagille, a fibrose cística e a atresia de vias biliares extra-hepáticas, e mostra o defeito na síntese de ácidos biliares.",
+        "As **hepatocelulares**, na p. 13: hepatites virais, hepatites medicamentosas, doença de Wilson, esteatose hepática e hepatites autoimunes."
+      ],
+      "cuidado": [
+        "A lista hepatocelular da p. 13 traz as **hepatites medicamentosas** e escreve “esteatose hepática”; a da p. 4 não tem as medicamentosas e escreve “esteatose associada à disfunção metabólica”. O slide não explica a diferença."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          6,
+          12,
+          13
+        ]
+      },
+      "confirmado_em_imagem": [
+        12
+      ],
+      "checagem": {
+        "pergunta": "Na fibrose cística, que proporção dos pacientes desenvolve doença hepática, segundo a p. 12?",
+        "alternativas": [
+          "5 a 10%.",
+          "20%.",
+          "40%.",
+          "50%."
+        ],
+        "correta": 2,
+        "justificativa": "A p. 12 diz que 40% dos pacientes com fibrose cística desenvolvem doença hepática. Os 5 a 10% são a proporção de mortes que ela causa.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 12
+        }
+      }
+    },
+    {
+      "id": "H1-b4",
+      "titulo": "Atresia de vias biliares e a portoenterostomia de Kasai",
+      "prioridade": "E",
+      "pontos": [
+        "Definição do slide: **inflamação dos ductos biliares** que causa **obstrução progressiva e retenção da bile no fígado**, com dano hepático que pode **evoluir rapidamente para cirrose e óbito** (Hepatopatias p. 9).",
+        "É uma **doença idiopática**, com manifestação **nas primeiras semanas de vida** (1 em cada 10.000). Os achados são **icterícia (colestase)**, *failure to thrive* e **deficiência de vitaminas lipossolúveis** (p. 9).",
+        "A **portoenterostomia de Kasai** é feita aos **60-90 dias de vida**: uma **anastomose entre o fígado e uma porção do intestino delgado**, que permite a **drenagem direta da bile** (p. 9).",
+        "**Mesmo assim**, 50-70% progridem para **fibrose, cirrose e complicações da hipertensão portal** (p. 9).",
+        "A p. 10 traz só a figura: o ducto biliar normal ao lado dos ductos bloqueados (rótulos em inglês). A p. 11 é um vídeo (link “Biliary Atresia”), sem texto para estudar."
+      ],
+      "cuidado": [
+        "O slide escreve “mesmo assim” logo depois do Kasai, mas não diz se os 50-70% são dos operados nem em que idade a cirurgia foi feita. Guarde a frase como está."
+      ],
+      "diagrama": "atresia-kasai-transplante",
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          9,
+          10,
+          11
+        ]
+      },
+      "confirmado_em_imagem": [
+        10,
+        11
+      ],
+      "checagem": {
+        "pergunta": "Em que faixa de idade o slide situa a portoenterostomia de Kasai?",
+        "alternativas": [
+          "Nas primeiras semanas de vida.",
+          "Entre 6 e 12 meses de vida.",
+          "Aos 60-90 dias de vida.",
+          "Depois que a cirrose se instala."
+        ],
+        "correta": 2,
+        "justificativa": "O slide diz portoenterostomia de Kasai aos 60-90 dias de vida. “Primeiras semanas de vida” é quando a doença se manifesta, não a idade da cirurgia.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 9
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "Os dois grupos da p. 4 e a seta de sobreposição, com ao menos dois exemplos de cada.",
+    "As duas origens da colestase (p. 5) e os três sinais ilustrados na p. 6: prurido, icterícia, colúria e acolia.",
+    "Os números de fibrose cística da p. 12: 40% com doença hepática e 5 a 10% de mortes.",
+    "A atresia de vias biliares: definição, manifestação nas primeiras semanas, Kasai aos 60-90 dias e os 50-70% que progridem mesmo assim.",
+    "Por que a atresia aparece como causa mais comum de transplante no gráfico da p. 8 (44%), e o que o slide não diz sobre os “~50%” de causa genética."
+  ]
+}

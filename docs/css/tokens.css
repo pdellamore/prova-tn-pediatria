@@ -1,0 +1,185 @@
+/* ───────────────────────────────────────────────────────────
+   Crescer — tokens
+   Papel frio no claro, grafite no escuro.
+   Prematuro = rosa · Neuro e PC = violeta · Fibrose cística = azul · Fígado = verde-musgo
+   Prioridade: E tijolo · I âmbar · C cinza
+   ─────────────────────────────────────────────────────────── */
+
+@font-face {
+  font-family: "Bricolage";
+  src: url("../assets/fonts/bricolage-latin.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Bricolage";
+  src: url("../assets/fonts/bricolage-latin-ext.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+    U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF,
+    U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  --papel: #f4f6f8;
+  --superficie: #ffffff;
+  --superficie-2: #e9edf1;
+  --linha: #d3dae1;
+  --linha-forte: #adb8c3;
+  --tinta: #12171d;
+  --tinta-fraca: #525e6b;
+
+  --prematuro: #b02a6b;
+  --prematuro-forte: #86194f;
+  --prematuro-fraco: #f9e3ee;
+  --neuro: #5b3fc0;
+  --neuro-forte: #402a96;
+  --neuro-fraco: #e9e4fa;
+  --fc: #1f62b5;
+  --fc-forte: #144783;
+  --fc-fraco: #dfeaf8;
+  --figado: #55740f;
+  --figado-forte: #3d540a;
+  --figado-fraco: #e8efd2;
+
+  --essencial: #b3261e;
+  --essencial-fraco: #fae3e1;
+  --importante: #8a5300;
+  --importante-fraco: #fbeed6;
+  --complementar: #5f6b76;
+  --complementar-fraco: #e6eaee;
+
+  --ok: #11694b;
+  --ok-fraco: #dcf0e7;
+  --erro: #b3261e;
+  --erro-fraco: #fae3e1;
+  --aviso-fundo: #fdf2dd;
+  --aviso-linha: #d8a33f;
+
+  --sombra: 0 1px 2px rgba(18, 23, 29, 0.06), 0 2px 10px rgba(18, 23, 29, 0.05);
+  --sombra-alta: 0 4px 24px rgba(18, 23, 29, 0.12);
+
+  --serif: "Bricolage", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --curva: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --r-p: 8px;
+  --r-m: 14px;
+  --r-g: 20px;
+  --largura: 44rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) {
+    --papel: #0e1217;
+    --superficie: #171c23;
+    --superficie-2: #212832;
+    --linha: #323b47;
+    --linha-forte: #4a5663;
+    --tinta: #eef1f4;
+    --tinta-fraca: #a4aeb9;
+
+    --prematuro: #ff8fc0;
+    --prematuro-forte: #ffb5d6;
+    --prematuro-fraco: #3d1428;
+    --neuro: #b4a0ff;
+    --neuro-forte: #cfc2ff;
+    --neuro-fraco: #231a4a;
+    --fc: #7db4ff;
+    --fc-forte: #a8cdff;
+    --fc-fraco: #10253f;
+    --figado: #b4d85a;
+    --figado-forte: #d0ea8c;
+    --figado-fraco: #26330a;
+
+    --essencial: #ff7b6f;
+    --essencial-fraco: #3a1c1a;
+    --importante: #e8ad3d;
+    --importante-fraco: #342814;
+    --complementar: #9aa5b1;
+    --complementar-fraco: #242b34;
+
+    --ok: #4ecb91;
+    --ok-fraco: #0f2a20;
+    --erro: #ff7b6f;
+    --erro-fraco: #3a1c1a;
+    --aviso-fundo: #2d2413;
+    --aviso-linha: #a8822f;
+
+    --sombra: 0 1px 2px rgba(0, 0, 0, 0.35), 0 2px 10px rgba(0, 0, 0, 0.3);
+    --sombra-alta: 0 4px 24px rgba(0, 0, 0, 0.5);
+  }
+}
+
+:root[data-tema="escuro"] {
+  --papel: #0e1217;
+  --superficie: #171c23;
+  --superficie-2: #212832;
+  --linha: #323b47;
+  --linha-forte: #4a5663;
+  --tinta: #eef1f4;
+  --tinta-fraca: #a4aeb9;
+
+  --prematuro: #ff8fc0;
+  --prematuro-forte: #ffb5d6;
+  --prematuro-fraco: #3d1428;
+  --neuro: #b4a0ff;
+  --neuro-forte: #cfc2ff;
+  --neuro-fraco: #231a4a;
+  --fc: #7db4ff;
+  --fc-forte: #a8cdff;
+  --fc-fraco: #10253f;
+  --figado: #b4d85a;
+  --figado-forte: #d0ea8c;
+  --figado-fraco: #26330a;
+
+  --essencial: #ff7b6f;
+  --essencial-fraco: #3a1c1a;
+  --importante: #e8ad3d;
+  --importante-fraco: #342814;
+  --complementar: #9aa5b1;
+  --complementar-fraco: #242b34;
+
+  --ok: #4ecb91;
+  --ok-fraco: #0f2a20;
+  --erro: #ff7b6f;
+  --erro-fraco: #3a1c1a;
+  --aviso-fundo: #2d2413;
+  --aviso-linha: #a8822f;
+
+  --sombra: 0 1px 2px rgba(0, 0, 0, 0.35), 0 2px 10px rgba(0, 0, 0, 0.3);
+  --sombra-alta: 0 4px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* Cada tela declara de qual trilha é; tudo o mais herda daqui. */
+[data-trilha="prematuro"] {
+  --trilha-cor: var(--prematuro);
+  --trilha-forte: var(--prematuro-forte);
+  --trilha-fraco: var(--prematuro-fraco);
+}
+[data-trilha="neuro"] {
+  --trilha-cor: var(--neuro);
+  --trilha-forte: var(--neuro-forte);
+  --trilha-fraco: var(--neuro-fraco);
+}
+[data-trilha="fc"] {
+  --trilha-cor: var(--fc);
+  --trilha-forte: var(--fc-forte);
+  --trilha-fraco: var(--fc-fraco);
+}
+[data-trilha="figado"] {
+  --trilha-cor: var(--figado);
+  --trilha-forte: var(--figado-forte);
+  --trilha-fraco: var(--figado-fraco);
+}
+:root {
+  --trilha-cor: var(--prematuro);
+  --trilha-forte: var(--prematuro-forte);
+  --trilha-fraco: var(--prematuro-fraco);
+}

@@ -1,0 +1,410 @@
+{
+  "id": "H3",
+  "titulo": "Impacto nutricional e avaliação",
+  "preteste": [
+    "Q-H3-02",
+    "Q-H3-05"
+  ],
+  "blocos": [
+    {
+      "id": "H3-b1",
+      "titulo": "Por que a hepatopatia leva à desnutrição",
+      "prioridade": "E",
+      "pontos": [
+        "Na doença hepática crônica, a **desnutrição** tem **quatro causas** no slide (Hepatopatias p. 22): **má digestão e metabolismo de nutrientes**, **baixa ingestão alimentar**, **hipermetabolismo e catabolismo proteico acelerado** e **impacto negativo de tratamentos**.",
+        "A p. 24 reorganiza as **consequências da disfunção hepática** em **três caixas**, na tabela abaixo."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Caixa (p. 24)",
+          "O que o slide lista"
+        ],
+        "linhas": [
+          [
+            "Baixa ingestão alimentar",
+            "Anorexia, esvaziamento gástrico retardado, náusea/vômito, distensão abdominal (ascite, organomegalia); disgeusia secundária a deficiências nutricionais, depressão, modificações dietéticas; iatrogênicos: interrupção da alimentação para procedimentos, falta de reinício precoce da nutrição, restrições alimentares inadequadas, efeitos colaterais de medicamentos"
+          ],
+          [
+            "Má digestão e metabolismo de nutrientes",
+            "Redução de ácidos biliares intraluminais (colestase ou desvio biliar), insuficiência pancreática (primária ou secundária), trânsito intestinal acelerado; enteropatias relacionadas à hipertensão portal ou medicamentos; aumento das perdas por diarreia, eletrólitos e minerais em caso de alteração renal"
+          ],
+          [
+            "Gasto energético e catabolismo",
+            "Contexto inflamatório, infecções recorrentes; resistência à insulina e limitação da síntese proteica; limitação de estoques de glicogênio e aceleração do jejum"
+          ]
+        ]
+      },
+      "cuidado": [
+        "A p. 22 tem quatro causas e a p. 24, três caixas. Os tratamentos da p. 22 aparecem na p. 24 como “iatrogênicos”, dentro de baixa ingestão, mas o slide não faz essa correspondência por escrito. Guarde cada página com o seu esquema."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Come pouco, digere mal, gasta muito: as três caixas da p. 24. Apoio de memória; o slide não usa essa frase."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          22,
+          24
+        ]
+      },
+      "checagem": {
+        "pergunta": "Na p. 24, em qual caixa aparece a interrupção da alimentação para procedimentos?",
+        "alternativas": [
+          "Má digestão e metabolismo de nutrientes.",
+          "Gasto energético e catabolismo.",
+          "Baixa ingestão alimentar.",
+          "Nenhuma: não consta na p. 24."
+        ],
+        "correta": 2,
+        "justificativa": "A interrupção da alimentação para procedimentos está entre os iatrogênicos, dentro da caixa de baixa ingestão alimentar.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 24
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H3-b2",
+      "titulo": "Sinais e sintomas, e a dimensão da desnutrição",
+      "prioridade": "E",
+      "pontos": [
+        "A p. 23 lista **doze** sinais e sintomas: **icterícia**, **dor/inchaço/distensão abdominal**, **alterações no padrão de sono**, **fezes acinzentadas/brancas/pálidas**, **sangue nas fezes/urina**, **perda de apetite**, **náuseas**, **ganho de peso insuficiente**, **prurido** (coceira generalizada e persistente), **fadiga/perda de energia**, **hematomas/sangramento** e **enzimas hepáticas acima do normal** (Hepatopatias p. 23).",
+        "Nas crianças, as alterações nutricionais são **agravadas pelas maiores exigências para crescimento e desenvolvimento** (p. 25).",
+        "**Desnutrição grave** afeta **60%** das crianças com hepatopatias crônicas e **até 80% no estágio terminal** (p. 25).",
+        "Há **impacto negativo** nos desfechos clínicos e no período pós-transplante (p. 25)."
+      ],
+      "cuidado": [
+        "Os 60% e 80% são da p. 25 (JPGN 2019). A p. 29 traz outra distribuição, 20,6% de ASG C, de um estudo diferente. Cada número fica com a sua página."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          23,
+          25
+        ]
+      },
+      "checagem": {
+        "pergunta": "Que proporção das crianças com hepatopatia crônica tem desnutrição grave, segundo a p. 25?",
+        "alternativas": [
+          "20,6%, e até 60% no estágio terminal.",
+          "40%, e até 60% no estágio terminal.",
+          "60%, e até 80% no estágio terminal.",
+          "80%, e até 100% no estágio terminal."
+        ],
+        "correta": 2,
+        "justificativa": "A p. 25 diz 60% das crianças com hepatopatias crônicas e até 80% no estágio terminal. O 20,6% é a fração ASG C do estudo da p. 29.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 25
+        }
+      }
+    },
+    {
+      "id": "H3-b3",
+      "titulo": "As cinco frentes da avaliação e o que o peso e a estatura mostram",
+      "prioridade": "E",
+      "pontos": [
+        "A avaliação nutricional tem **cinco frentes** (Hepatopatias p. 26): **história clínica** (doença de base, impacto no consumo alimentar, medicações, condição socioeconômica); **antropometria** (peso, estatura, CB e PCT em medidas seriadas); **exame físico** (deficiências nutricionais, acúmulo de fluidos, manifestações da doença hepática); **funcionalidade** (força do aperto de mão e teste de sentar e levantar da cadeira); **composição corporal** (DEXA e tomografia computadorizada).",
+        "O **peso** é mais suscetível ao impacto de **edema, ascite e organomegalia**, mas reflete alterações **mais agudas**; a **estatura** é fundamental e tende a refletir alterações **crônicas**; o acompanhamento da **circunferência da cintura** pode ajudar a discriminar (p. 27).",
+        "A classificação se baseia nas **curvas da OMS**, na tabela abaixo (p. 27)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Parâmetro (p. 27)",
+          "Definição",
+          "Moderado",
+          "Grave",
+          "Implicação"
+        ],
+        "linhas": [
+          [
+            "Emagrecimento",
+            "Baixo peso-para-estatura",
+            "Escore Z de −2 a −3",
+            "Escore Z < −3",
+            "Desnutrição aguda"
+          ],
+          [
+            "Retardo de crescimento",
+            "Baixa estatura-para-idade",
+            "Escore Z de −2 a −3",
+            "Escore Z < −3",
+            "Desnutrição crônica"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O cabeçalho “Grave” da tabela traz uma letra sobrescrita (a) que o slide não explica."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "O peso conta o recente (e se engana com líquido); a estatura conta o crônico. Apoio de memória; o slide não usa essa frase."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          26,
+          27
+        ]
+      },
+      "confirmado_em_imagem": [
+        27
+      ],
+      "checagem": {
+        "pergunta": "Pela tabela da p. 27, o que indica baixa estatura-para-idade com escore Z < −3?",
+        "alternativas": [
+          "Emagrecimento grave, que implica desnutrição aguda.",
+          "Retardo de crescimento moderado, que implica desnutrição crônica.",
+          "Retardo de crescimento grave, que implica desnutrição crônica.",
+          "Emagrecimento moderado, que implica desnutrição aguda."
+        ],
+        "correta": 2,
+        "justificativa": "Baixa estatura-para-idade é o retardo de crescimento, e o escore Z < −3 é a coluna grave; a implicação, no slide, é desnutrição crônica.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 27
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H3-b4",
+      "titulo": "CB, PCT e o estudo da ASG",
+      "prioridade": "E",
+      "pontos": [
+        "A **CB e a PCT** são medidas dos **membros superiores**, com **menor propensão a acúmulo de fluidos**; são **preditoras de desnutrição** e **sensíveis a modificações agudas** do estado nutricional (Hepatopatias p. 28).",
+        "O slide manda realizar **de forma seriada, a cada 2 semanas ou a cada 3 meses em pacientes estáveis** (p. 28).",
+        "**Desnutrição**: o slide põe na mesma elipse **percentil < 5** na classificação por **Frisancho** e **escore Z −2**, sem conectivo entre os dois (p. 28).",
+        "Em um **estudo prospectivo** com crianças de **3 meses a 18 anos**, a **ASG identificou maior número de crianças com desnutrição do que as curvas de crescimento** (p. 29). O artigo é *Subjective global nutritional assessment as a nutritional tool in childhood chronic liver disease*.",
+        "Distribuição: **ASG A 51,1%**, **ASG B 28,3%** e **ASG C 20,6%** (p. 29). **Pacientes com desnutrição apresentam maior frequência de complicações** da doença hepática crônica (p. 30)."
+      ],
+      "cuidado": [
+        "A frase “a cada 2 semanas ou a cada 3 meses em pacientes estáveis” não diz qual intervalo vale para quem; só “estáveis” aparece, no fim.",
+        "Os percentuais do slide (51,1%, 28,3% e 20,6%) não se reproduzem a partir dos n do gráfico (44, 22 e 19), e o slide não explica. Guarde-os como o slide dá.",
+        "No gráfico da p. 30, ascite, infecções e colangite chegam ao topo da escala no grupo ASG C, mas a hemorragia digestiva e a lesão renal aguda (AKI) têm a barra mais alta no grupo B. A frase do slide vale em geral, não complicação a complicação."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          28,
+          29,
+          30
+        ]
+      },
+      "checagem": {
+        "pergunta": "Qual achado o slide atribui à ASG em comparação com as curvas de crescimento?",
+        "alternativas": [
+          "Identificou menor número de crianças com desnutrição.",
+          "Identificou o mesmo número de crianças com desnutrição.",
+          "Identificou maior número de crianças com desnutrição.",
+          "Só identificou desnutrição em crianças acima de 12 anos."
+        ],
+        "correta": 2,
+        "justificativa": "O slide diz que a ASG identificou maior número de crianças com desnutrição do que as curvas de crescimento.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 29
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H3-b5",
+      "titulo": "Exame físico: o que cada achado sugere faltar",
+      "prioridade": "E",
+      "pontos": [
+        "A tabela da p. 31 é o **exame físico direcionado** de pacientes com doença hepática **colestática ou terminal**: cada **achado clínico** aponta para uma **deficiência** (Hepatopatias p. 31).",
+        "O slide traz a tabela do artigo (JPGN 2019) **em inglês**. A tabela abaixo é uma **seleção das linhas**, com os termos em português por tradução nossa."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Achado (p. 31, tradução nossa)",
+          "Deficiência no slide"
+        ],
+        "linhas": [
+          [
+            "Edema",
+            "Proteína"
+          ],
+          [
+            "Queilite angular",
+            "Ferro"
+          ],
+          [
+            "Glossite",
+            "Complexo B"
+          ],
+          [
+            "Olhos secos, lágrimas diminuídas",
+            "Vitamina A"
+          ],
+          [
+            "Hiperplasia gengival",
+            "Vitamina C"
+          ],
+          [
+            "Punhos alargados, rosário raquítico",
+            "Vitamina D"
+          ],
+          [
+            "Fraturas",
+            "Vitamina D, vitamina K, Ca, Mg, P"
+          ],
+          [
+            "Dor óssea",
+            "Vitamina C, vitamina A (excesso)"
+          ],
+          [
+            "Perda de reflexos tendinosos profundos, ataxia de tronco e de membros",
+            "Vitamina E"
+          ],
+          [
+            "Queratose perifolicular",
+            "Vitamina A"
+          ],
+          [
+            "Alopecia, erupções periorificiais",
+            "Zinco"
+          ],
+          [
+            "Pele seca/áspera",
+            "Deficiência de ácidos graxos essenciais"
+          ],
+          [
+            "Petéquias, púrpura",
+            "Vitaminas K/C"
+          ],
+          [
+            "Diarreia",
+            "Zinco, proteína"
+          ]
+        ]
+      },
+      "cuidado": [
+        "A coluna do slide se chama “Deficiency”, mas em algumas linhas o item é um **excesso** (“vitamin A (excess)” na dor óssea). Confira o inglês na p. 31 antes de decorar a tradução."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          31
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Na tabela da p. 31, qual deficiência se associa a olhos secos e lágrimas diminuídas?",
+        "alternativas": [
+          "Vitamina C.",
+          "Zinco.",
+          "Vitamina A.",
+          "Ferro."
+        ],
+        "correta": 2,
+        "justificativa": "A tabela do artigo (JPGN 2019) associa olhos secos e lágrimas diminuídas (*dry eyes, decreased tears*) à vitamina A. A vitamina C aparece com hiperplasia gengival, o zinco com alopecia e o ferro com queilite angular.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 31
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H3-b6",
+      "titulo": "Complicações da doença hepática e a ascite",
+      "prioridade": "E",
+      "pontos": [
+        "A figura da p. 32 (*Children* 2025) ilustra, por região do corpo, as **características clínicas** de crianças com doença hepática crônica: **encefalopatia**, epistaxe, telangiectasias (*spider naevi*), síndrome hepatopulmonar e hipertensão pulmonar, **colestase**, hiperesplenismo, hemorragia gastrointestinal, **ascite**, má absorção, eGFR reduzida e microalbuminúria, síndrome hepatorrenal, hipotonia, atrofia muscular, icterícia, osteopenia, trombocitopenia, neuropatia periférica e hipocratismo digital (Hepatopatias p. 32).",
+        "A p. 33 mostra a **sobrevida livre de transplante conforme o grau de ascite** (Tratado de pediatria, 2024), com o valor rotulado no fim da curva, aos **12 meses**, na tabela abaixo. **Quanto maior o grau de ascite, menor a sobrevida livre de transplante.**"
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Grupo (p. 33)",
+          "Sobrevida livre de transplante aos 12 meses"
+        ],
+        "linhas": [
+          [
+            "Sem ascite",
+            "97,1%"
+          ],
+          [
+            "Com ascite",
+            "56,9%"
+          ],
+          [
+            "Ascite grau 1",
+            "80,8%"
+          ],
+          [
+            "Ascite grau 2",
+            "52,0%"
+          ],
+          [
+            "Ascite grau 3",
+            "13,6%"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide não define os graus 1, 2 e 3 de ascite nem diz o tamanho da amostra. Guarde a ordem dos graus e os valores rotulados."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          32,
+          33
+        ]
+      },
+      "confirmado_em_imagem": [
+        32,
+        33
+      ],
+      "checagem": {
+        "pergunta": "Qual é a sobrevida livre de transplante, aos 12 meses, para ascite grau 3 na p. 33?",
+        "alternativas": [
+          "13,6%.",
+          "52,0%.",
+          "56,9%.",
+          "80,8%."
+        ],
+        "correta": 0,
+        "justificativa": "O valor rotulado para ascite grau 3 é 13,6%. O 52,0% é do grau 2, o 56,9% é do grupo “com ascite” e o 80,8% é do grau 1.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 33
+        },
+        "confirmado_em_imagem": true
+      }
+    }
+  ],
+  "feynman": [
+    "As quatro causas da desnutrição da p. 22 e as três caixas da p. 24, com um exemplo em cada.",
+    "A dimensão do problema: 60% de desnutrição grave nas hepatopatias crônicas e até 80% no estágio terminal.",
+    "As cinco frentes da avaliação e por que o peso engana (edema, ascite, organomegalia) enquanto a estatura mostra o crônico.",
+    "A tabela da OMS da p. 27: emagrecimento e retardo de crescimento, moderado e grave, e a implicação de cada um.",
+    "CB e PCT: por que os membros superiores, o intervalo de reavaliação do slide e o que a ASG achou em relação às curvas.",
+    "Três pares de achado e carência da tabela da p. 31, e a sobrevida livre de transplante por grau de ascite na p. 33."
+  ]
+}

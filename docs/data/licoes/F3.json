@@ -1,0 +1,319 @@
+{
+  "id": "F3",
+  "titulo": "Rastreio, diagnóstico e tratamento clínico",
+  "preteste": [
+    "Q-F3-01",
+    "Q-F3-02"
+  ],
+  "blocos": [
+    {
+      "id": "F3-b1",
+      "titulo": "Triagem neonatal: o TIR",
+      "prioridade": "I",
+      "pontos": [
+        "O teste de triagem neonatal é a dosagem do **tripsinogênio imunorreativo (TIR)**, em **duas dosagens, obrigatoriamente, até os 30 dias de vida** (FC p. 23).",
+        "O TIR é uma proteína precursora de enzimas digestivas, produzida no pâncreas, e funciona como **indicador indireto** da doença (p. 23).",
+        "**88%** dos pacientes são assintomáticos no momento da triagem (p. 23).",
+        "O TIR é **positivo se > 70 ng/mL**; o segundo teste positivo leva à **confirmação diagnóstica** (p. 23)."
+      ],
+      "cuidado": [
+        "O slide diz que o TIR é um indicador indireto e que 88% são assintomáticos na triagem. Ele não diz quais exames fazem a confirmação neste slide; isso vem nos dois seguintes."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 23
+      },
+      "checagem": {
+        "pergunta": "Em que valor o slide considera o TIR positivo?",
+        "alternativas": [
+          "> 30 ng/mL",
+          "> 70 ng/mL",
+          "≥ 60 ng/mL",
+          "> 200 ng/mL"
+        ],
+        "correta": 1,
+        "justificativa": "O TIR é positivo se > 70 ng/mL. Os 30 são os dias de vida do prazo, os 60 mmol/L são o limite do teste do suor anormal, e os 200 µg/g são o corte da elastase fecal.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 23
+        }
+      }
+    },
+    {
+      "id": "F3-b2",
+      "titulo": "Confirmar: teste do suor e teste genético",
+      "prioridade": "I",
+      "pontos": [
+        "**Teste do suor**: mede a quantidade de cloreto no suor após estímulo elétrico ou térmico (FC p. 24).",
+        "Condições do slide: o indivíduo deve ter **mais de duas semanas de vida e peso superior a 3 kg**; **falso-positivos são incomuns** (p. 24).",
+        "Resultados na tabela abaixo: normal ≤ 39, intermediário ou suspeito 40 a 59, anormal ≥ 60 mmol/L (p. 24).",
+        "**Teste genético**, indicado quando: o teste do suor é **intermediário** (confirmação); o teste do suor é **positivo** (identificar a mutação e tratar); o teste do suor é **negativo na presença de múltiplas manifestações clínicas** (p. 25).",
+        "Método recomendado: **análise molecular completa do gene CFTR** (p. 25)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Resultado do teste do suor",
+          "Cloreto no suor"
+        ],
+        "linhas": [
+          [
+            "Normal",
+            "≤ 39 mmol/L"
+          ],
+          [
+            "Intermediário ou suspeito",
+            "40 a 59 mmol/L"
+          ],
+          [
+            "Anormal",
+            "≥ 60 mmol/L"
+          ]
+        ]
+      },
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Os dois limites que dividem as três faixas são 39 e 60: até 39 normal, de 40 a 59 intermediário, de 60 em diante anormal. Apoio de memória; o slide não usa essa frase."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          24,
+          25
+        ]
+      },
+      "checagem": {
+        "pergunta": "Que resultado do teste do suor o slide classifica como intermediário ou suspeito?",
+        "alternativas": [
+          "≤ 39 mmol/L",
+          "40 a 59 mmol/L",
+          "≥ 60 mmol/L",
+          "60 a 79 mmol/L"
+        ],
+        "correta": 1,
+        "justificativa": "O slide dá normal ≤ 39, intermediário ou suspeito de 40 a 59 e anormal ≥ 60 mmol/L.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 24
+        }
+      }
+    },
+    {
+      "id": "F3-b3",
+      "titulo": "Função pulmonar: espirometria e radiografia",
+      "prioridade": "I",
+      "pontos": [
+        "**Espirometria** a partir dos **5 anos de idade**, **pelo menos 2 vezes por ano**, com e sem uso de broncodilatadores (FC p. 26).",
+        "Ela mede a quantidade de ar mobilizado para dentro e para fora dos pulmões: **capacidade vital forçada (CVF)**, **volume expiratório forçado no 1º segundo (VEF1)** e a **razão VEF1/CVF** (p. 26).",
+        "**Radiografia de tórax anualmente** (p. 26)."
+      ],
+      "cuidado": [
+        "O slide 27 repete o título e traz duas imagens de exame do tórax, sem legenda escrita. Nada do que está escrito dá para atribuir a elas."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          26,
+          27
+        ]
+      },
+      "confirmado_em_imagem": [
+        27
+      ],
+      "checagem": {
+        "pergunta": "A partir de que idade, e com que frequência mínima, o slide indica a espirometria?",
+        "alternativas": [
+          "A partir dos 2 anos, 1 vez por ano.",
+          "A partir dos 5 anos, pelo menos 2 vezes por ano.",
+          "A partir dos 10 anos, anualmente.",
+          "A partir dos 6 anos, a cada 3 meses."
+        ],
+        "correta": 1,
+        "justificativa": "A espirometria é indicada a partir dos 5 anos, pelo menos 2 vezes por ano. A radiografia de tórax é anual, e os 10 anos são a idade do teste de tolerância oral à glicose.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 26
+        }
+      }
+    },
+    {
+      "id": "F3-b4",
+      "titulo": "Equipe, objetivos e tratamento clínico",
+      "prioridade": "I",
+      "pontos": [
+        "O acompanhamento é **multidisciplinar, vigoroso e contínuo, em centro especializado de referência** no manejo da FC (FC p. 28).",
+        "O slide da equipe tem **cinco frentes**: fisioterapia respiratória, reposição enzimática, suporte nutricional, moduladores da CFTR, higiene e controle de infecção (p. 28).",
+        "**Objetivos do tratamento**: prevenir infecções do trato respiratório e exacerbações; retardar ou minimizar as complicações sistêmicas; melhorar a qualidade de vida; aumentar a expectativa de vida (p. 29).",
+        "**Tratamento clínico** (p. 30): imunizações de rotina; antibióticos para tratar patógenos; nebulizações para diluir as secreções; broncodilatadores para prevenir o estreitamento das vias aéreas.",
+        "Corticosteroides podem ser necessários durante a exacerbação, e os moduladores da CFTR entram em pessoas com variantes específicas (p. 30)."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          28,
+          29,
+          30
+        ]
+      },
+      "checagem": {
+        "pergunta": "Qual destes é uma das cinco frentes da equipe multidisciplinar no slide?",
+        "alternativas": [
+          "Transplante pulmonar.",
+          "Higiene e controle de infecção.",
+          "Nutrição parenteral.",
+          "Reposição hormonal."
+        ],
+        "correta": 1,
+        "justificativa": "O slide traz fisioterapia respiratória, reposição enzimática, suporte nutricional, moduladores da CFTR e higiene e controle de infecção. Transplante e nutrição parenteral aparecem em outros slides, mas não nessa lista.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 28
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F3-b5",
+      "titulo": "Moduladores da CFTR",
+      "prioridade": "I",
+      "pontos": [
+        "**Potencializadores** aumentam a abertura do canal na membrana celular; **corretores** melhoram o processamento e o tráfego da proteína CFTR até a superfície celular (FC p. 31).",
+        "Na figura (*JAMA* 2023): a variante **p.Gly551Asp** causa perda da condução do cloreto e do bicarbonato, e o potencializador (ex.: ivacaftor) restaura a função do canal; a variante **p.Phe508del** causa dobramento incorreto da proteína e sua degradação antes de alcançar a superfície, e entram corretores (ex.: elexacaftor e tezacaftor) mais potencializador (p. 31).",
+        "Efeitos: melhoram a função pulmonar, reduzem exacerbações, aumentam o IMC e diminuem o cloreto no suor, com magnitude variável conforme a classe de genótipo e a geração do fármaco (p. 32).",
+        "**4** medicações aprovadas pela ANVISA e **2** incorporadas e disponibilizadas pelo SUS; **uso restrito a partir de 6 anos**; **menos de 50%** dos pacientes do registro brasileiro usavam moduladores em 2024 (p. 32).",
+        "Em menores de 2 anos os dados ainda são limitados, mas sugerem que o início precoce pode modificar o curso da doença e preservar a função pulmonar (p. 32)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Tipo",
+          "O que faz (p. 31)",
+          "Exemplo na figura"
+        ],
+        "linhas": [
+          [
+            "Potencializador",
+            "Aumenta a abertura do canal na membrana celular",
+            "Ivacaftor"
+          ],
+          [
+            "Corretor",
+            "Melhora o processamento e o tráfego da CFTR até a superfície celular",
+            "Elexacaftor e tezacaftor"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Na p. 32 o slide diz que os dados em menores de 2 anos sugerem benefício do início precoce e, no mesmo slide, que o uso é restrito a partir de 6 anos. O slide não concilia as duas frases."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Potencializador abre o canal; corretor leva a proteína até a superfície. Apoio de memória; o slide não usa essa frase."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": [
+          31,
+          32
+        ]
+      },
+      "confirmado_em_imagem": [
+        31
+      ],
+      "checagem": {
+        "pergunta": "O que fazem os corretores, segundo o slide?",
+        "alternativas": [
+          "Aumentam a abertura do canal na membrana celular.",
+          "Melhoram o processamento e o tráfego da proteína CFTR até a superfície celular.",
+          "Reabsorvem o cloro do suor para o interior das células.",
+          "Substituem a reposição de enzimas pancreáticas."
+        ],
+        "correta": 1,
+        "justificativa": "Os corretores melhoram o processamento e o tráfego da CFTR até a superfície da célula. Aumentar a abertura do canal é a função dos potencializadores.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 31
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "F3-b6",
+      "titulo": "Exacerbações: identificar e manejar",
+      "prioridade": "I",
+      "pontos": [
+        "**Identificação** (FC p. 33): aumento da tosse, alteração no aspecto das secreções, febre, alterações na ausculta pulmonar, **queda do VEF1 e da saturação**, alterações radiológicas, **perda ponderal**, hipoxemia e esforço ventilatório.",
+        "**Manejo leve**: antimicrobianos por via oral, de acordo com a cultura de secreção respiratória (p. 33).",
+        "**Manejo grave ou com intolerância a medicamentos por via oral**: tratamento intravenoso e necessidade de hospitalização (p. 33)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Gravidade (p. 33)",
+          "Manejo"
+        ],
+        "linhas": [
+          [
+            "Leve",
+            "Antimicrobianos por via oral, de acordo com a cultura de secreção respiratória"
+          ],
+          [
+            "Grave ou intolerância a medicamentos por via oral",
+            "Tratamento intravenoso e necessidade de hospitalização"
+          ]
+        ]
+      },
+      "cuidado": [
+        "A perda ponderal está entre os sinais de exacerbação: o estado nutricional entra na identificação, não só no tratamento."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Fibrose_Cistica",
+        "pagina": 33
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Que manejo o slide indica para a exacerbação leve?",
+        "alternativas": [
+          "Tratamento intravenoso, com hospitalização.",
+          "Antimicrobianos por via oral, de acordo com a cultura de secreção respiratória.",
+          "Corticosteroide isolado, sem antimicrobiano.",
+          "Antimicrobianos por via oral, sem cultura."
+        ],
+        "correta": 1,
+        "justificativa": "Na exacerbação leve, antimicrobianos por via oral guiados pela cultura da secreção respiratória. O tratamento intravenoso com hospitalização é o da exacerbação grave ou com intolerância à via oral.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Fibrose_Cistica",
+          "pagina": 33
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "O TIR: o que é, o prazo de duas dosagens até os 30 dias, o corte de > 70 ng/mL e o que acontece se o segundo teste é positivo.",
+    "O teste do suor: condições (mais de duas semanas e mais de 3 kg) e as três faixas de cloreto, com 39 e 60 como limites.",
+    "As três indicações do teste genético e o método recomendado.",
+    "A espirometria (a partir dos 5 anos, pelo menos 2 vezes por ano) e a radiografia anual.",
+    "As cinco frentes da equipe, os quatro objetivos do tratamento e o que o tratamento clínico inclui.",
+    "Potencializadores e corretores: o que cada um faz, com um exemplo da figura, e o que o slide diz de disponibilidade e de idade.",
+    "Como se identifica uma exacerbação e a diferença de manejo entre a leve e a grave."
+  ]
+}

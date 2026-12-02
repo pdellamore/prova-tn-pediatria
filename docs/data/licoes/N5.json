@@ -1,0 +1,292 @@
+{
+  "id": "N5",
+  "titulo": "Estimar energia: os quatro métodos que não coincidem",
+  "preteste": [
+    "Q-N5-01",
+    "Q-N5-02"
+  ],
+  "blocos": [
+    {
+      "id": "N5-b1",
+      "titulo": "Estimar a energia: fatores, métodos e o alerta da ESPGHAN",
+      "prioridade": "E",
+      "pontos": [
+        "**Fatores que influenciam o gasto energético**: mobilidade (deambulador, cadeirante ou restrito ao leito); tônus muscular (hipotonia, normotonia ou hipertonia); composição corporal (quantidade de massa livre de gordura); condição clínica (crescimento, intercorrências e metabolismo) (Neuropediatria p. 13).",
+        "**Métodos de estimativa**, na ordem do slide: 1) calorimetria indireta, quando disponível; 2) equações preditivas, como ponto de partida; 3) monitoramento da evolução ponderal e da composição corporal (p. 13).",
+        "A ESPGHAN recomenda usar as referências dietéticas de crianças com desenvolvimento típico **como ponto de partida**. A própria diretriz alerta que as DRIs **podem superestimar** as necessidades, principalmente nas crianças com baixa mobilidade e crescimento comprometido (p. 13)."
+      ],
+      "cuidado": [
+        "O slide chama as DRIs e as equações de **ponto de partida**, e pede monitoramento: não trate nenhuma estimativa como valor final."
+      ],
+      "apoio": null,
+      "ambiguidade": "neuro-energia-metodos",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": 13
+      },
+      "checagem": {
+        "pergunta": "O que a diretriz da ESPGHAN alerta sobre partir das DRIs de crianças típicas, segundo a aula de neuropediatria?",
+        "alternativas": [
+          "Que podem subestimar as necessidades de qualquer criança.",
+          "Que só valem para crianças que deambulam.",
+          "Que devem ser mantidas sem reavaliação.",
+          "Que podem superestimar, principalmente com baixa mobilidade e crescimento comprometido."
+        ],
+        "correta": 3,
+        "justificativa": "O slide diz que as DRIs podem superestimar as necessidades, principalmente em crianças com baixa mobilidade e crescimento comprometido.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 13
+        }
+      }
+    },
+    {
+      "id": "N5-b2",
+      "titulo": "As duas equações da aula de neuropediatria",
+      "prioridade": "E",
+      "pontos": [
+        "**Schofield**: estima o gasto energético basal a partir do peso. Meninos de 10 a 18 anos: **(0,074 × peso [kg] + 2,754) × 1.000**. Meninas de 10 a 18 anos: **(0,056 × peso [kg] + 2,898) × 1.000** (Neuropediatria p. 14).",
+        "A ESPGHAN 2017 considera a Schofield razoável e ressalta que todas as fórmulas são apenas um ponto de partida, exigindo reavaliação da resposta nutricional (p. 14).",
+        "**TMB × 1,1** (Romano et al., 2017): energia (kcal/dia) = TMB × 1,1 (p. 15).",
+        "TMB de **meninos**: 66,5 + (13,75 × P) + (5,003 × A) − (6,775 × I). TMB de **meninas**: 65,1 + (9,56 × P) + (1,850 × A) − (4,676 × I); P = peso (kg), A = altura (cm), I = idade (anos) (p. 15)."
+      ],
+      "cuidado": [
+        "O slide traz só a faixa de 10 a 18 anos e manda usar, para menores, as equações da idade, que **não estão no material**. Ele também não informa a unidade do resultado da Schofield. Não complete."
+      ],
+      "apoio": null,
+      "ambiguidade": "neuro-energia-metodos",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Neuropediatria",
+        "pagina": [
+          14,
+          15
+        ]
+      },
+      "checagem": {
+        "pergunta": "A equação de Schofield apresentada no slide vale para qual faixa etária?",
+        "alternativas": [
+          "De 10 a 18 anos, com equações separadas para meninos e meninas.",
+          "Para todas as idades, com uma equação única.",
+          "Só para lactentes.",
+          "De 0 a 3 anos, para meninos e meninas."
+        ],
+        "correta": 0,
+        "justificativa": "O slide traz as equações de Schofield para meninos e meninas de 10 a 18 anos, e avisa que, para crianças menores, devem ser usadas as equações correspondentes à idade.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Neuropediatria",
+          "pagina": 14
+        }
+      }
+    },
+    {
+      "id": "N5-b3",
+      "titulo": "Na aula de PC: DRI × 1,1, calorimetria e 50 a 70% das necessidades",
+      "prioridade": "E",
+      "pontos": [
+        "O slide das necessidades nutricionais na PC lista três caminhos: **estimada pela fórmula das DRIs para crianças saudáveis × 1,1 (FD)**; **calorimetria indireta**; **estimada pela altura** (aula de PC p. 39).",
+        "Para crianças e adolescentes com **PC grave** que precisam de **cadeira de rodas** para mobilidade e/ou **gastrostomia** para alimentação: **50 a 70% das NET** das crianças saudáveis da mesma idade (DRIs) (p. 42).",
+        "A aula não diz qual dos métodos prevalece: é a divergência que dá nome ao módulo."
+      ],
+      "cuidado": [
+        "Um caminho multiplica a DRI por **1,1** (mais que o saudável) e outro usa **50 a 70%** (menos que o saudável). Os slides não dizem qual escolher; a calculadora de energia na PC mostra os quatro métodos lado a lado."
+      ],
+      "apoio": null,
+      "ambiguidade": "pc-energia-metodos",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": [
+          39,
+          42
+        ]
+      },
+      "checagem": {
+        "pergunta": "Para PC grave com cadeira de rodas e/ou gastrostomia, qual faixa a aula de PC traz?",
+        "alternativas": [
+          "Altura × 11 kcal.",
+          "DRI das crianças saudáveis × 1,1.",
+          "50 a 70% das necessidades das crianças saudáveis da mesma idade.",
+          "110 a 150% do VET."
+        ],
+        "correta": 2,
+        "justificativa": "O slide diz que crianças e adolescentes com PC grave, com cadeira de rodas e/ou gastrostomia, necessitam de 50 a 70% das NET das crianças saudáveis da mesma idade (DRIs). A altura × 11 kcal é para quem não deambula; 110 a 150% do VET é outro assunto, da fibrose cística.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 42
+        }
+      }
+    },
+    {
+      "id": "N5-b4",
+      "titulo": "Energia pela altura: 15, 14 ou 11 kcal por centímetro",
+      "prioridade": "E",
+      "pontos": [
+        "A aula dá a necessidade energética na PC a partir da altura, na tabela abaixo (aula de PC p. 41).",
+        "A dieta é **normocalórica, normoproteica e normolipídica**, **rica em fibras**, com os demais nutrientes conforme as DRIs (p. 41).",
+        "O slide cita Barbosa et al., 2013 como fonte (p. 41)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Método (situação motora)",
+          "Fórmula"
+        ],
+        "linhas": [
+          [
+            "Deambula, não apresenta disfunção motora",
+            "Altura (cm) × 15 kcal"
+          ],
+          [
+            "Deambula, apresenta disfunção motora",
+            "Altura (cm) × 14 kcal"
+          ],
+          [
+            "Não deambula",
+            "Altura (cm) × 11 kcal"
+          ]
+        ]
+      },
+      "cuidado": [
+        "Os números são os mesmos nas duas fontes; o slide cita Barbosa et al., 2013, e o artigo atribui a linha da altura a Culley e Middleton, 1969, na coluna de referência da tabela II. Se a questão pedir o autor, siga o material que ela citar."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "O fator **desce com a mobilidade**: **15** (deambula sem disfunção) → **14** (deambula com disfunção) → **11** (não deambula). Apoio de memória; a aula não usa essa regra."
+      },
+      "ambiguidade": "pc-autoria-15-14-11",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": 41
+      },
+      "checagem": {
+        "pergunta": "Pela altura, uma criança com PC que não deambula tem a necessidade estimada por qual fórmula na aula?",
+        "alternativas": [
+          "Altura (cm) × 15 kcal.",
+          "Altura (cm) × 14 kcal.",
+          "Altura (cm) × 11 kcal.",
+          "Altura (cm) × 1,1 kcal."
+        ],
+        "correta": 2,
+        "justificativa": "O slide diz altura × 11 kcal para quem não deambula; × 15 é para quem deambula sem disfunção motora e × 14, para quem deambula com disfunção motora.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 41
+        }
+      }
+    },
+    {
+      "id": "N5-b5",
+      "titulo": "A tabela II do artigo: a linha “calorimetria indireta” e a equação com tônus e atividade",
+      "prioridade": "E",
+      "pontos": [
+        "A tabela II do artigo traz três linhas: a ingestão diária pelo gasto energético basal (**consumo = gasto basal × 1,1**), uma linha rotulada **“Calorimetria indireta”** e a altura (**15, 14 ou 11 kcal/cm**) (artigo p. 7).",
+        "A linha rotulada “calorimetria indireta” traz, na verdade, uma equação: **consumo energético = [gasto basal (BRM) × tônus muscular × fator atividade] + crescimento** (artigo p. 7).",
+        "BRM = área de superfície corporal (m²) × taxa metabólica padrão (kcal/m²/h) × 24 h. **Tônus**: 0,9 se diminuído, 1,0 se normal, 1,1 se aumentado. **Fator atividade**: 1,1 se acamado, 1,2 se depende de cadeira de rodas ou rasteja, 1,3 se deambula. **Crescimento** = 5 kcal por grama de ganho de peso desejado (artigo p. 7).",
+        "A NASPGHAN recomenda estimar as necessidades pelas DRIs para gasto basal, por calorimetria indireta ou pela altura. O artigo diz que a hipótese de maior gasto por movimentos involuntários não foi comprovada em estudos bem delineados e que ainda há dúvida sobre o melhor método (artigo p. 4)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Linha da tabela II",
+          "O que a linha traz"
+        ],
+        "linhas": [
+          [
+            "Ingestão diária pelo gasto energético basal",
+            "Consumo = gasto basal × 1,1"
+          ],
+          [
+            "“Calorimetria indireta” (rótulo)",
+            "[BRM × tônus × fator atividade] + crescimento"
+          ],
+          [
+            "Altura",
+            "15, 14 ou 11 kcal/cm"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O rótulo “calorimetria indireta” está sobre uma **equação preditiva**, não sobre uma medida. A aula (p. 39) também lista a calorimetria indireta, sem fórmula. Se a questão citar o artigo, vale o que está na tabela.",
+        "A tabela II do artigo tem duas colunas, “Método de cálculo” e “Referência bibliográfica”, com cada referência pareada à sua linha: o site das DRIs na ingestão pelo gasto basal, Krick et al. (1992) na linha rotulada “calorimetria indireta” e Culley e Middleton (1969) na linha da altura."
+      ],
+      "apoio": null,
+      "ambiguidade": "pc-artigo-tabela2-rotulo",
+      "fonte": {
+        "tipo": "artigo",
+        "arquivo": "TNP_Artigo_PC",
+        "pagina": [
+          4,
+          7
+        ]
+      },
+      "checagem": {
+        "pergunta": "Na equação da linha “calorimetria indireta” da tabela II do artigo, qual é o fator atividade de quem depende de cadeira de rodas ou rasteja?",
+        "alternativas": [
+          "1,0",
+          "1,1",
+          "1,2",
+          "1,3"
+        ],
+        "correta": 2,
+        "justificativa": "O fator atividade é 1,1 para acamado, 1,2 para quem depende de cadeira de rodas ou rasteja e 1,3 para quem deambula. O 1,0 é o tônus normal.",
+        "fonte": {
+          "tipo": "artigo",
+          "arquivo": "TNP_Artigo_PC",
+          "pagina": 7
+        }
+      }
+    },
+    {
+      "id": "N5-b6",
+      "titulo": "O caso clínico: a NET e a dieta enteral atual",
+      "prioridade": "I",
+      "pontos": [
+        "**Diagnóstico nutricional**: eutrofia e adequada estatura para a idade (OMS, 2007) (aula de PC p. 64).",
+        "**NET**: 2.232 kcal/dia, escrito como “RDA × PA” (p. 64).",
+        "**Dieta enteral atual**: fórmula polimérica Nutren Jr 26%, 300 mL, 6 vezes ao dia; volume total 1.800 mL; **VCT 2.180 kcal/dia, perfazendo 97% da NET**; proteína 65,52 g/dia, ou 1,33 g/kg de peso atual; densidade calórica 1,03 kcal/mL; mais água enteral, 100 mL, 6 vezes ao dia (p. 64).",
+        "O slide seguinte pergunta “Plano terapêutico?” e não traz a resposta (p. 65)."
+      ],
+      "cuidado": [
+        "“RDA × PA” não é nenhum dos métodos das pp. 39 a 42; o ponto de atenção do caso, no módulo N4, trata disso. Siga o número que o enunciado trouxer."
+      ],
+      "apoio": null,
+      "ambiguidade": "pc-caso-vct-densidade",
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Paralisia_Cerebral",
+        "pagina": [
+          64,
+          65
+        ]
+      },
+      "checagem": {
+        "pergunta": "No caso clínico, a dieta enteral atual cobre qual percentual da NET, segundo o slide?",
+        "alternativas": [
+          "87%",
+          "97%",
+          "100%",
+          "107%"
+        ],
+        "correta": 1,
+        "justificativa": "O slide registra VCT de 2.180 kcal/dia, perfazendo 97% da NET de 2.232 kcal/dia.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Paralisia_Cerebral",
+          "pagina": 64
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "Os fatores que mexem no gasto energético e por que a ESPGHAN manda tratar as DRIs como ponto de partida que pode superestimar.",
+    "A Schofield (10 a 18 anos) e a TMB × 1,1, e o que o slide não diz (unidade e equações das idades menores).",
+    "Os quatro métodos da PC lado a lado: DRI × 1,1; altura × 15, 14 ou 11; 50 a 70% das necessidades; a equação de tônus × atividade da tabela II do artigo.",
+    "O que cada fonte cita para o 15/14/11 (e que o artigo atribui a linha da altura a Culley e Middleton, 1969) e por que a linha “calorimetria indireta” do artigo é uma equação.",
+    "No caso clínico, o que o slide registra (2.232 kcal/dia, 97%) e a conta que não fecha."
+  ]
+}

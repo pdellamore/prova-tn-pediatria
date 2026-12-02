@@ -1,0 +1,237 @@
+{
+  "id": "H2",
+  "titulo": "MASLD na infância",
+  "preteste": [
+    "Q-H2-01",
+    "Q-H2-05"
+  ],
+  "blocos": [
+    {
+      "id": "H2-b1",
+      "titulo": "MASLD na infância: tamanho do problema, rastreio e sinais",
+      "prioridade": "I",
+      "pontos": [
+        "Entre as **crianças menores de 5 anos**, **86 países** registraram **aumento na prevalência de sobrepeso desde 2010** (Atlas Mundial da Obesidade 2026, Hepatopatias p. 14).",
+        "Estima-se que **1 em cada 3 crianças com obesidade** tenha MASLD (p. 15).",
+        "A MASLD é **assintomática**; em geral é identificada por **busca ativa** em crianças com **obesidade** e alterações de **glicemia, perfil lipídico e pressão arterial** (p. 16).",
+        "O **rastreio por ultrassonografia e transaminases** é recomendado **a partir dos 9 anos** (p. 16).",
+        "**Sinais** que o slide lista: **acanthosis nigricans**, **ciclo menstrual irregular** e **sonolência diurna** devida à apneia obstrutiva do sono (p. 16)."
+      ],
+      "cuidado": [
+        "O mapa da p. 14 trata de sobrepeso em menores de 5 anos; o slide não liga esses países a dados de MASLD. E a frase da p. 15 vale para crianças com obesidade, não para todas as crianças."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          14,
+          15,
+          16
+        ]
+      },
+      "checagem": {
+        "pergunta": "A partir de que idade o slide recomenda o rastreio por ultrassonografia e transaminases?",
+        "alternativas": [
+          "5 anos.",
+          "9 anos.",
+          "12 anos.",
+          "13 anos."
+        ],
+        "correta": 1,
+        "justificativa": "A p. 16 recomenda o rastreio a partir dos 9 anos. Os 5 anos são o corte do mapa de sobrepeso (p. 14), os 12 anos são o da frase dos agonistas de GLP-1 (p. 21), e os 13 anos, o do corte de pressão arterial (p. 17).",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 16
+        }
+      }
+    },
+    {
+      "id": "H2-b2",
+      "titulo": "A tabela de cinco componentes da p. 17",
+      "prioridade": "I",
+      "pontos": [
+        "A tabela da p. 17 traz **cinco componentes**, cada um com o seu limite (tabela abaixo; Hepatopatias p. 17).",
+        "Dois limites **mudam com a idade**: a **pressão arterial** (< 13 anos × ≥ 13 anos) e os **triglicerídeos** (< 10 anos × ≥ 10 anos).",
+        "Nos menores de 13 anos o corte é **PA ≥ percentil 95 ou ≥ 130/80 mmHg (o que for menor)**; a partir dos 13, **130/85 mmHg** ou tratamento anti-hipertensivo específico."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Componente (p. 17)",
+          "Limite no slide"
+        ],
+        "linhas": [
+          [
+            "IMC ou CC",
+            "IMC ≥ percentil 85 para a idade/sexo (escore Z do IMC ≥ +1); CC > percentil 95 OU ajustado à etnia"
+          ],
+          [
+            "Glicemia de jejum",
+            "Glicemia de jejum ≥ 100 mg/dL OU glicemia ≥ 200 mg/dL OU 2 horas pós-TOTG ≥ 140 mg/dL OU HbA1c ≥ 5,7% OU diagnóstico/tratamento para DM2"
+          ],
+          [
+            "Pressão arterial",
+            "< 13 anos: PA ≥ percentil 95 ou ≥ 130/80 mmHg (o que for menor); ≥ 13 anos: 130/85 mmHg OU tratamento anti-hipertensivo específico"
+          ],
+          [
+            "Triglicerídeos",
+            "< 10 anos: ≥ 100 mg/dL; ≥ 10 anos: ≥ 150 mg/dL OU tratamento hipolipemiante"
+          ],
+          [
+            "HDL-colesterol",
+            "HDL-c ≤ 40 mg/dL ou tratamento hipolipemiante"
+          ]
+        ]
+      },
+      "cuidado": [
+        "O slide não dá título à tabela, não diz de que critério se trata e não diz quantos componentes precisam estar presentes. Guarde os limites, não uma regra de contagem."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "Só dois limites mudam com a idade: a pressão arterial aos 13 anos e os triglicerídeos aos 10 (de 100 para 150 mg/dL). Apoio de memória; o slide não usa essa frase."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          17
+        ]
+      },
+      "confirmado_em_imagem": true,
+      "checagem": {
+        "pergunta": "Qual é o limite de triglicerídeos para menores de 10 anos na tabela da p. 17?",
+        "alternativas": [
+          "≥ 100 mg/dL.",
+          "≥ 130 mg/dL.",
+          "≥ 150 mg/dL.",
+          "≥ 200 mg/dL."
+        ],
+        "correta": 0,
+        "justificativa": "Para menores de 10 anos o limite é ≥ 100 mg/dL. O ≥ 150 mg/dL (ou tratamento hipolipemiante) vale a partir dos 10 anos.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 17
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H2-b3",
+      "titulo": "O estudo da dieta pobre em açúcar livre",
+      "prioridade": "I",
+      "pontos": [
+        "O slide traz um **ensaio clínico randomizado** (JAMA 2019) com **40 meninos adolescentes** de **11 a 16 anos** (idade média 13), com doença hepática gordurosa (a sigla do estudo é DHGNA) **diagnosticada por histologia** e **doença ativa**, em **2 centros acadêmicos** (Geórgia e Califórnia) (Hepatopatias p. 19).",
+        "**20** foram para a **dieta baixa em açúcar** (planejamento alimentar individualizado, com **açúcar livre < 3%**) e **20** mantiveram a **dieta habitual**; os **alimentos foram entregues** (p. 19).",
+        "**Desfecho primário**: mudança na esteatose hepática às **8 semanas**, medida pela fração de gordura por densidade protônica na ressonância magnética (p. 19).",
+        "Na dieta baixa em açúcar, a esteatose foi de **24,9% para 17,3%** (redução média não ajustada de **7,6%**); na dieta habitual, de **20,8% para 20,0%** (**0,8%**). A **diferença ajustada** foi de **−6,2%** (IC 95%, −9,5% a −3,0%) (p. 19).",
+        "A p. 20 mostra, paciente a paciente, os gráficos da esteatose hepática e de uma transaminase nos dois grupos (*Low-Sugar Diet* e *Usual Diet*) (p. 20)."
+      ],
+      "cuidado": [
+        "Na p. 20, o título do gráfico da direita é “Aspartato Aminotransferase”, mas o eixo vertical diz “Alanine Aminotransferase, U/L”. O slide não resolve; guarde só que é uma transaminase.",
+        "O estudo usa a sigla DHGNA e o resto da aula usa MASLD; o slide não faz a equivalência. O estudo fala em **açúcar livre** e a p. 21, em **açúcares simples**; o slide também não os iguala."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          19,
+          20
+        ]
+      },
+      "confirmado_em_imagem": [
+        19,
+        20
+      ],
+      "checagem": {
+        "pergunta": "Qual foi a diferença ajustada na esteatose hepática entre a dieta baixa em açúcar e a dieta habitual?",
+        "alternativas": [
+          "−0,8%.",
+          "−6,2% (IC 95%, −9,5% a −3,0%).",
+          "−7,6%.",
+          "−24,9%."
+        ],
+        "correta": 1,
+        "justificativa": "No ensaio do JAMA 2019, a diferença ajustada foi de −6,2%. A redução de 7,6% é a média não ajustada do grupo da dieta baixa em açúcar, e os 0,8% são a redução média da dieta habitual.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 19
+        },
+        "confirmado_em_imagem": true
+      }
+    },
+    {
+      "id": "H2-b4",
+      "titulo": "Reversível, e o que o slide propõe no manejo",
+      "prioridade": "I",
+      "pontos": [
+        "A MASLD é uma **condição reversível**, mas a **prevenção e a intervenção precoce são fundamentais** (Hepatopatias p. 18).",
+        "A **progressão para cirrose na infância não é comum**, mas pode ocorrer já em **adultos jovens** (p. 18).",
+        "O manejo vem em **três caixas**, na tabela abaixo (p. 21): dieta, atividade física e medicamentos."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Eixo (p. 21)",
+          "O que o slide lista"
+        ],
+        "linhas": [
+          [
+            "Dieta",
+            "Dieta Mediterrânea; redução de açúcares simples; aumento de grãos integrais, fontes de proteínas vegetais e peixes; redução de alimentos refinados e ultraprocessados"
+          ],
+          [
+            "Atividade física",
+            "Intensidade moderada a vigorosa; esportes e/ou atividades escolares; pelo menos 60 minutos de atividade física estruturada; pode envolver exercício de força"
+          ],
+          [
+            "Medicamentos",
+            "Agonistas de GLP-1 nos com idade > 12 anos; sem medicamentos específicos aprovados para MASLD"
+          ]
+        ]
+      },
+      "cuidado": [
+        "A frase dos medicamentos está incompleta no slide (“Agonistas de GLP-1 nos com idade > 12 anos”) e não diz para qual objetivo. O slide só afirma que não há medicamento específico aprovado para a MASLD.",
+        "O slide diz “pelo menos 60 minutos” sem dizer por dia ou por semana. A figura da curva de crescimento da p. 18 é ilustrativa (criada por IA, diz a legenda); a figura da família não tem legenda. Nenhuma traz dado para estudar."
+      ],
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Hepatopatias",
+        "pagina": [
+          18,
+          21
+        ]
+      },
+      "checagem": {
+        "pergunta": "Qual tempo mínimo de atividade física estruturada o slide cita no manejo da MASLD?",
+        "alternativas": [
+          "30 minutos.",
+          "45 minutos.",
+          "Pelo menos 60 minutos.",
+          "90 minutos."
+        ],
+        "correta": 2,
+        "justificativa": "A p. 21 diz “pelo menos 60 minutos de atividade física estruturada”, de intensidade moderada a vigorosa.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Hepatopatias",
+          "pagina": 21
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "O mapa de sobrepeso em menores de 5 anos (86 países) e a estimativa de 1 em cada 3 crianças com obesidade com MASLD.",
+    "Por que a MASLD é buscada ativamente: assintomática, rastreio por ultrassonografia e transaminases a partir dos 9 anos, e os três sinais da p. 16.",
+    "Os cinco componentes da p. 17 e os dois que mudam com a idade (pressão arterial aos 13 anos, triglicerídeos aos 10).",
+    "O ensaio da dieta baixa em açúcar livre: 40 meninos, 8 semanas, 24,9% para 17,3% contra 20,8% para 20,0%, diferença ajustada de −6,2%.",
+    "As três caixas do manejo (dieta, atividade física, medicamentos) e o que o slide deixa incompleto na frase dos agonistas de GLP-1."
+  ]
+}

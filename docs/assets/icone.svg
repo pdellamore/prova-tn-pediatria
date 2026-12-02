@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Crescer">
+  <rect width="512" height="512" rx="112" fill="#12171d"/>
+  <g>
+    <rect x="86"  y="342" width="72" height="94"  rx="14" fill="#ff8fc0"/>
+    <rect x="172" y="292" width="72" height="144" rx="14" fill="#b4a0ff"/>
+    <rect x="258" y="242" width="72" height="194" rx="14" fill="#7db4ff"/>
+    <rect x="344" y="192" width="72" height="244" rx="14" fill="#b4d85a"/>
+  </g>
+  <path d="M122 322v-52" fill="none" stroke="#f4f6f8" stroke-width="14" stroke-linecap="round"/>
+  <path d="M122 280c-2-34-24-50-54-48 0 32 22 50 54 48z" fill="#f4f6f8"/>
+  <path d="M122 262c2-30 22-46 50-44 0 30-20 46-50 44z" fill="#f4f6f8"/>
+</svg>

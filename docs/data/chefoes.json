@@ -1,0 +1,57 @@
+[
+  {
+    "id": "chefao-prematuro",
+    "titulo": "Chefão do Prematuro",
+    "trilha": "prematuro",
+    "questoes": 18,
+    "minutos": 35,
+    "aprovacao": 70,
+    "badge": "venceu-prematuro",
+    "desc": "Questões sorteadas dos módulos da trilha Prematuro, com cronômetro. O gabarito só aparece no fim.",
+    "cor": "prematuro"
+  },
+  {
+    "id": "chefao-neuro",
+    "titulo": "Chefão de Neuro e PC",
+    "trilha": "neuro",
+    "questoes": 18,
+    "minutos": 35,
+    "aprovacao": 70,
+    "badge": "venceu-neuro",
+    "desc": "Questões sorteadas dos módulos da trilha Neuro e PC, com cronômetro. O gabarito só aparece no fim.",
+    "cor": "neuro"
+  },
+  {
+    "id": "chefao-fc",
+    "titulo": "Chefão da Fibrose cística",
+    "trilha": "fc",
+    "questoes": 18,
+    "minutos": 35,
+    "aprovacao": 70,
+    "badge": "venceu-fc",
+    "desc": "Questões sorteadas dos módulos da trilha Fibrose cística, com cronômetro. O gabarito só aparece no fim.",
+    "cor": "fc"
+  },
+  {
+    "id": "chefao-figado",
+    "titulo": "Chefão do Fígado na infância",
+    "trilha": "figado",
+    "questoes": 18,
+    "minutos": 35,
+    "aprovacao": 70,
+    "badge": "venceu-figado",
+    "desc": "Questões sorteadas dos módulos da trilha Fígado na infância, com cronômetro. O gabarito só aparece no fim.",
+    "cor": "figado"
+  },
+  {
+    "id": "chefao-final",
+    "titulo": "Chefão Final",
+    "trilha": null,
+    "questoes": 40,
+    "minutos": 90,
+    "aprovacao": 70,
+    "badge": "venceu-final",
+    "desc": "Questões sorteadas das quatro trilhas, com cronômetro. O gabarito só aparece no fim.",
+    "cor": "prematuro"
+  }
+]

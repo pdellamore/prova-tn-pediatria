@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "L-pre-ig",
+    "titulo": "Idade gestacional e classificação",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "nota": "O rodapé do slide 9 diz que a categorização moderado/tardio é “apresentada separadamente”, sem explicar. Os limites são os da tabela.",
+    "ambiguidade": "prematuro-moderado-tardio",
+    "pares": [
+      {
+        "esquerda": "Menos de 28 semanas",
+        "direita": "Prematuridade extrema"
+      },
+      {
+        "esquerda": "28 a 31 semanas + 6 dias",
+        "direita": "Muito prematuro"
+      },
+      {
+        "esquerda": "32 a 33 semanas + 6 dias",
+        "direita": "Moderado"
+      },
+      {
+        "esquerda": "34 a 36 semanas + 6 dias",
+        "direita": "Tardio"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-equipe",
+    "titulo": "Trabalho multiprofissional: quem faz o quê (slide 15)",
+    "trilha": "prematuro",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 15
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Nutricionista",
+        "direita": "Avaliação, prescrição dietética, metas e monitoramento"
+      },
+      {
+        "esquerda": "Neonatologia",
+        "direita": "Condução clínica e planejamento conjunto da terapia nutricional"
+      },
+      {
+        "esquerda": "Enfermagem",
+        "direita": "Administração, observação da tolerância e registros"
+      },
+      {
+        "esquerda": "Fonoaudiologia",
+        "direita": "Competências orais e transição para alimentação segura"
+      },
+      {
+        "esquerda": "Equipe de lactação",
+        "direita": "Apoio à produção e à oferta de leite humano"
+      },
+      {
+        "esquerda": "Família",
+        "direita": "Participação nas decisões e objetivos de alimentação"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-prescrito",
+    "titulo": "Prescrito × administrado: item e pergunta (slide 31)",
+    "trilha": "prematuro",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 31
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Energia prescrita",
+        "direita": "Quanto planejamos oferecer?"
+      },
+      {
+        "esquerda": "Energia recebida",
+        "direita": "Quanto o bebê efetivamente recebeu?"
+      },
+      {
+        "esquerda": "Proteína recebida",
+        "direita": "A oferta atingiu a meta individual?"
+      },
+      {
+        "esquerda": "Interrupções de dieta",
+        "direita": "Por quê? Poderiam ter sido prevenidas?"
+      },
+      {
+        "esquerda": "Déficit cumulativo",
+        "direita": "Como evoluiu o aporte ao longo dos dias?"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-medidas",
+    "titulo": "Peso, comprimento e perímetro cefálico: como medir e o que acompanhar",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        24,
+        27
+      ]
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Peso: como medir",
+        "direita": "Aferição padronizada; considerar balanço hídrico e perda fisiológica inicial"
+      },
+      {
+        "esquerda": "Comprimento: como medir",
+        "direita": "Técnica com antropômetro e examinadores treinados"
+      },
+      {
+        "esquerda": "Perímetro cefálico: como medir",
+        "direita": "Medida reprodutível para avaliação longitudinal do crescimento craniano"
+      },
+      {
+        "esquerda": "Peso: o que acompanhar",
+        "direita": "Velocidade e evolução do escore-Z"
+      },
+      {
+        "esquerda": "Comprimento: o que acompanhar",
+        "direita": "Crescimento linear e proporcionalidade"
+      },
+      {
+        "esquerda": "Perímetro cefálico: o que acompanhar",
+        "direita": "Monitoramento do crescimento craniano"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-leite",
+    "titulo": "Leite da própria mãe × leite de doadora pasteurizado (slide 36)",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 36
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Própria mãe: processamento",
+        "direita": "Pode ser usado cru conforme critérios locais"
+      },
+      {
+        "esquerda": "Doadora: processamento",
+        "direita": "Triagem e pasteurização"
+      },
+      {
+        "esquerda": "Própria mãe: bioatividade",
+        "direita": "Preservação maior no leite fresco"
+      },
+      {
+        "esquerda": "Doadora: bioatividade",
+        "direita": "Alguns componentes são reduzidos pelo processamento"
+      },
+      {
+        "esquerda": "Própria mãe: composição",
+        "direita": "Variável; particularidades da lactação"
+      },
+      {
+        "esquerda": "Doadora: composição",
+        "direita": "Variável; geralmente leite de lactação mais avançada"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-fortificacao",
+    "titulo": "Fortificação: os quatro blocos dos slides 37 e 38",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        37,
+        38
+      ]
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Razão",
+        "direita": "Em muito baixo peso, o leite humano não fortificado pode não suprir todos os nutrientes"
+      },
+      {
+        "esquerda": "Finalidade",
+        "direita": "Elevar o aporte de proteína, minerais e energia conforme a necessidade"
+      },
+      {
+        "esquerda": "Monitoramento",
+        "direita": "Crescimento, tolerância e oferta realmente administrada"
+      },
+      {
+        "esquerda": "Ponto de decisão (ESPGHAN)",
+        "direita": "Considerar o início com volumes enterais de aproximadamente 40 a 100 mL/kg/dia"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-colostro",
+    "titulo": "Colostroterapia e a evolução da evidência",
+    "trilha": "prematuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        39,
+        40
+      ]
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Plausibilidade biológica",
+        "direita": "Contato local com componentes imunológicos e bioativos"
+      },
+      {
+        "esquerda": "Cochrane 2018",
+        "direita": "Estudos pequenos; incerteza nos principais desfechos clínicos"
+      },
+      {
+        "esquerda": "Revisões recentes",
+        "direita": "Metanálises maiores relatam resultados favoráveis, com heterogeneidade"
+      },
+      {
+        "esquerda": "AAP 2026",
+        "direita": "Reconhece potencial benefício e a necessidade de seguimento da evidência"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-lactacao",
+    "titulo": "Apoios à lactação e cuidado após a alta (slides 47 e 55)",
+    "trilha": "prematuro",
+    "prioridade": "C",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        47,
+        55
+      ]
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Apoio: infraestrutura",
+        "direita": "Local de ordenha, privacidade, insumos e disponibilidade de bomba"
+      },
+      {
+        "esquerda": "Apoio: acessibilidade",
+        "direita": "Transporte, permanência junto ao bebê, cuidados com outros filhos"
+      },
+      {
+        "esquerda": "Apoio: aconselhamento",
+        "direita": "Escuta, objetivos maternos, orientações consistentes e reavaliação"
+      },
+      {
+        "esquerda": "Após a alta: nutrição",
+        "direita": "Plano individualizado; avaliar fortificação e micronutrientes"
+      },
+      {
+        "esquerda": "Após a alta: crescimento",
+        "direita": "Seguimento antropométrico e reavaliação das metas"
+      },
+      {
+        "esquerda": "Após a alta: lactação",
+        "direita": "Apoio à amamentação; articulação com a rede e a atenção primária"
+      }
+    ]
+  },
+  {
+    "id": "L-pre-indicadores",
+    "titulo": "Indicadores do suporte à lactação (slide 49)",
+    "trilha": "prematuro",
+    "prioridade": "C",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 49
+    },
+    "nota": "D7, D14 e D28 são marcos úteis de avaliação, não obrigação definida pela AAP.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Tempo até a 1ª ordenha",
+        "direita": "Acesso precoce a suporte e equipamento"
+      },
+      {
+        "esquerda": "Frequência diária de ordenhas",
+        "direita": "Sustentabilidade do plano de estímulo"
+      },
+      {
+        "esquerda": "Volume produzido por dia",
+        "direita": "Evolução e necessidade de apoio"
+      },
+      {
+        "esquerda": "% de LPM na dieta (D7/D14/D28)",
+        "direita": "Acesso efetivo do bebê ao próprio leite"
+      },
+      {
+        "esquerda": "Situação alimentar na alta",
+        "direita": "Continuidade do cuidado"
+      }
+    ]
+  },
+  {
+    "id": "L-neu-eixos",
+    "titulo": "Os quatro eixos do risco nutricional (p. 5 do PDF)",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 5
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Ingestão",
+        "direita": "Dependência para alimentação"
+      },
+      {
+        "esquerda": "Necessidades",
+        "direita": "Infecções recorrentes e inflamação"
+      },
+      {
+        "esquerda": "Trato GI",
+        "direita": "Saciedade precoce e alterações de motilidade"
+      },
+      {
+        "esquerda": "Composição corporal",
+        "direita": "O peso isolado pode enganar"
+      }
+    ]
+  },
+  {
+    "id": "L-neu-equipe",
+    "titulo": "Papel de cada profissional da equipe (p. 21 do PDF)",
+    "trilha": "neuro",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 21
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Nutricionista",
+        "direita": "Avaliação, plano alimentar e monitoramento"
+      },
+      {
+        "esquerda": "Fonoaudiologia",
+        "direita": "Deglutição, consistências e segurança"
+      },
+      {
+        "esquerda": "Medicina",
+        "direita": "Diagnóstico, tratamento e comorbidades"
+      },
+      {
+        "esquerda": "Enfermagem",
+        "direita": "Administração da dieta e cuidados com acessos"
+      },
+      {
+        "esquerda": "Terapia ocupacional",
+        "direita": "Postura, utensílios e funcionalidade"
+      }
+    ]
+  },
+  {
+    "id": "L-neu-sintomas",
+    "titulo": "Sintomas que comprometem a alimentação (p. 7 do PDF)",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 7
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Disfagia",
+        "direita": "Risco de aspiração, inclusive silenciosa"
+      },
+      {
+        "esquerda": "Sialorreia",
+        "direita": "Irritação da pele e desconforto"
+      },
+      {
+        "esquerda": "Fadiga alimentar",
+        "direita": "Redução progressiva do ritmo alimentar"
+      },
+      {
+        "esquerda": "Refluxo gastroesofágico",
+        "direita": "Regurgitação e vômitos"
+      }
+    ]
+  },
+  {
+    "id": "L-neu-anamnese",
+    "titulo": "Anamnese nutricional: eixo e item (p. 10 do PDF)",
+    "trilha": "neuro",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 10
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Histórico clínico",
+        "direita": "Mobilidade e funcionalidade"
+      },
+      {
+        "esquerda": "Histórico alimentar",
+        "direita": "Via de alimentação: oral, enteral ou mista"
+      },
+      {
+        "esquerda": "Sintomas associados",
+        "direita": "Fadiga e duração das refeições"
+      },
+      {
+        "esquerda": "Histórico nutricional",
+        "direita": "Suplementação e fórmulas utilizadas"
+      }
+    ]
+  },
+  {
+    "id": "L-neu-monitoramento",
+    "titulo": "Monitoramento: frente e item (p. 20 do PDF)",
+    "trilha": "neuro",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 20
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Crescimento",
+        "direita": "Trajetória nas curvas"
+      },
+      {
+        "esquerda": "Composição corporal",
+        "direita": "Interpretar além do IMC"
+      },
+      {
+        "esquerda": "Ingestão e tolerância",
+        "direita": "Segurança da alimentação"
+      },
+      {
+        "esquerda": "Resposta clínica",
+        "direita": "Necessidade de ajustes"
+      }
+    ]
+  },
+  {
+    "id": "L-neu-sindromes",
+    "titulo": "Síndromes motoras da PC (p. 18 do PDF da aula de PC)",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 18
+    },
+    "nota": "O slide traz um “88%” sob a forma espástica, sem legenda; o material não explica a que ele se refere.",
+    "ambiguidade": "pc-espastica-88",
+    "pares": [
+      {
+        "esquerda": "Espástica",
+        "direita": "Hipertonia elástica, hiper-reflexia e clonos"
+      },
+      {
+        "esquerda": "Coreoatetósica",
+        "direita": "Distonia, com disfunção da fala e do controle oral"
+      },
+      {
+        "esquerda": "Atáxica",
+        "direita": "Incoordenação estática e cinética, com tremores"
+      },
+      {
+        "esquerda": "Mista",
+        "direita": "Combinação entre as formas"
+      }
+    ]
+  },
+  {
+    "id": "L-neu-day",
+    "titulo": "Grupos de Day (p. 34 do PDF da aula de PC)",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 34
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Grupo 1",
+        "direita": "Anda bem sozinha por 6 metros e se equilibra bem"
+      },
+      {
+        "esquerda": "Grupo 2",
+        "direita": "Anda com apoio ou oscilando, por 3 metros; não se equilibra sem apoio"
+      },
+      {
+        "esquerda": "Grupo 3",
+        "direita": "Engatinha, mas não anda"
+      },
+      {
+        "esquerda": "Grupo 4",
+        "direita": "Não anda nem engatinha, não se alimenta sozinha e não usa gastrostomia"
+      },
+      {
+        "esquerda": "Grupo 5",
+        "direita": "Não anda nem engatinha, não se alimenta sozinha e é alimentada por gastrostomia"
+      }
+    ]
+  },
+  {
+    "id": "L-neu-energia-pc",
+    "titulo": "Energia pela altura na PC (p. 41 do PDF da aula de PC)",
+    "trilha": "neuro",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 41
+    },
+    "nota": "A tabela liga só as situações de altura ao seu fator; o slide dá os três fatores e a frase sobre os demais nutrientes.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Deambula, sem disfunção motora",
+        "direita": "Altura (cm) × 15 kcal"
+      },
+      {
+        "esquerda": "Deambula, com disfunção motora",
+        "direita": "Altura (cm) × 14 kcal"
+      },
+      {
+        "esquerda": "Não deambula",
+        "direita": "Altura (cm) × 11 kcal"
+      },
+      {
+        "esquerda": "Demais nutrientes",
+        "direita": "Conforme as DRIs"
+      }
+    ]
+  },
+  {
+    "id": "L-neu-vias",
+    "titulo": "Sondas e estomias: tipo e posição (p. 47 do PDF da aula de PC)",
+    "trilha": "neuro",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 47,
+      "confirmado_em_imagem": true
+    },
+    "nota": "A tabela “Posicionamento” usa 8 semanas para separar sonda e estomia, e o algoritmo do slide seguinte pergunta por 6 semanas; esta tabela liga só os tipos às posições.",
+    "ambiguidade": "pc-via-limiar-semanas",
+    "pares": [
+      {
+        "esquerda": "Oro/nasogástrica",
+        "direita": "Sonda pré-pilórica"
+      },
+      {
+        "esquerda": "Nasojejunal",
+        "direita": "Sonda pós-pilórica"
+      },
+      {
+        "esquerda": "Gastrostomia",
+        "direita": "Estomia pré-pilórica"
+      },
+      {
+        "esquerda": "Jejunostomia",
+        "direita": "Estomia pós-pilórica"
+      }
+    ],
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "L-fc-classes",
+    "titulo": "As seis classes de mutação do gene CFTR (p. 6 do PDF)",
+    "trilha": "fc",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 6
+    },
+    "nota": "A tabela usa o texto da p. 6; a figura da p. 7 rotula a classe V de outro modo (síntese reduzida), e o slide não diz se são o mesmo mecanismo.",
+    "ambiguidade": "fc-classe-v",
+    "pares": [
+      {
+        "esquerda": "Classe I",
+        "direita": "Influenciam a produção de proteínas"
+      },
+      {
+        "esquerda": "Classe II",
+        "direita": "Relacionadas ao processamento das proteínas"
+      },
+      {
+        "esquerda": "Classe III",
+        "direita": "Afetam a regulação (“abertura”) do canal"
+      },
+      {
+        "esquerda": "Classe IV",
+        "direita": "Redução do transporte de íons (condutância)"
+      },
+      {
+        "esquerda": "Classe V",
+        "direita": "Prejudicam a atividade celular da CFTR, com função residual"
+      },
+      {
+        "esquerda": "Classe VI",
+        "direita": "Influencia a estabilidade da CFTR na membrana plasmática"
+      }
+    ]
+  },
+  {
+    "id": "L-fc-sistemas",
+    "titulo": "Sistemas acometidos e suas manifestações (p. 12 do PDF)",
+    "trilha": "fc",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 12
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Trato respiratório",
+        "direita": "Manifestações nasossinusais e pulmonares"
+      },
+      {
+        "esquerda": "Trato gastrointestinal",
+        "direita": "Íleo meconial, constipação, DRGE, obstrução distal"
+      },
+      {
+        "esquerda": "Pâncreas",
+        "direita": "Insuficiência pancreática endócrina e exócrina"
+      },
+      {
+        "esquerda": "Fígado",
+        "direita": "Cirrose biliar"
+      },
+      {
+        "esquerda": "Sistema reprodutivo",
+        "direita": "Infertilidade"
+      },
+      {
+        "esquerda": "Manifestações ósseas",
+        "direita": "Osteopenia e osteoporose"
+      }
+    ]
+  },
+  {
+    "id": "L-fc-tratamento",
+    "titulo": "O que cada item do tratamento faz (pp. 30 e 31 do PDF)",
+    "trilha": "fc",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        30,
+        31
+      ]
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Antibióticos",
+        "direita": "Tratar patógenos"
+      },
+      {
+        "esquerda": "Nebulizações",
+        "direita": "Diluir as secreções nas vias aéreas"
+      },
+      {
+        "esquerda": "Broncodilatadores",
+        "direita": "Prevenir o estreitamento das vias aéreas"
+      },
+      {
+        "esquerda": "Potencializadores da CFTR",
+        "direita": "Aumentar a abertura do canal na membrana celular"
+      },
+      {
+        "esquerda": "Corretores da CFTR",
+        "direita": "Melhorar o processamento e o tráfego da CFTR até a superfície celular"
+      }
+    ]
+  },
+  {
+    "id": "L-fc-causas",
+    "titulo": "As três causas do desequilíbrio nutricional (p. 35 do PDF)",
+    "trilha": "fc",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 35
+    },
+    "nota": null,
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Maior necessidade energética",
+        "direita": "Esforço ventilatório, exacerbações, inflamação"
+      },
+      {
+        "esquerda": "Maiores perdas nutricionais (menor absorção)",
+        "direita": "Insuficiência pancreática, alterações do trato gastrointestinal"
+      },
+      {
+        "esquerda": "Menor ingestão alimentar",
+        "direita": "Sintomas gastrointestinais, fatores psicológicos, dispneia"
+      },
+      {
+        "esquerda": "Para onde as três convergem",
+        "direita": "Deficiências de micronutrientes, perda de peso, crescimento e desenvolvimento inadequados"
+      }
+    ]
+  },
+  {
+    "id": "L-fc-cortes",
+    "titulo": "Risco, desnutrição e os critérios que o slide traz (pp. 38 e 40 do PDF)",
+    "trilha": "fc",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": [
+        38,
+        40
+      ]
+    },
+    "nota": "O slide avisa que há divergências entre as diretrizes quanto aos pontos de corte; esta tabela só liga cada perfil e critério ao limiar escrito no slide.",
+    "ambiguidade": "fc-pontos-de-corte",
+    "pares": [
+      {
+        "esquerda": "Risco nutricional: exacerbação, insuficiência pancreática, pré-transplante ou sem moduladores",
+        "direita": "Percentil 10 a 25 para P/E ou IMC e P/I"
+      },
+      {
+        "esquerda": "Risco nutricional: estável, suficiência pancreática, com moduladores ou pós-transplante",
+        "direita": "Percentil 3 a 15 para P/E ou IMC e P/I"
+      },
+      {
+        "esquerda": "Desnutrição: exacerbação, insuficiência pancreática, pré-transplante ou sem moduladores",
+        "direita": "Percentil < 10 para P/E ou IMC e P/I"
+      },
+      {
+        "esquerda": "Desnutrição: estável, suficiência pancreática, com moduladores ou pós-transplante",
+        "direita": "Percentil < 3 para P/E ou IMC e P/I"
+      },
+      {
+        "esquerda": "Desnutrição pela ESPEN/ESPGHAN",
+        "direita": "Abaixo do percentil 5 ou do escore Z -2"
+      }
+    ]
+  },
+  {
+    "id": "L-fc-macros",
+    "titulo": "Macronutrientes e a faixa de cada um (p. 49 do PDF)",
+    "trilha": "fc",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 49
+    },
+    "nota": "A tabela liga só cada macronutriente à sua faixa na p. 49; o slide seguinte apresenta o padrão hiperlipídico como paradigma a mudar, e o material não concilia as duas ideias.",
+    "ambiguidade": "fc-lipidios",
+    "pares": [
+      {
+        "esquerda": "Carboidratos",
+        "direita": "40% a 65% do VET, priorizando fontes de qualidade"
+      },
+      {
+        "esquerda": "Proteínas",
+        "direita": "10% a 35% do VET, até 1,5 a 2x a RDA em desnutrição ou infecção"
+      },
+      {
+        "esquerda": "Lipídios",
+        "direita": "20 a 35%, podendo atingir 40-50% se doença pulmonar avançada ou desnutrição"
+      },
+      {
+        "esquerda": "Fibras",
+        "direita": "Recomendações populacionais adequadas para a idade"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-nutrientes",
+    "titulo": "Distribuição de nutrientes (p. 37 do PDF)",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 37
+    },
+    "nota": "Liga cada nutriente à sua faixa na p. 37. A proteína vem em três unidades sem conversão no slide; o material não fecha esse ponto, e o enunciado da prova é que manda.",
+    "ambiguidade": "figado-proteina-unidades",
+    "pares": [
+      {
+        "esquerda": "Lipídios",
+        "direita": "25-30, podendo atingir até 50% do VET"
+      },
+      {
+        "esquerda": "Proteínas",
+        "direita": "130-150% da RDA ou 10-15% do VET ou 2,0-4,0 g/kg"
+      },
+      {
+        "esquerda": "Carboidratos",
+        "direita": "40-60% do VET"
+      },
+      {
+        "esquerda": "Vitaminas e minerais",
+        "direita": "100% da RDA"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-vitaminas",
+    "titulo": "Vitaminas lipossolúveis na colestase (p. 42 do PDF)",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 42
+    },
+    "nota": "Liga cada vitamina à dose do slide. A dose da D está escrita '2 a 5.000 UI/dia' e a da A não diz 'por dia'; guarde como o slide escreve.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Vitamina A",
+        "direita": "5.000 UI (peso < 10 kg) ou 10.000 UI (peso > 10 kg)"
+      },
+      {
+        "esquerda": "Vitamina D",
+        "direita": "Colecalciferol (vit D3), dose 2 a 5.000 UI/dia"
+      },
+      {
+        "esquerda": "Vitamina E",
+        "direita": "15-25 UI/kg/dia"
+      },
+      {
+        "esquerda": "Vitamina K",
+        "direita": "2,5 a 5 mg/dia"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-tcm",
+    "titulo": "TCM e TCL: o que a p. 40 do PDF diz de cada número",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 40
+    },
+    "nota": "Liga cada item da p. 40 ao seu valor. A tabela em imagem da p. 49 traz outra proporção (TCM até 50% / TCL 50%), e o material não concilia; esta tabela segue só a p. 40.",
+    "ambiguidade": "figado-tabela-p49",
+    "pares": [
+      {
+        "esquerda": "Calorias do TCM",
+        "direita": "8,3 kcal/g"
+      },
+      {
+        "esquerda": "Calorias do TCL",
+        "direita": "9 kcal/g"
+      },
+      {
+        "esquerda": "Proporção na fórmula (TCM e TCL)",
+        "direita": "30% de TCM e 70% de TCL"
+      },
+      {
+        "esquerda": "Suplementação de TCM",
+        "direita": "1 a 2 mL/kg/dia"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-frentes",
+    "titulo": "As cinco frentes da avaliação nutricional (p. 26 do PDF)",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 26
+    },
+    "nota": "Liga cada frente da p. 26 ao que o slide lista nela.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "História clínica",
+        "direita": "Doença de base, impacto no consumo alimentar, medicações, condição socioeconômica"
+      },
+      {
+        "esquerda": "Antropometria",
+        "direita": "Peso, estatura, CB e PCT em medidas seriadas"
+      },
+      {
+        "esquerda": "Exame físico",
+        "direita": "Deficiências nutricionais, acúmulo de fluidos, manifestações da doença hepática"
+      },
+      {
+        "esquerda": "Funcionalidade",
+        "direita": "Força do aperto de mão e teste de sentar e levantar da cadeira"
+      },
+      {
+        "esquerda": "Composição corporal",
+        "direita": "DEXA e tomografia computadorizada"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-exame",
+    "titulo": "Achado do exame físico e deficiência (p. 31 do PDF)",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 31
+    },
+    "nota": "Seleção de sete linhas da tabela do slide, que está em inglês (tradução nossa). A tabela original tem outras linhas; aqui entram só as que têm uma deficiência própria dentro da seleção. Os pares são os do slide: responda segundo este material.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Queilite angular",
+        "direita": "Ferro"
+      },
+      {
+        "esquerda": "Glossite",
+        "direita": "Complexo B"
+      },
+      {
+        "esquerda": "Hiperplasia gengival",
+        "direita": "Vitamina C"
+      },
+      {
+        "esquerda": "Punhos alargados e rosário raquítico",
+        "direita": "Vitamina D"
+      },
+      {
+        "esquerda": "Perda de reflexos tendinosos profundos e ataxia de tronco e de membros",
+        "direita": "Vitamina E"
+      },
+      {
+        "esquerda": "Alopecia e erupções periorificiais",
+        "direita": "Zinco"
+      },
+      {
+        "esquerda": "Pele seca/áspera",
+        "direita": "Deficiência de ácidos graxos essenciais"
+      }
+    ],
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "L-fig-ascite",
+    "titulo": "Sobrevida livre de transplante aos 12 meses, por ascite (p. 33 do PDF)",
+    "trilha": "figado",
+    "prioridade": "E",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 33
+    },
+    "nota": "Liga cada grupo ao valor rotulado no fim da curva, aos 12 meses. O slide não define os graus de ascite nem o tamanho da amostra.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Sem ascite",
+        "direita": "97,1%"
+      },
+      {
+        "esquerda": "Ascite grau 1",
+        "direita": "80,8%"
+      },
+      {
+        "esquerda": "Com ascite (sem separar o grau)",
+        "direita": "56,9%"
+      },
+      {
+        "esquerda": "Ascite grau 2",
+        "direita": "52,0%"
+      },
+      {
+        "esquerda": "Ascite grau 3",
+        "direita": "13,6%"
+      }
+    ],
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "L-fig-masld",
+    "titulo": "Limites da tabela de cinco componentes (p. 17 do PDF)",
+    "trilha": "figado",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 17
+    },
+    "nota": "Liga cada componente ao limite do slide, na faixa de idade indicada. O slide não dá título à tabela nem diz quantos componentes precisam estar presentes.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "IMC ou CC",
+        "direita": "IMC ≥ percentil 85 para a idade/sexo (escore Z do IMC ≥ +1); CC > percentil 95 OU ajustado à etnia"
+      },
+      {
+        "esquerda": "Glicemia de jejum",
+        "direita": "Glic. jejum ≥ 100 mg/dL OU glicemia ≥ 200 mg/dL OU 2 horas pós-TOTG ≥ 140 mg/dL OU HbA1c ≥ 5,7% OU diagnóstico/tratamento para DM2"
+      },
+      {
+        "esquerda": "Pressão arterial (≥ 13 anos)",
+        "direita": "130/85 mmHg OU tratamento anti-hipertensivo específico"
+      },
+      {
+        "esquerda": "Triglicerídeos (≥ 10 anos)",
+        "direita": "≥ 150 mg/dL OU tratamento hipolipemiante"
+      },
+      {
+        "esquerda": "HDL-colesterol",
+        "direita": "HDL-c ≤ 40 mg/dL ou tratamento hipolipemiante"
+      }
+    ]
+  },
+  {
+    "id": "L-fig-pos-tx",
+    "titulo": "A inversão do risco pós-transplante (p. 54 do PDF)",
+    "trilha": "figado",
+    "prioridade": "I",
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 54
+    },
+    "nota": "Liga cada item ao percentual do slide. O slide não diz o denominador dos percentuais nem com o que compara o '5×'.",
+    "ambiguidade": null,
+    "pares": [
+      {
+        "esquerda": "Sobrepeso ou obesidade cerca de 6 anos pós-Tx",
+        "direita": "26%"
+      },
+      {
+        "esquerda": "Hipertensão",
+        "direita": "44%"
+      },
+      {
+        "esquerda": "Hipertrigliceridemia",
+        "direita": "39%"
+      },
+      {
+        "esquerda": "Resistência à insulina",
+        "direita": "27%"
+      },
+      {
+        "esquerda": "Deficiência de vitamina D seis anos pós-Tx",
+        "direita": "53%"
+      }
+    ],
+    "confirmado_em_imagem": true
+  }
+]

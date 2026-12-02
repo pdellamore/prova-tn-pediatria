@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "N-P-001",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "explicacao": "**13,4 milhões** (slide 5). “Quase 1 milhão” são as mortes em 2020 (slide 7); 12% é o Brasil; 1 em 10 é a proporção mundial.",
+    "pergunta": "Estimativa mundial de **nascimentos prematuros em 2020**",
+    "resposta": "13,4 milhões",
+    "distratores": [
+      "Quase 1 milhão",
+      "Aproximadamente 12%",
+      "~ 1 em 10"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-002",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "explicacao": "**Aproximadamente 12%** (slide 5). “~1 em 10” é o mundo.",
+    "pergunta": "Proporção de **partos precoces no Brasil**",
+    "resposta": "Aproximadamente 12%",
+    "distratores": [
+      "~ 1 em 10",
+      "Mais de 1 em 3",
+      "13,4 milhões"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-003",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "explicacao": "**~1 em 10** (slide 5). “Mais de 1 em 3” é a fração das mortes neonatais atribuída à prematuridade (slide 7).",
+    "pergunta": "Proporção dos nascimentos **no mundo** que ocorrem antes de 37 semanas",
+    "resposta": "~ 1 em 10",
+    "distratores": [
+      "Aproximadamente 12%",
+      "Mais de 1 em 3",
+      "Quase 1 milhão"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 5
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-004",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "explicacao": "**Mais de uma em cada três** (slide 7).",
+    "pergunta": "Fração das **mortes neonatais** que a prematuridade responde",
+    "resposta": "Mais de 1 em 3",
+    "distratores": [
+      "~ 1 em 10",
+      "Aproximadamente 12%",
+      "Quase 1 milhão"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 7
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-005",
+    "modulo": "P1",
+    "bloco": "P1-b1",
+    "prioridade": "I",
+    "explicacao": "**Quase 1 milhão**, um a cada 40 segundos (slide 7). Os 13,4 milhões são os nascimentos prematuros (slide 5).",
+    "pergunta": "Recém-nascidos que morreram por **complicações do parto prematuro em 2020**",
+    "resposta": "Quase 1 milhão",
+    "distratores": [
+      "13,4 milhões",
+      "Mais de 1 em 3",
+      "Aproximadamente 12%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 7
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-006",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "explicacao": "**Menos de 28 semanas**; as outras três linhas são muito prematuro, moderado e tardio (slide 9).",
+    "pergunta": "Idade gestacional da **prematuridade extrema**",
+    "resposta": "Menos de 28 semanas",
+    "distratores": [
+      "28 a 31 semanas + 6 dias",
+      "32 a 33 semanas + 6 dias",
+      "34 a 36 semanas + 6 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "N-P-007",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "explicacao": "**28 a 31 semanas + 6 dias** (slide 9).",
+    "pergunta": "Idade gestacional de **muito prematuro**",
+    "resposta": "28 a 31 semanas + 6 dias",
+    "distratores": [
+      "Menos de 28 semanas",
+      "32 a 33 semanas + 6 dias",
+      "34 a 36 semanas + 6 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "N-P-008",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "explicacao": "**32 a 33 semanas + 6 dias** (slide 9). O rodapé diz que a categorização moderado/tardio é apresentada separadamente; use os limites da tabela.",
+    "pergunta": "Idade gestacional de **moderado**",
+    "resposta": "32 a 33 semanas + 6 dias",
+    "distratores": [
+      "Menos de 28 semanas",
+      "28 a 31 semanas + 6 dias",
+      "34 a 36 semanas + 6 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "N-P-009",
+    "modulo": "P1",
+    "bloco": "P1-b2",
+    "prioridade": "E",
+    "explicacao": "**34 a 36 semanas + 6 dias** (slide 9).",
+    "pergunta": "Idade gestacional de **tardio**",
+    "resposta": "34 a 36 semanas + 6 dias",
+    "distratores": [
+      "Menos de 28 semanas",
+      "28 a 31 semanas + 6 dias",
+      "32 a 33 semanas + 6 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 9
+    },
+    "ambiguidade": "prematuro-moderado-tardio"
+  },
+  {
+    "id": "N-P-010",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "prioridade": "E",
+    "explicacao": "**Menos de 2.500 g** (slide 10). 1.500 g é muito baixo peso e 1.000 g, extremo baixo peso; 28 semanas é corte de idade gestacional.",
+    "pergunta": "Peso ao nascer de **baixo peso**",
+    "resposta": "Menos de 2.500 g",
+    "distratores": [
+      "Menos de 1.500 g",
+      "Menos de 1.000 g",
+      "Menos de 28 semanas"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-011",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "prioridade": "E",
+    "explicacao": "**Menos de 1.500 g** (slide 10).",
+    "pergunta": "Peso ao nascer de **muito baixo peso**",
+    "resposta": "Menos de 1.500 g",
+    "distratores": [
+      "Menos de 2.500 g",
+      "Menos de 1.000 g",
+      "Menos de 28 semanas"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-012",
+    "modulo": "P1",
+    "bloco": "P1-b3",
+    "prioridade": "E",
+    "explicacao": "**Menos de 1.000 g** (slide 10).",
+    "pergunta": "Peso ao nascer de **extremo baixo peso**",
+    "resposta": "Menos de 1.000 g",
+    "distratores": [
+      "Menos de 2.500 g",
+      "Menos de 1.500 g",
+      "Menos de 28 semanas"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 10
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-013",
+    "modulo": "P3",
+    "bloco": "P3-b4",
+    "prioridade": "E",
+    "explicacao": "**18–30 mL/kg/dia** (slide 20). 40–100 é o volume para considerar a fortificação (slide 38); 150–180 é o volume de referência da meta; 115–140 é a energia, em kcal/kg/dia (slide 28).",
+    "pergunta": "**Avanço habitual** do volume enteral em bebês estáveis (ESPGHAN), em mL/kg/dia",
+    "resposta": "18–30",
+    "distratores": [
+      "40–100",
+      "150–180",
+      "115–140"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 20
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-014",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "prioridade": "E",
+    "explicacao": "**115–140 kcal/kg/dia** (slide 28). 150–180 é o volume (mL/kg/dia); 3,5–4,0 é a proteína (g/kg/dia).",
+    "pergunta": "**Meta de energia** da nutrição enteral em crescimento, em kcal/kg/dia",
+    "resposta": "115–140",
+    "distratores": [
+      "150–180",
+      "3,5–4,0",
+      "18–30"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-015",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "prioridade": "E",
+    "explicacao": "**3,5–4,0 g/kg/dia** (slide 28).",
+    "pergunta": "**Meta de proteína** da nutrição enteral em crescimento, em g/kg/dia",
+    "resposta": "3,5–4,0",
+    "distratores": [
+      "115–140",
+      "150–180",
+      "40–100"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-016",
+    "modulo": "P4",
+    "bloco": "P4-b1",
+    "prioridade": "E",
+    "explicacao": "**150–180 mL/kg/dia**, referência geral com individualização (slide 28).",
+    "pergunta": "**Volume de referência** da nutrição enteral em crescimento, em mL/kg/dia",
+    "resposta": "150–180",
+    "distratores": [
+      "18–30",
+      "40–100",
+      "115–140"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 28
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-017",
+    "modulo": "P6",
+    "bloco": "P6-b3",
+    "prioridade": "E",
+    "explicacao": "**Aproximadamente 40 a 100 mL/kg/dia**, adaptando ao protocolo institucional (slide 38).",
+    "pergunta": "Volume enteral em que a ESPGHAN sugere **considerar o início da fortificação**, em mL/kg/dia",
+    "resposta": "Aproximadamente 40–100",
+    "distratores": [
+      "18–30",
+      "150–180",
+      "115–140"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 38
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-018",
+    "modulo": "P5",
+    "bloco": "P5-b2",
+    "prioridade": "E",
+    "explicacao": "**Fenton 2025** (slide 25). 2018 é a Cochrane (slide 40); 2021 é Koletzko; 2023 é a ESPGHAN.",
+    "pergunta": "Ano das curvas de **Fenton** da 3ª geração citadas na aula",
+    "resposta": "2025",
+    "distratores": [
+      "2018",
+      "2021",
+      "2023"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": 25
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-P-019",
+    "modulo": "P6",
+    "bloco": "P6-b5",
+    "prioridade": "I",
+    "explicacao": "**Cochrane 2018** (slide 40). 2026 é a AAP.",
+    "pergunta": "Ano da **Cochrane** no slide da evolução da evidência da colostroterapia",
+    "resposta": "2018",
+    "distratores": [
+      "2023",
+      "2025",
+      "2026"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Prematuro",
+      "pagina": [
+        39,
+        40
+      ]
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-001",
+    "modulo": "N2",
+    "bloco": "N2-b1",
+    "prioridade": "E",
+    "explicacao": "**2:1.000 nascidos vivos** (aula de PC, p. 14). Os 1,5 a 2,5 por 1.000 são do artigo (países desenvolvidos); 19 por 1.000, de prematuros de 20 a 27 semanas; 30.000 a 40.000 é a estimativa anual para o Brasil (artigo, p. 2).",
+    "pergunta": "Incidência da PC na **aula de PC**",
+    "resposta": "2 por 1.000 nascidos vivos",
+    "distratores": [
+      "1,5 a 2,5 por 1.000 nascidos vivos",
+      "19 por 1.000 nascidos vivos",
+      "30.000 a 40.000 casos por ano"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 14
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      14
+    ]
+  },
+  {
+    "id": "N-N-002",
+    "modulo": "N2",
+    "bloco": "N2-b2",
+    "prioridade": "E",
+    "explicacao": "**40 a 45%** (aula de PC, p. 15). O perinatal é 45% e o pós-natal, 10 a 15%; 15% a 50% é a faixa de crianças com PC com deficiência de micronutrientes (artigo, p. 4).",
+    "pergunta": "Fração das causas de PC no momento **pré-natal**",
+    "resposta": "40 a 45%",
+    "distratores": [
+      "45%",
+      "10 a 15%",
+      "15% a 50%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 15
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-003",
+    "modulo": "N3",
+    "bloco": "N3-b4",
+    "prioridade": "E",
+    "explicacao": "**19% a 99%**, em graus diversos, ligados ao comprometimento motor (aula de PC, p. 37). 15% a 50% são as deficiências de micronutrientes (artigo); mais de 90%, a disfunção motora oral no estudo de Reilly (artigo, p. 3).",
+    "pergunta": "Estimativa de pessoas com PC com **dificuldade para se alimentar**",
+    "resposta": "19% a 99%",
+    "distratores": [
+      "15% a 50%",
+      "40 a 45%",
+      "Mais de 90%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 37
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-004",
+    "modulo": "N3",
+    "bloco": "N3-b6",
+    "prioridade": "I",
+    "explicacao": "**60%** (artigo, p. 3). Dentro dos 60%: 57% com distúrbio de sucção e 38% com distúrbio de deglutição nos primeiros 12 meses; 36% é a parcela com disfunção motora oral mais grave.",
+    "pergunta": "Crianças com PC com **alguma dificuldade alimentar** no estudo de Reilly",
+    "resposta": "60%",
+    "distratores": [
+      "57%",
+      "38%",
+      "36%"
+    ],
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-005",
+    "modulo": "N3",
+    "bloco": "N3-b7",
+    "prioridade": "I",
+    "explicacao": "**67%** (artigo, p. 3). Os 60% são da constipação crônica no mesmo estudo; 59% é a desnutrição no estudo de Sullivan; 57% é o distúrbio de sucção em Reilly.",
+    "pergunta": "Crianças com PC com **DRGE** no estudo de 21 crianças",
+    "resposta": "67%",
+    "distratores": [
+      "60%",
+      "59%",
+      "57%"
+    ],
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-N-007",
+    "modulo": "N4",
+    "bloco": "N4-b5",
+    "prioridade": "E",
+    "explicacao": "**Abaixo do percentil 10**; entre 10 e 90, eutrófico; acima de 90, excesso de peso (artigo, p. 3). O percentil 50 aparece na descrição das curvas de Krick (artigo, p. 2), não na classificação.",
+    "pergunta": "Corte de percentil **abaixo do qual há desnutrição** nas curvas específicas de PC, no artigo",
+    "resposta": "Abaixo do percentil 10",
+    "distratores": [
+      "Abaixo do percentil 50",
+      "Abaixo do percentil 90",
+      "Acima do percentil 90"
+    ],
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 3
+    },
+    "ambiguidade": "pc-referencial-crescimento"
+  },
+  {
+    "id": "N-N-008",
+    "modulo": "N5",
+    "bloco": "N5-b2",
+    "prioridade": "E",
+    "explicacao": "**0,074 × peso [kg] + 2,754** (Neuropediatria, p. 14). 0,056 é o das meninas; 13,75 e 9,56 são os coeficientes do peso na TMB de meninos e de meninas (p. 15).",
+    "pergunta": "Coeficiente do peso na **Schofield para meninos** de 10 a 18 anos",
+    "resposta": "0,074",
+    "distratores": [
+      "0,056",
+      "13,75",
+      "9,56"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Neuropediatria",
+      "pagina": 14
+    },
+    "ambiguidade": "neuro-energia-metodos"
+  },
+  {
+    "id": "N-N-010",
+    "modulo": "N5",
+    "bloco": "N5-b3",
+    "prioridade": "E",
+    "explicacao": "**50 a 70% das NET** de crianças saudáveis da mesma idade (aula de PC, p. 42). 20% é o acréscimo do fluxograma na desnutrição; 97% é o VCT sobre a NET do caso clínico; 15% a 50% são as deficiências de micronutrientes do artigo.",
+    "pergunta": "Porcentagem das NET de crianças saudáveis para **PC grave com cadeira de rodas e/ou gastrostomia**",
+    "resposta": "50 a 70%",
+    "distratores": [
+      "20%",
+      "97%",
+      "15% a 50%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 42
+    },
+    "ambiguidade": "pc-energia-metodos"
+  },
+  {
+    "id": "N-N-011",
+    "modulo": "N5",
+    "bloco": "N5-b5",
+    "prioridade": "I",
+    "explicacao": "**1,3** se deambular; 1,2 se depende de cadeira de rodas ou rasteja; 1,1 se acamado (artigo, p. 7). 0,9 é o fator de tônus diminuído.",
+    "pergunta": "**Fator atividade** de quem deambula, na tabela II do artigo",
+    "resposta": "1,3",
+    "distratores": [
+      "1,1",
+      "1,2",
+      "0,9"
+    ],
+    "fonte": {
+      "tipo": "artigo",
+      "arquivo": "TNP_Artigo_PC",
+      "pagina": 7
+    },
+    "ambiguidade": "pc-artigo-tabela2-rotulo"
+  },
+  {
+    "id": "N-N-012",
+    "modulo": "N5",
+    "bloco": "N5-b6",
+    "prioridade": "I",
+    "explicacao": "**97% da NET** (aula de PC, p. 64). 2,67% é o %PP do slide da antropometria; 26% é a concentração do Nutren Jr; 20% é o acréscimo do fluxograma.",
+    "pergunta": "Porcentagem da NET que a **dieta enteral atual** do caso clínico perfaz",
+    "resposta": "97%",
+    "distratores": [
+      "2,67%",
+      "26%",
+      "20%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 64
+    },
+    "ambiguidade": "pc-caso-vct-densidade"
+  },
+  {
+    "id": "N-N-013",
+    "modulo": "N6",
+    "bloco": "N6-b8",
+    "prioridade": "C",
+    "explicacao": "**6,4 g** (aula de PC, p. 60). Feijão tem 4,4 g (p. 60); leite de vaca, 3,6 g (p. 59); a dieta polimérica de 1 a 10 anos, 3 g (p. 58).",
+    "pergunta": "Proteína, em 100 mL, da **canja/sopa** do slide",
+    "resposta": "6,4 g",
+    "distratores": [
+      "4,4 g",
+      "3,6 g",
+      "3 g"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Paralisia_Cerebral",
+      "pagina": 60
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-001",
+    "modulo": "F2",
+    "bloco": "F2-b4",
+    "prioridade": "I",
+    "explicacao": "**15 a 20% dos casos** (FC p. 19). Diabetes relacionado à FC em adultos: 40-50% (p. 21); lipídios: 20 a 35% do VET e proteínas: 10 a 35% (p. 49).",
+    "pergunta": "Frequência do **íleo meconial como primeira manifestação** da doença",
+    "resposta": "15 a 20%",
+    "distratores": [
+      "40 a 50%",
+      "20 a 35%",
+      "10 a 35%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 19
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-002",
+    "modulo": "F2",
+    "bloco": "F2-b5",
+    "prioridade": "I",
+    "explicacao": "**Mais de 75%** dos adultos (FC p. 21). Os 40-50% são do diabetes relacionado à FC nos adultos (p. 21), os 40%, do diabetes na tabela de manifestações (p. 13) e os 20%, dos adolescentes com diabetes (p. 21).",
+    "pergunta": "Adultos com **algum grau de intolerância à glicose**",
+    "resposta": "Mais de 75%",
+    "distratores": [
+      "40 a 50%",
+      "40%",
+      "20%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 21
+    },
+    "ambiguidade": "fc-diabetes-prevalencia"
+  },
+  {
+    "id": "N-F-003",
+    "modulo": "F3",
+    "bloco": "F3-b1",
+    "prioridade": "I",
+    "explicacao": "**Até 30 dias de vida** (FC p. 23). Duas semanas é a idade mínima do teste do suor (p. 24); 6 meses, o limite da triagem nutricional mensal (p. 37); 12 semanas, a previsão de uso na escolha entre SNE e gastrostomia (p. 60).",
+    "pergunta": "Prazo para as **duas dosagens de TIR** na triagem neonatal",
+    "resposta": "30 dias de vida",
+    "distratores": [
+      "2 semanas de vida",
+      "6 meses",
+      "12 semanas"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 23
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-004",
+    "modulo": "F3",
+    "bloco": "F3-b2",
+    "prioridade": "E",
+    "explicacao": "**≥ 60 mmol/L** (FC p. 24). Normal: ≤ 39; intermediário ou suspeito: 40 a 59. O 40 é o limite inferior do intermediário; 52 e 17 são os limites da razão sódio/creatinúria, também em mmol/L (p. 55).",
+    "pergunta": "Cloreto no suor **anormal**, em mmol/L",
+    "resposta": "≥ 60",
+    "distratores": [
+      "≥ 40",
+      "≥ 52",
+      "≥ 17"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 24
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-005",
+    "modulo": "F3",
+    "bloco": "F3-b3",
+    "prioridade": "I",
+    "explicacao": "**A partir dos 5 anos**, pelo menos 2 vezes por ano (FC p. 26). Dez anos é a idade do rastreio do diabetes (p. 21); 2 anos, a divisão das curvas de crescimento (p. 39); 18 anos, o limite superior da indicação de SNO em crianças e adolescentes (p. 58).",
+    "pergunta": "Idade a partir da qual se faz **espirometria**",
+    "resposta": "5 anos",
+    "distratores": [
+      "10 anos",
+      "2 anos",
+      "18 anos"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 26
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-006",
+    "modulo": "F3",
+    "bloco": "F3-b5",
+    "prioridade": "I",
+    "explicacao": "**A partir de 6 anos** (FC p. 32). Dois anos é o corte dos dados ainda limitados (p. 32); 10 anos, a idade do rastreio do diabetes (p. 21); 19 anos, o limite das curvas da OMS adotadas pela diretriz brasileira (p. 38).",
+    "pergunta": "Idade a partir da qual o **uso dos moduladores da CFTR é restrito**",
+    "resposta": "6 anos",
+    "distratores": [
+      "2 anos",
+      "10 anos",
+      "19 anos"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 32
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-007",
+    "modulo": "F5",
+    "bloco": "F5-b1",
+    "prioridade": "E",
+    "explicacao": "**200%** do VET em períodos de exacerbações graves (FC p. 48). O 150% é o limite superior da faixa habitual e o 110%, o inferior; 120% é o limite inferior da dieta hipercalórica do diabetes relacionado à FC (p. 63).",
+    "pergunta": "Até quanto a **necessidade calórica** pode chegar, em % do VET (slide de energia, p. 48), em exacerbações graves",
+    "resposta": "200%",
+    "distratores": [
+      "150%",
+      "110%",
+      "120%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 48
+    },
+    "ambiguidade": "fc-energia-unidades"
+  },
+  {
+    "id": "N-F-008",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "prioridade": "E",
+    "explicacao": "**Cerca de 25%** do valor energético diário (FC p. 59). Os 40-60% são da dieta enteral suplementar (p. 60); 10-20% do VET aparece no fim da frase do TCM (p. 59); 20 a 35% é a faixa de lipídios (p. 49).",
+    "pergunta": "Quanto do valor energético diário a **suplementação oral** supre",
+    "resposta": "Cerca de 25%",
+    "distratores": [
+      "40 a 60%",
+      "10 a 20%",
+      "20 a 35%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 59
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-009",
+    "modulo": "F5",
+    "bloco": "F5-b6",
+    "prioridade": "E",
+    "explicacao": "**40-60% das necessidades** (FC p. 60). Os 25% são da suplementação oral (p. 59); 10-20% do VET aparece no fim da frase do TCM (p. 59); 110 a 150% do VET é a necessidade calórica (p. 48).",
+    "pergunta": "Quanto das necessidades a **dieta enteral suplementar** supre",
+    "resposta": "40 a 60%",
+    "distratores": [
+      "Cerca de 25%",
+      "10 a 20%",
+      "110 a 150%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 60
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-010",
+    "modulo": "F6",
+    "bloco": "F6-b1",
+    "prioridade": "E",
+    "explicacao": "**85%** (FC p. 51). Os 88% são os pacientes assintomáticos na triagem (p. 23); mais de 75% é a intolerância à glicose nos adultos (p. 21); menos de 50% é o uso de moduladores em 2024 (p. 32).",
+    "pergunta": "Proporção dos pacientes com **insuficiência pancreática exócrina**",
+    "resposta": "85%",
+    "distratores": [
+      "88%",
+      "Mais de 75%",
+      "Menos de 50%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 51
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-F-011",
+    "modulo": "F6",
+    "bloco": "F6-b4",
+    "prioridade": "I",
+    "explicacao": "**Cerca de 70%** necessitam de cirurgia (FC p. 62). Os 30% resolvem com enema (p. 62); 15 a 20% é a frequência do íleo meconial como primeira manifestação (p. 19); mais de 75% é a intolerância à glicose nos adultos (p. 21).",
+    "pergunta": "Parcela dos casos de **íleo meconial que necessita de cirurgia**",
+    "resposta": "Cerca de 70%",
+    "distratores": [
+      "Cerca de 30%",
+      "15 a 20%",
+      "Mais de 75%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Fibrose_Cistica",
+      "pagina": 62
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-001",
+    "modulo": "H1",
+    "bloco": "H1-b1",
+    "prioridade": "E",
+    "explicacao": "**20%** dos transplantes são por doenças monogênicas (Hepatopatias p. 8). ~50% é a proporção com causa genética; 44% é a atresia biliar no gráfico; 7% é o valor de falência aguda, Alagille e deficiência de alfa-1-antitripsina.",
+    "pergunta": "Parcela dos **transplantes hepáticos por doenças monogênicas**",
+    "resposta": "20%",
+    "distratores": [
+      "~50%",
+      "44%",
+      "7%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 8
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "N-H-002",
+    "modulo": "H1",
+    "bloco": "H1-b4",
+    "prioridade": "E",
+    "explicacao": "**60-90 dias de vida** (Hepatopatias p. 9). 2 a 4 semanas é o gatilho de não tolerância da escada de alimentação (p. 46); 3 a 6 meses é o monitoramento da vitamina D pós-transplante (p. 54); 5 a 7 dias é o prazo para considerar TNP (p. 52).",
+    "pergunta": "Idade de vida em que se faz a **portoenterostomia de Kasai**",
+    "resposta": "60-90 dias de vida",
+    "distratores": [
+      "2 a 4 semanas",
+      "3 a 6 meses",
+      "5 a 7 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 9
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-003",
+    "modulo": "H2",
+    "bloco": "H2-b1",
+    "prioridade": "I",
+    "explicacao": "**1 em cada 3** crianças com obesidade (Hepatopatias p. 15). 1 em cada 10.000 é a frequência da atresia de vias biliares (p. 9); 5 a 10% é a proporção de mortes na fibrose cística (p. 12); 20% é a parcela de transplantes por doenças monogênicas (p. 8).",
+    "pergunta": "Estimativa de crianças **com obesidade que têm MASLD**",
+    "resposta": "1 em cada 3",
+    "distratores": [
+      "1 em cada 10.000",
+      "5 a 10%",
+      "20%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 15
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-004",
+    "modulo": "H2",
+    "bloco": "H2-b3",
+    "prioridade": "I",
+    "explicacao": "**−6,2%** (IC 95%, −9,5% a −3,0%) (Hepatopatias p. 19). −7,6% é a redução média não ajustada da dieta baixa em açúcar; −3,0% é o limite superior do IC; 0,8% é a redução média da dieta habitual.",
+    "pergunta": "**Diferença ajustada** da esteatose entre a dieta baixa em açúcar e a dieta habitual",
+    "resposta": "−6,2%",
+    "distratores": [
+      "−7,6%",
+      "−3,0%",
+      "−0,8%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 19
+    },
+    "ambiguidade": null,
+    "confirmado_em_imagem": true
+  },
+  {
+    "id": "N-H-005",
+    "modulo": "H3",
+    "bloco": "H3-b2",
+    "prioridade": "E",
+    "explicacao": "**60%** (Hepatopatias p. 25); até 80% no estágio terminal. 40% é a proporção de pacientes com fibrose cística que desenvolvem doença hepática (p. 12); 26% é o sobrepeso ou obesidade cerca de 6 anos pós-transplante (p. 54).",
+    "pergunta": "Parcela das crianças com hepatopatias crônicas que têm **desnutrição grave** (fora do estágio terminal)",
+    "resposta": "60%",
+    "distratores": [
+      "80%",
+      "40%",
+      "26%"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 25
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-006",
+    "modulo": "H4",
+    "bloco": "H4-b3",
+    "prioridade": "E",
+    "explicacao": "**1 a 2 mL/kg/dia** (Hepatopatias p. 40). 1-2 mEq/kg/dia é a restrição de sódio nas crianças mais velhas (p. 43); 15-25 UI/kg/dia é a vitamina E (p. 42); 2,0 a 4,0 g/kg é a proteína (p. 37).",
+    "pergunta": "**Suplementação de TCM** para crianças mais velhas ou como alternativa",
+    "resposta": "1 a 2 mL/kg/dia",
+    "distratores": [
+      "1 a 2 mEq/kg/dia",
+      "15-25 UI/kg/dia",
+      "2,0 a 4,0 g/kg"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 40
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-007",
+    "modulo": "H4",
+    "bloco": "H4-b4",
+    "prioridade": "E",
+    "explicacao": "**Pelo menos 10% do VET** (Hepatopatias p. 41). 30% é a proporção de TCM na fórmula (p. 40); 15% é o limite superior da proteína em % do VET (p. 37); 50% é o limite superior dos lipídios (p. 37).",
+    "pergunta": "**Ácidos graxos essenciais**: proporção mínima do VET",
+    "resposta": "Pelo menos 10% do VET",
+    "distratores": [
+      "Pelo menos 30% do VET",
+      "Pelo menos 15% do VET",
+      "Pelo menos 50% do VET"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 41
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-008",
+    "modulo": "H4",
+    "bloco": "H4-b5",
+    "prioridade": "E",
+    "explicacao": "**1-2 mEq/kg/dia** nas crianças mais velhas (Hepatopatias p. 43). Os adolescentes têm outra faixa: 2.000 mg de Na/dia = 5 g de sal (mesma p. 43); 1 a 2 mL/kg/dia é a suplementação de TCM (p. 40); 15-25 UI/kg/dia é a vitamina E (p. 42). Para converter, 1 mEq = 23 mg de sódio.",
+    "pergunta": "**Restrição de sódio** nas crianças mais velhas com ascite (cirrose descompensada)",
+    "resposta": "1 a 2 mEq/kg/dia",
+    "distratores": [
+      "2.000 mg de Na/dia",
+      "1 a 2 mL/kg/dia",
+      "15-25 UI/kg/dia"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 43
+    },
+    "ambiguidade": null
+  },
+  {
+    "id": "N-H-009",
+    "modulo": "H5",
+    "bloco": "H5-b4",
+    "prioridade": "I",
+    "explicacao": "**Assim que chega à UTIP ou até 48 horas** (Hepatopatias p. 52). 24 h é o prazo para iniciar TNE após a presença de ruídos hidroaéreos; 5 a 7 dias é o prazo para considerar TNP; 4 a 7 dias é a progressão lenta pelo risco de realimentação.",
+    "pergunta": "Prazo para **extubar** o paciente ainda em intubação orotraqueal no pós-transplante imediato",
+    "resposta": "Até 48 horas",
+    "distratores": [
+      "24 horas",
+      "5 a 7 dias",
+      "4 a 7 dias"
+    ],
+    "fonte": {
+      "tipo": "slide",
+      "arquivo": "TNP_Hepatopatias",
+      "pagina": 52
+    },
+    "ambiguidade": null
+  }
+]

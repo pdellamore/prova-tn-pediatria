@@ -1,0 +1,180 @@
+{
+  "id": "P2",
+  "titulo": "Nutrição é urgência: avaliar, planejar, monitorar",
+  "preteste": [
+    "Q-P2-01",
+    "Q-P2-02"
+  ],
+  "blocos": [
+    {
+      "id": "P2-b1",
+      "titulo": "Nutrição é urgência: o ciclo avaliar, planejar, monitorar",
+      "prioridade": "I",
+      "pontos": [
+        "Cada dia de oferta insuficiente exige reavaliação clínica (slide 13).",
+        "O cuidado nutricional é contínuo, em três passos (slide 14): **avaliar** (crescimento, riscos, condições clínicas e ingestão); **planejar** (definir metas e vias de oferta individualizadas); **monitorar** (comparar prescrito e administrado; ajustar).",
+        "Três frases do slide para decorar: **prescrever ≠ administrar**; **iniciar ≠ progredir**; **crescer ≠ somente ganhar peso** (slide 14)."
+      ],
+      "apoio": {
+        "tipo": "mnemonico",
+        "texto": "**A-P-M**: Avaliar, Planejar, Monitorar, na ordem do slide, dentro de um cuidado contínuo. Apoio de memória; a aula não usa essa sigla."
+      },
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": [
+          13,
+          14
+        ]
+      },
+      "checagem": {
+        "pergunta": "No ciclo contínuo da aula, qual passo compara o que foi prescrito com o que foi administrado e ajusta?",
+        "alternativas": [
+          "Avaliar",
+          "Planejar",
+          "Prescrever",
+          "Monitorar"
+        ],
+        "correta": 3,
+        "justificativa": "Monitorar é o passo de comparar prescrito e administrado e ajustar. “Prescrever” não é um dos três passos; avaliar olha crescimento, riscos, condições clínicas e ingestão; planejar define metas e vias.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 14
+        }
+      }
+    },
+    {
+      "id": "P2-b2",
+      "titulo": "Quem cuida: o trabalho multiprofissional",
+      "prioridade": "I",
+      "pontos": [
+        "Seis atores aparecem no slide, cada um com o seu papel, na tabela abaixo (slide 15).",
+        "A família participa das decisões e dos objetivos de alimentação (slide 15)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Quem",
+          "Papel no slide"
+        ],
+        "linhas": [
+          [
+            "Nutricionista",
+            "Avaliação, prescrição dietética, metas e monitoramento"
+          ],
+          [
+            "Neonatologia",
+            "Condução clínica e planejamento conjunto da terapia nutricional"
+          ],
+          [
+            "Enfermagem",
+            "Administração, observação da tolerância e registros"
+          ],
+          [
+            "Fonoaudiologia",
+            "Competências orais e transição para alimentação segura"
+          ],
+          [
+            "Equipe de lactação",
+            "Apoio à produção e à oferta de leite humano"
+          ],
+          [
+            "Família",
+            "Participação nas decisões e objetivos de alimentação"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 15
+      },
+      "checagem": {
+        "pergunta": "Pela aula, quem fica com a administração, a observação da tolerância e os registros?",
+        "alternativas": [
+          "Enfermagem",
+          "Nutricionista",
+          "Fonoaudiologia",
+          "Equipe de lactação"
+        ],
+        "correta": 0,
+        "justificativa": "O slide atribui à enfermagem a administração, a observação da tolerância e os registros. A nutricionista fica com avaliação, prescrição, metas e monitoramento; a fonoaudiologia, com competências orais e transição para alimentação segura; a equipe de lactação, com o apoio à produção e à oferta de leite humano.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 15
+        }
+      }
+    },
+    {
+      "id": "P2-b3",
+      "titulo": "Prescrito × administrado: o que perguntar à equipe",
+      "prioridade": "I",
+      "pontos": [
+        "O slide é uma tabela de cinco itens, cada um com a sua pergunta (slide 31).",
+        "Frase final do slide: **qualidade é transformar informação nutricional em decisão assistencial** (slide 31)."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Item",
+          "Pergunta para a equipe"
+        ],
+        "linhas": [
+          [
+            "Energia prescrita",
+            "Quanto planejamos oferecer?"
+          ],
+          [
+            "Energia recebida",
+            "Quanto o bebê efetivamente recebeu?"
+          ],
+          [
+            "Proteína recebida",
+            "A oferta atingiu a meta individual?"
+          ],
+          [
+            "Interrupções de dieta",
+            "Por quê? Poderiam ter sido prevenidas?"
+          ],
+          [
+            "Déficit cumulativo",
+            "Como evoluiu o aporte ao longo dos dias?"
+          ]
+        ]
+      },
+      "apoio": null,
+      "ambiguidade": null,
+      "fonte": {
+        "tipo": "slide",
+        "arquivo": "TNP_Prematuro",
+        "pagina": 31
+      },
+      "checagem": {
+        "pergunta": "Qual item da tabela de monitoramento traz a pergunta “Como evoluiu o aporte ao longo dos dias?”",
+        "alternativas": [
+          "Energia recebida",
+          "Déficit cumulativo",
+          "Interrupções de dieta",
+          "Proteína recebida"
+        ],
+        "correta": 1,
+        "justificativa": "É o déficit cumulativo. Energia recebida pergunta quanto o bebê efetivamente recebeu; proteína recebida, se a oferta atingiu a meta individual; interrupções de dieta, por que ocorreram e se poderiam ter sido prevenidas.",
+        "fonte": {
+          "tipo": "slide",
+          "arquivo": "TNP_Prematuro",
+          "pagina": 31
+        }
+      }
+    }
+  ],
+  "feynman": [
+    "Que a nutrição é uma urgência e que cada dia de oferta insuficiente exige reavaliação clínica.",
+    "Os três passos do ciclo contínuo (avaliar, planejar, monitorar) e o que cada um faz.",
+    "As três frases “prescrever ≠ administrar; iniciar ≠ progredir; crescer ≠ somente ganhar peso”.",
+    "O papel de cada profissional do slide e a participação da família.",
+    "Os cinco itens da tabela prescrito × administrado."
+  ]
+}
