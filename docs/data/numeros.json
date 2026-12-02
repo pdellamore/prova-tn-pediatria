@@ -400,7 +400,10 @@
       "arquivo": "TNP_Paralisia_Cerebral",
       "pagina": 14
     },
-    "ambiguidade": null
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      14
+    ]
   },
   {
     "id": "N-N-002",
