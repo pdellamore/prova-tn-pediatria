@@ -6,8 +6,8 @@
   },
   {
     "id": "metade-das-licoes",
-    "titulo": "Onze lições",
-    "desc": "Conclua 11 das 25 lições."
+    "titulo": "Metade das lições",
+    "desc": "Conclua metade das lições (arredondada para cima: 13 das 25)."
   },
   {
     "id": "todas-as-licoes",
@@ -57,12 +57,12 @@
   {
     "id": "sem-chute",
     "titulo": "Sem chute",
-    "desc": "Responda a 25 questões sem nunca marcar Chute. Atenção: uma única marcação de Chute, em qualquer momento, fecha esta conquista."
+    "desc": "Responda a 25 questões seguidas sem marcar Chute. Vale para as 25 respostas mais recentes: um chute antigo não fecha a conquista."
   },
   {
     "id": "sem-acerto-falso",
     "titulo": "Certeza que se confirma",
-    "desc": "Responda a 25 questões sem nunca errar uma que você marcou como Certeza. Atenção: um único erro marcado como Certeza, em qualquer momento, fecha esta conquista."
+    "desc": "Nas 25 respostas mais recentes, nenhum erro marcado como Certeza. Um deslize antigo não fecha a conquista; ele só some da janela com o tempo."
   },
   {
     "id": "cem-cards",
@@ -173,5 +173,130 @@
     "id": "venceu-final",
     "titulo": "Chefão Final vencido",
     "desc": "Alcance 70% ou mais no Chefão Final, de 40 questões e 90 minutos."
+  },
+  {
+    "id": "explicou-P1",
+    "titulo": "Explicou P1",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P1: Quem é o prematuro: idade gestacional e peso ao nascer."
+  },
+  {
+    "id": "explicou-P2",
+    "titulo": "Explicou P2",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P2: Nutrição é urgência: avaliar, planejar, monitorar."
+  },
+  {
+    "id": "explicou-P3",
+    "titulo": "Explicou P3",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P3: Transição das vias e progressão enteral."
+  },
+  {
+    "id": "explicou-P4",
+    "titulo": "Explicou P4",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P4: As metas: energia, proteína e volume."
+  },
+  {
+    "id": "explicou-P5",
+    "titulo": "Explicou P5",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P5: Avaliação e leitura das curvas (Fenton 2025)."
+  },
+  {
+    "id": "explicou-P6",
+    "titulo": "Explicou P6",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P6: Leite humano, fortificação e colostroterapia."
+  },
+  {
+    "id": "explicou-P7",
+    "titulo": "Explicou P7",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição P7: Proteger a lactação, da sonda ao peito e à alta."
+  },
+  {
+    "id": "explicou-N1",
+    "titulo": "Explicou N1",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N1: O espectro neurológico e os quatro eixos de risco."
+  },
+  {
+    "id": "explicou-N2",
+    "titulo": "Explicou N2",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N2: Paralisia cerebral: etiologia e as duas classificações."
+  },
+  {
+    "id": "explicou-N3",
+    "titulo": "Explicou N3",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N3: Deglutição e trato gastrointestinal."
+  },
+  {
+    "id": "explicou-N4",
+    "titulo": "Explicou N4",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N4: Avaliar: antropometria, estatura estimada e curvas de Day."
+  },
+  {
+    "id": "explicou-N5",
+    "titulo": "Explicou N5",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N5: Estimar energia: os quatro métodos que não coincidem."
+  },
+  {
+    "id": "explicou-N6",
+    "titulo": "Explicou N6",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N6: Escolha da via e condutas."
+  },
+  {
+    "id": "explicou-N7",
+    "titulo": "Explicou N7",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição N7: Dieta cetogênica."
+  },
+  {
+    "id": "explicou-F1",
+    "titulo": "Explicou F1",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F1: CFTR, genética e as seis classes de mutação."
+  },
+  {
+    "id": "explicou-F2",
+    "titulo": "Explicou F2",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F2: Manifestações: pulmão, pâncreas, intestino e suor."
+  },
+  {
+    "id": "explicou-F3",
+    "titulo": "Explicou F3",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F3: Rastreio, diagnóstico e tratamento clínico."
+  },
+  {
+    "id": "explicou-F4",
+    "titulo": "Explicou F4",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F4: Avaliação nutricional e os dois pontos de corte."
+  },
+  {
+    "id": "explicou-F5",
+    "titulo": "Explicou F5",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F5: Terapia nutricional: necessidades, micronutrientes e suporte oral e enteral."
+  },
+  {
+    "id": "explicou-F6",
+    "titulo": "Explicou F6",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição F6: Enzimas, sal e situações especiais."
+  },
+  {
+    "id": "explicou-H1",
+    "titulo": "Explicou H1",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H1: Colestáticas e hepatocelulares; atresia de vias biliares."
+  },
+  {
+    "id": "explicou-H2",
+    "titulo": "Explicou H2",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H2: MASLD na infância."
+  },
+  {
+    "id": "explicou-H3",
+    "titulo": "Explicou H3",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H3: Impacto nutricional e avaliação."
+  },
+  {
+    "id": "explicou-H4",
+    "titulo": "Explicou H4",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H4: Terapia nutricional e as complicações."
+  },
+  {
+    "id": "explicou-H5",
+    "titulo": "Explicou H5",
+    "desc": "Guarde a sua explicação com as próprias palavras (mais de 40 caracteres) na lição H5: Transplante hepático e o PELD."
   }
 ]

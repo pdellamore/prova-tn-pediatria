@@ -375,7 +375,7 @@
         "justificativa": "Slide 41: **altura (cm) × 11 kcal para quem não deambula**: 163 × 11 = **1.793 kcal/dia**. **Atenção:** o slide 64 registra NET de 2.232 kcal/dia escrita como “RDA × PA”, que não é nenhum dos métodos listados nas pp. 39 a 42, e os quatro métodos da aula não coincidem entre si. Os dois números ficam lado a lado, sem escolha."
       }
     ],
-    "fecho": "O slide 65 fecha com “Plano terapêutico?” e nenhuma resposta: o material não traz o plano, então o caso termina aqui. **Atenção sobre o PDF:** nos slides 63 e 64 renderizados, os campos de diagnóstico nutricional, NET e dieta atual aparecem em branco; os números do slide 64 (NET 2.232 kcal/dia, VCT 2.180 kcal/dia, “97% da NET”) vêm da camada de texto do arquivo, e o VCT também não bate com a densidade e o volume escritos ali.",
+    "fecho": "O slide 65 fecha com “Plano terapêutico?” e nenhuma resposta: o material não traz o plano, então o caso termina aqui. O slide 64 registra NET de 2.232 kcal/dia (RDA × PA), VCT de 2.180 kcal/dia (97% da NET), 1.800 mL e densidade de 1,03 kcal/mL, que não se reconciliam entre si (ver ambiguidade).",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Paralisia_Cerebral",
