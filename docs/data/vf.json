@@ -385,7 +385,10 @@
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
-      "pagina": 40
+      "pagina": [
+        39,
+        40
+      ]
     },
     "ambiguidade": null
   },
@@ -690,7 +693,7 @@
     "prioridade": "I",
     "afirmacao": "Os valores de 15, 14 e 11 kcal por centímetro são os mesmos na aula de PC e na tabela II do artigo.",
     "verdadeiro": true,
-    "explicacao": "Verdadeiro. Só a referência citada difere: Barbosa et al., 2013, no slide; o artigo traz Culley e Middleton, 1969, ao pé da tabela II, sem ligar a referência à linha (aula de PC, p. 41).",
+    "explicacao": "Verdadeiro. Só a referência citada difere: Barbosa et al., 2013, no slide; o artigo atribui a linha da altura a Culley e Middleton, 1969, na coluna de referência da tabela II (aula de PC, p. 41; artigo, p. 7).",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Paralisia_Cerebral",

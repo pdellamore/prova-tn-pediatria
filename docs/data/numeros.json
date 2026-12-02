@@ -375,7 +375,10 @@
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
-      "pagina": 40
+      "pagina": [
+        39,
+        40
+      ]
     },
     "ambiguidade": null
   },

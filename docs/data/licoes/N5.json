@@ -151,7 +151,7 @@
         ]
       },
       "cuidado": [
-        "Os números são os mesmos nas duas fontes; o slide cita Barbosa et al., 2013, e o artigo traz Culley e Middleton, 1969, entre as referências ao pé da tabela II, sem ligar a referência à linha (a ordem da lista sugere, mas o artigo não diz). Se a questão pedir o autor, siga o material que ela citar."
+        "Os números são os mesmos nas duas fontes; o slide cita Barbosa et al., 2013, e o artigo atribui a linha da altura a Culley e Middleton, 1969, na coluna de referência da tabela II. Se a questão pedir o autor, siga o material que ela citar."
       ],
       "apoio": {
         "tipo": "mnemonico",
@@ -212,7 +212,7 @@
       },
       "cuidado": [
         "O rótulo “calorimetria indireta” está sobre uma **equação preditiva**, não sobre uma medida. A aula (p. 39) também lista a calorimetria indireta, sem fórmula. Se a questão citar o artigo, vale o que está na tabela.",
-        "O artigo lista, ao pé da tabela, o site das DRIs, Krick et al. (1992) e Culley e Middleton (1969), sem ligar explicitamente cada referência à sua linha."
+        "A tabela II do artigo tem duas colunas, “Método de cálculo” e “Referência bibliográfica”, com cada referência pareada à sua linha: o site das DRIs na ingestão pelo gasto basal, Krick et al. (1992) na linha rotulada “calorimetria indireta” e Culley e Middleton (1969) na linha da altura."
       ],
       "apoio": null,
       "ambiguidade": "pc-artigo-tabela2-rotulo",
@@ -286,7 +286,7 @@
     "Os fatores que mexem no gasto energético e por que a ESPGHAN manda tratar as DRIs como ponto de partida que pode superestimar.",
     "A Schofield (10 a 18 anos) e a TMB × 1,1, e o que o slide não diz (unidade e equações das idades menores).",
     "Os quatro métodos da PC lado a lado: DRI × 1,1; altura × 15, 14 ou 11; 50 a 70% das necessidades; a equação de tônus × atividade da tabela II do artigo.",
-    "O que cada fonte cita para o 15/14/11 (e que o artigo não liga a referência à linha) e por que a linha “calorimetria indireta” do artigo é uma equação.",
+    "O que cada fonte cita para o 15/14/11 (e que o artigo atribui a linha da altura a Culley e Middleton, 1969) e por que a linha “calorimetria indireta” do artigo é uma equação.",
     "No caso clínico, o que o slide registra (2.232 kcal/dia, 97%) e a conta que não fecha."
   ]
 }

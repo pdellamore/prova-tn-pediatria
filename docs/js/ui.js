@@ -26,7 +26,7 @@ function paginasTxt(p) {
 export function fonteTxt(f) {
   if (!f) return "";
   // A página é sempre a do PDF (capa = 1), não o número impresso no slide.
-  // `pagina` é um inteiro ou uma lista (no máximo três) de páginas vizinhas.
+  // `pagina` é um inteiro ou uma lista (no máximo três) de páginas, em geral vizinhas (P3-b4 usa 20, 28 e 38).
   const varias = Array.isArray(f.pagina) && f.pagina.length > 1;
   if (f.tipo === "exercicio") return `${f.arquivo} · exercício`;
   if (f.tipo === "artigo") return `${f.arquivo} · artigo ${varias ? "pp." : "p."} ${paginasTxt(f.pagina)}`;

@@ -427,8 +427,8 @@
     "enunciado": "O que a OMS recomenda, segundo o slide 18, sobre o início da alimentação do prematuro?",
     "alternativas": [
       "Oferecer tão cedo quanto possível, a partir do primeiro dia de vida",
-      "Esperar o volume de referência de 150–180 mL/kg/dia",
-      "Esperar o início da fortificação, com 40 a 100 mL/kg/dia",
+      "Esperar o volume de referência de 150–180 mL/kg/dia para então começar",
+      "Esperar o início da fortificação, com 40 a 100 mL/kg/dia de volume enteral",
       "Esperar o bebê completar 37 semanas",
       "Esperar a suspensão da nutrição parenteral"
     ],
@@ -554,8 +554,8 @@
     "preteste": false,
     "enunciado": "Qual afirmação sobre a alimentação trófica está de acordo com o slide 20?",
     "alternativas": [
-      "É a meta da terapia nutricional, definida em 150–180 mL/kg/dia",
-      "Pode ser mantida por muitos dias, sem indicação, sem prejuízo",
+      "É a meta final da terapia nutricional, definida pelo volume de 150–180 mL/kg/dia",
+      "Pode ser mantida por muitos dias, sem indicação, sem prejuízo ao crescimento",
       "É definida pelo avanço de 18–30 mL/kg/dia",
       "São pequenos volumes enterais e não é o objetivo final da terapia nutricional",
       "Dispensa a vigilância de sinais de intolerância"
@@ -656,7 +656,7 @@
     "alternativas": [
       "Ao completar 37 semanas de idade gestacional",
       "Quando a nutrição parenteral é suspensa",
-      "Quando o volume chega a 150–180 mL/kg/dia",
+      "Quando o volume chega a 150–180 mL/kg/dia, a meta de crescimento",
       "Somente quando o peso passa de 2.500 g",
       "Quando há prontidão clínica e habilidades alimentares"
     ],
@@ -1135,8 +1135,8 @@
     "enunciado": "Qual afirmação sobre o leite de doadora pasteurizado está de acordo com o slide 36?",
     "alternativas": [
       "Pode ser usado cru, conforme critérios locais",
-      "Passa por triagem e pasteurização, e alguns componentes são reduzidos pelo processamento",
-      "Preserva a bioatividade melhor que o leite fresco da própria mãe",
+      "Passa por triagem e pasteurização; alguns componentes se reduzem no processamento",
+      "Preserva a bioatividade melhor que o leite fresco da própria mãe, mesmo após pasteurizar",
       "É a primeira escolha de leite",
       "Tem composição fixa, igual para todos os bebês"
     ],
@@ -1294,11 +1294,11 @@
     "preteste": true,
     "enunciado": "Qual afirmação sobre a colostroterapia está de acordo com o slide 39?",
     "alternativas": [
-      "Supre parte da necessidade de proteína do prematuro",
+      "Supre parte da necessidade de proteína do prematuro, como complemento da dieta enteral",
       "Não substitui a alimentação enteral nem supre a necessidade de nutrientes",
       "Tem benefício comprovado em todos os desfechos",
       "É feita por via enteral, em volumes plenos",
-      "Dispensa protocolo, por ser um cuidado oral simples"
+      "Dispensa protocolo, por ser um cuidado oral simples e sem risco de uso"
     ],
     "correta": 1,
     "justificativa": "Slide 39: colostroterapia = pequenas quantidades de colostro na mucosa orofaríngea, conforme protocolo; **não substitui a alimentação enteral nem supre a necessidade de nutrientes**.",
@@ -1343,7 +1343,10 @@
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
-      "pagina": 40
+      "pagina": [
+        39,
+        40
+      ]
     },
     "ambiguidade": null
   },
@@ -1550,10 +1553,10 @@
     "preteste": false,
     "enunciado": "Qual item faz parte da prontidão para o peito, no slide 50?",
     "alternativas": [
-      "Peso acima de 2.500 g",
-      "Volume enteral de 150–180 mL/kg/dia",
+      "Peso acima de 2.500 g, o corte de baixo peso ao nascer",
+      "Volume enteral de 150–180 mL/kg/dia, a referência da meta de crescimento",
       "Coordenação funcional de sucção, deglutição e respiração",
-      "Suspensão da nutrição parenteral",
+      "Suspensão da nutrição parenteral na transição das vias",
       "Início da fortificação do leite"
     ],
     "correta": 2,
@@ -1681,8 +1684,8 @@
       "Pontual, padronizado e centrado na doença neurológica de base",
       "Longitudinal, padronizado e centrado no diagnóstico neurológico",
       "Pontual, individualizado e centrado no nutricionista e na equipe",
-      "Individualizado e longitudinal, mas centrado na equipe multiprofissional",
-      "Longitudinal, individualizado e centrado na criança e na família"
+      "Individualizado e longitudinal, mas centrado na equipe",
+      "Longitudinal, individualizado e centrado na criança e na sua família"
     ],
     "correta": 4,
     "justificativa": "A mensagem-chave: o cuidado nutricional é **longitudinal, individualizado e centrado na criança e na família** (Neuropediatria, p. 5).",
@@ -1714,7 +1717,7 @@
       "Grupo não progressivo, mas geralmente mutável, de síndromes motoras por lesão cerebral precoce",
       "Grupo não progressivo e imutável de síndromes motoras por lesão cerebral precoce",
       "Grupo progressivo, mas geralmente mutável, de síndromes motoras por lesão cerebral precoce",
-      "Grupo não progressivo, mas geralmente mutável, de síndromes cognitivas por lesão cerebral tardia"
+      "Grupo não progressivo, mas geralmente mutável, de síndromes cognitivas por lesão tardia"
     ],
     "correta": 1,
     "justificativa": "Definição (Barbosa et al., 2013): expressão ampla que abriga um grupo **não progressivo, mas geralmente mutável**, de síndromes motoras, secundárias a lesão ou anormalidades do cérebro nos estágios precoces do desenvolvimento (aula de PC, p. 13).",
@@ -1873,7 +1876,7 @@
       "Há um estudo oficial que aponta 2 casos por 1.000 nascidos vivos",
       "Não há estudo oficial; a estimativa mais recente é de 30.000 a 40.000 casos por ano",
       "Há um estudo oficial que aponta 1,5 a 2,5 casos por 1.000 nascidos vivos",
-      "Não há estudo oficial; a estimativa mais recente é de 19 casos por 1.000 nascidos vivos",
+      "Não há estudo oficial; a estimativa mais recente é de 19 casos por 1.000",
       "A incidência é igual à dos países desenvolvidos, por estudo nacional"
     ],
     "correta": 1,
@@ -2548,7 +2551,7 @@
     "alternativas": [
       "Equação de Schofield, calorimetria indireta e estimativa pela altura",
       "DRIs de crianças saudáveis × 1,1 (FD), Schofield e estimativa pela altura",
-      "DRIs de crianças saudáveis × 1,1 (FD), calorimetria indireta e 50 a 70% das NET saudáveis",
+      "DRIs de crianças saudáveis × 1,1 (FD), calorimetria indireta e 50 a 70% das NET",
       "DRIs de crianças saudáveis × 1,1 (FD), calorimetria indireta e estimativa pela altura",
       "TMB × 1,1 (Romano), calorimetria indireta e estimativa pela altura"
     ],
@@ -2617,7 +2620,7 @@
       "A equação de Schofield, com peso, sexo e idade"
     ],
     "correta": 2,
-    "justificativa": "A linha traz **consumo energético = [gasto basal (BRM) × tônus muscular × fator atividade] + crescimento** (artigo, p. 7; o artigo lista Krick et al., 1992 entre as referências ao pé da tabela, sem ligar cada referência à sua linha). O rótulo diz calorimetria indireta, mas o conteúdo é uma equação preditiva.",
+    "justificativa": "A linha traz **consumo energético = [gasto basal (BRM) × tônus muscular × fator atividade] + crescimento** (artigo, p. 7; a coluna de referência da tabela II atribui essa linha a Krick et al., 1992). O rótulo diz calorimetria indireta, mas o conteúdo é uma equação preditiva.",
     "porque_erradas": {
       "0": "O rótulo diz calorimetria, mas o conteúdo da linha é uma equação preditiva.",
       "1": "É a linha da ingestão diária pelo gasto energético basal.",
@@ -2706,7 +2709,7 @@
     "preteste": true,
     "enunciado": "Qual é o objetivo da terapia nutricional enteral, segundo o slide?",
     "alternativas": [
-      "Garantir aporte nutricional e hídrico adequado, só depois de confirmada a desnutrição",
+      "Garantir aporte nutricional e hídrico adequado, só após confirmada a desnutrição",
       "Garantir aporte nutricional e hídrico adequado, de preferência antes da desnutrição",
       "Substituir a via oral de forma definitiva, sem possibilidade de retomada parcial",
       "Aliviar o refluxo gastroesofágico antes de qualquer meta nutricional ou hídrica",
@@ -2736,7 +2739,7 @@
     "prioridade": "I",
     "dificuldade": 2,
     "preteste": false,
-    "enunciado": "Qual é a primeira pergunta do algoritmo “Seleção da via de acesso da TNE”?",
+    "enunciado": "Qual é a primeira pergunta do algoritmo “Seleção via acesso TNE”?",
     "alternativas": [
       "Há risco de aspiração pulmonar?",
       "A criança deambula?",
@@ -2750,7 +2753,7 @@
       "0": "É uma pergunta posterior do algoritmo.",
       "1": "Não é pergunta do algoritmo.",
       "2": "Não é pergunta do algoritmo.",
-      "4": "Não é pergunta do algoritmo; a via oral é a primeira opção no slide anterior."
+      "4": "Não é pergunta do algoritmo; a via oral como 1ª opção está na p. 43, e a p. 47 (o slide anterior) apresenta a 2ª opção, a via enteral."
     },
     "fonte": {
       "tipo": "slide",
@@ -3003,7 +3006,7 @@
     "enunciado": "O que o slide diz sobre a dieta cetogênica e os medicamentos anticrises?",
     "alternativas": [
       "Substitui os medicamentos assim que as crises diminuem",
-      "Pode ser iniciada por qualquer equipe, se a família for engajada",
+      "Pode ser iniciada por qualquer equipe, com família engajada",
       "Não os substitui automaticamente e exige equipe especializada",
       "Dispensa decisão médica para reduzir a carga medicamentosa",
       "É indicada só depois da falha de 3 esquemas de medicamentos"
@@ -3066,7 +3069,7 @@
     "preteste": false,
     "enunciado": "O que o slide manda acompanhar na dieta cetogênica?",
     "alternativas": [
-      "Crescimento, ingestão, tolerância gastrointestinal, perfil glicêmico e saúde hepática ou renal",
+      "Crescimento, ingestão, tolerância gastrointestinal, perfil glicêmico e saúde hepática",
       "Crescimento, ingestão, perfil lipídico e função tireoidiana",
       "Peso, estatura, perfil lipídico e saúde cardiovascular",
       "Ingestão, tolerância gastrointestinal, perfil lipídico e saúde neurológica",
@@ -3196,7 +3199,7 @@
     "alternativas": [
       "Canal na membrana apical das células epiteliais que controla a entrada e a saída de cloreto e bicarbonato",
       "Enzima pancreática que digere as gorduras da dieta",
-      "Canal na membrana apical das células epiteliais que controla apenas a entrada de sódio e água, sem relação com o cloreto",
+      "Canal na membrana apical das células epiteliais que controla apenas a entrada de sódio e água",
       "Hormônio das células beta pancreáticas que regula a entrada de glicose nas células",
       "Proteína precursora de enzimas digestivas, dosada na triagem neonatal"
     ],
@@ -3463,7 +3466,7 @@
     "preteste": true,
     "enunciado": "Qual é o papel do CFTR nas glândulas sudoríparas, em comparação com as vias respiratórias?",
     "alternativas": [
-      "É o mesmo: permite a saída de íons cloro para a luz da glândula, e a falha dá suor diluído",
+      "É o mesmo: permite a saída de cloro para a luz da glândula, e a falha dá suor diluído",
       "Reabsorve íons cloro, e a falha causa muco espesso no suor, sem alterar o sódio",
       "É o inverso: reabsorve cloro do suor para dentro das células, e a falha dá suor salgado",
       "Permite a saída de íons cloro do suor, e a falha dá obstrução dos ductos da glândula",
@@ -3536,7 +3539,7 @@
     "alternativas": [
       "Proteína precursora de enzimas digestivas, indicador indireto da doença",
       "Indicador direto da doença, que dispensa a confirmação diagnóstica",
-      "Enzima dosada nas fezes para diagnosticar a insuficiência pancreática exócrina",
+      "Enzima dosada nas fezes para diagnosticar a insuficiência pancreática",
       "Quantidade de cloreto no suor após estímulo elétrico ou térmico",
       "Análise molecular completa do gene CFTR"
     ],
@@ -3601,7 +3604,7 @@
     "preteste": false,
     "enunciado": "Em qual situação o slide indica o teste genético?",
     "alternativas": [
-      "Primeira dosagem de TIR abaixo do corte, em um recém-nascido assintomático",
+      "Primeira dosagem de TIR abaixo do corte em recém-nascido sem sintomas",
       "Teste do suor negativo na presença de múltiplas manifestações clínicas",
       "Teste do suor normal, sem nenhuma manifestação clínica",
       "Espirometria alterada em criança de 5 anos",
@@ -3636,7 +3639,7 @@
       "A partir dos 10 anos, uma vez por ano, apenas sem broncodilatador",
       "A partir dos 2 anos, a cada 2 meses, com broncodilatador",
       "A partir dos 5 anos, ao menos 2 vezes ao ano, com e sem broncodilatador",
-      "A partir dos 6 anos, 1 vez por ano, junto com a radiografia de tórax anual",
+      "A partir dos 6 anos, 1 vez por ano, junto com a radiografia anual",
       "A partir dos 5 anos, 1 vez por ano, apenas se houver exacerbação"
     ],
     "correta": 2,
@@ -3761,7 +3764,7 @@
     "preteste": true,
     "enunciado": "Segundo o slide, quais fatores aparecem na causa “maiores perdas nutricionais (menor absorção)”?",
     "alternativas": [
-      "Esforço ventilatório, exacerbações pulmonares agudas e inflamação crônica",
+      "Esforço ventilatório, exacerbações agudas e inflamação crônica",
       "Insuficiência pancreática e alterações do trato gastrointestinal",
       "Sintomas gastrointestinais, fatores psicológicos e dispneia",
       "Hiperabsorção de sódio e água nas vias respiratórias",
@@ -4026,7 +4029,7 @@
       "Evita a queda da função pulmonar e aumenta a sobrevida",
       "Evita a queda da função pulmonar, sem efeito sobre a sobrevida",
       "Aumenta a sobrevida, sem relação com a função pulmonar",
-      "Reduz a função pulmonar, mas aumenta a sobrevida livre de transplante dos pacientes"
+      "Reduz a função pulmonar, mas aumenta a sobrevida livre de transplante"
     ],
     "correta": 0,
     "justificativa": "O slide 47 conclui: “IMC > p50 não evita, mas minimiza queda na função pulmonar e aumenta a sobrevida”, no estudo com 5.333 pacientes nascidos entre 1990 e 1994 (FC p. 47). A legenda do gráfico de sobrevida usa a sigla WFL, que o slide não define; fique com a frase do slide.",
@@ -4193,7 +4196,7 @@
       "Perda de peso por 3 a 6 meses, apesar de SNO e de reposição enzimática otimizada",
       "Perda de peso nos últimos 2 a 4 meses",
       "Ausência de ganho ponderal por mais de 2 meses",
-      "Perda de peso por 3 a 6 meses, antes de iniciar qualquer suporte nutricional ou enzimático",
+      "Perda de peso por 3 a 6 meses, antes de iniciar qualquer suporte nutricional",
       "Qualquer perda de peso na primeira avaliação"
     ],
     "correta": 0,
@@ -4226,7 +4229,7 @@
       "Entre as refeições e ao deitar, em fórmulas orais hipercalóricas",
       "Por via pós-pilórica ou jejunostomia, como primeira escolha",
       "Complemento noturno, contínuo ou intermitente, com a via oral diurna mantida",
-      "Em infusões diurnas, com fórmula de baixa densidade, para suprir 25% da energia diária"
+      "Em infusões diurnas de fórmula de baixa densidade, para 25% da energia"
     ],
     "correta": 3,
     "justificativa": "**Dieta enteral suplementar**: supre **40-60% das necessidades**, como complemento noturno (contínuo ou intermitente), mantendo a via oral diurna; exige boa adesão do paciente e dos familiares, com fórmulas poliméricas de 1,0 a 1,5 kcal/mL (FC p. 60).",
@@ -4351,7 +4354,7 @@
     "enunciado": "Como o slide manda dar as microesferas de enzimas ao lactente?",
     "alternativas": [
       "Antes das mamadas, em colher com veículo ácido ou leite/fórmula",
-      "Misturadas à fórmula na mamadeira, que pode ser aquecida antes da mamada",
+      "Misturadas à fórmula na mamadeira, aquecida antes da mamada",
       "Depois das mamadas, em colher com alimento alcalino",
       "Em dose única diária, longe das mamadas",
       "Diluídas em leite aquecido, antes da mamada"
@@ -4480,7 +4483,7 @@
     "alternativas": [
       "Restrição de carboidratos, como no diabetes em geral",
       "Dieta hipocalórica, para reduzir as hiperglicemias",
-      "Foco em evitar apenas as hiperglicemias, com a hipoglicemia em segundo plano",
+      "Foco em evitar apenas as hiperglicemias, hipoglicemia em segundo plano",
       "Insulinoterapia associada a restrição de gorduras",
       "Insulinoterapia exclusiva, dieta hipercalórica, sem restringir carboidratos"
     ],
@@ -4678,7 +4681,7 @@
       "Causam um defeito genético na síntese, no processamento ou na secreção da bile",
       "Levam à perda de calorias (gorduras) pelas fezes",
       "Provocam prurido, icterícia, colúria e acolia",
-      "Impedem a captação e/ou a conjugação da bile"
+      "Impedem a captação e/ou a conjugação da bile pelos hepatócitos"
     ],
     "correta": 4,
     "justificativa": "A segunda origem da colestase é a **consequência de doenças que afetam a função dos hepatócitos**, que **impedem a captação e/ou a conjugação da bile**. A primeira é o defeito primário, com obstrução da árvore biliar intra ou extra-hepática (Hepatopatias p. 5). O slide não nomeia as doenças da segunda origem.",
@@ -4770,7 +4773,7 @@
     "preteste": false,
     "enunciado": "O que é a portoenterostomia de Kasai, segundo a p. 9?",
     "alternativas": [
-      "Anastomose entre o fígado e uma porção do intestino delgado, para drenar a bile",
+      "Anastomose entre o fígado e uma porção do intestino delgado, para drenar a bile do fígado",
       "Transplante de parte do fígado de um doador vivo, como no programa pediátrico da Santa Casa de Porto Alegre",
       "Passagem de sonda para TNE complementar em posição gástrica ou pós-pilórica, se houver risco de aspiração",
       "Suplementação de TCM de 1 a 2 mL/kg/dia, para compensar a má absorção de gorduras",
@@ -4898,7 +4901,7 @@
     "preteste": false,
     "enunciado": "Uma criança de 9 anos (caso hipotético) tem triglicerídeos de 110 mg/dL. Pela tabela da p. 17, esse valor:",
     "alternativas": [
-      "Atinge o limite dos menores de 10 anos (≥ 100 mg/dL)",
+      "Atinge o limite dos menores de 10 anos (≥ 100 mg/dL na tabela)",
       "Não atinge o limite, que é ≥ 150 mg/dL em qualquer idade",
       "Só atinge o limite se a criança já estiver em tratamento hipolipemiante",
       "Não se aplica, pois a tabela só traz limite de triglicerídeos a partir dos 10 anos",
@@ -4934,7 +4937,7 @@
       "Mudança na glicemia de jejum entre o início e as 8 semanas",
       "Mudança na esteatose hepática, medida por ressonância magnética",
       "Mudança no escore Z do IMC entre o início e as 8 semanas",
-      "Mudança na circunferência da cintura entre o início e as 8 semanas"
+      "Mudança na circunferência da cintura após 8 semanas"
     ],
     "correta": 2,
     "justificativa": "O desfecho primário foi a **mudança na esteatose hepática às 8 semanas**, medida pela fração de gordura por densidade protônica na **ressonância magnética** (Hepatopatias p. 19).",
@@ -4967,7 +4970,7 @@
       "TCM de 1 a 2 mL/kg/dia é o tratamento indicado para a MASLD",
       "Diuréticos para aumentar a natriurese são o tratamento de escolha da MASLD",
       "BCAA, junto do tratamento farmacológico, é a conduta padrão da MASLD",
-      "Não há medicamentos específicos aprovados para a MASLD"
+      "Não há medicamentos específicos aprovados para o tratamento da MASLD"
     ],
     "correta": 4,
     "justificativa": "A p. 21 diz **sem medicamentos específicos aprovados para MASLD**. A frase sobre agonistas de GLP-1 'nos com idade > 12 anos' está incompleta no slide e não diz para qual objetivo (Hepatopatias p. 21).",
@@ -5028,8 +5031,8 @@
     "enunciado": "Uma criança com doença hepática crônica tem ascite importante (caso hipotético). O que a p. 27 diz sobre o peso e a estatura?",
     "alternativas": [
       "O peso sofre mais com edema e ascite, mas reflete alterações agudas; a estatura reflete as crônicas",
-      "O peso reflete alterações crônicas e não sofre com a ascite, enquanto a estatura reflete alterações mais agudas",
-      "Peso e estatura refletem alterações crônicas, e nenhum dos dois sofre influência de edema ou ascite",
+      "O peso reflete alterações crônicas e não sofre com a ascite; a estatura reflete as mais agudas",
+      "Peso e estatura refletem alterações crônicas, e nenhum sofre influência de edema ou ascite",
       "A estatura é a medida mais suscetível a edema e ascite, por isso o peso é a medida fundamental",
       "A circunferência da cintura substitui o peso e a estatura, que perdem valor quando há ascite"
     ],
@@ -5096,7 +5099,7 @@
       "São medidas do tronco, que é a região mais suscetível ao acúmulo de fluidos",
       "Devem ser feitas uma única vez, na avaliação inicial, e comparadas com a classificação de Frisancho",
       "Definem desnutrição por percentil < 10 na classificação por Frisancho, junto do escore Z −2",
-      "São preditoras de desnutrição e sensíveis a modificações agudas"
+      "São preditoras de desnutrição e sensíveis a modificações agudas do estado nutricional"
     ],
     "correta": 4,
     "justificativa": "A CB e a PCT são medidas dos **membros superiores**, com **menor propensão a acúmulo de fluidos**; são **preditoras de desnutrição**, **sensíveis a modificações agudas** e devem ser feitas de forma seriada (Hepatopatias p. 28).",
@@ -5258,7 +5261,7 @@
       "Somente em adolescentes após a puberdade",
       "Quando o peso está no percentil 50 para a idade",
       "Quando os pais informam o peso mais recente",
-      "Na ausência de edema ou ascite"
+      "Quando não há edema nem ascite na avaliação"
     ],
     "correta": 4,
     "justificativa": "O **peso atual** é o indicado **se não há edema ou ascite**. Com acúmulo de fluidos o slide traz o peso mais recente anterior ao acúmulo (informado pelos pais), o peso ideal (percentil 50 para a idade) e o peso usual (adolescentes após a puberdade) (Hepatopatias p. 36).",
@@ -5287,7 +5290,7 @@
     "enunciado": "A p. 37 dá a proteína como 130-150% da RDA, 10-15% do VET ou 2,0-4,0 g/kg. O que o slide diz sobre converter uma unidade na outra?",
     "alternativas": [
       "Diz que 10-15% do VET equivalem a 2,0-4,0 g/kg em qualquer idade",
-      "Não diz; as três aparecem na mesma linha, sem conversão",
+      "Não diz; as três aparecem na mesma linha do slide, sem conversão",
       "Diz que a % da RDA vale para lactentes e o g/kg, para os maiores",
       "Diz que a % do VET é a unidade preferida e as outras duas são opcionais",
       "Diz que o g/kg vale só na colestase e a % da RDA, só na cirrose"
@@ -5452,7 +5455,7 @@
     "preteste": false,
     "enunciado": "Em que situação a p. 43 indica restrição de líquidos na cirrose descompensada com ascite?",
     "alternativas": [
-      "Em toda criança com cirrose descompensada, desde o diagnóstico, associada à restrição de sódio",
+      "Em toda criança com cirrose descompensada, desde o diagnóstico, com restrição de sódio",
       "Ascite grave refratária e não responsiva às demais intervenções, ou hiponatremia dilucional",
       "Em qualquer grau de ascite, no lugar da restrição de sódio nas crianças mais velhas",
       "Sempre que houver colestase, para reduzir a perda de calorias pelas fezes",
@@ -5484,7 +5487,7 @@
     "preteste": false,
     "enunciado": "Segundo a p. 44, qual é a posição do slide sobre a restrição proteica (< 2 g/kg/dia) na encefalopatia hepática?",
     "alternativas": [
-      "É recomendada como tratamento padrão, mantida enquanto durar o episódio de encefalopatia hepática",
+      "É recomendada como tratamento padrão, mantida durante todo o episódio",
       "É recomendada em todos os pacientes com cirrose, por 2 a 4 semanas",
       "É recomendada se houver ascite, por 5 a 7 dias",
       "Não é recomendada como tratamento padrão; só em casos graves, sem exceder 2 a 3 dias",
@@ -5549,7 +5552,7 @@
     "enunciado": "Na escada de vias de alimentação da p. 46, qual é o gatilho para passar de um degrau ao seguinte?",
     "alternativas": [
       "Não tolerada por 5 a 7 dias ou tendências de crescimento insuficientes",
-      "Não tolerada por 4 a 7 dias ou tendências de crescimento insuficientes na criança",
+      "Não tolerada por 4 a 7 dias ou tendências de crescimento insuficientes",
       "Não tolerada por 2 a 4 semanas ou tendências de crescimento insuficientes",
       "Não tolerada por 3 a 6 meses ou tendências de crescimento insuficientes",
       "Não tolerada por 2 semanas ou tendências de crescimento insuficientes"
@@ -5617,7 +5620,7 @@
       "Bilirrubina total, INR, albumina, retardo de crescimento e idade (< 1 ano)",
       "Bilirrubina total, INR, albumina, CB e PCT, e idade (< 1 ano)",
       "Bilirrubina total, INR, ascite, encefalopatia e idade (< 1 ano)",
-      "Bilirrubina total, INR, albumina, ASG como medida nutricional e idade (< 1 ano)"
+      "Bilirrubina total, INR, albumina, ASG e idade (< 1 ano)"
     ],
     "correta": 1,
     "justificativa": "O PELD usa **bilirrubina total, INR, albumina, presença de retardo de crescimento** (déficit de peso/altura) e **idade (< 1 ano)**. O déficit de crescimento é um componente direto do escore, o que reforça a importância da avaliação nutricional. O slide não dá a fórmula nem os pesos (Hepatopatias p. 48).",
@@ -5678,7 +5681,7 @@
     "enunciado": "Sobre a proporção de TCM, o que se vê ao comparar a p. 40 com a tabela em imagem da p. 49?",
     "alternativas": [
       "A p. 40 dá 30% de TCM e 70% de TCL; a p. 49, TCM até 50% / TCL 50%, sem conciliar",
-      "As duas páginas trazem a mesma proporção, de 30% de TCM e 70% de TCL, em fases diferentes",
+      "As duas páginas trazem 30% de TCM e 70% de TCL, em fases diferentes",
       "As duas páginas trazem TCM até 50% / TCL 50%, e a p. 40 apenas repete a tabela",
       "A p. 49 corrige a p. 40, que deixa de valer para qualquer criança com colestase",
       "A p. 40 vale só para lactentes e a p. 49, só para escolares e adolescentes"
@@ -5716,7 +5719,7 @@
     "enunciado": "Segundo a p. 52, quando a TNP pode ser necessária após o transplante?",
     "alternativas": [
       "Se não for possível iniciar a TNE em 24 horas",
-      "Se a progressão da realimentação passar de 4 a 7 dias",
+      "Se a realimentação passar de 4 a 7 dias",
       "Se não for possível iniciar a TNE em 5 a 7 dias",
       "Se o paciente não for extubado em até 48 horas",
       "Se a TNE não for tolerada por 2 a 4 semanas"
@@ -5780,7 +5783,7 @@
     "enunciado": "A que fator a p. 54 atribui o sobrepeso ou a obesidade cerca de 6 anos após o transplante?",
     "alternativas": [
       "À desnutrição grave que vinha do pré-transplante",
-      "À imunossupressão",
+      "À imunossupressão em uso após o transplante",
       "À síndrome de realimentação",
       "Ao uso do TCM como fonte primária de gordura",
       "À restrição de sódio nas crianças mais velhas"

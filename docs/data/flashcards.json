@@ -1078,7 +1078,10 @@
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Prematuro",
-      "pagina": 40
+      "pagina": [
+        39,
+        40
+      ]
     },
     "tags": [
       "colostroterapia"
@@ -2325,7 +2328,7 @@
     "tipo": "cuidado",
     "prioridade": "I",
     "frente": "Quem assina o 15/14/11 kcal por cm? (p. 41)",
-    "verso": "Os números são os mesmos nas duas fontes; o slide cita **Barbosa et al., 2013**, e o artigo traz **Culley e Middleton, 1969** entre as referências da tabela II, sem ligar explicitamente cada referência à sua linha. Siga o material que a questão citar.",
+    "verso": "Os números são os mesmos nas duas fontes; o slide cita **Barbosa et al., 2013**, e o artigo atribui a linha da altura a **Culley e Middleton, 1969**, na coluna de referência da tabela II. Siga o material que a questão citar.",
     "fonte": {
       "tipo": "slide",
       "arquivo": "TNP_Paralisia_Cerebral",
@@ -2540,7 +2543,7 @@
     "bloco": "N6-b3",
     "tipo": "lista",
     "prioridade": "I",
-    "frente": "O algoritmo “Seleção da via de acesso da TNE” (p. 48)",
+    "frente": "O algoritmo “Seleção via acesso TNE” (p. 48)",
     "verso": "Pergunta, em ordem: o TGI funciona? A nutrição enteral passa de 6 semanas? Há risco de aspiração? As respostas levam a NPT, SNG, sonda nasoduodenal ou nasojejunal, gastrostomia ou jejunostomia. As siglas não são desdobradas.",
     "fonte": {
       "tipo": "slide",
