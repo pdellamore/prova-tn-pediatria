@@ -1028,6 +1028,22 @@ main {
 .atencao-dobra[open] > summary::after { content: " ▴"; }
 .atencao-dobra > summary:focus-visible { outline: 2.5px solid var(--trilha-cor); outline-offset: 3px; border-radius: 4px; }
 
+/* Foco da etapa recolhido na tela Hoje: o estudo fica acima da dobra */
+.foco-etapa > summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: .9rem;
+  color: var(--tinta-fraca);
+  list-style: none;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+}
+.foco-etapa > summary::-webkit-details-marker { display: none; }
+.foco-etapa > summary::after { content: " ▾"; opacity: .6; }
+.foco-etapa[open] > summary::after { content: " ▴"; }
+.foco-etapa > summary:focus-visible { outline: 2.5px solid var(--trilha-cor); outline-offset: 3px; border-radius: 4px; }
+
 /* ── chefões ── */
 
 .chefao-topo {

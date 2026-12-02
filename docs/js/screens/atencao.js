@@ -5,9 +5,10 @@
 
 import { esc, rico, atencao } from "../ui.js";
 import { TRILHA_PADRAO } from "../config.js";
+import { licao } from "../content.js";
 
 /** Em quais módulos cada ambiguidade aparece, para dar o caminho de volta. */
-export function ondeAparece(c) {
+export function ondeAparece(c, licoes = []) {
   const mapa = new Map();
   const anotar = (id, modulo) => {
     if (!id || !modulo) return;
@@ -15,12 +16,18 @@ export function ondeAparece(c) {
   };
   for (const q of c.questoes) anotar(q.ambiguidade, q.modulo);
   for (const f of c.flashcards) anotar(f.ambiguidade, f.modulo);
+  for (const lista of [c.vf, c.numeros]) for (const x of lista || []) anotar(x.ambiguidade, x.modulo);
+  // ligar não tem módulo: não há para onde mandar de volta, então fica de fora.
+  for (const x of c.casos || []) for (const id of x.ambiguidades || []) anotar(id, x.modulo);
+  for (const l of licoes) for (const b of l?.blocos || []) anotar(b.ambiguidade, l.id);
   return mapa;
 }
 
 export async function desenhar(raiz, { c }) {
   const lista = Object.values(c.ambiguidades);
-  const onde = ondeAparece(c);
+  // As lições vêm do cache do serviço; se alguma não carregar, só falta o atalho dela.
+  const licoes = await Promise.all(c.modulos.map((m) => licao(m.id).catch(() => null)));
+  const onde = ondeAparece(c, licoes.filter(Boolean));
 
   raiz.dataset.trilha = TRILHA_PADRAO;
   raiz.innerHTML = `<section>

@@ -7,6 +7,7 @@ import { APP } from "./config.js";
 const CHAVE = `${APP}:estado`;
 const COPIA = `${APP}:estado:copia`;
 const QUANDO = `${APP}:estado:em`;
+const ANTES = `${APP}:estado:antes-import`;
 const VERSAO = 1;
 
 function memoria() {
@@ -49,7 +50,7 @@ export function estadoNovo() {
     missoes: {},
     chefoes: {},
     feynman: {},
-    prefs: { som: false, pomodoro: [25, 5], etapaManual: null, cortarC: false, ultimoExport: 0 },
+    prefs: { som: false, etapaManual: null, cortarC: false, ultimoExport: 0 },
   };
 }
 
@@ -60,9 +61,16 @@ function migrar(bruto) {
   e.prefs = { ...base.prefs, ...(bruto.prefs || {}) };
   // diaManual guardava uma data; foi trocado por etapaManual, que guarda um id de etapa.
   delete e.prefs.diaManual;
+  delete e.prefs.pomodoro; // o cronômetro nunca existiu; exports antigos ainda podem trazer o campo
   if (typeof e.prefs.etapaManual !== "string") e.prefs.etapaManual = null;
   for (const campo of ["licoes", "cards", "questoes", "vf", "missoes", "chefoes", "feynman", "tempoPorDia"]) {
     if (!e[campo] || typeof e[campo] !== "object" || Array.isArray(e[campo])) e[campo] = {};
+  }
+  // Entradas que não são objeto (null, número) quebrariam as telas que leem c.ultima, c.caixa...
+  for (const campo of ["cards", "licoes", "questoes"]) {
+    for (const k of Object.keys(e[campo])) {
+      if (!e[campo][k] || typeof e[campo][k] !== "object") delete e[campo][k];
+    }
   }
   if (!Array.isArray(e.badges)) e.badges = [];
   if (typeof e.xp !== "number" || !isFinite(e.xp)) e.xp = 0;
@@ -223,30 +231,105 @@ function marcarFalha() {
 // Reescreve na hora, para a próxima visita não depender de novo da cópia.
 if (recuperado) gravar(true);
 
+/** Texto do arquivo de backup. */
 export function exportar() {
   return JSON.stringify({ app: APP, exportadoEm: new Date().toISOString(), estado }, null, 2);
 }
 
-/** Importa um JSON exportado antes. Devolve {ok, msg}. */
-export function importar(texto) {
+const CAMPOS_OBJETO = ["licoes", "cards", "questoes", "vf", "missoes", "chefoes", "feynman", "tempoPorDia", "prefs"];
+
+function ehObjeto(x) {
+  return !!x && typeof x === "object" && !Array.isArray(x);
+}
+
+function contarConcluidas(licoes) {
+  return Object.values(licoes || {}).filter((l) => l && l.concluida).length;
+}
+
+function resumoDe(e, exportadoEm) {
+  return {
+    xp: Number(e.xp) || 0,
+    licoes: contarConcluidas(e.licoes),
+    cards: Object.keys(e.cards || {}).length,
+    exportadoEm: exportadoEm || null,
+  };
+}
+
+/** Resumo do progresso que está no aparelho agora (para mostrar o que será substituído). */
+export function resumoAtual() {
+  return resumoDe(estado, null);
+}
+
+/**
+ * Confere se o texto é mesmo um progresso do Crescer, sem tocar em nada.
+ * Devolve {ok, msg} ou, se válido, {ok:true, estado, resumo}.
+ */
+export function examinarImportacao(texto) {
   let obj;
   try {
     obj = JSON.parse(texto);
   } catch {
-    return { ok: false, msg: "Arquivo não é um JSON válido." };
+    return { ok: false, msg: "Arquivo não é um JSON válido (ou está cortado)." };
   }
-  const bruto = obj && obj.estado ? obj.estado : obj;
-  if (!bruto || typeof bruto !== "object") return { ok: false, msg: "Arquivo sem dados de progresso." };
-  estado = migrar(bruto);
-  gravar(true);
+  const naoE = { ok: false, msg: "Este arquivo não é um progresso do Crescer." };
+  if (!ehObjeto(obj) || obj.app !== APP || !ehObjeto(obj.estado)) return naoE;
+  const b = obj.estado;
+  if (typeof b.v !== "number" || b.v > VERSAO) return naoE;
+  if (typeof b.xp !== "number" || !isFinite(b.xp) || b.xp < 0) return naoE;
+  if (!Array.isArray(b.badges)) return naoE;
+  for (const campo of CAMPOS_OBJETO) {
+    if (!ehObjeto(b[campo])) return naoE;
+  }
+  const novo = migrar(b);
+  return { ok: true, msg: "Arquivo válido.", estado: novo, resumo: resumoDe(novo, obj.exportadoEm) };
+}
+
+/** Há uma importação que ainda dá para desfazer? */
+export function haImportacaoAnterior() {
+  return lerChave(ANTES) !== null;
+}
+
+function avisarOuvintes() {
   for (const fn of ouvintes) {
     try {
       fn(estado);
     } catch {
-      /* idem */
+      /* um ouvinte quebrado não derruba os outros */
     }
   }
-  return { ok: true, msg: "Progresso importado." };
+}
+
+/** Importa um JSON exportado antes. Guarda o progresso atual para dar para desfazer. Devolve {ok, msg}. */
+export function importar(texto) {
+  const r = examinarImportacao(texto);
+  if (!r.ok) return { ok: false, msg: r.msg };
+  try {
+    deposito.setItem(ANTES, JSON.stringify(estado));
+    if (deposito.getItem(ANTES) === null) throw new Error("não gravou");
+  } catch {
+    return { ok: false, msg: "Não consegui guardar o progresso atual antes de trocar; nada foi alterado." };
+  }
+  estado = r.estado;
+  // A cópia de segurança precisa acompanhar: se ficasse com a versão mais pesada
+  // de antes, a próxima abertura "recuperaria" o progresso velho por cima do importado.
+  gravar(true);
+  avisarOuvintes();
+  return { ok: true, msg: "Progresso importado. Dá para desfazer logo abaixo." };
+}
+
+/** Devolve o progresso que existia antes da última importação. */
+export function desfazerImportacao() {
+  const anterior = lerChave(ANTES);
+  if (!anterior) return { ok: false, msg: "Não há importação para desfazer." };
+  estado = migrar(anterior);
+  try {
+    deposito.removeItem(ANTES);
+  } catch {
+    /* sem importância: só some a possibilidade de desfazer de novo */
+  }
+  gravar(true);
+  avisarOuvintes();
+  return { ok: true, msg: "Importação desfeita: o progresso anterior voltou." };
 }
 
 export function zerar() {
@@ -254,6 +337,7 @@ export function zerar() {
   try {
     deposito.removeItem(COPIA);
     deposito.removeItem(QUANDO);
+    deposito.removeItem(ANTES);
   } catch {
     /* se não dá para apagar a cópia, a gravação abaixo ao menos a sobrescreve */
   }

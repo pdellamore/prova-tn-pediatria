@@ -1,6 +1,9 @@
 /* Ajustes, exportação e importação do progresso. */
 
-import { ler, mudar, exportar, importar, zerar, semArmazenamento, saude } from "../store.js";
+import {
+  ler, mudar, exportar, importar, zerar, semArmazenamento, saude,
+  examinarImportacao, resumoAtual, haImportacaoAnterior, desfazerImportacao,
+} from "../store.js";
 import { configurarSom, anunciar, esc } from "../ui.js";
 import { TRILHA_PADRAO, dataDaProva, temData, definirDataDaProva, limparDataDaProva } from "../config.js";
 import { rotuloData, diasParaProva } from "../clock.js";
@@ -51,6 +54,10 @@ export async function desenhar(raiz) {
         <input type="file" id="arquivo" accept="application/json,.json" hidden />
       </div>
       <p id="eco-import" class="fonte" style="margin-top:.5rem"></p>
+      <div id="import-confirma" hidden></div>
+      <div class="acoes" id="import-desfazer" ${haImportacaoAnterior() ? "" : "hidden"}>
+        <button class="btn btn-pequeno" id="desfazer" type="button">Desfazer a última importação</button>
+      </div>
     </div>
 
     <div class="cartao">
@@ -77,16 +84,6 @@ export async function desenhar(raiz) {
         <input type="checkbox" id="som" ${e.prefs.som ? "checked" : ""} />
         <span>Estalo curto ao acertar e errar (vem desligado)</span>
       </label>
-    </div>
-
-    <div class="cartao">
-      <p class="olho">Pomodoro</p>
-      <p style="font-size:.93rem;margin-bottom:.5rem">Ciclo de estudo e pausa, em minutos.</p>
-      <div class="campos">
-        <div class="campo"><label for="pom-estudo">Estudo</label><input id="pom-estudo" type="number" min="5" max="60" value="${e.prefs.pomodoro[0]}" /></div>
-        <div class="campo"><label for="pom-pausa">Pausa</label><input id="pom-pausa" type="number" min="1" max="30" value="${e.prefs.pomodoro[1]}" /></div>
-      </div>
-      <div class="acoes"><button class="btn btn-pequeno" id="salvar-pom" type="button">Salvar</button></div>
     </div>
 
     <div class="cartao">
@@ -117,13 +114,75 @@ export async function desenhar(raiz) {
 
   const arquivo = raiz.querySelector("#arquivo");
   raiz.querySelector("#escolher").addEventListener("click", () => arquivo.click());
+  const eco = raiz.querySelector("#eco-import");
+  const caixa = raiz.querySelector("#import-confirma");
+  const blocoDesfazer = raiz.querySelector("#import-desfazer");
+  const fmt = (r) =>
+    `${r.xp.toLocaleString("pt-BR")} XP, ${r.licoes} ${r.licoes === 1 ? "lição concluída" : "lições concluídas"}, ${r.cards} ${r.cards === 1 ? "card" : "cards"}`;
+
   arquivo.addEventListener("change", async () => {
     const f = arquivo.files && arquivo.files[0];
     if (!f) return;
-    const r = importar(await f.text());
-    raiz.querySelector("#eco-import").textContent = r.msg;
+    caixa.hidden = true;
+    caixa.innerHTML = "";
+    let texto = "";
+    try {
+      texto = await f.text();
+    } catch {
+      eco.textContent = "Não consegui ler esse arquivo.";
+      arquivo.value = "";
+      return;
+    }
+    arquivo.value = "";
+    const exame = examinarImportacao(texto);
+    if (!exame.ok) {
+      eco.textContent = exame.msg;
+      anunciar(exame.msg);
+      return;
+    }
+    const data = exame.resumo.exportadoEm ? new Date(exame.resumo.exportadoEm) : null;
+    const dataTxt = data && !isNaN(data) ? data.toLocaleDateString("pt-BR") : "data desconhecida";
+    eco.textContent = "";
+    caixa.hidden = false;
+    caixa.innerHTML = `<p style="font-size:.93rem"><strong>O arquivo tem</strong> (exportado em ${esc(dataTxt)}): ${esc(fmt(exame.resumo))}.<br>
+      <strong>Neste aparelho agora:</strong> ${esc(fmt(resumoAtual()))}.<br>
+      Importar <strong>substitui</strong> o que está neste aparelho pelo conteúdo do arquivo. O progresso atual fica guardado para você poder desfazer.</p>
+      <div class="acoes"><button class="btn btn-forte" id="substituir" type="button">Substituir meu progresso</button>
+      <button class="btn btn-pequeno" id="cancelar-import" type="button">Cancelar</button></div>`;
+    const bSub = caixa.querySelector("#substituir");
+    let seguro = false;
+    caixa.querySelector("#cancelar-import").addEventListener("click", () => {
+      caixa.hidden = true;
+      caixa.innerHTML = "";
+    });
+    bSub.addEventListener("click", () => {
+      if (!seguro) {
+        seguro = true;
+        bSub.textContent = "Tem certeza? Toque de novo";
+        return;
+      }
+      const r = importar(texto);
+      eco.textContent = r.msg;
+      anunciar(r.msg);
+      caixa.hidden = true;
+      caixa.innerHTML = "";
+      if (r.ok) {
+        blocoDesfazer.hidden = false;
+        setTimeout(() => {
+          desenhar(raiz).then(() => {
+            raiz.querySelector("#eco-import").textContent = r.msg;
+          });
+        }, 400);
+      }
+    });
+  });
+
+  raiz.querySelector("#desfazer").addEventListener("click", () => {
+    const r = desfazerImportacao();
     anunciar(r.msg);
-    if (r.ok) setTimeout(() => desenhar(raiz), 400);
+    desenhar(raiz).then(() => {
+      raiz.querySelector("#eco-import").textContent = r.msg;
+    });
   });
 
   raiz.querySelector("#salvar-data").addEventListener("click", () => {
@@ -159,15 +218,6 @@ export async function desenhar(raiz) {
       st.prefs.som = som.checked;
     });
     configurarSom(som.checked);
-  });
-
-  raiz.querySelector("#salvar-pom").addEventListener("click", () => {
-    const a = Number(raiz.querySelector("#pom-estudo").value) || 25;
-    const b = Number(raiz.querySelector("#pom-pausa").value) || 5;
-    mudar((st) => {
-      st.prefs.pomodoro = [a, b];
-    });
-    anunciar(`Pomodoro ${a} por ${b} salvo.`);
   });
 
   let confirmando = false;

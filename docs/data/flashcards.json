@@ -2996,7 +2996,10 @@
     "tags": [
       "epidemiologia"
     ],
-    "ambiguidade": null
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      9
+    ]
   },
   {
     "id": "F-F1-09",
@@ -5042,7 +5045,10 @@
       "transplante",
       "coorte"
     ],
-    "ambiguidade": null
+    "ambiguidade": null,
+    "confirmado_em_imagem": [
+      50
+    ]
   },
   {
     "id": "F-H5-03",

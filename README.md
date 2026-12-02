@@ -71,15 +71,19 @@ O validador (`scripts/validate_content.py`) é o portão e exige, entre outras c
 Só no navegador, em `localStorage`, chaves `tnp:*`:
 
 - `tnp:estado`: o progresso; `tnp:estado:copia` e `tnp:estado:em`: cópia de segurança e carimbo de tempo;
+- `tnp:estado:antes-import`: o progresso de antes da última importação, para "Desfazer a importação";
+- `tnp:prova`: data da prova (opcional);
 - `tnp:tema`: claro ou escuro; `tnp:sonda`: teste interno de armazenamento.
 
 O que apaga o progresso:
 
-- **Configurações, "Zerar progresso"**: reinicia o estado e apaga a cópia (o tema permanece);
+- **Configurações, "Zerar progresso"**: reinicia o estado e apaga a cópia e o ponto de desfazer da importação (o tema e a data da prova, que são ajustes e não progresso, permanecem);
 - limpar os dados do site no navegador, usar janela anônima ou desinstalar o app;
 - navegador que bloqueia o armazenamento: o site avisa e nada é guardado entre recarregamentos.
 
 Cada navegador e cada aparelho têm o seu progresso. Para levar de um para outro (ou guardar antes de zerar), use **Exportar progresso** e **Importar** nas Configurações.
+
+Campos opcionais do conteúdo que as telas já mostram: `questoes[].elaboracao` e `flashcards[].apoio`.
 
 ## Testes
 
@@ -87,7 +91,7 @@ Da raiz do projeto, com o ambiente em `.venv/`:
 
 ```bash
 .venv/bin/python scripts/validate_content.py   # conteúdo: zero erros (precisa de material-texto/)
-node --test                                    # lógica do site (114 testes)
+node --test                                    # lógica do site (141 testes)
 python3 testes/test_validador.py               # o próprio validador
 .venv/bin/python scripts/test_browser.py       # navegador (Playwright), cerca de 8 min
 ```

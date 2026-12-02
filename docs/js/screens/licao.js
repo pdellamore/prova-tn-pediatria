@@ -5,7 +5,6 @@
 import { ler, mudar } from "../store.js";
 import { licao as carregarLicao } from "../content.js";
 import { ganhar, darBadge } from "../xp.js";
-import { registrar } from "../metrics.js";
 import { esc, rico, selo, cuidado, apoio, atencao, caixaFonte, anunciar, bip } from "../ui.js";
 import { blocoQuestao } from "./questoes.js";
 import { diagrama } from "../diagramas/index.js";
@@ -116,7 +115,6 @@ export async function desenhar(raiz, { c, args }) {
         });
         ganhar(certa ? "checagem_certa" : "checagem_errada");
         bip(certa ? "ok" : "erro");
-        registrar({ tipo: "checagem", modulo: id, bloco: b.id, certa });
         anunciar(certa ? "Acertou." : "Errou.");
         alvo.querySelector("#eco").innerHTML = `<div class="resposta ${certa ? "acerto" : "erro"}">
           <div class="veredito">${certa ? "Isso." : "Não é essa."}</div>
@@ -142,7 +140,6 @@ export async function desenhar(raiz, { c, args }) {
       mudar((e) => {
         e.licoes[id].concluida = Date.now();
       });
-      registrar({ tipo: "licao_concluida", modulo: id });
       pintarFim();
     } else {
       pintarBloco();

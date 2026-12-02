@@ -3,7 +3,6 @@
 
 import { ler, mudar } from "../store.js";
 import { ganhar } from "../xp.js";
-import { registrar } from "../metrics.js";
 import { esc, rico, selo, caixaFonte, atencao, anunciar, bip } from "../ui.js";
 import { TRILHA_PADRAO, nomeTrilha } from "../config.js";
 
@@ -87,7 +86,6 @@ export function blocoQuestao(alvo, q, c, opts = {}) {
     });
     ganhar(certa && !falso ? "questao_certa" : "questao_errada");
     bip(certa ? "ok" : "erro");
-    registrar({ tipo: "questao", id: q.id, modulo: q.modulo, tema: q.tema, certa, confianca });
     anunciar(certa ? "Acertou." : "Errou. Veja a justificativa.");
 
     const erradas = Object.entries(q.porque_erradas || {})

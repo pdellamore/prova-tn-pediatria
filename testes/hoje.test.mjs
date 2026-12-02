@@ -127,3 +127,12 @@ test("secaoFaltarTempo sem cortar cai na regra geral e mantém o interruptor", (
   assert.match(html, /nunca saem/);
   assert.match(html, /id="cortar-c" checked/);
 });
+
+test("progressoMissao não quebra com entrada nula em cards", async () => {
+  const { progressoMissao } = await import("../docs/js/screens/hoje.js");
+  const c2 = { flashcards: [{ id: "x", modulo: "A1" }], questoes: [] };
+  const e = { licoes: {}, questoes: {}, chefoes: {}, cards: { x: null, y: { ultima: Date.now() } } };
+  const r = progressoMissao(c2, { tipo: "cards", alvo: 5 }, e);
+  assert.equal(r.alvo, 5);
+  assert.ok(Number.isFinite(r.feito));
+});

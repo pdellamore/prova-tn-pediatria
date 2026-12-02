@@ -5,7 +5,6 @@ import { ler } from "../store.js";
 import { fila, revisar, contagemHoje, estadoCard } from "../srs.js";
 import { cardsDoModulo } from "../content.js";
 import { ganhar, darBadge } from "../xp.js";
-import { registrar } from "../metrics.js";
 import { esc, rico, selo, caixaFonte, apoio, atencaoDobra, anunciar, bip } from "../ui.js";
 import { TRILHA_PADRAO } from "../config.js";
 
@@ -111,7 +110,6 @@ export async function desenhar(raiz, { c, args }) {
         if (nota === 0) volta.push(f);
         ganhar(nota === 2 ? "card_certeza" : nota === 1 ? "card_duvida" : "card_erro");
         bip(acertou ? "ok" : "erro");
-        registrar({ tipo: "card", id: f.id, modulo: f.modulo, nota, caixa: novo.caixa });
         anunciar(acertou ? "Acertou." : "Errou: volta ainda nesta sessão.");
         i += 1;
         pintar();

@@ -53,3 +53,11 @@ test("com data passada, o agendamento não cai no passado", () => {
     assert.ok(c.proximo > antes, `nota ${nota} caiu no passado`);
   }
 });
+
+test("a escada de intervalos só sobe: acertar de novo nunca traz o card de volta mais cedo", async () => {
+  const { ESCADA_H } = await import("../docs/js/srs.js");
+  for (let i = 1; i < ESCADA_H.length; i++) {
+    assert.ok(ESCADA_H[i] > ESCADA_H[i - 1], `caixa ${i} (${ESCADA_H[i]} h) deve passar da ${i - 1} (${ESCADA_H[i - 1]} h)`);
+  }
+  assert.equal(ESCADA_H.length - 1, CAIXA_MAX);
+});

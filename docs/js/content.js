@@ -12,6 +12,8 @@ async function carregar(caminho) {
     if (!r.ok) throw new Error(`não consegui ler data/${caminho} (${r.status})`);
     return r.json();
   });
+  // Uma falha de rede não pode ficar guardada: a próxima tentativa começa do zero.
+  p.catch(() => cache.delete(caminho));
   cache.set(caminho, p);
   return p;
 }

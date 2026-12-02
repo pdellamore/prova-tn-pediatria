@@ -85,7 +85,9 @@ async function desenhar() {
     console.error(erro);
     main.innerHTML = `<div class="cartao"><h2>Não consegui carregar o conteúdo</h2>
       <p>${erro.message ? String(erro.message) : "Erro desconhecido."}</p>
-      <p class="fonte">Se você abriu o arquivo direto do disco (file://), use um servidor local — o navegador bloqueia a leitura dos JSON.</p></div>`;
+      <p class="fonte">Confira a internet e tente de novo. O que você já estudou continua salvo neste aparelho.</p>
+      <div class="acoes"><button class="btn btn-forte" id="recarregar" type="button">Tentar de novo</button></div></div>`;
+    main.querySelector("#recarregar")?.addEventListener("click", () => location.reload());
   }
 
   if (!args.length) window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });

@@ -2,7 +2,6 @@
 
 import { ler, mudar } from "./store.js";
 import { diaISO, diaAnterior } from "./clock.js";
-import { registrar } from "./metrics.js";
 
 export const NIVEIS = [
   { nome: "Estagiária", xp: 0 },
@@ -53,7 +52,6 @@ export function ganhar(tipo, mult = 1) {
   });
   const depois = nivelDe(ler().xp);
   if (aoGanhar) aoGanhar(pontos, depois.indice > antes ? depois : null);
-  registrar({ tipo: "xp", motivo: tipo, pontos });
   return pontos;
 }
 
@@ -85,6 +83,5 @@ export function darBadge(id) {
   mudar((e) => {
     e.badges.push(id);
   });
-  registrar({ tipo: "badge", id });
   return true;
 }

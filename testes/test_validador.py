@@ -312,6 +312,21 @@ conferir("erro: chefão Final fora da última etapa",
          tem(erros_etapas(ef("a", ["M1"]), etapa2("b", ["M2"]), modulos=M12, chefoes=[CHF], badges=[BD]), "última etapa"))
 conferir("erro: mini-jogo que não existe", tem(erros_etapas(com_missao(tipo="jogo", jogo="xadrez", alvo=1)), "'xadrez'"))
 
+# número ausente do texto da página citada exige confirmado_em_imagem (aviso)
+PG_NUM = {1: "A coorte teve peso/idade de menos 1,65 e N = 73 na amostra inteira.", 2: "", 3: "Outro assunto"}
+def cartao_num(**mudar):
+    return cartao(fonte_ok(**mudar), verso="A coorte teve peso/idade de menos 1,65 e N = 73.")
+_, av = rodar([cartao_num()], paginas=PG_NUM)
+conferir("número presente no texto da página não gera aviso", not tem(av, "sem lastro"))
+_, av = rodar([cartao(fonte_ok(), verso="A coorte teve peso/idade de menos 1,86 e N = 73.")], paginas=PG_NUM)
+conferir("número ausente do texto e sem marca gera aviso", tem(av, "sem lastro") and tem(av, "1,86"))
+_, av = rodar([cartao(fonte_ok(), verso="A coorte teve peso/idade de menos 1,86 e N = 73.", confirmado_em_imagem=True)], paginas=PG_NUM)
+conferir("número ausente com confirmado_em_imagem não gera o aviso", not tem(av, "sem lastro"))
+_, av = rodar([cartao(fonte_ok(pagina=[1, 2]), verso="A coorte teve peso/idade de menos 1,86 e N = 73.", confirmado_em_imagem=[2])], paginas=PG_NUM)
+conferir("a marca em uma das páginas da lista basta", not tem(av, "sem lastro"))
+_, av = rodar([cartao(fonte_ok(), verso="A coorte de 1.840 crianças em 2019 e 4:1.")], paginas={1: PG_NUM[1] + " 1840", 2: "", 3: "x"})
+conferir("milhar com ponto, ano e razão curta não geram ruído", not tem(av, "sem lastro"))
+
 print()
 if falhas:
     print(f"{len(falhas)} falha(s)")

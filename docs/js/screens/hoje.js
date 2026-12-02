@@ -57,7 +57,7 @@ export function progressoMissao(c, m, e = ler()) {
     // Só os cards dos módulos da missão (o da etapa); sem `modulos`, vale qualquer card, como antes.
     const dela = m.modulos ? new Set(cardsDoModulo(c, m.modulos).map((f) => f.id)) : null;
     const feitos = Object.entries(e.cards).filter(
-      ([id, s]) => (!dela || dela.has(id)) && s.ultima && diaISO(new Date(s.ultima)) === hoje,
+      ([id, s]) => (!dela || dela.has(id)) && s && s.ultima && diaISO(new Date(s.ultima)) === hoje,
     ).length;
     return { feito: Math.min(feitos, m.alvo), alvo: m.alvo };
   }
@@ -106,7 +106,10 @@ export async function desenhar(raiz, { c, args }) {
     <section aria-labelledby="t-hoje">
       <p class="olho">Etapa ${idx + 1} de ${c.etapas.length}</p>
       <h1 id="t-hoje">${esc(etapa.titulo)}</h1>
-      <p style="color:var(--tinta-fraca)">${rico(etapa.foco)}</p>
+      <details class="foco-etapa">
+        <summary>Ver o foco da etapa</summary>
+        <p style="color:var(--tinta-fraca);margin-top:.4rem">${rico(etapa.foco)}</p>
+      </details>
       ${ritmo ? `<p class="fonte" style="margin:.25rem 0 0">${esc(ritmo.texto)}</p>` : ""}
 
       <div class="medidores medidores-4" style="margin:1rem 0">

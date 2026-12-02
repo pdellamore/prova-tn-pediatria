@@ -5,7 +5,6 @@
 
 import { ler, mudar } from "../store.js";
 import { ganhar, darBadge } from "../xp.js";
-import { registrar } from "../metrics.js";
 import { esc, rico, selo, caixaFonte, atencao, atencoesDoCaso, anunciar, bip } from "../ui.js";
 import { TRILHA_PADRAO } from "../config.js";
 
@@ -108,7 +107,6 @@ function gravarRodada(id, acertos, itens) {
     p.itens += itens;
     p.recorde = Math.max(p.recorde || 0, acertos);
   });
-  registrar({ tipo: "jogo", id, acertos, itens });
 }
 
 function cabecalho(j, extra = "") {
@@ -140,6 +138,9 @@ function fimDeRodada(alvo, j, acertos, total, refazer, errados) {
 function jogoVF(raiz, c) {
   const j = JOGOS.vf;
   raiz.dataset.trilha = j.cor;
+  // "Outra rodada" chama comecar() de novo; o limpador da rodada em curso fica aqui,
+  // para sair da tela parar o relógio certo e não o da primeira rodada.
+  let pararAtual = () => {};
 
   const comecar = () => {
     const e = ler();
@@ -185,7 +186,6 @@ function jogoVF(raiz, c) {
         st.vf[item.id] = { errou: !ok, em: Date.now() };
       });
       bip(ok ? "ok" : "erro");
-      registrar({ tipo: "vf", id: item.id, ok });
       const amb = item.ambiguidade ? c.ambiguidades[item.ambiguidade] : null;
       corpo.querySelector("#eco").innerHTML = `<div class="resposta ${ok ? "acerto" : "erro"}">
         <div class="veredito">${ok ? "Isso" : `Era ${item.verdadeiro ? "verdadeiro" : "falso"}`}</div>
@@ -231,11 +231,12 @@ function jogoVF(raiz, c) {
       }, 1000);
     };
 
+    pararAtual = pararRelogio;
     pintar();
-    return () => pararRelogio();
   };
 
-  return comecar();
+  comecar();
+  return () => pararAtual();
 }
 
 /* ─── Qual é o número? ───────────────────────────────────────────────── */
@@ -294,7 +295,6 @@ function jogoNumero(raiz, c) {
             else if (x === b) x.classList.add("errada");
           }
           bip(ok ? "ok" : "erro");
-          registrar({ tipo: "numero", id: item.id, ok });
           const amb = item.ambiguidade ? c.ambiguidades[item.ambiguidade] : null;
           corpo.querySelector("#eco").innerHTML = `<div class="resposta ${ok ? "acerto" : "erro"}">
             <div class="veredito">${ok ? "Isso" : `Era ${esc(item.resposta)}`}</div>
@@ -497,7 +497,6 @@ function jogoCaso(raiz, c, id) {
           else if (x === b) x.classList.add("errada");
         }
         bip(ok ? "ok" : "erro");
-        registrar({ tipo: "caso", id: caso.id, passo: i, ok });
         corpo.querySelector("#eco").innerHTML = `<div class="resposta ${ok ? "acerto" : "erro"}">
           <div class="veredito">${ok ? "Isso" : `Era ${"ABCDE"[passo.correta]}`}</div>
           <p style="margin:.4rem 0 0">${rico(passo.justificativa)}</p>

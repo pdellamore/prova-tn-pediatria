@@ -600,7 +600,7 @@
     "trilha": "neuro",
     "prioridade": "E",
     "modulo": "N7",
-    "abertura": "**Caso 1 do exercício de cálculo da dieta cetogênica**: menino de 2 anos e 6 meses, peso 12,0 kg e comprimento/estatura 88,0 cm, com diagnóstico confirmado de deficiência do transportador de glicose tipo 1 (GLUT1), crises convulsivas e atraso do desenvolvimento neuropsicomotor. A dieta cetogênica foi indicada como tratamento de primeira linha; alimenta-se por via oral. O plano é de 4 refeições isocalóricas ao dia, em proporção 4:1.",
+    "abertura": "**Caso 1 do exercício de dieta cetogênica**: um menino com 2 anos e 6 meses pesa 12,0 kg e mede 88,0 cm (comprimento/estatura). O diagnóstico de deficiência do transportador de glicose tipo 1 (GLUT1) está confirmado; ele tem crises convulsivas e atraso do desenvolvimento neuropsicomotor. Para ele, a dieta cetogênica entrou como tratamento de primeira linha. Come pela boca e a comida é bem aceita por ele. O plano prevê 4 refeições por dia, todas com a mesma energia (isocalóricas), na proporção 4:1.",
     "passos": [
       {
         "pergunta": "Segundo o slide 18 da Neuropediatria, como a deficiência de GLUT1 se encaixa nas indicações da dieta cetogênica?",
@@ -625,7 +625,7 @@
         "justificativa": "Slide 19: **4 g de gordura para cada 1 g de proteína + carboidratos combinados**. É a proporção clássica; há esquemas menos restritivos. A proporção é em gramas, não em percentual de energia."
       },
       {
-        "pergunta": "O plano é de 4 refeições isocalóricas. Que fração do VET fica em cada refeição?",
+        "pergunta": "Se as 4 refeições do dia têm a mesma energia, que fração do VET cabe a cada uma?",
         "opcoes": [
           "50% do VET",
           "33% do VET",
@@ -636,7 +636,7 @@
         "justificativa": "Isocalóricas = mesma energia em cada uma: 100% ÷ 4 = **25% do VET por refeição**. É aritmética sobre o enunciado; o valor do VET em si é a lacuna do próximo passo."
       },
       {
-        "pergunta": "O exercício pede o VET por Freeman (1994), a meta proteica por faixa etária e as unidades calóricas. O que o material permite neste ponto?",
+        "pergunta": "Para seguir, a folha exige o VET pela fórmula de Freeman (1994), a meta de proteína da idade e as unidades calóricas. O que o material oferece para isso?",
         "opcoes": [
           "Usar o VET que o exercício já traz pronto no enunciado do caso, sem cálculo",
           "Usar altura × 11 kcal como se fosse o VET da dieta cetogênica, por analogia",
@@ -644,10 +644,10 @@
           "Parar: Freeman, unidades calóricas e meta proteica não estão no material"
         ],
         "correta": 3,
-        "justificativa": "O próprio exercício pede o VET pelas DRIs e por Freeman (1994), a meta proteica por faixa etária e as unidades calóricas, e o material não traz nenhum desses métodos (ambiguidade cetogenica-lacuna-freeman). A resposta correta é **parar na lacuna**, e não substituir por outra equação nem por um número."
+        "justificativa": "A folha pede o VET pelas DRIs e por Freeman (1994), a meta de proteína por faixa etária e as unidades calóricas, e o material não traz nenhum desses métodos (ambiguidade cetogenica-lacuna-freeman). A resposta correta é **parar na lacuna**, e não substituir por outra equação nem por um número."
       }
     ],
-    "fecho": "**Lacuna do material, e o caso para aqui.** O exercício pede: calcular o VET pela equação das DRIs e de Freeman, 1994, para comparar e escolher uma estimativa; definir a meta proteica conforme a faixa etária; calcular as unidades calóricas totais e as quantidades de macronutrientes com base na modalidade. Nenhum dos sete arquivos traz a equação das DRIs, a de Freeman, o método das unidades calóricas nem uma meta proteica por faixa etária para a dieta cetogênica. O site não inventa esses números. O que o material permite é a definição da proporção (slide 19 da Neuropediatria) e a divisão percentual pelas refeições; a calculadora de proporção cetogênica faz a parte dos gramas. Se você conseguir o material que falta, o passo destrava.",
+    "fecho": "**Lacuna do material, e o caso para aqui.** A folha do exercício pede cinco coisas em sequência: (1) avaliar o estado nutricional de cada paciente nas curvas da OMS correspondentes à idade; (2) estimar o VET pelas DRIs e por Freeman (1994), comparar as duas estimativas e adotar uma delas daí em diante; (3) fixar a meta de proteína da faixa etária; (4) obter as unidades calóricas totais e os macronutrientes de acordo com a modalidade escolhida; (5) dividir esses macronutrientes entre as refeições previstas, seguindo o percentual de energia de cada uma. Nenhum dos sete arquivos traz a equação das DRIs, a de Freeman, o método das unidades calóricas nem uma meta proteica por faixa etária para a dieta cetogênica. O site não inventa esses números. O que o material permite é a definição da proporção (slide 19 da Neuropediatria) e a divisão percentual pelas refeições; a calculadora de proporção cetogênica faz a parte dos gramas. Se você conseguir o material que falta, o passo destrava.",
     "fonte": {
       "tipo": "exercicio",
       "arquivo": "TNP_Exercicio_Cetogenica",
@@ -673,7 +673,7 @@
     "trilha": "neuro",
     "prioridade": "E",
     "modulo": "N7",
-    "abertura": "**Caso 2 do exercício de cálculo da dieta cetogênica**: menino de 7 anos, peso 22,0 kg e estatura 120,0 cm, com crises tônicas diárias apesar do uso de três fármacos anticrises, ganho de peso adequado nos últimos 12 meses e nível de atividade física sedentário (AF = 1). Alimenta-se por via oral, a família é bem engajada. O plano é de 5 refeições ao dia, 3 principais com 25-30-30% do VET e 2 lanches com 5-10%, respectivamente. Optou-se por proporção 3:1 para maior tolerabilidade.",
+    "abertura": "**Caso 2 do exercício de dieta cetogênica**: menino de 7 anos, com 22,0 kg e 120,0 cm de estatura. Tem crises tônicas todos os dias, mesmo tomando três fármacos anticrises. Nos últimos 12 meses o ganho de peso foi adequado. É sedentário (nível de atividade física AF = 1). Come pela boca; a família participa bastante e ele tem boa aceitação alimentar. O plano tem 5 refeições diárias: as três principais ficam com 25%, 30% e 30% do VET, e os dois lanches com 5% e 10%, nessa ordem. A proporção escolhida foi 3:1, buscando melhor tolerabilidade.",
     "passos": [
       {
         "pergunta": "Em que situação o slide 18 coloca a epilepsia farmacorresistente como indicação da dieta cetogênica?",
@@ -709,7 +709,7 @@
         "justificativa": "25 + 30 + 30 = 85% nas refeições principais. Como 5% + 10% = **15%** nos lanches, a soma é 100%. É aritmética sobre o enunciado."
       },
       {
-        "pergunta": "O exercício pede o VET por Freeman (1994), a meta proteica por faixa etária e as unidades calóricas. O que o material permite neste ponto?",
+        "pergunta": "Para seguir, a folha exige o VET pela fórmula de Freeman (1994), a meta de proteína da idade e as unidades calóricas. O que o material oferece para isso?",
         "opcoes": [
           "Parar: Freeman, unidades calóricas e meta proteica não estão no material",
           "Calcular com a equação de Schofield e chamar o resultado de Freeman, por aproximação",
@@ -717,10 +717,10 @@
           "Usar o VET que o exercício já traz pronto no enunciado do caso, sem cálculo"
         ],
         "correta": 0,
-        "justificativa": "Como no caso 1, o método do exercício (VET por DRIs e Freeman, meta proteica por faixa etária, unidades calóricas) não está no material. Peso, estatura e AF = 1 entrariam nesses cálculos, e o site **para na lacuna**."
+        "justificativa": "Como no caso 1, os métodos que a folha cobra (VET por DRIs e Freeman, meta de proteína por faixa etária, unidades calóricas) não estão no material. Peso, estatura e AF = 1 entrariam nesses cálculos, e o site **para na lacuna**."
       }
     ],
-    "fecho": "**Lacuna do material, e o caso para aqui.** O exercício pede: calcular o VET pela equação das DRIs e de Freeman, 1994, para comparar e escolher uma estimativa; definir a meta proteica conforme a faixa etária; calcular as unidades calóricas totais e as quantidades de macronutrientes com base na modalidade. Nenhum dos sete arquivos traz a equação das DRIs, a de Freeman, o método das unidades calóricas nem uma meta proteica por faixa etária para a dieta cetogênica. O site não inventa esses números. O que o material permite é a definição da proporção (slide 19 da Neuropediatria) e a divisão percentual pelas refeições; a calculadora de proporção cetogênica faz a parte dos gramas. Se você conseguir o material que falta, o passo destrava.",
+    "fecho": "**Lacuna do material, e o caso para aqui.** A folha do exercício pede cinco coisas em sequência: (1) avaliar o estado nutricional de cada paciente nas curvas da OMS correspondentes à idade; (2) estimar o VET pelas DRIs e por Freeman (1994), comparar as duas estimativas e adotar uma delas daí em diante; (3) fixar a meta de proteína da faixa etária; (4) obter as unidades calóricas totais e os macronutrientes de acordo com a modalidade escolhida; (5) dividir esses macronutrientes entre as refeições previstas, seguindo o percentual de energia de cada uma. Nenhum dos sete arquivos traz a equação das DRIs, a de Freeman, o método das unidades calóricas nem uma meta proteica por faixa etária para a dieta cetogênica. O site não inventa esses números. O que o material permite é a definição da proporção (slide 19 da Neuropediatria) e a divisão percentual pelas refeições; a calculadora de proporção cetogênica faz a parte dos gramas. Se você conseguir o material que falta, o passo destrava.",
     "fonte": {
       "tipo": "exercicio",
       "arquivo": "TNP_Exercicio_Cetogenica",
@@ -746,7 +746,7 @@
     "trilha": "neuro",
     "prioridade": "E",
     "modulo": "N7",
-    "abertura": "**Caso 3 do exercício de cálculo da dieta cetogênica**: adolescente do sexo feminino, 14 anos, peso 45,0 kg e estatura 158,0 cm, atividade física sedentária (AF = 1,0), com epilepsia focal estrutural refratária, não candidata à cirurgia. A família relata que a paciente recusa dietas muito restritivas. Alimenta-se por via oral. O plano é de 3 refeições isocalóricas ao dia, com dieta cetogênica modificada em proporção 2:1 para otimizar adesão.",
+    "abertura": "**Caso 3 do exercício de dieta cetogênica**: uma adolescente de 14 anos, com 45,0 kg e 158,0 cm de estatura, sedentária (AF = 1,0). O diagnóstico é epilepsia focal estrutural refratária, e ela não é elegível à cirurgia. Segundo a família, ela rejeita dietas muito restritivas. Come pela boca. O plano são 3 refeições por dia com a mesma energia cada uma (isocalóricas), em dieta cetogênica modificada na proporção 2:1, escolhida para favorecer a adesão.",
     "passos": [
       {
         "pergunta": "Quais são as quatro modalidades de dieta cetogênica listadas no slide 19 da Neuropediatria?",
@@ -782,7 +782,7 @@
         "justificativa": "100% ÷ 3 ≈ **33%** (um terço) por refeição. É aritmética sobre o enunciado; o VET em si é a lacuna do próximo passo."
       },
       {
-        "pergunta": "O exercício pede o VET por Freeman (1994), a meta proteica por faixa etária e as unidades calóricas. O que o material permite neste ponto?",
+        "pergunta": "Para seguir, a folha exige o VET pela fórmula de Freeman (1994), a meta de proteína da idade e as unidades calóricas. O que o material oferece para isso?",
         "opcoes": [
           "Calcular com a equação de Schofield e chamar o resultado de Freeman, por aproximação",
           "Usar altura × 11 kcal como se fosse o VET da dieta cetogênica, por analogia",
@@ -790,10 +790,10 @@
           "Usar o VET que o exercício já traz pronto no enunciado do caso, sem cálculo"
         ],
         "correta": 2,
-        "justificativa": "Idem aos casos 1 e 2: a equação de Freeman, o método das unidades calóricas e a meta proteica por faixa etária não estão no material. A resposta é **parar na lacuna**."
+        "justificativa": "Idem aos casos 1 e 2: a equação de Freeman, o método das unidades calóricas e a meta de proteína por faixa etária não estão no material. A resposta é **parar na lacuna**."
       }
     ],
-    "fecho": "**Lacuna do material, e o caso para aqui.** O exercício pede: calcular o VET pela equação das DRIs e de Freeman, 1994, para comparar e escolher uma estimativa; definir a meta proteica conforme a faixa etária; calcular as unidades calóricas totais e as quantidades de macronutrientes com base na modalidade. Nenhum dos sete arquivos traz a equação das DRIs, a de Freeman, o método das unidades calóricas nem uma meta proteica por faixa etária para a dieta cetogênica. O site não inventa esses números. O que o material permite é a definição da proporção (slide 19 da Neuropediatria) e a divisão percentual pelas refeições; a calculadora de proporção cetogênica faz a parte dos gramas. Se você conseguir o material que falta, o passo destrava.",
+    "fecho": "**Lacuna do material, e o caso para aqui.** A folha do exercício pede cinco coisas em sequência: (1) avaliar o estado nutricional de cada paciente nas curvas da OMS correspondentes à idade; (2) estimar o VET pelas DRIs e por Freeman (1994), comparar as duas estimativas e adotar uma delas daí em diante; (3) fixar a meta de proteína da faixa etária; (4) obter as unidades calóricas totais e os macronutrientes de acordo com a modalidade escolhida; (5) dividir esses macronutrientes entre as refeições previstas, seguindo o percentual de energia de cada uma. Nenhum dos sete arquivos traz a equação das DRIs, a de Freeman, o método das unidades calóricas nem uma meta proteica por faixa etária para a dieta cetogênica. O site não inventa esses números. O que o material permite é a definição da proporção (slide 19 da Neuropediatria) e a divisão percentual pelas refeições; a calculadora de proporção cetogênica faz a parte dos gramas. Se você conseguir o material que falta, o passo destrava.",
     "fonte": {
       "tipo": "exercicio",
       "arquivo": "TNP_Exercicio_Cetogenica",

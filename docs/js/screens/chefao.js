@@ -4,7 +4,6 @@
 
 import { ler, mudar } from "../store.js";
 import { ganhar, darBadge } from "../xp.js";
-import { registrar } from "../metrics.js";
 import { contagem, formatarRelogio } from "../clock.js";
 import { esc, rico, selo, caixaFonte, atencao, anunciar, bip } from "../ui.js";
 import { TRILHA_PADRAO } from "../config.js";
@@ -239,7 +238,6 @@ export async function desenhar(raiz, { c, args }) {
     ganhar("chefao", Math.max(0.3, pct / 100));
     if (passou) darBadge(cfg.badge);
     bip(passou ? "ok" : "erro");
-    registrar({ tipo: "chefao", id: cfg.id, pct, acertos, total: lista.length });
     anunciar(`${cfg.titulo} encerrado: ${acertos} de ${lista.length}, ${pct}%.`);
 
     const naoRespondidas = detalhes.filter((d) => !d.respondida).length;

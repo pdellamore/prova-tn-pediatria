@@ -57,6 +57,8 @@ CALCULADORAS = [
     "estatura_pc", "energia_pc", "schofield", "cetogenica", "classifica_prematuro", "metas_prematuro",
     "enzimas_fc", "sal_fc", "corte_fc", "sodio_ascite", "tcm_colestase",
 ]
+# Total de "✓" de uma rodada completa. Ao acrescentar ou tirar uma verificação, atualize aqui.
+VERIFICACOES_ESPERADAS = 262
 falhas: list[str] = []
 passos: list[str] = []
 
@@ -292,6 +294,9 @@ def fluxo(page: Page, base: str, rotulo: str, fotos: bool) -> None:
     zerado = page.evaluate("JSON.parse(localStorage.getItem('tnp:estado') || '{\"xp\":0}').xp || 0")
     checar(zerado == 0, "progresso apagado antes de testar a importação")
     page.set_input_files("#arquivo", arquivo)
+    page.wait_for_selector("#substituir", timeout=4000)
+    page.click("#substituir")  # primeiro toque: pede confirmação
+    page.click("#substituir")  # segundo toque: substitui
     page.wait_for_timeout(600)
     recuperado = page.evaluate("JSON.parse(localStorage.getItem('tnp:estado')).xp")
     checar(recuperado == xp_depois, f"importação devolveu o mesmo progresso ({recuperado} XP)")
@@ -342,7 +347,8 @@ def chefao_jogos_e_calculos(page: Page, base: str, rotulo: str, fotos: bool) -> 
     page.goto(f"{base}/#/atencao", wait_until="networkidle")
     esperar_tela(page, ".atencao")
     caixas = page.locator(".atencao").count()
-    checar(caixas >= 15, f"tela de pontos de atenção lista as ambiguidades dos slides ({caixas})")
+    esperadas = page.evaluate("fetch('data/ambiguidades.json').then(r => r.json()).then(a => a.length)")
+    checar(caixas == esperadas, f"tela de pontos de atenção lista as {esperadas} ambiguidades dos slides ({caixas})")
     checar(page.locator(".atencao .lado").count() >= caixas * 2, "cada ponto de atenção mostra os dois lados")
     if fotos:
         foto(page, f"{rotulo}-18-atencao")
@@ -350,7 +356,8 @@ def chefao_jogos_e_calculos(page: Page, base: str, rotulo: str, fotos: bool) -> 
     # ---- chefão ----
     page.goto(f"{base}/#/chefao", wait_until="networkidle")
     esperar_tela(page, "#conteudo .cartao")
-    checar(page.locator(".cartao").count() >= 5, "os cinco chefões listados")
+    n_chefoes = page.evaluate("fetch('data/chefoes.json').then(r => r.json()).then(a => a.length)")
+    checar(page.locator(".cartao").count() >= n_chefoes, f"os {n_chefoes} chefões listados")
     comecar = page.locator("a[href*='/comecar']")
     if checar(comecar.count() >= 1, "pelo menos um chefão já pode ser encarado"):
         comecar.first.click()
@@ -1144,6 +1151,10 @@ def main() -> int:
         if servidor is not None:
             servidor.shutdown()
 
+    if escolhidos is None:
+        # Um bloco que morre cedo reporta menos "✓" sem que nada falhe: o total tem de bater.
+        if len(passos) != VERIFICACOES_ESPERADAS:
+            falhas.append(f"esperava {VERIFICACOES_ESPERADAS} verificações e rodaram {len(passos)}")
     print(f"\n{len(passos)} verificações passaram, {len(falhas)} falharam")
     if falhas:
         for f in falhas:

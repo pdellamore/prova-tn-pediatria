@@ -93,9 +93,27 @@ def termos(texto: str) -> set[str]:
     return saida
 
 
+def numeros_do_texto(texto: str) -> set[str]:
+    """Números com decimal ou de 3+ dígitos ('1,65', '508'), sem ponto de milhar; ponto decimal vale como vírgula.
+    Inteiros curtos (4:1, 'p. 50', '3 meses') dariam ruído demais para valer a conferência."""
+    saida = set()
+    for tok in re.findall(r"\d+(?:[.,]\d+)*", texto):
+        tok = re.sub(r"(?<=\d)\.(?=\d{3}\b)", "", tok)  # 1.840 -> 1840
+        tok = re.sub(r"(?<=\d)\.(?=\d)", ",", tok)  # os slides escrevem 1.65 onde o item escreve 1,65
+        if re.fullmatch(r"(19|20)\d\d", tok):
+            continue  # anos citados em referências
+        if "," in tok or len(tok) >= 3:
+            saida.add(tok)
+    return saida
+
+
 MAX_PAGINAS_POR_FONTE = 3
 # teto de páginas de um caso clínico (fonte + fontes_extra): acima disso o caso cobre material demais e deve ser dividido
 MAX_PAGINAS_POR_CASO = 6
+# Número do item ausente do texto extraído das páginas citadas, sem marca de imagem.
+# Ligado como aviso: gera ruído com valores hipotéticos de caso, contas derivadas e milhares escritos
+# de outro jeito no PDF. Só vira erro depois de limpar a lista.
+NUMEROS_SEM_LASTRO_SAO_ERRO = False
 
 
 def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado=False) -> None:
@@ -173,6 +191,18 @@ def checar_fonte(rotulo: str, fonte, paginas, texto_do_item: str, confirmado=Fal
             return
         else:
             exigem_termo.append((p, conteudo))
+    # Número do item que nenhuma página citada traz no texto extraído só pode vir de imagem:
+    # então alguém tem de ter olhado a página (confirmado_em_imagem) — ou o número está errado.
+    ausentes = sorted(numeros_do_texto(texto_do_item) - set().union(*(numeros_do_texto(paginas[arquivo][p]) for p in lista)))
+    if ausentes and not any(
+        (p in marcadas) if marcadas is not None else (bool(confirmado) and (unica or len(paginas[arquivo][p].strip()) < 15))
+        for p in lista
+    ):
+        aviso_ou_erro = erro if NUMEROS_SEM_LASTRO_SAO_ERRO else aviso
+        aviso_ou_erro(
+            f"{rotulo}: número sem lastro no texto: {', '.join(ausentes)} ausente(s) do texto de {arquivo} "
+            f"p. {', '.join(map(str, lista))} e sem confirmado_em_imagem: confira a página renderizada"
+        )
     if not exigem_termo:
         return
     if confirmado:

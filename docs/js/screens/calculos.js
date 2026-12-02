@@ -3,7 +3,6 @@
 
 import { ler, mudar } from "../store.js";
 import { ganhar, darBadge } from "../xp.js";
-import { registrar } from "../metrics.js";
 import { esc, rico, selo, caixaFonte, anunciar, bip, atencao } from "../ui.js";
 import { conteudo } from "../content.js";
 import * as estatura_pc from "../calc/estatura_pc.js";
@@ -169,7 +168,6 @@ function umCalculo(raiz, m, ambiguidades = {}) {
       if (r.ok) ganhar("calculo");
       if (seguidas >= 10) darBadge(`dez-seguidos-${m.meta.id}`);
       bip(r.ok ? "ok" : "erro");
-      registrar({ tipo: "calculo", id: m.meta.id, ok: r.ok });
       anunciar(r.ok ? "Acertou." : `Errou. O certo era ${r.esperado}.`);
       eco.innerHTML = `<div class="resposta ${r.ok ? "acerto" : "erro"}">
         <div class="veredito">${r.ok ? `Certo — ${esc(r.esperado)}` : `Era ${esc(r.esperado)}`}</div>
@@ -211,7 +209,8 @@ function umCalculo(raiz, m, ambiguidades = {}) {
     const rodar = () => {
       const dados = {};
       for (const el of corpo.querySelectorAll("[data-campo]")) {
-        dados[el.dataset.campo] = el.type === "number" ? Number(el.value) : el.value;
+        // Number("") é 0 e isFinite(0) é true: campo apagado viraria zero e daria resultado confiante.
+        dados[el.dataset.campo] = el.type === "number" ? (el.value.trim() === "" ? NaN : Number(el.value)) : el.value;
       }
       const faltando = m.campos.some((cp) => cp.tipo !== "select" && !isFinite(dados[cp.id]));
       if (faltando) {
