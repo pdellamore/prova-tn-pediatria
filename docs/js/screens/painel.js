@@ -181,7 +181,7 @@ export async function desenhar(raiz, { c }) {
           )
           .join("")}
       </div>
-      <p class="fonte" style="margin:.6rem 0 0">A prova cobre as três trilhas. Se uma delas estiver bem atrás das outras, é por ali que rende mais estudar.</p>
+      <p class="fonte" style="margin:.6rem 0 0">A prova cobre as quatro trilhas. Se uma delas estiver bem atrás das outras, é por ali que rende mais estudar.</p>
     </div>
 
     <div class="secao-titulo"><h2>Por subtema</h2><span class="conta">${subtemas.length} ${subtemas.length === 1 ? "subtema" : "subtemas"}</span></div>

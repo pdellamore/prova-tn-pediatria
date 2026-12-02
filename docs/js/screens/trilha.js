@@ -16,6 +16,20 @@ export function pontos(n, { amp = 0, x0 = 34, y0 = 34, passo = PASSO } = {}) {
   }));
 }
 
+/** Quebra o título em até duas linhas: um texto SVG não quebra sozinho, e os títulos
+    mais longos saíam cortados na borda do celular. */
+export function quebrar(texto, max = 38) {
+  const palavras = String(texto).split(/\s+/);
+  const linhas = [""];
+  for (const w of palavras) {
+    const atual = linhas[linhas.length - 1];
+    if (!atual || (atual + " " + w).length <= max || linhas.length === 2) {
+      linhas[linhas.length - 1] = atual ? atual + " " + w : w;
+    } else linhas.push(w);
+  }
+  return linhas;
+}
+
 /** Caminho suave passando pelos pontos. */
 export function caminho(pts) {
   if (pts.length < 2) return "";
@@ -57,12 +71,15 @@ function trilhaSVG(c, trilhaId, mods, amp) {
             : st === "andamento"
               ? "em andamento"
               : `${m.duracao_min} min`;
+      const linhas = quebrar(m.titulo);
+      const y0 = linhas.length === 2 ? p.y - 14 : p.y - 7;
+      const ySub = linhas.length === 2 ? p.y + 17 : p.y + 10;
       return `<g class="no ${st}" role="listitem">
         <a href="${m.disponivel ? `#/licao/${esc(m.id)}` : "#/hoje"}" aria-label="${esc(m.id)} ${esc(m.titulo)} — ${esc(extra)}">
           <circle class="no-circ" cx="${p.x}" cy="${p.y}" r="${RAIO}"></circle>
           <text class="no-id" x="${p.x}" y="${p.y}">${esc(m.id)}</text>
-          <text class="no-txt" x="${tx}" y="${p.y - 7}">${esc(m.titulo)}</text>
-          <text class="no-sub" x="${tx}" y="${p.y + 10}"><tspan class="no-pri pri-${esc(m.prioridade)}">${esc(m.prioridade)}</tspan> · ${esc(extra)}</text>
+          <text class="no-txt" x="${tx}" y="${y0}">${linhas.map((l, k) => `<tspan x="${tx}" dy="${k ? 15 : 0}">${esc(l)}</tspan>`).join("")}</text>
+          <text class="no-sub" x="${tx}" y="${ySub}"><tspan class="no-pri pri-${esc(m.prioridade)}">${esc(m.prioridade)}</tspan> · ${esc(extra)}</text>
         </a>
       </g>`;
     })
@@ -95,7 +112,7 @@ export async function desenhar(raiz, { c }) {
       ${porTrilha.map(([id, mods]) => trilhaSVG(c, id, mods, amp)).join("")}
       <div class="cartao">
         <div class="linha-entre"><h2 style="margin:0">Chefões</h2><span class="fonte">simulados cronometrados</span></div>
-        <p style="margin:.35rem 0 .6rem;color:var(--tinta-fraca);font-size:.93rem">No fim de cada trilha há um simulado com o gabarito só no final — e, na véspera, o Chefão Final com as três trilhas misturadas.</p>
+        <p style="margin:.35rem 0 .6rem;color:var(--tinta-fraca);font-size:.93rem">No fim de cada trilha há um simulado com o gabarito só no final — e, na véspera, o Chefão Final com as quatro trilhas misturadas.</p>
         <div class="acoes" style="margin:0"><a class="btn btn-forte" href="#/chefao">Ver os chefões</a></div>
       </div>
       <div class="cartao">

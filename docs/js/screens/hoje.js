@@ -109,7 +109,7 @@ export async function desenhar(raiz, { c, args }) {
       <p style="color:var(--tinta-fraca)">${rico(etapa.foco)}</p>
       ${ritmo ? `<p class="fonte" style="margin:.25rem 0 0">${esc(ritmo.texto)}</p>` : ""}
 
-      <div class="medidores" style="margin:1rem 0">
+      <div class="medidores medidores-4" style="margin:1rem 0">
         <div class="medidor"><div class="rot">Missões</div><div class="val">${feitas}<span style="font-size:1rem;color:var(--tinta-fraca)">/${missoes.length}</span></div><div class="obs">da etapa</div></div>
         <div class="medidor"><div class="rot">Vencem hoje</div><div class="val">${cont.vencidos}</div><div class="obs">${cont.novos} novos</div></div>
         <div class="medidor"><div class="rot">Sequência</div><div class="val">${dias}</div><div class="obs">${dias === 1 ? "dia" : "dias"} seguidos</div></div>

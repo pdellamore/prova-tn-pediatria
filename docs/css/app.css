@@ -28,6 +28,13 @@
 .marca span {
   color: var(--trilha-cor);
 }
+/* No celular a marca inteira, com o subtítulo, empurrava o botão de tema para fora da tela
+   (a página ganhava rolagem horizontal em todas as telas): só o nome fica. */
+@media (max-width: 35rem) {
+  .marca span {
+    display: none;
+  }
+}
 .cabecalho-dir {
   margin-left: auto;
   display: flex;
@@ -462,6 +469,12 @@ main {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
   gap: 0.6rem;
+}
+/* A tela Hoje tem quatro medidores: no celular ficavam três em cima e um sozinho embaixo. */
+@media (max-width: 35rem) {
+  .medidores-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 .medidor {
   background: var(--superficie);
