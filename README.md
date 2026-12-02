@@ -29,6 +29,36 @@ Há uma lacuna deliberada: o material não traz Freeman, as unidades calóricas,
 
 Os PDFs, o `.docx` e os textos extraídos (`material/` e `material-texto/`) **não estão no repositório** (estão no `.gitignore`). São slides e artigos da disciplina, com direitos dos autores e da universidade, e o repositório é público. Quem clonar o projeto tem o site e os dados, mas **não consegue rodar o validador** de conteúdo nem `testes/test_material.py`, que dependem de `material-texto/`. Para validar, é preciso ter o material e extraí-lo com `scripts/extrair_texto.py`.
 
+## Publicar
+
+O repositório é **privado**, e o GitHub Pages não serve repositório privado em
+conta gratuita. A publicação é pelo **Cloudflare Pages**, que serve repositório
+privado do GitHub de graça:
+
+1. [dash.cloudflare.com](https://dash.cloudflare.com) → Workers & Pages → Create
+   → Pages → Connect to Git.
+2. Autorizar o GitHub e escolher `pdellamore/prova-tn-pediatria`.
+3. Nas configurações de build:
+   - **Framework preset:** None
+   - **Build command:** deixar vazio (o site não tem build)
+   - **Build output directory:** `docs`
+4. Save and Deploy. A URL sai em `<nome>.pages.dev`, e cada `git push` para
+   `main` republica sozinho.
+
+O Netlify funciona igual: build command vazio, publish directory `docs`.
+
+Depois de publicar, vale rodar a suíte contra o ar:
+
+```bash
+TNP_BASE=https://<nome>.pages.dev .venv/bin/python scripts/test_browser.py
+```
+
+É o teste que mais vale: HTTPS de verdade, service worker de verdade.
+
+**Ao mudar CSS ou JS, suba a `VERSAO` em `docs/sw.js`** (hoje `tnp-v3`). O cache
+da casca é cache-first: sem subir a versão, quem já abriu o site continua com os
+arquivos antigos até a versão mudar.
+
 ## Rodar local
 
 O site não tem build: HTML, CSS e JavaScript (módulos ES) servidos de `docs/`, com caminhos relativos.
