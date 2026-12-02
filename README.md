@@ -29,6 +29,17 @@ Há uma lacuna deliberada: o material não traz Freeman, as unidades calóricas,
 
 Os PDFs, o `.docx` e os textos extraídos (`material/` e `material-texto/`) **não estão no repositório** (estão no `.gitignore`). São slides e artigos da disciplina, com direitos dos autores e da universidade, e o repositório é público. Quem clonar o projeto tem o site e os dados, mas **não consegue rodar o validador** de conteúdo nem `testes/test_material.py`, que dependem de `material-texto/`. Para validar, é preciso ter o material e extraí-lo com `scripts/extrair_texto.py`.
 
+## As decisões tomadas pelo caminho
+
+`projeto/decisoes.md` lista as **51 decisões** que foram tomadas durante a
+construção sem consultar ninguém, cada uma com o motivo e com o que custa se
+estiver errada — de onde cortar conteúdo quando os slides se contradizem até por
+que o desfazer da importação expira. Quem quiser refazer uma escolha encontra ali
+o porquê da anterior.
+
+`projeto/auditoria.md` registra a auditoria de fidelidade do conteúdo contra os
+slides, e é honesto sobre o que ela **não** cobriu.
+
 ## Publicar
 
 O repositório é **privado**, e o GitHub Pages não serve repositório privado em
